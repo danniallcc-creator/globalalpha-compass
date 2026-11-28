@@ -55,25 +55,19 @@
   "last_updated": "2026-11-28",
   "data_source": "base_generated",
   "news_sentiment": {
-    "article_count": 5,
+    "article_count": 1,
     "sentiment": {
-      "overall": "neutral",
-      "positive_pct": 40.0,
-      "negative_pct": 20.0,
-      "neutral_pct": 40.0,
-      "articles_analyzed": 5
+      "overall": "negative",
+      "positive_pct": 0.0,
+      "negative_pct": 100.0,
+      "neutral_pct": 0.0,
+      "articles_analyzed": 1
     },
     "top_headlines": [
-      "UK Bans Export of Key Medicines: November 2026 - CASRAI",
-      "Centre proposes separate licensing norms for wholesale trade of bulk drugs - Business Standard",
-      "Comhla Vet's Veterinaryfirst deal: 69 clinics, one supply chain - B2B News",
-      "Mittral Life Science Expands Availability of Its Pharmaceutical Range Across Mumbai, Thane and Weste",
-      "Inside Centre’s plan to regulate bulk drugs: What are Forms 19-BC & 20-BC? - Zee Business"
+      "UK Bans Export of Key Medicines: November 2026 - CASRAI"
     ],
     "source_urls": [
-      "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdV80Z2VkQ3dNVEhrVkhTM1JWY3FmWXBZcmM0MHZIakJ4eUhXbktEWE9FS3pYMGxaTVJaVlhETkxVT1R4TXF6OFJrS05PYVhRcEpGVjFKVzY5RTlLWVhpdGhoSmNjZXlrV3U1MXZTcTQ5UEMxZXBvdk1JRGgxMm1YbERKVXVRTFdvMmp0eTdaUm5NNXFIWVZqdzNPSHljQzNX?oc=5",
-      "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNkZXOTRwRElRbWlPRWJYcjhHLUNXWmVJWmhwalk0ZkFlMEt4TVkwV2pHcnM0MjRhV1F4MlEtRXhiWS1ZaFRJQVJaYmw5TnRCY1d3NWRJM1JqRkg4VEl1R293V1pHZjhTeXBEN1c0dWJUd1ZILXZQU1pHT25OTWdXLUpJenVSUnFZWkFFS2lPck92S0Nqd0EtQzJhSFlJdmZlRmJxemFYVkdkXzFkdTNJVW5pcEpIQ09pQy1GbGZ5d3BfOUlDeXRBX3pLMktGR0pKbXZLQzdHZ3JCUdIB3wFBVV95cUxQUVBnMzRwOXhSWmhhVi1vYVdyWHBZeXlkTUU4OFBCcFFRTGlOX1lkeFVfbkZ4SXFpVlh0eUtfTTBMZ0tPZUt6U25mMnZQTElpdnFhdTRRa2NCOGRvUUFqZy1zc1I5OFFGX1VxZlhPblBQVHZIUlFJX010MjhKQUxwbHA0ZVdKSjdIWmltRmlINmtEdG9ZNFEzUWMwMlp0R3Bmck1fUWJULUw2OXNfazU3VUJ0RDZheEhYQnNXckg5YmxITWhHZlh3TGpyenVVcjVKVG05TkRtYi13dWNGVG00?oc=5",
-      "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUzAzUk9LenJYWVV5bS0tWk5qSFFtVTB5OFVNZGtqbnkyVlkxN0VOUWs3QllQMFUxTFpWR0NOUnRqVjVEc2F2Z2dmX0VYb1RCZ2ZqdkZXR2otUUJLa1J4STRQWkZiMW9kQWtScXZLeGkwRnpwU01LVGZBQjZNTXNLUHhYRDdONVJGVWdqazhiaXF1UQ?oc=5"
+      "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdV80Z2VkQ3dNVEhrVkhTM1JWY3FmWXBZcmM0MHZIakJ4eUhXbktEWE9FS3pYMGxaTVJaVlhETkxVT1R4TXF6OFJrS05PYVhRcEpGVjFKVzY5RTlLWVhpdGhoSmNjZXlrV3U1MXZTcTQ5UEMxZXBvdk1JRGgxMm1YbERKVXVRTFdvMmp0eTdaUm5NNXFIWVZqdzNPSHljQzNX?oc=5"
     ],
     "fetched_at": "2026-11-28"
   },
@@ -204,8 +198,8 @@
       "US": {
         "trend": "neutral",
         "key_policies": [
-          "tariff",
-          "compliance"
+          "compliance",
+          "tariff"
         ],
         "impact": "neutral"
       },
