@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "个人防护设备：海外社媒「safety gear breaking」增速 252%，搜索端「ppe b2b export」热度上行，US Amazon BSR Top-12，AgroLatam关注「China and Argentina Negotiate New...」。",
+    "trend_summary": "个人防护设备：海外社媒「safety gear analyst」增速 250%，搜索端「ppe b2b export」热度上行，US Amazon BSR Top-12，NOAA Fisheries (.gov)关注「Seafood Import Prohibitions and...」。",
     "product_profile": {
       "外观": "工业坚固型 / 隐蔽安装 / 人体工学",
       "成分": "ABS+PC / 芳纶纤维（Kevlar）/ 反光条",
@@ -48,52 +48,45 @@
     },
     "reasons": [
       "欧盟 CE 标志强制准入 → 个人防护设备 出口需通过合规认证",
-      "海外社媒「safety gear breaking」增速 252% 领跑 → 个人防护设备社媒种草热度爆发"
+      "海外社媒「safety gear analyst」增速 250% 领跑 → 个人防护设备社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
         "platform": "x",
-        "kw": "safety gear breaking",
-        "growth": 251.5,
-        "vol": "240K",
+        "kw": "safety gear analyst",
+        "growth": 249.5,
+        "vol": "92K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
-        "platform": "tiktok",
-        "kw": "ppe viral hack",
-        "growth": 248.0,
-        "vol": "789K",
+        "platform": "instagram",
+        "kw": "safety gear viral",
+        "growth": 204.5,
+        "vol": "213K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
-        "platform": "tiktok",
-        "kw": "safety gear tiktok made me buy",
-        "growth": 245.5,
-        "vol": "564K",
+        "platform": "instagram",
+        "kw": "safety gear new arrival",
+        "growth": 200.5,
+        "vol": "238K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "ppe b2b export",
-        "growth": 235.0,
+        "growth": 193.0,
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "safety gear market 2026",
-        "growth": 209.5,
-        "hits": 0
-      },
-      {
-        "dim": "媒体",
-        "title": "China and Argentina Negotiate New Agricultural Trade Agreements to Expand Food Exports - AgroLatam",
-        "source": "AgroLatam",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ0x2YnJVVUtiOVJtb24taTZfUVVjMFRUSDR2clJuWXFwTTgtZm5CcnNTcnJZQ0tmYWFZWkJTQU1nLVlwbzBuNkEyZjJHcDdnQWZ2c2I2MW9xdG5DMnZjX2ZEb2JoUzctekZBTWRiRlQtSU93SmF2MjJVV1Z4SUNBVXlUZjAwMmgtQk9panM1MTBGTThqakE?oc=5",
+        "growth": 190.5,
         "hits": 0
       },
       {
@@ -101,6 +94,13 @@
         "title": "Seafood Import Prohibitions and Certification of Admissibility Requirements under the Marine Mammal Protection Act Import Provisions - NOAA ",
         "source": "NOAA Fisheries (.gov)",
         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxON09UbVhPWU84Y2RsODVVQUhpcktTX1N4OU1BLXNKUWtOT3N0enpzTnk1ZklFdWZUZ2R6ZlBXajY5b250NWVFVGJQNVpBbDY3aGdrRWdvT1VUUlpWZHBocmg4eDNrRHk1b0ZuamVDRmNONUNDQVYtcHhmbzJ4c2k4YkRIR21kMDVpaW5wSGJRS2ZXbmlNWVJ3TVkzTjYwTWxJNm9TTDdNa3pyMFpBQ3NPcHdnSDNZdHVCVUVLWVRLUEQ?oc=5",
+        "hits": 0
+      },
+      {
+        "dim": "媒体",
+        "title": "China and India Expand Agricultural Sales in Latin America, Putting U.S. Suppliers to the Test - AgroLatam",
+        "source": "AgroLatam",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ19WLVRvYjBPeHF0UUdGWTd6WVVQRkJZMGotRkh0SHpDQWFZVGZNMGN4eGhOVEZubU5zNTYtVmRHa0lFcmpWeGR3RzVRMGQzZTdleVlWbG56YWZvU2NYRklBMVk1cjBLemVWRG1HZ05YSUp4aVdwZWJkMms3QUxnRXFaMkQ1WVgzQmhad1lvcEM?oc=5",
         "hits": 0
       },
       {
@@ -123,7 +123,7 @@
       }
     ],
     "domain": "security_safety",
-    "generated_at": "2026-11-28",
+    "generated_at": "2026-11-29",
     "l1_ref": "安全用品"
   }
 }

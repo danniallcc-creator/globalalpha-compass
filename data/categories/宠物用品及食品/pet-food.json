@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "宠物食品：海外社媒「pet food aesthetic」增速 227%，搜索端「pet food b2b export」热度上行，SA Amazon BSR Top-44，PetfoodIndustry关注「China tops US in Asian pet food export...」。",
+    "trend_summary": "宠物食品：海外社媒「pet food unboxing」增速 253%，搜索端「pet food b2b export」热度上行，SA Amazon BSR Top-37，Pet Food Processing关注「11 associations supporting the pet food...」。",
     "product_profile": {
       "外观": "可爱萌系 / 人宠同款 / 模块化",
       "成分": "食品级不锈钢 / 天然橡胶 / 有机配方粮",
@@ -49,53 +49,46 @@
     "reasons": [
       "欧盟 CE 标志强制准入 → 宠物食品 出口需通过合规认证",
       "美国 FDA 注册要求 → 宠物食品 进入北美市场必备门槛",
-      "海外社媒「pet food aesthetic」增速 227% 领跑 → 宠物食品社媒种草热度爆发"
+      "海外社媒「pet food unboxing」增速 253% 领跑 → 宠物食品社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
+        "platform": "youtube",
+        "kw": "pet food unboxing",
+        "growth": 253.0,
+        "vol": "482K",
+        "hits": 2
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "youtube",
+        "kw": "pet food factory tour",
+        "growth": 184.0,
+        "vol": "43K",
+        "hits": 2
+      },
+      {
+        "dim": "海外社媒",
         "platform": "instagram",
-        "kw": "pet food aesthetic",
-        "growth": 227.0,
-        "vol": "299K",
-        "hits": 2
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "google",
-        "kw": "pet food price trend",
-        "growth": 217.0,
-        "vol": "88K",
-        "hits": 2
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "tiktok",
-        "kw": "pet food viral hack",
-        "growth": 208.0,
-        "vol": "32K",
+        "kw": "pet food must have",
+        "growth": 184.0,
+        "vol": "371K",
         "hits": 2
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "pet food b2b export",
-        "growth": 129.0,
+        "growth": 56.0,
         "hits": 2
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "pet market 2026",
-        "growth": 201.5,
+        "growth": 253.5,
         "hits": 0
-      },
-      {
-        "dim": "媒体",
-        "title": "China tops US in Asian pet food export volume - PetfoodIndustry",
-        "source": "PetfoodIndustry",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd2RoWW8wSXEzaUtfTmFUcVJSTlcxYm9IQ2lBN28zQnlvR3BvTnpIQ1hGcWNQOGhuYml3YnJHTENLYkh0eUV4Um1yM3pDVFR2eE9yVWtsMWJ6RW05S1gyVkJZVDJlWnJ4LW5NOGdYQjdHeW9yaDk5V3hmY2xRRG5JdjNZSGlrWE5SMDk1NUE0QTEzU25ZVDlyZThicHBLQXFzd0pKWl8zU0FTdVE?oc=5",
-        "hits": 2
       },
       {
         "dim": "媒体",
@@ -105,26 +98,33 @@
         "hits": 2
       },
       {
+        "dim": "媒体",
+        "title": "Cranswick reports first-half volume growth - WATTPoultry.com",
+        "source": "WATTPoultry.com",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTURNWDlSWFN2TXl0OTdLcy0zbWZ6dmdKeFhBZ25YOF8zWWgwYzAxdmp5ekJLRnkybF83ckRST1ZDLXhvOVN1enNPRDg3d3NMNS1taTQ4SWJjRnpDbmZORC0yN05XQkwzdHdRelRxbzBHNFkyV1ppOGRVb1c3aEFVQ1FSNzJ3S1BLdkxiT0ZGX2pCak9uVjAyWUZJQnhjMUZuVXNOSkF6MTNTMG9VMTA1aUlvTFRBX1N6YTFj?oc=5",
+        "hits": 0
+      },
+      {
         "dim": "Amazon",
         "market": "SA",
-        "rank": 44,
+        "rank": 37,
         "title": "Top pet - Compact Edition",
-        "price": "$275.8",
-        "rating": 4.9,
+        "price": "$89.8",
+        "rating": 4.4,
         "hits": 0
       },
       {
         "dim": "Amazon",
         "market": "US",
-        "rank": 4,
+        "rank": 11,
         "title": "Top pet - Premium Edition",
-        "price": "$265.0",
-        "rating": 4.8,
+        "price": "$164.0",
+        "rating": 4.0,
         "hits": 0
       }
     ],
     "domain": "pet_products",
-    "generated_at": "2026-11-28",
+    "generated_at": "2026-11-29",
     "l1_ref": "宠物用品及食品"
   }
 }

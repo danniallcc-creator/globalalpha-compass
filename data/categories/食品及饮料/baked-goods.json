@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "焙烤食品：海外社媒「beverage market alert」增速 253%，搜索端「food market 2026」热度上行，US Amazon BSR Top-12，USDA Foreign Agricultural Service (.gov)关注「Taipei International Food Show - USDA...」。",
+    "trend_summary": "焙烤食品：海外社媒「beverage must try」增速 240%，搜索端「snack wholesale supplier」热度上行，US Amazon BSR Top-12，DatamarNews关注「Argentine Food Industry Forecasts...」。",
     "product_profile": {
       "外观": "透明可视包装 / 极简日系 / 国风插画",
       "成分": "零添加 / 有机认证 / 清真 Halal / 植物基",
@@ -50,59 +50,59 @@
       "欧盟 CE 标志强制准入 → 焙烤食品 出口需通过合规认证",
       "美国 FDA 注册要求 → 焙烤食品 进入北美市场必备门槛",
       "美国 IRA 通胀削减法案补贴 → 焙烤食品 北美本地化制造红利",
-      "海外社媒「beverage market alert」增速 253% 领跑 → 焙烤食品社媒种草热度爆发"
+      "海外社媒「beverage must try」增速 240% 领跑 → 焙烤食品社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
+        "platform": "tiktok",
+        "kw": "beverage must try",
+        "growth": 239.5,
+        "vol": "506K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "youtube",
+        "kw": "food factory tour",
+        "growth": 239.0,
+        "vol": "228K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
         "platform": "x",
-        "kw": "beverage market alert",
-        "growth": 253.0,
-        "vol": "760K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "google",
-        "kw": "beverage industry report",
-        "growth": 225.5,
-        "vol": "612K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "instagram",
-        "kw": "food #trending",
-        "growth": 214.5,
-        "vol": "258K",
+        "kw": "food breaking",
+        "growth": 232.5,
+        "vol": "150K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
-        "kw": "food market 2026",
-        "growth": 121.5,
+        "kw": "snack wholesale supplier",
+        "growth": 213.5,
         "hits": 0
       },
       {
         "dim": "搜索",
-        "source": "Linkedin",
-        "kw": "food and beverage supply chain resilience",
-        "growth": 87,
+        "source": "Google Trends",
+        "kw": "beverage b2b export",
+        "growth": 208.0,
         "hits": 0
       },
       {
         "dim": "媒体",
-        "title": "Taipei International Food Show - USDA Foreign Agricultural Service (.gov)",
-        "source": "USDA Foreign Agricultural Service (.gov)",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LdEZIMEJnZ3J5ek52TGdLclNCUGY0MFFYNTJhdUJDMm9oNl9PSG9BVmJmR0M3cUMtaUNLa19sOTRnRmVBNVRZSDNlMnItUEVLb1c4MzRUczFILWZET1JvRUxOY0RFSUpiQXloZ1NnMndSang5eC05ZkhIZ0hWMmc?oc=5",
+        "title": "Argentine Food Industry Forecasts Record Exports Amid Slumping Domestic Consumption - DatamarNews",
+        "source": "DatamarNews",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdVpuUUpPWV8yUndvZ09tMndCbDJ5cktYZTlpcGl0Q2piYlUwQjJzajhLM1ZobDQxUnRGUTNEUWZIdXVTVjFMYWFzTnpReWFxcVVkMVNnaHJTX3NrajVpbjYwanRBYmdxZW5pd1VuMUhxQVVTX0FHNjBWRmdFSi0yNDgyNHpLSmFqUUx5TTY2YW14UW1zcTY3QkxpZHNNbUZwcllWWWFZQVJBOVFUR2lFaEx5WmhEek43?oc=5",
         "hits": 0
       },
       {
         "dim": "媒体",
-        "title": "Anuga FoodTec India exhibitors say buyers came for inspection and shelf-life gear - MarketScale",
-        "source": "MarketScale",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQU2dEbWMtcDJZQWg3bU5oYWwtSGk1Q1RkZGhPcHZsTnlTODhoeVJ1MXNmM3pBNU5vTGItdVY2T3Vma3NQSEEyWWNlbnladVBLcEoxVWV5bHI3YTllNjhKTGYxMlI3TjB0NzhvUmhHR2ZEWEZ4TWpWaXVxQlBWam50dlJTanJEQWJyWXo2T01IaTNzbFY5MjNTNk1zaGMxRTlmRG5kWF9wZkFrdlZYMHFBWEFEMlB0b21jZ20zSDhMUnVZek05cGxpcmtGV2R2ejA?oc=5",
+        "title": "Royal Jelly Suppliers & Manufacturers, Export Data & Price Trends | Global Market Overview 2026 - Tridge",
+        "source": "Tridge",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SaTVPSlZVM0ZUeXBDZG5RLU9EOUtvbFMxSFg1dThzbHNjWHFSS2R6REVYeFU1dktfU0gwZzBGUUhRV1puLUNGOWt2VGRNTmUyb1JxYlg3cG1ld1NsTWU4?oc=5",
         "hits": 0
       },
       {
@@ -125,7 +125,7 @@
       }
     ],
     "domain": "food_beverage",
-    "generated_at": "2026-11-28",
+    "generated_at": "2026-11-29",
     "l1_ref": "食品及饮料"
   }
 }
