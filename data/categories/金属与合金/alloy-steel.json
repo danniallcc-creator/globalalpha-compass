@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "合金钢：海外社媒「metal #fyp」增速 226%，搜索端「metal market 2026」热度上行，US Amazon BSR Top-12，Shanghai Metals Market关注「Beijing E-Town Unveils Plan to Boost...」。",
+    "trend_summary": "合金钢：海外社媒「metal #trending」增速 254%，搜索端「steel b2b export」热度上行，US Amazon BSR Top-12，EurekAlert!关注「Producing ‘green’ steel in Brazil is...」。",
     "product_profile": {
       "外观": "工业标准卷材/板材/棒材 / 定制切割",
       "成分": "低碳钢 / 再生铝 / 镍基高温合金 / 无铅黄铜",
@@ -50,52 +50,45 @@
       "欧盟 REACH 法规限制有害化学物 → 驱动 合金钢 供应链合规升级",
       "欧盟 RoHS 限制有害物质 → 无铅/无卤 合金钢 成主流",
       "欧盟 CE 标志强制准入 → 合金钢 出口需通过合规认证",
-      "海外社媒「metal #fyp」增速 226% 领跑 → 合金钢社媒种草热度爆发"
+      "海外社媒「metal #trending」增速 254% 领跑 → 合金钢社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "tiktok",
-        "kw": "metal #fyp",
-        "growth": 226.5,
-        "vol": "668K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "youtube",
-        "kw": "steel top 10",
-        "growth": 213.5,
-        "vol": "786K",
+        "platform": "instagram",
+        "kw": "metal #trending",
+        "growth": 254.5,
+        "vol": "437K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "x",
-        "kw": "aluminum supply chain",
-        "growth": 210.5,
-        "vol": "492K",
+        "kw": "steel market alert",
+        "growth": 251.0,
+        "vol": "706K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "tiktok",
+        "kw": "metal #fyp",
+        "growth": 226.5,
+        "vol": "279K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
-        "kw": "metal market 2026",
-        "growth": 189.5,
+        "kw": "steel b2b export",
+        "growth": 203.0,
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "aluminum wholesale supplier",
-        "growth": 122.5,
-        "hits": 0
-      },
-      {
-        "dim": "媒体",
-        "title": "Beijing E-Town Unveils Plan to Boost Global Trade with 20 Toolkits and 50 New Product Exports by 2028 - Shanghai Metals Market",
-        "source": "Shanghai Metals Market",
-        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPWHdpY0NvNVF5WHh2OEQtUHRzbmNlVUpVM1FIYS0zWGR2UU94Uzc1a2RQLWlmYlpIMjBEZnQzOHFUM0VTTnlRaVpfRDA3WUgyQUR6MHluZWN5Z0RNM3YwLWN5U3Y0NkJlbWFTQm1IdVRaeGtyYmdIRXNIV08xUWVzYWdGUjJIdjdYUC16eG82ZGx6SDJjNE1nczV5V1BSY3lza19CdkV5OVlTV1dmbVdkMlIzOUYxTW1PcFo5YXdKVVlCWk1nMHJpTkRtdGJCeDhsTnVtX3gzSWhfWnB5bXZpTF9KTHRicWhPNWFOS3VTQjZxSEhrdXNTaGs2dnRPVHRLT1R6Z1Z0TQ?oc=5",
+        "growth": 107.5,
         "hits": 0
       },
       {
@@ -103,6 +96,13 @@
         "title": "Producing ‘green’ steel in Brazil is more cost-effective than exporting hydrogen to manufacture it in Europe - EurekAlert!",
         "source": "EurekAlert!",
         "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9sRzJXWXhWdXNLNmRUU1IwMzQxbjgtTEhWZ1hoTDlKdXZMZEZxeURmRnZ1WThHOVowTV9KaDNHbldtZVd0WUhRaDZuM3NHVndRYXlGMllVNlliVWNM?oc=5",
+        "hits": 0
+      },
+      {
+        "dim": "媒体",
+        "title": "Asian and North African countries seek larger EU steel tariff quotas - GMK Center",
+        "source": "GMK Center",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcXkzY0lYamMyM3kxX0RUOVllUUg0RjBzZjdrOEpsUk9vM3ZwWVdxMkxuSks2emF3dE12anEtSThocTM2YjQ2NHRXWHdPeEc3UElUbGtkUlRQS2pYOTlhT1R0VFhSb0IyRmdpSE1mS0thNjdwUFZabEswVlUzT0hFWUd1cU1Da1lOa3ZJa21aaW1pcGVVbDNnMlU5cERWbjVuQXfSAaIBQVVfeXFMTnF5M2NJWGpjMjN5MV9EVDlZZVFINEYwc2Y3azhKbFJPbzN2cFlXcTJMbkpLNnphd3RNdmpxLUk4aHEzNmI0NjR0V1h3T3hHN1BJVGxrZFJUUEtqWDk5YU9UdFRYUm9CMkZnaUhNZktLYTY3cFBWWmxLMFZVM09IRVlHdXFNQ2tZTmt2SWttWmltaXBlVWwzZzJVOXBEVm41bkF3?oc=5",
         "hits": 0
       },
       {
@@ -125,7 +125,7 @@
       }
     ],
     "domain": "metals",
-    "generated_at": "2026-11-29",
+    "generated_at": "2026-12-03",
     "l1_ref": "金属与合金"
   }
 }

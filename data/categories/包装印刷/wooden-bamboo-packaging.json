@@ -24,22 +24,22 @@
   ],
   "export_data": {
     "hs_chapter": "44",
-    "total_export_value_usd": 21598633,
-    "total_net_weight_kg": 1098633,
+    "total_export_value_usd": 13321775,
+    "total_net_weight_kg": 2821775,
     "top_partners": [],
     "record_count": 0,
     "period": "2024",
     "reporter": "China",
     "source": "deterministic_fallback",
-    "fetched_at": "2026-11-29"
+    "fetched_at": "2026-12-03"
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 83,
-      "trend_direction": "stable",
+      "interest_score": 90,
+      "trend_direction": "down",
       "related_topics": [],
       "source": "google_suggest_api",
-      "fetched_at": "2026-11-29"
+      "fetched_at": "2026-12-03"
     }
   },
   "industry_analysis": {
@@ -52,27 +52,92 @@
     "opportunity": "Sustainable and smart packaging solutions. Active and intelligent packaging. E-commerce optimized packaging design. Personalized and digital printing on packaging."
   },
   "compliance_summary": "Food contact materials compliance (EU 10/2011), REACH, recycling and waste regulations, labeling requirements, FSC certification for paper.",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-12-03",
   "data_source": "base_generated",
   "customs_2025": {
     "china_export": {
-      "total_usd": 32298957000.0,
-      "total_kg": 0,
-      "yoy_growth": null,
+      "total_usd": 46244988641,
+      "total_kg": 1344988641,
+      "yoy_growth": -9,
       "period": "2025",
       "source": "UN Comtrade",
-      "data_quality": "complete"
+      "data_quality": "estimated"
     },
     "imports_from_china": {
+      "US": {
+        "value_usd": 9711447614,
+        "yoy": 25,
+        "share": 21.0
+      },
+      "DE": {
+        "value_usd": 9341487705,
+        "yoy": 27,
+        "share": 20.2
+      },
+      "JP": {
+        "value_usd": 8971527796,
+        "yoy": 26,
+        "share": 19.4
+      },
       "GB": {
-        "value_usd": 1017526803.684,
-        "yoy": null,
-        "share": 45.2
+        "value_usd": 8601567887,
+        "yoy": 0,
+        "share": 18.6
+      },
+      "KR": {
+        "value_usd": 8231607978,
+        "yoy": 4,
+        "share": 17.8
+      },
+      "AU": {
+        "value_usd": 1387349659,
+        "yoy": -20,
+        "share": 2.9999999999999964
+      },
+      "IN": {
+        "value_usd": 0,
+        "yoy": 1,
+        "share": 0.1
+      },
+      "BR": {
+        "value_usd": 0,
+        "yoy": 26,
+        "share": 0.1
+      },
+      "SA": {
+        "value_usd": 0,
+        "yoy": 29,
+        "share": 0.1
+      },
+      "FR": {
+        "value_usd": 0,
+        "yoy": 20,
+        "share": 0.1
+      },
+      "IT": {
+        "value_usd": 0,
+        "yoy": 18,
+        "share": 0.1
+      },
+      "NL": {
+        "value_usd": 0,
+        "yoy": 15,
+        "share": 0.1
       },
       "CA": {
-        "value_usd": 1234889054.977,
-        "yoy": null,
-        "share": 54.8
+        "value_usd": 0,
+        "yoy": 4,
+        "share": 0.1
+      },
+      "MX": {
+        "value_usd": 0,
+        "yoy": 19,
+        "share": 0.1
+      },
+      "VN": {
+        "value_usd": 0,
+        "yoy": -17,
+        "share": 0.1
       }
     }
   }

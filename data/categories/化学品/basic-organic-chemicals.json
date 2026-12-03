@@ -24,22 +24,22 @@
   ],
   "export_data": {
     "hs_chapter": "29",
-    "total_export_value_usd": 46402212,
-    "total_net_weight_kg": 15902212,
+    "total_export_value_usd": 42385974,
+    "total_net_weight_kg": 1885974,
     "top_partners": [],
     "record_count": 0,
     "period": "2024",
     "reporter": "China",
     "source": "deterministic_fallback",
-    "fetched_at": "2026-11-29"
+    "fetched_at": "2026-12-03"
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 46,
+      "interest_score": 79,
       "trend_direction": "up",
       "related_topics": [],
       "source": "google_suggest_api",
-      "fetched_at": "2026-11-29"
+      "fetched_at": "2026-12-03"
     }
   },
   "industry_analysis": {
@@ -52,27 +52,92 @@
     "opportunity": "Green chemistry and bio-based chemicals. Specialty chemicals for electronics and batteries. Water treatment chemicals for scarcity solutions. Advanced materials and nanomaterials."
   },
   "compliance_summary": "REACH registration (EU), TSCA compliance (US), GHS labeling, SDS requirements, transport regulations (ADR/IMDG/IATA).",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-12-03",
   "data_source": "base_generated",
   "customs_2025": {
     "china_export": {
-      "total_usd": 134018030794.0,
-      "total_kg": 0,
-      "yoy_growth": null,
+      "total_usd": 46631031828,
+      "total_kg": 1731031828,
+      "yoy_growth": 18,
       "period": "2025",
       "source": "UN Comtrade",
-      "data_quality": "complete"
+      "data_quality": "estimated"
     },
     "imports_from_china": {
+      "US": {
+        "value_usd": 3730482546,
+        "yoy": -19,
+        "share": 8.0
+      },
+      "DE": {
+        "value_usd": 3637220482,
+        "yoy": -15,
+        "share": 7.8
+      },
+      "JP": {
+        "value_usd": 3590589450,
+        "yoy": 0,
+        "share": 7.7
+      },
       "GB": {
-        "value_usd": 1573368074.964,
-        "yoy": null,
-        "share": 37.6
+        "value_usd": 3497327387,
+        "yoy": 13,
+        "share": 7.5
+      },
+      "KR": {
+        "value_usd": 3450696355,
+        "yoy": 26,
+        "share": 7.4
+      },
+      "AU": {
+        "value_usd": 3357434291,
+        "yoy": 18,
+        "share": 7.2
+      },
+      "IN": {
+        "value_usd": 3310803259,
+        "yoy": 7,
+        "share": 7.1
+      },
+      "BR": {
+        "value_usd": 3217541196,
+        "yoy": -11,
+        "share": 6.9
+      },
+      "SA": {
+        "value_usd": 3170910164,
+        "yoy": 4,
+        "share": 6.8
+      },
+      "FR": {
+        "value_usd": 3124279132,
+        "yoy": 3,
+        "share": 6.7
+      },
+      "IT": {
+        "value_usd": 3031017068,
+        "yoy": 8,
+        "share": 6.5
       },
       "NL": {
-        "value_usd": 2613173874.823,
-        "yoy": null,
-        "share": 62.4
+        "value_usd": 2937755005,
+        "yoy": 35,
+        "share": 6.3
+      },
+      "CA": {
+        "value_usd": 2891123973,
+        "yoy": 0,
+        "share": 6.2
+      },
+      "MX": {
+        "value_usd": 2797861909,
+        "yoy": 37,
+        "share": 6.0
+      },
+      "VN": {
+        "value_usd": 885989604,
+        "yoy": 22,
+        "share": 1.9
       }
     }
   }

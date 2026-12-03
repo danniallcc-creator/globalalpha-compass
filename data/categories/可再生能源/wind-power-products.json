@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "风力发电产品：海外社媒「photovoltaic unboxing」增速 244%，搜索端「solar market 2026」热度上行，US Amazon BSR Top-12，S&P Global关注「Indonesian factories enjoy record...」。",
+    "trend_summary": "风力发电产品：海外社媒「battery factory tour」增速 242%，搜索端「energy storage wholesale supplier」热度上行，US Amazon BSR Top-12，The Economist关注「China’s exports of clean tech to...」。",
     "product_profile": {
       "外观": "极简白电化 / 可堆叠模块化 / IP65 户外防护外壳",
       "成分": "LiFePO4 磷酸铁锂电芯 / 单晶硅 PERC/TOPCon/HJT 电池片",
@@ -48,45 +48,52 @@
     },
     "reasons": [
       "欧盟 CE 标志强制准入 → 风力发电产品 出口需通过合规认证",
-      "海外社媒「photovoltaic unboxing」增速 244% 领跑 → 风力发电产品社媒种草热度爆发"
+      "海外社媒「battery factory tour」增速 242% 领跑 → 风力发电产品社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
         "platform": "youtube",
-        "kw": "photovoltaic unboxing",
-        "growth": 244.0,
-        "vol": "405K",
+        "kw": "battery factory tour",
+        "growth": 242.0,
+        "vol": "233K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "tiktok",
+        "kw": "photovoltaic viral hack",
+        "growth": 221.0,
+        "vol": "697K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "instagram",
         "kw": "photovoltaic aesthetic",
-        "growth": 241.0,
-        "vol": "753K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "instagram",
-        "kw": "solar new arrival",
-        "growth": 238.5,
-        "vol": "329K",
+        "growth": 213.0,
+        "vol": "576K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
-        "kw": "solar market 2026",
-        "growth": 149.5,
+        "kw": "energy storage wholesale supplier",
+        "growth": 201.5,
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "photovoltaic b2b export",
-        "growth": 112.0,
+        "growth": 108.0,
+        "hits": 0
+      },
+      {
+        "dim": "媒体",
+        "title": "China’s exports of clean tech to South-East Asia are soaring - The Economist",
+        "source": "The Economist",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTTF5RTRIZC16VjlHazR4WXR2SDRrYy1FTWxxRDBLNmpiMWY5alhJaERKX1QyTGJRaFRxNktycVk5U0NsYjE0UkNmYUQtV3R3Wkg3MGptcUZrQ2FIM1dleVFpMS00WDIzTk5PQTdrSHdud0Z4TnJISjJlLWlaalhIUG9vUlhJWUtEMGFjS1ZnY2VPMkVjMkZSYkxWOUg2WElTdnBDVQ?oc=5",
         "hits": 0
       },
       {
@@ -94,13 +101,6 @@
         "title": "Indonesian factories enjoy record export sales growth as trade rebounds - S&P Global",
         "source": "S&P Global",
         "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUVVwWTRTS3FfQ2NJTk85MzNrSjVqMkhDSGlmRXF4TVB6RjR4Y1oxTU45TDlFT0NkQVhERmxzRlVzdTNzYXM0WVV5OHl3YjFiWXI1bTBEYWF5cF9lSWFqTFpEYk5iLWlJRzg0TlRXUGd1Ykw4ZkNDcF9STzJUTEFWUDdFTG53Rk1PY3JlUWtfMUlfZkZqM2pDMGU1VDlBdEVtYkFHUmhqN2JWMERwMS0xclE0NXRISGhZZ0FSSnZOSjdpbklFaFpqRWZFU1dOU1JCYkgySWZsVzhIRkk2ZlVSNklCX04?oc=5",
-        "hits": 0
-      },
-      {
-        "dim": "媒体",
-        "title": "Top Links 1288 Is the profit dollar for real? China’s renewable energy exports to ASEAN. Disciplining the CCP & the hermeneutics of Macanese",
-        "source": "Adam Tooze | Substack",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80dzFYUlNYWnlXaXRaNWdvX3JiME5YdllabGtldmw0Rk5lTTRoQ0M5OUU5R1RrNFRaM19oV0JPRmd6eUp5SGUxN2xhWmlIU2wyYS1ZUldMb0V2TEZuVGNQREU0LVlaY2pVOFo0ZmplemhRQkpXMGlz?oc=5",
         "hits": 0
       },
       {
@@ -123,7 +123,7 @@
       }
     ],
     "domain": "renewable_energy",
-    "generated_at": "2026-11-29",
+    "generated_at": "2026-12-03",
     "l1_ref": "可再生能源"
   }
 }
