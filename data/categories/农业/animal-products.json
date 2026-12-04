@@ -24,22 +24,21 @@
   ],
   "export_data": {
     "hs_chapter": "05",
-    "total_export_value_usd": 22516071,
-    "total_net_weight_kg": 2016071,
+    "total_export_value_usd": 47189037,
+    "total_net_weight_kg": 6689037,
     "top_partners": [],
     "record_count": 0,
     "period": "2024",
     "reporter": "China",
     "source": "deterministic_fallback",
-    "fetched_at": "2026-12-03"
+    "fetched_at": "2026-12-04"
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 49,
+      "interest_score": 99,
       "trend_direction": "up",
-      "related_topics": [],
-      "source": "google_suggest_api",
-      "fetched_at": "2026-12-03"
+      "source": "deterministic_fallback",
+      "fetched_at": "2026-12-04"
     }
   },
   "industry_analysis": {
@@ -52,92 +51,22 @@
     "opportunity": "Precision agriculture and smart farming technology. High-value specialty crops for export. Organic and certified sustainable products. Agricultural technology and automation."
   },
   "compliance_summary": "Phytosanitary certificates, MRL (maximum residue limits), organic certification (USDA/EU), GlobalGAP, country-of-origin labeling.",
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "data_source": "base_generated",
   "customs_2025": {
     "china_export": {
-      "total_usd": 31386940847,
-      "total_kg": 486940847,
-      "yoy_growth": -3,
+      "total_usd": 3181925063.0,
+      "total_kg": 0,
+      "yoy_growth": null,
       "period": "2025",
       "source": "UN Comtrade",
-      "data_quality": "estimated"
+      "data_quality": "complete"
     },
     "imports_from_china": {
-      "US": {
-        "value_usd": 8474474028,
-        "yoy": 15,
-        "share": 27.0
-      },
-      "DE": {
-        "value_usd": 8129217679,
-        "yoy": 19,
-        "share": 25.9
-      },
-      "JP": {
-        "value_usd": 7783961330,
-        "yoy": 26,
-        "share": 24.8
-      },
       "GB": {
-        "value_usd": 6999287808,
-        "yoy": 18,
-        "share": 22.3
-      },
-      "KR": {
-        "value_usd": 0,
-        "yoy": 12,
-        "share": 0.1
-      },
-      "AU": {
-        "value_usd": 0,
-        "yoy": -3,
-        "share": 0.1
-      },
-      "IN": {
-        "value_usd": 0,
-        "yoy": 4,
-        "share": 0.1
-      },
-      "BR": {
-        "value_usd": 0,
-        "yoy": 13,
-        "share": 0.1
-      },
-      "SA": {
-        "value_usd": 0,
-        "yoy": -5,
-        "share": 0.1
-      },
-      "FR": {
-        "value_usd": 0,
-        "yoy": -3,
-        "share": 0.1
-      },
-      "IT": {
-        "value_usd": 0,
-        "yoy": -4,
-        "share": 0.1
-      },
-      "NL": {
-        "value_usd": 0,
-        "yoy": 36,
-        "share": 0.1
-      },
-      "CA": {
-        "value_usd": 0,
-        "yoy": 36,
-        "share": 0.1
-      },
-      "MX": {
-        "value_usd": 0,
-        "yoy": 26,
-        "share": 0.1
-      },
-      "VN": {
-        "value_usd": 0,
-        "yoy": 19,
-        "share": 0.1
+        "value_usd": 42847874.638,
+        "yoy": null,
+        "share": 100.0
       }
     }
   }

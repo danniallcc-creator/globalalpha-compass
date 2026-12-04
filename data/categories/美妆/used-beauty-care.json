@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "二手美容：海外社媒「cosmetic aesthetic」增速 250%，搜索端「beauty market 2026」热度上行，US Amazon BSR Top-12，Personal Care Insights关注「Brazil first to ratify Latin American...」。",
+    "trend_summary": "二手美容：海外社媒「beauty industry news」增速 231%，搜索端「beauty market 2026」热度上行，US Amazon BSR Top-12，Personal Care Insights关注「Brazil first to ratify Latin American...」。",
     "product_profile": {
       "外观": "磨砂玻璃瓶 / 金属磁吸盖 / 极简极简主义",
       "成分": "烟酰胺 / 视黄醇 / 玻尿酸 / 植物提取物（Clean Beauty）",
@@ -50,45 +50,45 @@
       "欧盟 CE 标志强制准入 → 二手美容 出口需通过合规认证",
       "美国 FDA 注册要求 → 二手美容 进入北美市场必备门槛",
       "GMP 生产质量管理 → 医药/食品类 二手美容 制造门槛",
-      "海外社媒「cosmetic aesthetic」增速 250% 领跑 → 二手美容社媒种草热度爆发"
+      "海外社媒「beauty industry news」增速 231% 领跑 → 二手美容社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "instagram",
-        "kw": "cosmetic aesthetic",
-        "growth": 250.0,
-        "vol": "285K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "x",
-        "kw": "skincare supply chain",
-        "growth": 248.5,
-        "vol": "569K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
         "platform": "x",
         "kw": "beauty industry news",
-        "growth": 235.0,
-        "vol": "215K",
+        "growth": 231.0,
+        "vol": "71K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "instagram",
+        "kw": "skincare viral",
+        "growth": 224.5,
+        "vol": "167K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "instagram",
+        "kw": "cosmetic aesthetic",
+        "growth": 219.0,
+        "vol": "29K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "beauty market 2026",
-        "growth": 218.5,
+        "growth": 197.5,
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "skincare wholesale supplier",
-        "growth": 198.5,
+        "growth": 159.5,
         "hits": 0
       },
       {
@@ -100,9 +100,9 @@
       },
       {
         "dim": "媒体",
-        "title": "Chinese beauty brands are building a bigger global presence - CNN",
-        "source": "CNN",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbWNwRUpwdDZhb0syLU4tcUN1U1RsRUxoUXA4aE55REVJcXU2dWc3dnJWQXM2SnhQVGJVZ09VZnhKdW9qZnctOWlJSW03cWhzY0xyd3lqUHNNcHdFb0xWLU1Sc2ZNeHhHWjdEOUFOZFVvV2tMbjgzVHRITE5CZkVvUWNZRW9fRzl2Ti1z?oc=5",
+        "title": "K-beauty’s global boom draws investors — but can the growth last? - CNBC",
+        "source": "CNBC",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAyUGRYdWV5UXJEMkpVMFNwY0FqUlZXYkxnVUlQNzJLSDRLZVBTaEJVRnpnWHJVdzljLVM1b2lJQkllcV9NNGlweUcyVGtIRTFnQkdfNXNGejRBaHhZdnkyM29sQnVIdDRrZHJRZGpVUklXMVpjNlZ1Y05n0gF_QVVfeXFMTTZZTHdtM2p5cXBqZWZCVklwNFcxNVZMNXA3LU1IN3BIOGFvU1lLYkhRNEFrUVg1dVdpemthRHNSQUdqN2JVQWhlcXRlM1RjTTdneTRhemRBU0hfOFBxRC11MlN2WWJhSHI0X0xWbDZMNy1MNTY4eG55WHEzbXBXZw?oc=5",
         "hits": 0
       },
       {
@@ -125,7 +125,7 @@
       }
     ],
     "domain": "beauty_cosmetics",
-    "generated_at": "2026-12-03",
+    "generated_at": "2026-12-04",
     "l1_ref": "美妆"
   }
 }

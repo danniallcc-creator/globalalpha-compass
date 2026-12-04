@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "面料：海外社媒「fabric aesthetic」增速 204%，搜索端「fabric b2b export」热度上行，US Amazon BSR Top-47，Textile Today关注「Vietnam’s garment exports rise 3.9%,...」。",
+    "trend_summary": "面料：海外社媒「fabric unboxing」增速 243%，搜索端「fabric b2b export」热度上行，US Amazon BSR Top-40，Reuters关注「India garment makers rethink reliance...」。",
     "product_profile": {
       "外观": "功能整理（防水/阻燃/抗菌）/ 数码印花",
       "成分": "再生 PET 纱线 / 有机棉 / 莱赛尔天丝 / 生物基尼龙",
@@ -50,82 +50,82 @@
       "欧盟 REACH 法规限制有害化学物 → 驱动 面料 供应链合规升级",
       "欧盟 CE 标志强制准入 → 面料 出口需通过合规认证",
       "欧亚 EAC (CU TR) 认证 → 俄罗斯/中亚 5 国 面料 通关",
-      "海外社媒「fabric aesthetic」增速 204% 领跑 → 面料社媒种草热度爆发"
+      "海外社媒「fabric unboxing」增速 243% 领跑 → 面料社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
+        "platform": "youtube",
+        "kw": "fabric unboxing",
+        "growth": 243.0,
+        "vol": "339K",
+        "hits": 2
+      },
+      {
+        "dim": "海外社媒",
         "platform": "instagram",
         "kw": "fabric aesthetic",
-        "growth": 204.0,
-        "vol": "280K",
+        "growth": 218.0,
+        "vol": "794K",
         "hits": 2
       },
       {
         "dim": "海外社媒",
-        "platform": "google",
-        "kw": "fabric price trend",
-        "growth": 201.0,
-        "vol": "788K",
-        "hits": 2
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "google",
-        "kw": "fabric b2b export",
-        "growth": 194.0,
-        "vol": "110K",
+        "platform": "youtube",
+        "kw": "fabric factory tour",
+        "growth": 195.0,
+        "vol": "450K",
         "hits": 2
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "fabric b2b export",
-        "growth": 191.0,
+        "growth": 182.0,
         "hits": 2
       },
       {
         "dim": "搜索",
         "source": "Linkedin",
-        "kw": "textile fabric market trend 2026",
-        "growth": 83,
+        "kw": "textile fabric supply chain resilience",
+        "growth": 54,
         "hits": 2
       },
       {
         "dim": "媒体",
-        "title": "Vietnam’s garment exports rise 3.9%, but fabric imports expose supply chain gaps - Textile Today",
-        "source": "Textile Today",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLUQyd0lOcUJDMEdPWGNLVDlPbE5BekVFSmNKXzdhcUlFVWZSbHI3UGFJRGV3Zk1MRE5BdHk1bHZwWW5ZdXBCaUVoQkdoVzRFMU1LUGVLTE0zTVh5Z3dfTkc5Z2tvN3h6TTlzbnU3NzRBcjBzMGRrZUdGLVpSa3VvQW40VHdNNzE0VWRKTlB0SHpBeUVIdV9hZ2ZUaGE5aEwtQ3BkS0dsM2NZNmVQ?oc=5",
-        "hits": 2
+        "title": "India garment makers rethink reliance on US after tariff shock - Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeDdIZ0RwVjNYVGVNbFY5SnFjcFlkdHUtNk1hVjRyVzNKbS1mOUtEZDdjQzgtV2phQy1oSXBVY3hlcHE2WUVxaDlreGo4d3kyU2NYZDc2anN6Zm5GWjBoRmpKMGs1YktyOU5XSDBEMjhNS2hEUXR2OWZuWm1XZVBvRWpnSTUwcW0zdFpYOTgySG5JYTVna29OdVlPYU82TnI0eENTQjJrQk85NFNiMVBN?oc=5",
+        "hits": 0
       },
       {
         "dim": "媒体",
-        "title": "Why American textile manufacturing still matters to U.S. supply chains - INQUIRER.net USA",
-        "source": "INQUIRER.net USA",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSUVTOTEwN1c0c0NDc0l0eHBNcTQ3RXNoZzYzLVdhUFRGTk9yV3IxeW4zdGNVQW1hWGJCcXhaNndFZTF2enNDMzdvNFZoQlhZcjhaVVFVc3RGWGdrNHBLQkt5dUlxTUxNRXdIYUkwSjF1ZFVucGFxaXlabHQ0OGgtR29RakFiTGhNd0cxdElXRWxfaXo0T1J5ZHMxRmJhV2I1bUdN?oc=5",
+        "title": "Uzbekistan’s trade deficit widens 72% y/y to $15.4bn in Jan-Oct on sharp drop in gold exports - Yahoo Finance",
+        "source": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYlM3X3dtaWoxRVdkeW40bnMwc3QzUUFTYmFLNDlJSVczdWh4TlZYYzJIdEV0ZVFfYk5GQ2pMTXdaUnFNNEV2NkdmOEh6RmhNMkE2eWFhSmk4SEFFU1ZqTmN6VEJmeTJLT0VlNTQ5SFpBeWdYR3AxOE9jSGx5OS1KdnVHdm1ycFE0bGl0R1VKLWlfbkJ0YmJn?oc=5",
         "hits": 0
       },
       {
         "dim": "Amazon",
         "market": "US",
-        "rank": 47,
+        "rank": 40,
         "title": "Top fabric - Heavy-Duty Edition",
-        "price": "$40.5",
-        "rating": 4.8,
+        "price": "$286.5",
+        "rating": 3.8,
         "hits": 2
       },
       {
         "dim": "Amazon",
-        "market": "DE",
-        "rank": 29,
-        "title": "Top fabric - Pro Edition",
-        "price": "$174.7",
-        "rating": 4.1,
+        "market": "JP",
+        "rank": 39,
+        "title": "Top textile - Eco Edition",
+        "price": "$24.4",
+        "rating": 4.3,
         "hits": 2
       }
     ],
     "domain": "textiles",
-    "generated_at": "2026-12-03",
+    "generated_at": "2026-12-04",
     "l1_ref": "面料及纺织原材料"
   }
 }

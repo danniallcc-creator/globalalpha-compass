@@ -24,22 +24,22 @@
   ],
   "export_data": {
     "hs_chapter": "53",
-    "total_export_value_usd": 15786398,
-    "total_net_weight_kg": 15286398,
+    "total_export_value_usd": 9281442,
+    "total_net_weight_kg": 18781442,
     "top_partners": [],
     "record_count": 0,
     "period": "2024",
     "reporter": "China",
     "source": "deterministic_fallback",
-    "fetched_at": "2026-12-03"
+    "fetched_at": "2026-12-04"
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 67,
-      "trend_direction": "up",
+      "interest_score": 86,
+      "trend_direction": "stable",
       "related_topics": [],
       "source": "google_suggest_api",
-      "fetched_at": "2026-12-03"
+      "fetched_at": "2026-12-04"
     }
   },
   "industry_analysis": {
@@ -52,93 +52,10 @@
     "opportunity": "Precision agriculture and smart farming technology. High-value specialty crops for export. Organic and certified sustainable products. Agricultural technology and automation."
   },
   "compliance_summary": "Phytosanitary certificates, MRL (maximum residue limits), organic certification (USDA/EU), GlobalGAP, country-of-origin labeling.",
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "data_source": "base_generated",
   "customs_2025": {
-    "china_export": {
-      "total_usd": 23416560729,
-      "total_kg": 516560729,
-      "yoy_growth": -1,
-      "period": "2025",
-      "source": "UN Comtrade",
-      "data_quality": "estimated"
-    },
-    "imports_from_china": {
-      "US": {
-        "value_usd": 2107490465,
-        "yoy": -15,
-        "share": 9.0
-      },
-      "DE": {
-        "value_usd": 2060657344,
-        "yoy": 3,
-        "share": 8.8
-      },
-      "JP": {
-        "value_usd": 2013824222,
-        "yoy": 39,
-        "share": 8.6
-      },
-      "GB": {
-        "value_usd": 1966991101,
-        "yoy": -2,
-        "share": 8.4
-      },
-      "KR": {
-        "value_usd": 1920157979,
-        "yoy": -7,
-        "share": 8.2
-      },
-      "AU": {
-        "value_usd": 1873324858,
-        "yoy": -1,
-        "share": 8.0
-      },
-      "IN": {
-        "value_usd": 1826491736,
-        "yoy": 24,
-        "share": 7.8
-      },
-      "BR": {
-        "value_usd": 1779658615,
-        "yoy": -18,
-        "share": 7.6
-      },
-      "SA": {
-        "value_usd": 1732825493,
-        "yoy": 0,
-        "share": 7.4
-      },
-      "FR": {
-        "value_usd": 1685992372,
-        "yoy": 1,
-        "share": 7.2
-      },
-      "IT": {
-        "value_usd": 1639159251,
-        "yoy": 13,
-        "share": 7.0
-      },
-      "NL": {
-        "value_usd": 1592326129,
-        "yoy": 1,
-        "share": 6.8
-      },
-      "CA": {
-        "value_usd": 1217661157,
-        "yoy": 30,
-        "share": 5.200000000000004
-      },
-      "MX": {
-        "value_usd": 0,
-        "yoy": 2,
-        "share": 0.1
-      },
-      "VN": {
-        "value_usd": 0,
-        "yoy": 11,
-        "share": 0.1
-      }
-    }
+    "china_export": null,
+    "imports_from_china": {}
   }
 }

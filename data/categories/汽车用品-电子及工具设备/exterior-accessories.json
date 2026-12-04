@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "外部配件：海外社媒「car gadget unboxing」增速 230%，搜索端「car gadget b2b export」热度上行，US Amazon BSR Top-12，Council on Foreign Relations关注「Britain’s China Shock - Council on...」。",
+    "trend_summary": "外部配件：海外社媒「auto accessory viral」增速 252%，搜索端「car gadget b2b export」热度上行，US Amazon BSR Top-12，Atlantic Council关注「Six charts that show how the US and...」。",
     "product_profile": {
       "外观": "根据目标市场偏好定制（简约/工业风/彩色）",
       "成分": "符合目标市场合规要求（REACH/RoHS/FDA 等）",
@@ -49,45 +49,52 @@
     "reasons": [
       "欧盟 CE 标志强制准入 → 外部配件 出口需通过合规认证",
       "美国 FCC 电磁兼容认证 → 电子类 外部配件 合规刚需",
-      "海外社媒「car gadget unboxing」增速 230% 领跑 → 外部配件社媒种草热度爆发"
+      "海外社媒「auto accessory viral」增速 252% 领跑 → 外部配件社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "youtube",
-        "kw": "car gadget unboxing",
-        "growth": 230.0,
-        "vol": "644K",
+        "platform": "instagram",
+        "kw": "auto accessory viral",
+        "growth": 252.5,
+        "vol": "328K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "tiktok",
-        "kw": "car gadget trending now",
-        "growth": 207.0,
-        "vol": "34K",
+        "kw": "car gadget viral hack",
+        "growth": 252.0,
+        "vol": "414K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
-        "platform": "instagram",
-        "kw": "car gadget must have",
-        "growth": 206.0,
-        "vol": "92K",
+        "platform": "tiktok",
+        "kw": "auto accessory must try",
+        "growth": 249.5,
+        "vol": "195K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "car gadget b2b export",
-        "growth": 189.0,
+        "growth": 216.0,
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
-        "kw": "auto accessory market 2026",
-        "growth": 181.5,
+        "kw": "auto accessory wholesale supplier",
+        "growth": 214.5,
+        "hits": 0
+      },
+      {
+        "dim": "媒体",
+        "title": "Six charts that show how the US and Mexican auto industries are interconnected - Atlantic Council",
+        "source": "Atlantic Council",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOakhua3J3MDJvYUFLbGNJbmZEY1B6UkxOWkpRN3BRRWdjNWxrLUZxemhOVjFGaTNrcUpDMFZpM0R4Zl9SZWJULWQ0Sk1fT3I2QVhPXzRCbUZDcHQ4V2M5WVZyT3lVcWFqNV9jTmk0V3plVm1YcVJhc2cyN0ktdHpIVElHUW55OEpab1BtbHcxSS1wclZHOUpYeFFRQTdWcVBJaFRyMXI2ZGQ5NWtOQ2RSZGhaR1hrTXpIc1U1ZzdYQQ?oc=5",
         "hits": 0
       },
       {
@@ -95,13 +102,6 @@
         "title": "Britain’s China Shock - Council on Foreign Relations",
         "source": "Council on Foreign Relations",
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3Yko5a0FYNDlKMUhqTU1TcF9mYTVvNkVPMVhXRkExb1ktcjRvVlBOc3B4M0tmT1o4cFZjWHRDQ0tLZVg1bVptdlJndmY4cEFWa1VIRkNibzRRSU5Xb1E?oc=5",
-        "hits": 0
-      },
-      {
-        "dim": "媒体",
-        "title": "Key South African Growth Sectors: Automotive Manufacturing - HKTDC Research",
-        "source": "HKTDC Research",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DN2FJZ21MNUx3RDk5TWFqTnNVdFNpYV9YbVY1Y1ZQSVFpOG9ubzJBZDdDSTRoS3ZZeW50RVg5ZFl0ZElxTUdLWWtYNTNSdWpXVUtoRmdiWTJRRVJDV2NTV1F3?oc=5",
         "hits": 0
       },
       {
@@ -124,7 +124,7 @@
       }
     ],
     "domain": "generic",
-    "generated_at": "2026-12-03",
+    "generated_at": "2026-12-04",
     "l1_ref": "汽车用品、电子及工具设备"
   }
 }

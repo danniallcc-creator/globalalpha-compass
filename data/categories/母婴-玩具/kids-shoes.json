@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "童鞋：海外社媒「toys top 10」增速 250%，搜索端「toys b2b export」热度上行，US Amazon BSR Top-12，WorldFirst关注「Canton Fair 2026: Your guide to the...」。",
+    "trend_summary": "童鞋：海外社媒「toys aesthetic」增速 246%，搜索端「toys b2b export」热度上行，US Amazon BSR Top-12，Vietnam Investment Review - VIR关注「US farm trade mission heads to Vietnam...」。",
     "product_profile": {
       "外观": "圆润 R 角（儿童安全）/ 马卡龙色系 / 模块化",
       "成分": "食品级硅胶 / ABS 无毒塑料 / 有机棉",
@@ -49,52 +49,59 @@
     "reasons": [
       "欧盟 CE 标志强制准入 → 童鞋 出口需通过合规认证",
       "Oeko-Tex 无害纺织品认证 → 欧洲 童鞋 采购偏好",
-      "海外社媒「toys top 10」增速 250% 领跑 → 童鞋社媒种草热度爆发"
+      "海外社媒「toys aesthetic」增速 246% 领跑 → 童鞋社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "youtube",
-        "kw": "toys top 10",
-        "growth": 250.5,
-        "vol": "30K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
         "platform": "instagram",
         "kw": "toys aesthetic",
-        "growth": 248.0,
-        "vol": "247K",
+        "growth": 246.0,
+        "vol": "143K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
-        "platform": "instagram",
-        "kw": "baby #trending",
-        "growth": 247.5,
-        "vol": "33K",
+        "platform": "x",
+        "kw": "baby breaking",
+        "growth": 217.5,
+        "vol": "212K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "youtube",
+        "kw": "toys unboxing",
+        "growth": 215.0,
+        "vol": "603K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "toys b2b export",
-        "growth": 136.0,
+        "growth": 98.0,
         "hits": 0
       },
       {
         "dim": "搜索",
-        "source": "Linkedin",
-        "kw": "baby toys digital transformation",
-        "growth": 93,
+        "source": "Google Trends",
+        "kw": "baby market 2026",
+        "growth": 86.5,
         "hits": 0
       },
       {
         "dim": "媒体",
-        "title": "Canton Fair 2026: Your guide to the China Import and Export Fair - WorldFirst",
-        "source": "WorldFirst",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY2pmS0hXbG53c3F5Q1BBTDdSRjBWcEk0WUZCMGU1OXZvZ3pITkRoR3NicUZPUUREZ3VqNFJFVGNES1lKX1RTUEtoTEpuX0FjWVRKUXpnVURNOVNacjA5MVd1eVU2QWo4bVVEYUFVNGNpRFhLWUhiYkFjdjllZGZZeGk1aw?oc=5",
+        "title": "US farm trade mission heads to Vietnam with record delegation - Vietnam Investment Review - VIR",
+        "source": "Vietnam Investment Review - VIR",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQlQtWjZqUVZkV3lpeUt3d1RYUVRpQjJGT21jc0tZSWVXaDhjUEE0SHhQeHlpVmZ4YW9lTFFFT0xZSFp6OXpQajdmeDJaYUVfVHUwMzVkM2l4MWRxbkM0WjZHaWlndTdzQ1hUZVpKbkY5VmpTb1RPMlBqVjd6RkpWUWNZTXdwcTQ5RmtTZ0lTbG9nNlZYT21z?oc=5",
+        "hits": 0
+      },
+      {
+        "dim": "媒体",
+        "title": "Baby Hooded Towel Market in Canada: Size, Trends and Forecast to 2035 - IndexBox",
+        "source": "IndexBox",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYldmc1hzWGg4ODQtTm45dDBHMlZ5QUhINVZHRHJ5bWVyWGZzV2ZlN0gwdDFtSmxadHozWkhkeVpzT3gzYVdvMUk1OVBYci1CSm9kaEI0c3ZldjFITGRRbmxsakpqSkx3NUgxbi1tcUpLZFpQbnRjakVLaU9LWEVER29NWERjQ2Z2VHVyV0hjWGxEYWw3c3ZQU040ZEowSmF1akNROVgzNVE2STY3QVNmWU13?oc=5",
         "hits": 0
       },
       {
@@ -117,7 +124,7 @@
       }
     ],
     "domain": "toys_baby",
-    "generated_at": "2026-12-03",
+    "generated_at": "2026-12-04",
     "l1_ref": "母婴&玩具"
   }
 }

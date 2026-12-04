@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "零食：海外社媒「food market 2026」增速 250%，搜索端「food market 2026」热度上行，US Amazon BSR Top-12，Vinetur关注「Italy’s Food and Drink Export Growth...」。",
+    "trend_summary": "零食：海外社媒「beverage analyst」增速 242%，搜索端「snack wholesale supplier」热度上行，US Amazon BSR Top-12，Vinetur关注「Italy’s Food and Drink Export Growth...」。",
     "product_profile": {
       "外观": "透明可视包装 / 极简日系 / 国风插画",
       "成分": "零添加 / 有机认证 / 清真 Halal / 植物基",
@@ -50,45 +50,45 @@
       "欧盟 CE 标志强制准入 → 零食 出口需通过合规认证",
       "美国 FDA 注册要求 → 零食 进入北美市场必备门槛",
       "美国 IRA 通胀削减法案补贴 → 零食 北美本地化制造红利",
-      "海外社媒「food market 2026」增速 250% 领跑 → 零食社媒种草热度爆发"
+      "海外社媒「beverage analyst」增速 242% 领跑 → 零食社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
+        "platform": "x",
+        "kw": "beverage analyst",
+        "growth": 242.5,
+        "vol": "83K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "tiktok",
+        "kw": "food #fyp",
+        "growth": 241.5,
+        "vol": "142K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
         "platform": "google",
-        "kw": "food market 2026",
-        "growth": 249.5,
-        "vol": "23K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "instagram",
-        "kw": "beverage new arrival",
-        "growth": 232.5,
-        "vol": "383K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "youtube",
-        "kw": "food review 2026",
-        "growth": 224.5,
-        "vol": "542K",
+        "kw": "beverage industry report",
+        "growth": 233.5,
+        "vol": "361K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
-        "kw": "food market 2026",
-        "growth": 246.5,
+        "kw": "snack wholesale supplier",
+        "growth": 184.5,
         "hits": 0
       },
       {
         "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "beverage b2b export",
-        "growth": 99.0,
+        "source": "Linkedin",
+        "kw": "food and beverage market trend 2026",
+        "growth": 88,
         "hits": 0
       },
       {
@@ -100,9 +100,9 @@
       },
       {
         "dim": "媒体",
-        "title": "Singapore - December 2026 - USDA Foreign Agricultural Service (.gov)",
-        "source": "USDA Foreign Agricultural Service (.gov)",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSakNFU1N4UTZtbkU0ZGhwN2JocmJzcnphd21WeTg1NDJvRlpmQnYtX1FLVkdlTjhqSE9FY19HaTRHbGNwaUVRY0VTWHNGaWVQcjE0THk5SGR0cTk4bzJ6N3JIZE9jYnZFNElwU2lLOEZDTU12QzUzZzFn?oc=5",
+        "title": "Green Tea Suppliers, Export Data & Price Trends | Global Market Overview 2026 - Tridge",
+        "source": "Tridge",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lWTRaZWZoUjQ0U21EVVA1anVEd1ZPWWtNd2Z6TWlZTVhzdVJCSW90azJBNjFHbk5jZHY3R2V1MW9naVJhN0lMc0pGTmdockdNZWtnUHlma1pMTi1k?oc=5",
         "hits": 0
       },
       {
@@ -125,7 +125,7 @@
       }
     ],
     "domain": "food_beverage",
-    "generated_at": "2026-12-03",
+    "generated_at": "2026-12-04",
     "l1_ref": "食品及饮料"
   }
 }

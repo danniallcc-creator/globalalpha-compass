@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "检验服务：海外社媒「testing viral」增速 246%，搜索端「certification b2b export」热度上行，US Amazon BSR Top-12，International Finance Corporation (IFC)关注「Kyrgyz Republic Country Private Sector...」。",
+    "trend_summary": "检验服务：海外社媒「testing analyst」增速 238%，搜索端「testing market 2026」热度上行，US Amazon BSR Top-12，Dailynewsegypt关注「Egyptian factories to obtain Gulf...」。",
     "product_profile": {
       "外观": "数字化服务交付 / SaaS 平台 / 顾问报告",
       "成分": "专家知识库 / 数据库 / 合规框架",
@@ -48,52 +48,45 @@
     },
     "reasons": [
       "欧盟 CE 标志强制准入 → 检验服务 出口需通过合规认证",
-      "海外社媒「testing viral」增速 246% 领跑 → 检验服务社媒种草热度爆发"
+      "海外社媒「testing analyst」增速 238% 领跑 → 检验服务社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "instagram",
-        "kw": "testing viral",
-        "growth": 246.5,
-        "vol": "239K",
+        "platform": "x",
+        "kw": "testing analyst",
+        "growth": 237.5,
+        "vol": "206K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "x",
         "kw": "certification market alert",
-        "growth": 242.0,
-        "vol": "465K",
+        "growth": 233.0,
+        "vol": "203K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
-        "platform": "youtube",
-        "kw": "certification unboxing",
-        "growth": 229.0,
-        "vol": "458K",
-        "hits": 0
-      },
-      {
-        "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "certification b2b export",
-        "growth": 199.0,
+        "platform": "x",
+        "kw": "certification industry news",
+        "growth": 227.0,
+        "vol": "546K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "testing market 2026",
-        "growth": 137.5,
+        "growth": 192.5,
         "hits": 0
       },
       {
-        "dim": "媒体",
-        "title": "Kyrgyz Republic Country Private Sector Diagnostic - International Finance Corporation (IFC)",
-        "source": "International Finance Corporation (IFC)",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOR0pvcWhvQ2lScE81c0hINHgtUDNqY3pLUXQzRjJJMmt5TjFUV01qSFJ5d2ZWTkJWck5DOTB6NzdwWEhIcGI1aWxGd2FNcHhIMDYtVHJtUmdxc0NwaUVuSEVacnNTb0tNU0RZTnljc0FsX0d3Y0RKd1RMNmh4VmdsazkwWHFwalZ1Qi13Vm1qTQ?oc=5",
+        "dim": "搜索",
+        "source": "Google Trends",
+        "kw": "certification b2b export",
+        "growth": 180.0,
         "hits": 0
       },
       {
@@ -101,6 +94,13 @@
         "title": "Egyptian factories to obtain Gulf export certification through local testing - Dailynewsegypt",
         "source": "Dailynewsegypt",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTHU4SllNWnBiQllkUUJjSFZISWFiUFFMUVlUSksxdGNEcUlOSGhwX0ZlOGE1Z2VfRm5IRHE0blZaNTVvYWNxNU83ZE9rQW83ZzloZk1nM3hVR21wTlhsdmgxVzhfbVhOUlluelJpNTNKSTZvSmExWFdOYUFTNElRMFpsbWtOem02YmpmMHRJUjlYQU41ZjdUaHdnY0ZjNHliWkZvSG5keTBRSHBCOTlmS244U1poQQ?oc=5",
+        "hits": 0
+      },
+      {
+        "dim": "媒体",
+        "title": "Top Five Hot Tub Players in China 2026: Powering Premium Outdoor Living - The Des Moines Register",
+        "source": "The Des Moines Register",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeF8taEk1NnVCWVhWbkpCcWxZdlRYZFVkbjF1M0RyVHVaSkZuS1EzSGNSU0Y3Nlo0WXFWc2FtSC1zdnN2UUFvZnpwTDVxSzZfOW5lQnR2elFYWlM4YlJRYW94d2VoQ2hZNjBzOENtMnRkLVlScjczZnBvMXFCenF4YnkxUlc1YmJkZE5MYnBSLWdnbGJhT0ZCV0hWdkt4MnBvS3NZOWhpRVBKQzJWUGxfQXAwU19pdTIxTUhNMGJzUGxkV2N3VVVsc20wTHY?oc=5",
         "hits": 0
       },
       {
@@ -123,7 +123,7 @@
       }
     ],
     "domain": "business_services",
-    "generated_at": "2026-12-03",
+    "generated_at": "2026-12-04",
     "l1_ref": "检验检测与认证"
   }
 }

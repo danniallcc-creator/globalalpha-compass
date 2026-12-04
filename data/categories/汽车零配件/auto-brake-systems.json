@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "汽车制动系统：海外社媒「auto parts market 2026」增速 256%，搜索端「auto parts market 2026」热度上行，US Amazon BSR Top-12，Sandler, Travis & Rosenberg, P.A.关注「Vehicle Export Test Extended for Two...」。",
+    "trend_summary": "汽车制动系统：海外社媒「auto parts viral」增速 216%，搜索端「auto parts market 2026」热度上行，US Amazon BSR Top-12，Atlantic Council关注「Six charts that show how the US and...」。",
     "product_profile": {
       "外观": "OEM 原厂规格 / 改装升级款 / 赛车竞技款",
       "成分": "高强度钢 / 锻造铝合金 / 碳纤维 / 陶瓷",
@@ -48,45 +48,52 @@
     },
     "reasons": [
       "欧盟 CE 标志强制准入 → 汽车制动系统 出口需通过合规认证",
-      "海外社媒「auto parts market 2026」增速 256% 领跑 → 汽车制动系统社媒种草热度爆发"
+      "海外社媒「auto parts viral」增速 216% 领跑 → 汽车制动系统社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "google",
-        "kw": "auto parts market 2026",
-        "growth": 255.5,
-        "vol": "706K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
         "platform": "instagram",
-        "kw": "auto parts must have",
-        "growth": 245.0,
-        "vol": "563K",
+        "kw": "auto parts viral",
+        "growth": 215.5,
+        "vol": "716K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "instagram",
         "kw": "auto parts new arrival",
-        "growth": 230.5,
-        "vol": "24K",
+        "growth": 205.5,
+        "vol": "734K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "instagram",
+        "kw": "auto parts must have",
+        "growth": 171.0,
+        "vol": "219K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "auto parts market 2026",
-        "growth": 252.5,
+        "growth": 143.5,
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
-        "kw": "auto parts b2b export",
-        "growth": 217.0,
+        "kw": "auto parts wholesale supplier",
+        "growth": 95.5,
+        "hits": 0
+      },
+      {
+        "dim": "媒体",
+        "title": "Six charts that show how the US and Mexican auto industries are interconnected - Atlantic Council",
+        "source": "Atlantic Council",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOakhua3J3MDJvYUFLbGNJbmZEY1B6UkxOWkpRN3BRRWdjNWxrLUZxemhOVjFGaTNrcUpDMFZpM0R4Zl9SZWJULWQ0Sk1fT3I2QVhPXzRCbUZDcHQ4V2M5WVZyT3lVcWFqNV9jTmk0V3plVm1YcVJhc2cyN0ktdHpIVElHUW55OEpab1BtbHcxSS1wclZHOUpYeFFRQTdWcVBJaFRyMXI2ZGQ5NWtOQ2RSZGhaR1hrTXpIc1U1ZzdYQQ?oc=5",
         "hits": 0
       },
       {
@@ -94,13 +101,6 @@
         "title": "Vehicle Export Test Extended for Two Years - Sandler, Travis & Rosenberg, P.A.",
         "source": "Sandler, Travis & Rosenberg, P.A.",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObzl6NzU3UFltNVFndS1iV2traF9wUEl2M2xKRmtIUS0ySEtkOVk4aWY1ZzdrcmN5SlprVlFVMTlCN2YyR0FMNFIzZGU2UndWQVljTnhBZ1VxUElkUFAwbzZ4QWFWMkFPZU4tQTd1Qmo4TGxfV0tCdkJuazR3bWIzYnFYNHAyVExfeU5MMU1TRl9tUlVUeGhzNkdJR1BOSmc0dFVRT0VfWDhQM0V3QUtZcUxiU3Q?oc=5",
-        "hits": 0
-      },
-      {
-        "dim": "媒体",
-        "title": "Britain’s China Shock - Council on Foreign Relations",
-        "source": "Council on Foreign Relations",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3Yko5a0FYNDlKMUhqTU1TcF9mYTVvNkVPMVhXRkExb1ktcjRvVlBOc3B4M0tmT1o4cFZjWHRDQ0tLZVg1bVptdlJndmY4cEFWa1VIRkNibzRRSU5Xb1E?oc=5",
         "hits": 0
       },
       {
@@ -123,7 +123,7 @@
       }
     ],
     "domain": "auto_parts",
-    "generated_at": "2026-12-03",
+    "generated_at": "2026-12-04",
     "l1_ref": "汽车零配件"
   }
 }
