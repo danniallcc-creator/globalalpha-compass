@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "宠物食品：海外社媒「pet food aesthetic」增速 251%，搜索端「pet food b2b export」热度上行，US Amazon BSR Top-36，PetfoodIndustry关注「China tops US in Asian pet food export...」。",
+    "trend_summary": "宠物食品：海外社媒「pet food aesthetic」增速 217%，搜索端「pet food b2b export」热度上行，JP Amazon BSR Top-44，PetfoodIndustry关注「China tops US in Asian pet food export...」。",
     "product_profile": {
       "外观": "可爱萌系 / 人宠同款 / 模块化",
       "成分": "食品级不锈钢 / 天然橡胶 / 有机配方粮",
@@ -49,45 +49,45 @@
     "reasons": [
       "欧盟 CE 标志强制准入 → 宠物食品 出口需通过合规认证",
       "美国 FDA 注册要求 → 宠物食品 进入北美市场必备门槛",
-      "海外社媒「pet food aesthetic」增速 251% 领跑 → 宠物食品社媒种草热度爆发"
+      "海外社媒「pet food aesthetic」增速 217% 领跑 → 宠物食品社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
         "platform": "instagram",
         "kw": "pet food aesthetic",
-        "growth": 251.0,
-        "vol": "132K",
+        "growth": 217.0,
+        "vol": "302K",
+        "hits": 2
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "instagram",
+        "kw": "pet food must have",
+        "growth": 178.0,
+        "vol": "654K",
         "hits": 2
       },
       {
         "dim": "海外社媒",
         "platform": "x",
         "kw": "pet food industry news",
-        "growth": 249.0,
-        "vol": "502K",
-        "hits": 2
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "tiktok",
-        "kw": "pet food viral hack",
-        "growth": 235.0,
-        "vol": "286K",
+        "growth": 171.0,
+        "vol": "110K",
         "hits": 2
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "pet food b2b export",
-        "growth": 67.0,
+        "growth": 152.0,
         "hits": 2
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "pet wholesale supplier",
-        "growth": 164.5,
+        "growth": 222.5,
         "hits": 0
       },
       {
@@ -106,25 +106,25 @@
       },
       {
         "dim": "Amazon",
-        "market": "US",
-        "rank": 36,
-        "title": "Top pet - Premium Edition",
-        "price": "$85.0",
-        "rating": 4.2,
+        "market": "JP",
+        "rank": 44,
+        "title": "Top pet - Eco Edition",
+        "price": "$280.4",
+        "rating": 3.9,
         "hits": 0
       },
       {
         "dim": "Amazon",
-        "market": "JP",
-        "rank": 22,
-        "title": "Top pet - Eco Edition",
-        "price": "$167.4",
-        "rating": 4.7,
+        "market": "US",
+        "rank": 36,
+        "title": "Top pet - Premium Edition",
+        "price": "$224.0",
+        "rating": 4.5,
         "hits": 0
       }
     ],
     "domain": "pet_products",
-    "generated_at": "2026-12-04",
+    "generated_at": "2026-12-05",
     "l1_ref": "宠物用品及食品"
   }
 }

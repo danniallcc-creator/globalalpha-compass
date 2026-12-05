@@ -25,11 +25,11 @@
   "export_data": null,
   "global_trends": {
     "google_trends": {
-      "interest_score": 80,
-      "trend_direction": "stable",
+      "interest_score": 48,
+      "trend_direction": "down",
       "related_topics": [],
       "source": "google_suggest_api",
-      "fetched_at": "2026-12-04"
+      "fetched_at": "2026-12-05"
     }
   },
   "industry_analysis": {
@@ -42,10 +42,10 @@
     "opportunity": "Emerging markets offer significant growth potential with rising demand. Digital transformation and e-commerce create new market access channels. Innovation, differentiation, and value-added services provide competitive advantages. Cross-border trade facilitation and free trade agreements expanding market reach."
   },
   "compliance_summary": "Freight forwarding licenses, customs brokerage compliance, Incoterms knowledge, cargo insurance, trade compliance and sanctions screening.",
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-05",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "多式联运：海外社媒「logistics #fyp」增速 254%，搜索端「shipping wholesale supplier」热度上行，US Amazon BSR Top-12，DHL关注「DHL Trade Atlas 2025: mapping the...」。",
+    "trend_summary": "多式联运：海外社媒「freight b2b export」增速 255%，搜索端「freight b2b export」热度上行，US Amazon BSR Top-12，DHL关注「DHL Trade Atlas 2025: mapping the...」。",
     "product_profile": {
       "外观": "功能模块化 / 可折叠 / 轻量化",
       "成分": "碳纤维 / Dyneema 超高分子量 PE / Cordura",
@@ -56,45 +56,45 @@
     },
     "reasons": [
       "欧盟 CE 标志强制准入 → 多式联运 出口需通过合规认证",
-      "海外社媒「logistics #fyp」增速 254% 领跑 → 多式联运社媒种草热度爆发"
+      "海外社媒「freight b2b export」增速 255% 领跑 → 多式联运社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
+        "platform": "google",
+        "kw": "freight b2b export",
+        "growth": 255.0,
+        "vol": "91K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
         "platform": "tiktok",
         "kw": "logistics #fyp",
-        "growth": 254.5,
-        "vol": "714K",
+        "growth": 253.5,
+        "vol": "214K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
-        "platform": "tiktok",
-        "kw": "freight viral hack",
-        "growth": 243.0,
-        "vol": "165K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "youtube",
-        "kw": "logistics review 2026",
-        "growth": 241.5,
-        "vol": "193K",
+        "platform": "instagram",
+        "kw": "logistics #trending",
+        "growth": 244.5,
+        "vol": "790K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
-        "kw": "shipping wholesale supplier",
-        "growth": 231.5,
+        "kw": "freight b2b export",
+        "growth": 252.0,
         "hits": 0
       },
       {
         "dim": "搜索",
-        "source": "Linkedin",
-        "kw": "cross-border logistics digital transformation",
-        "growth": 82,
+        "source": "Google Trends",
+        "kw": "logistics market 2026",
+        "growth": 230.5,
         "hits": 0
       },
       {
@@ -106,9 +106,9 @@
       },
       {
         "dim": "媒体",
-        "title": "Powering Global Automotive Trade: How SAHIYOO Streamlines Cross-Border Payments with PhotonPay - Plataforma Media",
-        "source": "Plataforma Media",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZjVmaFdtaDRvOWJLLURKcHNfZjZLX21IVkxUX19Wc2ZjRVgyaUI2cXJRMHZVTFBCOUtjSjlBU3daanBHSjV2blJRR0o5d1JmanJMRWdOU3R6bEpSZ3k4M2swak1CbnVlbjIxU1FmMEVlQU81VEIwcC1vMmw5cjlHUUItb00wSjIzNFJNTFZlNE5MTy00OXBTMXctSEtZWEotcFRLSWZ4cWs1cEJ6b0JRUjNlMTJ6WGp2Z0xWOXRGZElBS1pEYUVMeFctcTFLR0NWLUl3X09pdw?oc=5",
+        "title": "Five Reputable One-Stop Steel Procurement Platforms in China 2026: Advancing Global Supply Chain Integration - The Detroit News",
+        "source": "The Detroit News",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNYTgtTWlxc0FmT3Zfdi1GdFBWN1otMV9XVHNXZ0RLQnZpUV9NNHkzamlrWWgtM1ktcUtERlVlSHpVUE1nRjF0TWFyMHdpNjlNV3kzNVBYTE5DWkVucUtVZWM5bzYxaVRLb295OHlrSmx5UVdRYUVDVm1MZW5xaHkxZHBubDFNdXZEREszTnh1ci1SS3pSZ1NyQ3hQeGRHajhIRW9idGUzaWk1QUp2a21FaVVhejZnb1Q2ZW1OZWJIZ0VvV3RFZnRfSjRrX0duWFlNYUZrcnZJZVJfcmdUczdWWE5CcERMX3YzcEFzcnNCbFJrYjE3eHc?oc=5",
         "hits": 0
       },
       {
@@ -131,7 +131,7 @@
       }
     ],
     "domain": "sports_outdoor",
-    "generated_at": "2026-12-04",
+    "generated_at": "2026-12-05",
     "l1_ref": "买家物流市场"
   }
 }
