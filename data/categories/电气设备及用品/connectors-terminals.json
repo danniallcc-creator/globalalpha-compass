@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "连接器及终端器：海外社媒「electrical breaking」增速 252%，搜索端「electrical b2b export」热度上行，US Amazon BSR Top-12，The Dark Side Of The Boom关注「China's AI Trade Paradox: The Boom Is...」。",
+    "trend_summary": "连接器及终端器：海外社媒「electrical factory tour」增速 216%，搜索端「electrical wholesale supplier」热度上行，US Amazon BSR Top-12，The Dark Side Of The Boom关注「China's AI Trade Paradox: The Boom Is...」。",
     "product_profile": {
       "外观": "SMT 贴片 / QFN/BGA 封装 / 模块化",
       "成分": "硅基 / 第三代半导体 SiC/GaN / 无铅焊料",
@@ -49,45 +49,45 @@
     "reasons": [
       "欧盟 RoHS 限制有害物质 → 无铅/无卤 连接器及终端器 成主流",
       "欧盟 CE 标志强制准入 → 连接器及终端器 出口需通过合规认证",
-      "海外社媒「electrical breaking」增速 252% 领跑 → 连接器及终端器社媒种草热度爆发"
+      "海外社媒「electrical factory tour」增速 216% 领跑 → 连接器及终端器社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "x",
-        "kw": "electrical breaking",
-        "growth": 252.5,
-        "vol": "789K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "google",
-        "kw": "electrical b2b export",
-        "growth": 198.0,
-        "vol": "512K",
+        "platform": "youtube",
+        "kw": "electrical factory tour",
+        "growth": 216.0,
+        "vol": "230K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "x",
-        "kw": "electrical supply chain",
-        "growth": 194.5,
-        "vol": "173K",
+        "kw": "electrical market alert",
+        "growth": 213.0,
+        "vol": "772K",
         "hits": 0
       },
       {
-        "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "electrical b2b export",
-        "growth": 195.0,
+        "dim": "海外社媒",
+        "platform": "youtube",
+        "kw": "electrical unboxing",
+        "growth": 211.0,
+        "vol": "310K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "electrical wholesale supplier",
-        "growth": 171.5,
+        "growth": 180.5,
+        "hits": 0
+      },
+      {
+        "dim": "搜索",
+        "source": "Google Trends",
+        "kw": "electrical b2b export",
+        "growth": 160.0,
         "hits": 0
       },
       {
@@ -99,8 +99,8 @@
       },
       {
         "dim": "媒体",
-        "title": "China Locks In Export Power by Equipping the World’s Factories - Bloomberg.com",
-        "source": "Bloomberg.com",
+        "title": "China Locks In Export Power by Equipping the World’s Factories - Bloomberg",
+        "source": "Bloomberg",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeUt6cWEzdzlQTHJDekd5U291dzc3cVhWdmY1STNSZE13LVRIaFkxNGpyb1M2Tk45VUk4dzJtOG5lQmVMQzNaeHM2eFF4eTlKTVRWNi1PTk9iWXdCMllUelZodDVFV251M05OQW81YVF0c3RRMWF2MWt0WWRCZG5oYmt4WGdpaWRBZjB3dW9NOGdjSDJIazJoTm5SWTR5N3FVTWNUbi1tQ2FuWEViYXhZSUpybw?oc=5",
         "hits": 0
       },
@@ -124,7 +124,7 @@
       }
     ],
     "domain": "electronics_components",
-    "generated_at": "2026-12-05",
+    "generated_at": "2026-12-06",
     "l1_ref": "电气设备及用品"
   }
 }

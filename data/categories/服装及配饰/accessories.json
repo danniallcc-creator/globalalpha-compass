@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "配饰：海外社媒「apparel #fyp」增速 254%，搜索端「apparel market 2026」热度上行，US Amazon BSR Top-12，Reuters关注「India garment makers rethink reliance...」。",
+    "trend_summary": "配饰：海外社媒「apparel #trending」增速 250%，搜索端「clothing wholesale supplier」热度上行，US Amazon BSR Top-12，Reuters关注「India garment makers rethink reliance...」。",
     "product_profile": {
       "外观": "宽松廓形（Oversize）/ 无缝一体织 / 多口袋工装",
       "成分": "再生 PET 面料 / 有机棉 GOTS / 莱卡弹力纤维 / Cordura",
@@ -50,45 +50,45 @@
       "欧盟 REACH 法规限制有害化学物 → 驱动 配饰 供应链合规升级",
       "欧盟 CE 标志强制准入 → 配饰 出口需通过合规认证",
       "欧亚 EAC (CU TR) 认证 → 俄罗斯/中亚 5 国 配饰 通关",
-      "海外社媒「apparel #fyp」增速 254% 领跑 → 配饰社媒种草热度爆发"
+      "海外社媒「apparel #trending」增速 250% 领跑 → 配饰社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "tiktok",
-        "kw": "apparel #fyp",
-        "growth": 254.5,
-        "vol": "250K",
+        "platform": "instagram",
+        "kw": "apparel #trending",
+        "growth": 249.5,
+        "vol": "433K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
-        "platform": "tiktok",
-        "kw": "apparel trending now",
-        "growth": 247.0,
-        "vol": "520K",
+        "platform": "youtube",
+        "kw": "clothing tutorial",
+        "growth": 246.5,
+        "vol": "6K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "google",
-        "kw": "apparel market 2026",
-        "growth": 246.5,
-        "vol": "516K",
-        "hits": 0
-      },
-      {
-        "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "apparel market 2026",
-        "growth": 243.5,
+        "kw": "clothing wholesale supplier",
+        "growth": 240.5,
+        "vol": "319K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "clothing wholesale supplier",
-        "growth": 176.5,
+        "growth": 237.5,
+        "hits": 0
+      },
+      {
+        "dim": "搜索",
+        "source": "Google Trends",
+        "kw": "apparel market 2026",
+        "growth": 202.5,
         "hits": 0
       },
       {
@@ -100,9 +100,9 @@
       },
       {
         "dim": "媒体",
-        "title": "UK Fashion Trade Group Calls for Export Grants - Yahoo Finance",
-        "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdkFvdVFkT0ltejZUX0ZNT3hteDMxUmVXMWY4WnlZdHExOWU3d3Q3S2xRQmNRR1hxNU9La21aVV9jNGhBY0ZpYkZORWE2N2tvLXdRY1otNmZ0eUxSRjIybEx6eFFRV3VlTDJDVlVfMVl1LUhZTThGVE9pVkRTWXN2YWNaLWgzMWNjcXQ2dUx1WnN4aTF4T202Rg?oc=5",
+        "title": "| Vietnam's apparel export slowdown exposes reliance on US market - Fibre2Fashion",
+        "source": "Fibre2Fashion",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSHpnU2lxZXc1enQ2eU5tREhHWDlYU1U2Z1Bvck9VRXFaUkpoQXd4cDhRNmd3LWtYbTcwa0dTLUI1dnBDUUJDY2IxR3d1bU9oQ3RxS2dvWGJTamZVOGt1R0hjOXZTZWlpeXFTci11VUpFc1doT1BDbVdUOU9ELVZWWTJqb2JQbXkyOU9VcGR5UjNLTUdueEMzX0Y2MFdwU213ZktOdHVOVXljU3Y2TERSMkNkNHE4dVJzR1ZDa1J3MWY3SVF5enN6Ry1TX19lWWxTS3lid2FsdnV3RFo4eDUtM0hB?oc=5",
         "hits": 0
       },
       {
@@ -125,7 +125,7 @@
       }
     ],
     "domain": "apparel_fashion",
-    "generated_at": "2026-12-05",
+    "generated_at": "2026-12-06",
     "l1_ref": "服装及配饰"
   }
 }
