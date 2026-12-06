@@ -37,7 +37,8 @@
     "google_trends": {
       "interest_score": 56,
       "trend_direction": "stable",
-      "source": "deterministic_fallback",
+      "related_topics": [],
+      "source": "google_suggest_api",
       "fetched_at": "2026-12-06"
     }
   },
@@ -96,54 +97,54 @@
         "platform": "YouTube",
         "trending_keywords": [
           {
-            "keyword": "butler vs unc",
-            "volume": "500+",
-            "growth": 42.7
-          },
-          {
-            "keyword": "atletico madrid",
-            "volume": "1000+",
-            "growth": 116.2
-          },
-          {
-            "keyword": "keon coleman",
-            "volume": "500+",
-            "growth": 39.2
-          },
-          {
-            "keyword": "illinois bowl game",
-            "volume": "200+",
-            "growth": 90.7
-          },
-          {
-            "keyword": "zavion thomas",
+            "keyword": "robert kraft",
             "volume": "2000+",
-            "growth": 99.7
+            "growth": 97.6
           },
           {
-            "keyword": "xavier restrepo",
-            "volume": "1000+",
-            "growth": 44.5
-          },
-          {
-            "keyword": "birmingham bowl",
-            "volume": "1000+",
-            "growth": -15.9
-          },
-          {
-            "keyword": "cincinnati football",
+            "keyword": "alperen şengün",
             "volume": "500+",
-            "growth": 76.5
+            "growth": 94.9
           },
           {
-            "keyword": "silo",
+            "keyword": "dillon brooks",
             "volume": "500+",
-            "growth": 32.9
+            "growth": 38.2
           },
           {
-            "keyword": "jack hiatt",
+            "keyword": "dianna russini",
             "volume": "200+",
-            "growth": 128.7
+            "growth": 42.2
+          },
+          {
+            "keyword": "once caldas - santa fe",
+            "volume": "200+",
+            "growth": 7.1
+          },
+          {
+            "keyword": "difference between tornado watch and warning",
+            "volume": "1000+",
+            "growth": -3.4
+          },
+          {
+            "keyword": "natalie portman",
+            "volume": "2000+",
+            "growth": 106.1
+          },
+          {
+            "keyword": "sony playstation",
+            "volume": "500+",
+            "growth": 82.6
+          },
+          {
+            "keyword": "jacque vaughn",
+            "volume": "200+",
+            "growth": 115.0
+          },
+          {
+            "keyword": "texas vs tcu",
+            "volume": "200+",
+            "growth": 115.2
           }
         ],
         "business_opportunity": "YouTube平台\"Power Tools\"相关搜索趋势上升，跨境电商卖家可关注该品类的选品和营销布局机会",
@@ -194,17 +195,17 @@
         "trending_keywords": [
           {
             "keyword": "#ToolTok",
-            "volume": "31B views",
+            "volume": "45B views",
             "growth": 4.0
           },
           {
             "keyword": "#DIYProjects",
-            "volume": "42B views",
+            "volume": "55B views",
             "growth": 56.7
           },
           {
             "keyword": "#WorkshopSetup",
-            "volume": "44B views",
+            "volume": "38B views",
             "growth": 4.6
           }
         ],
@@ -276,18 +277,6 @@
         "source": "Britannica"
       },
       {
-        "title": "New Jersey Port Blocks Russian Fuel? Statute, Sanctions and State Power - Diplomacy and Law",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTFBVc0FZVnFEYnFTcjBBMnlLMkJBNlFPX2xmTmlrRTVVTVhUbGZvVHlkZlltRXVMTmNXbU94cnNxZEpxNlZJR2lRR0ktaV82dlhJOGV5Z2UtbHVEMjNHdVluT1Bud2xZdnZfS2ZPQlNTMmNkZ2FiRXBPbFNoNW4?oc=5\" target=\"_blank\">New Jersey Port Blocks Russian Fuel? Statute, Sanctions and ",
-        "country": "US",
-        "policy_type": "sanction",
-        "impact": "negative",
-        "impact_score": 0.2,
-        "category_relevance": "direct",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBVc0FZVnFEYnFTcjBBMnlLMkJBNlFPX2xmTmlrRTVVTVhUbGZvVHlkZlltRXVMTmNXbU94cnNxZEpxNlZJR2lRR0ktaV82dlhJOGV5Z2UtbHVEMjNHdVluT1Bud2xZdnZfS2ZPQlNTMmNkZ2FiRXBPbFNoNW4?oc=5",
-        "published": "Thu, 03 Dec 2026",
-        "source": "Diplomacy and Law"
-      },
-      {
         "title": "Insulated Hex Key Set Market To 2035: Safety Compliance and Premiumization Drive Growth - News and Statistics - IndexBox",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxPd1N4UWF1c0xOSFB5Yk1YbV91SklHcXU5WkZEUlZCdnBuSjBvQ19DLWdRcEFzOThxRDVNSW9YRU1KSFJIQzBNWWVPcjh2N1Rjd0hEOHVlZnZwZVVmVnBzN1Q5N3hMX3YwWURhdjQwMzI1MWxSVkpBS3UxbDdndHgxZzI3VVpRcTBaQVQzaVRFRThsVXJ4aTBZSVlyS0ZCdkg4MS1RVDhYRGpaX1AydDhjMnZyQXV6cFljTG",
         "country": "US",
@@ -324,24 +313,36 @@
         "source": "Heavy Lift & Project Forwarding International"
       },
       {
-        "title": "Economy of India - Britannica",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SS2pBNG9wV0pOcy1CUHpzWng3WGZEc0h6RHVodi1UUE81NWhZZ2JmTWROR0IzZTBHQXZUdUJyMTlfVHlXMFBneW1VcjVfNnl2Wmlnb1FubWh6SkctX3c?oc=5\" target=\"_blank\">Economy of India</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Britannica</font>",
-        "country": "IN",
+        "title": "Fertiliser subsidy seen rising above budget as import costs climb - ET Chemicals",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxNb0VRR25mUmxsZFpfSlN4Rnk2ZGowNFctN0Y4TTAzbFZYMEtHR1JpMXhKN3p3VXJoNmFZZ3VqUVZmZWxjV00yQ1l0RjVOXy16dVdKVWc5UVlWRVZxWVZfQVBtRG8xZnVVZjByQThwWXZ6RzktcjBmT1E5cEFRdXl2UjN3dllZVnpaZ1JfWG8yNTBuSlNTaFZaOUtzQkw5eDJpS29sYmt6bndRWldhYjRVTFJSMU1tN0xpZD",
+        "country": "US",
+        "policy_type": "compliance",
+        "impact": "positive",
+        "impact_score": 0.2,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNb0VRR25mUmxsZFpfSlN4Rnk2ZGowNFctN0Y4TTAzbFZYMEtHR1JpMXhKN3p3VXJoNmFZZ3VqUVZmZWxjV00yQ1l0RjVOXy16dVdKVWc5UVlWRVZxWVZfQVBtRG8xZnVVZjByQThwWXZ6RzktcjBmT1E5cEFRdXl2UjN3dllZVnpaZ1JfWG8yNTBuSlNTaFZaOUtzQkw5eDJpS29sYmt6bndRWldhYjRVTFJSMU1tN0xpZDVxQTRpOHhuOGpncGNuU01QR3FyRVpYX1ZjbDF6eTZldThTWndoUFJ5NNIB6AFBVV95cUxQSzRZcm56RGNaZXcwSF9YenF2cFdiSjF2eEE4Q3JwNXc3cDl6UVM2RVNNLWdCREd5aWUzX3RDY2xmMk1aS2FMb1FZS3pnSjIzNEZZbmRPRzU4ektISVFiNFhPd1llVzNfQ3hHNlAtb1FZVS1xVE1VWXJ1NDVpeVV3UWtsU1hsZWhqelBTUUpfSk0wVmRZa2NVMzhHd3VkMGlDSlplWnhZdWo4dU1rbVlIdUhSUW5FYmhIRHRlQ2xLZlg3d240bUR3TG5Dbjl0RFdUb21IcU5zUkFNWmluZ2h1eTg3aWlkUjQt?oc=5",
+        "published": "Mon, 30 Nov 2026",
+        "source": "ET Chemicals"
+      },
+      {
+        "title": "Presentation - Commission de régulation de l'énergie | CRE",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOcGoxeFdZTGUtUTRsWVZSODBYaXBJTWkxMVByd01UNXhBdmVGb29DVmE1UEt0RUh1OTY3ZnJqOW9hSEE0VWx5NVNEY1gyMHhVeFJZNkZxaC1lc1A5VkJYMHNVQXRvVlZ3eWpEUndaeEk1enRkX2xOdTZzNHZaQk1OUFRGNA?oc=5\" target=\"_blank\">Presentation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\"",
+        "country": "EU",
         "policy_type": "compliance",
         "impact": "neutral",
         "impact_score": 0.3,
         "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SS2pBNG9wV0pOcy1CUHpzWng3WGZEc0h6RHVodi1UUE81NWhZZ2JmTWROR0IzZTBHQXZUdUJyMTlfVHlXMFBneW1VcjVfNnl2Wmlnb1FubWh6SkctX3c?oc=5",
-        "published": "Tue, 01 Dec 2026",
-        "source": "Britannica"
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcGoxeFdZTGUtUTRsWVZSODBYaXBJTWkxMVByd01UNXhBdmVGb29DVmE1UEt0RUh1OTY3ZnJqOW9hSEE0VWx5NVNEY1gyMHhVeFJZNkZxaC1lc1A5VkJYMHNVQXRvVlZ3eWpEUndaeEk1enRkX2xOdTZzNHZaQk1OUFRGNA?oc=5",
+        "published": "Wed, 02 Dec 2026",
+        "source": "Commission de régulation de l'énergie | CRE"
       }
     ],
     "country_summary": {
       "US": {
         "trend": "tightening",
         "key_policies": [
-          "sanction",
-          "compliance"
+          "compliance",
+          "sanction"
         ],
         "impact": "negative"
       },
@@ -354,13 +355,6 @@
         "impact": "neutral"
       },
       "JP": {
-        "trend": "neutral",
-        "key_policies": [
-          "compliance"
-        ],
-        "impact": "neutral"
-      },
-      "IN": {
         "trend": "neutral",
         "key_policies": [
           "compliance"
