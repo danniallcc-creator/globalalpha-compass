@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "乘用车：海外社媒「ev market alert」增速 236%，搜索端「electric vehicle market 2026」热度上行，US Amazon BSR Top-12，Reuters关注「China's October car exports stay...」。",
+    "trend_summary": "乘用车：海外社媒「ev aesthetic」增速 250%，搜索端「electric vehicle wholesale supplier」热度上行，US Amazon BSR Top-12，Reuters关注「China's October car exports stay...」。",
     "product_profile": {
       "外观": "流线型低风阻 / 贯穿式尾灯 / 极简内饰",
       "成分": "三元锂/磷酸铁锂电池 / 高强度钢铝混合车身",
@@ -48,45 +48,45 @@
     },
     "reasons": [
       "欧盟 CE 标志强制准入 → 乘用车 出口需通过合规认证",
-      "海外社媒「ev market alert」增速 236% 领跑 → 乘用车社媒种草热度爆发"
+      "海外社媒「ev aesthetic」增速 250% 领跑 → 乘用车社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
+        "platform": "instagram",
+        "kw": "ev aesthetic",
+        "growth": 250.0,
+        "vol": "584K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "tiktok",
+        "kw": "ev viral hack",
+        "growth": 249.0,
+        "vol": "475K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
         "platform": "x",
         "kw": "ev market alert",
-        "growth": 236.0,
-        "vol": "333K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "x",
-        "kw": "ev industry news",
-        "growth": 236.0,
-        "vol": "653K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "google",
-        "kw": "electric vehicle market 2026",
-        "growth": 233.5,
-        "vol": "78K",
-        "hits": 0
-      },
-      {
-        "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "electric vehicle market 2026",
-        "growth": 230.5,
+        "growth": 243.0,
+        "vol": "234K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "electric vehicle wholesale supplier",
-        "growth": 222.5,
+        "growth": 172.5,
+        "hits": 0
+      },
+      {
+        "dim": "搜索",
+        "source": "Google Trends",
+        "kw": "electric vehicle market 2026",
+        "growth": 151.5,
         "hits": 0
       },
       {
@@ -98,9 +98,9 @@
       },
       {
         "dim": "媒体",
-        "title": "China’s EV exports surge 145% as Iran war drives up overseas demand - South China Morning Post",
-        "source": "South China Morning Post",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYnJhRU1CTzIwdkV1NFpRdm9aSWpfMGlkYl9ncmY2WGxTZkd3UFctWmRFRnUtSFFybmdPNWE3QjF1YkVPVWJyMkYyVUh3N2hOeXVUNmI1dG5NVUJBdlA1SVlNOTRBMjItY3F3RzE4VTB1OGhJWmRqMEIwUy1mb0FIQWdKQXdUc2d1TjVicUxUeGdXUkVOQUV3ajk3RGU5aVJGaGVpZXcyVG1nLWxsa3ZRdXp1bWNyUdIBtgFBVV95cUxQQ3ZoVEdkMXNLS2IwNXRPZ3B4M2JKa01LRDAySlFLWWFtTW8tQVktdXp2OVFpX0xqMUVOMy1mQ3AybDFRNTYwa3VtWDVldXNVWjR3TFhzSm5Ea1JLeFhMc2JjcC00eGVUSDBhNHdVQWJ2aGpZWmQtZ3Z5bVpVTS12YTFjZDZianlhMHdKMEhDVzcxdjV4bm9BT2ZNOVdUZUY2LU1UQmZubEZoeGFscGtvZW5sN21Rdw?oc=5",
+        "title": "Tesla Stays Out as Russia Becomes Chinese Carmakers’ Top Export Market - Electric Vehicles",
+        "source": "Electric Vehicles",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLUZSUm1YRV8xWm4zbkw5VUhiT1AxbnczVlNwLThPZDNKMmR3Z0liM25XVXVJcm55NDNoNW1nZVFidnI2MURZYzBTdV9kSnRZclQ3XzdaTnFXQXQ4b1VmdmpkVEI3ZW9aMUZNOExIYjBVR1dYcm1KRWZWdm1QRFBDcU1jR0VpNk45REs5d2VqMzQzenFzS0Y0ZVY4QWZ5aG95c3B1YnJsTUY?oc=5",
         "hits": 0
       },
       {
@@ -123,7 +123,7 @@
       }
     ],
     "domain": "vehicles_ev",
-    "generated_at": "2026-12-06",
+    "generated_at": "2026-12-07",
     "l1_ref": "整车及交通工具"
   }
 }
