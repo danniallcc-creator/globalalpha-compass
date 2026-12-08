@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "外部配件：海外社媒「auto accessory analyst」增速 242%，搜索端「auto accessory market 2026」热度上行，US Amazon BSR Top-12，Council on Foreign Relations关注「Britain’s China Shock - Council on...」。",
+    "trend_summary": "外部配件：海外社媒「auto accessory tiktok made me buy」增速 242%，搜索端「auto accessory wholesale supplier」热度上行，US Amazon BSR Top-12，Facebook关注「DW News. . China's booming car industry...」。",
     "product_profile": {
       "外观": "根据目标市场偏好定制（简约/工业风/彩色）",
       "成分": "符合目标市场合规要求（REACH/RoHS/FDA 等）",
@@ -49,45 +49,52 @@
     "reasons": [
       "欧盟 CE 标志强制准入 → 外部配件 出口需通过合规认证",
       "美国 FCC 电磁兼容认证 → 电子类 外部配件 合规刚需",
-      "海外社媒「auto accessory analyst」增速 242% 领跑 → 外部配件社媒种草热度爆发"
+      "海外社媒「auto accessory tiktok made me buy」增速 242% 领跑 → 外部配件社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "x",
-        "kw": "auto accessory analyst",
+        "platform": "tiktok",
+        "kw": "auto accessory tiktok made me buy",
         "growth": 242.5,
-        "vol": "206K",
+        "vol": "342K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
-        "platform": "instagram",
-        "kw": "car gadget aesthetic",
-        "growth": 228.0,
-        "vol": "322K",
+        "platform": "youtube",
+        "kw": "auto accessory tutorial",
+        "growth": 233.5,
+        "vol": "454K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
-        "platform": "instagram",
-        "kw": "auto accessory new arrival",
-        "growth": 227.5,
-        "vol": "468K",
+        "platform": "youtube",
+        "kw": "auto accessory top 10",
+        "growth": 229.5,
+        "vol": "796K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
-        "kw": "auto accessory market 2026",
-        "growth": 223.5,
+        "kw": "auto accessory wholesale supplier",
+        "growth": 218.5,
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "car gadget b2b export",
-        "growth": 172.0,
+        "growth": 206.0,
+        "hits": 0
+      },
+      {
+        "dim": "媒体",
+        "title": "DW News. . China's booming car industry is putting growing pressure on Germany's carmakers. During a visit to Beijing, German Foreign Minist",
+        "source": "Facebook",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTjlGQTM3dTJha2hrdmJmWnJ5TGZ0UG9mM1Y3a2E2bS0zaGhTZk1sSkkyVW5LWGFDWHRQVi1WV28wVDVISVRCLWZGN1FJU0wyeUlyZXFTN2VIXzFRU3NxNjViUzlZSlJrZ1p0QmlGbGxoS21KNzFSQXVlWEtoZFpwMlhPZC1TQlNWMXdlTjlGOEd2RERHLWxDTG9TdmxWTms4SXNVSzdjSW1YakZqSVk1aXhuczhxcUtqMGdQaERaNTdRSWFNOXlVNFVDdVR2bXNMVTY5cmx4bDdZX1dPT0RHN0Zn?oc=5",
         "hits": 0
       },
       {
@@ -95,13 +102,6 @@
         "title": "Britain’s China Shock - Council on Foreign Relations",
         "source": "Council on Foreign Relations",
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3Yko5a0FYNDlKMUhqTU1TcF9mYTVvNkVPMVhXRkExb1ktcjRvVlBOc3B4M0tmT1o4cFZjWHRDQ0tLZVg1bVptdlJndmY4cEFWa1VIRkNibzRRSU5Xb1E?oc=5",
-        "hits": 0
-      },
-      {
-        "dim": "媒体",
-        "title": "USMCA Review and Tariffs Reshape Mexican Auto Retail Allocation - Mexico Business News",
-        "source": "Mexico Business News",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbTBYQ2h0bFJ1SGpYNVFBd0FRYVU1UXFRY3JuSHRzd1BqbTAwQWM3T2NDSl9lLVc3Z1ZxMnNrRFVfNENmaW9BTFFWTTlybFg5cHk5ZWRWajlnaHpQbTZ6WDdvMWItZk1qUm1tY3hQbWV2Z3dLTHVfNnRfcWpRWElNWDFHc28zMndISTdTOE1jdlRlQlRUd2xkTkhHSU5BQldjR2NXZHlsa1FGRWs?oc=5",
         "hits": 0
       },
       {
@@ -124,7 +124,7 @@
       }
     ],
     "domain": "generic",
-    "generated_at": "2026-12-07",
+    "generated_at": "2026-12-08",
     "l1_ref": "汽车用品、电子及工具设备"
   }
 }

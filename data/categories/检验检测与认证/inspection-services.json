@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "检验服务：海外社媒「testing review 2026」增速 248%，搜索端「certification b2b export」热度上行，US Amazon BSR Top-12，markets.businessinsider.com关注「Same standard, two markets: Chinese...」。",
+    "trend_summary": "检验服务：海外社媒「testing market 2026」增速 242%，搜索端「testing market 2026」热度上行，US Amazon BSR Top-12，markets.businessinsider.com关注「Same standard, two markets: Chinese...」。",
     "product_profile": {
       "外观": "数字化服务交付 / SaaS 平台 / 顾问报告",
       "成分": "专家知识库 / 数据库 / 合规框架",
@@ -48,45 +48,45 @@
     },
     "reasons": [
       "欧盟 CE 标志强制准入 → 检验服务 出口需通过合规认证",
-      "海外社媒「testing review 2026」增速 248% 领跑 → 检验服务社媒种草热度爆发"
+      "海外社媒「testing market 2026」增速 242% 领跑 → 检验服务社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
+        "platform": "google",
+        "kw": "testing market 2026",
+        "growth": 241.5,
+        "vol": "781K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
         "platform": "youtube",
         "kw": "testing review 2026",
-        "growth": 248.5,
-        "vol": "35K",
+        "growth": 227.5,
+        "vol": "463K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "tiktok",
-        "kw": "certification viral hack",
-        "growth": 221.0,
-        "vol": "43K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "google",
-        "kw": "certification b2b export",
-        "growth": 215.0,
-        "vol": "162K",
-        "hits": 0
-      },
-      {
-        "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "certification b2b export",
-        "growth": 212.0,
+        "kw": "testing #fyp",
+        "growth": 221.5,
+        "vol": "30K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "testing market 2026",
-        "growth": 194.5,
+        "growth": 238.5,
+        "hits": 0
+      },
+      {
+        "dim": "搜索",
+        "source": "Google Trends",
+        "kw": "certification b2b export",
+        "growth": 179.0,
         "hits": 0
       },
       {
@@ -98,8 +98,8 @@
       },
       {
         "dim": "媒体",
-        "title": "Egyptian factories to obtain Gulf export certification through local testing - Dailynewsegypt",
-        "source": "Dailynewsegypt",
+        "title": "Egyptian factories to obtain Gulf export certification through local testing - Daily News Egypt",
+        "source": "Daily News Egypt",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTHU4SllNWnBiQllkUUJjSFZISWFiUFFMUVlUSksxdGNEcUlOSGhwX0ZlOGE1Z2VfRm5IRHE0blZaNTVvYWNxNU83ZE9rQW83ZzloZk1nM3hVR21wTlhsdmgxVzhfbVhOUlluelJpNTNKSTZvSmExWFdOYUFTNElRMFpsbWtOem02YmpmMHRJUjlYQU41ZjdUaHdnY0ZjNHliWkZvSG5keTBRSHBCOTlmS244U1poQQ?oc=5",
         "hits": 0
       },
@@ -123,7 +123,7 @@
       }
     ],
     "domain": "business_services",
-    "generated_at": "2026-12-07",
+    "generated_at": "2026-12-08",
     "l1_ref": "检验检测与认证"
   }
 }
