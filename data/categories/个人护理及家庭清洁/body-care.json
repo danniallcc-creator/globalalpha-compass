@@ -35,9 +35,10 @@
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 93,
+      "interest_score": 83,
       "trend_direction": "stable",
-      "source": "deterministic_fallback",
+      "related_topics": [],
+      "source": "google_suggest_api",
       "fetched_at": "2026-12-08"
     }
   },
@@ -57,22 +58,22 @@
     "article_count": 5,
     "sentiment": {
       "overall": "neutral",
-      "positive_pct": 20.0,
+      "positive_pct": 40.0,
       "negative_pct": 0.0,
-      "neutral_pct": 80.0,
+      "neutral_pct": 60.0,
       "articles_analyzed": 5
     },
     "top_headlines": [
       "What Bath & Body Works (BBWI) Said on Its Q3 Earnings Call - TradingView",
       "Top 8 Wholesale Fashion Jewelry Manufacturers in 2026: Bulk Supply and OEM/ODM for Brand Buyers - Th",
-      "How To Buy Wholesale Products: 2027 Complete Guide - Shopify",
+      "Wholesale Essential Oils Suppliers Guide (2026) - Shopify",
       "Jewellery trade body alerts BIS over suspected gold adulteration, urges tighter checks - https://www",
-      "Coscharis Motors Storms 2026 Lagos Int’l Trade Fair With Abro Products Line - New Telegraph"
+      "How To Buy Wholesale Products: 2027 Complete Guide - Shopify"
     ],
     "source_urls": [
       "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZWY5V0JHTGtRNGZSLVRYNlVDZzV5dHJfVmJFeTlWODBhVFdmNDBOQ1dHSjJVSWk3Tk1uVmE1ZU9PTGYwRy1nQkNZTWpfYzludVg1cnh4MkFGUFU3ZHhwWGUyVE5NejhPTV9QMWdTX3AyMnFYaXg2XzNmWHNrZ3dRYTJtWUNRY05NZzNIcUFlRjVYY2lNUkMyXzZBdEFrbnNtcTg1bHBfc2VOQkgwVnBRdmcwdk9YQQ?oc=5",
       "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSUZfZHEwVGllWnZwSTZQa2ZRS1ItekpCMWtCU0hrbDhsYlMyTE5uVWpVTURUSF9FWWs0ZUE1S0pCTTh2Q001a0lSdHgyN2VtZW5ZU00zRUpzYnoxbG9RMTR6NW5lYXVGYUpIaVFpUzFyU1RUV0V5U1dEZjByOVVHUDFkOHo1cV80Y1E3WHJVeHNtaFBKOEkwNVl3eER3Y1NVekJKTlZkQzdQTHB2TmxOclQyTXc5Vk1xRzRJczZSUnJRUjNEUy1LSkxzdmhJa3ZmWVFMWDFBWVpNU3MxX0dIV1pVLXp3TC00S2c?oc=5",
-      "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SNDBjN3AzRmtqUDJXdnFzR25UZUJnTUVQTjhhRHk1UkI1eUR1VXBUV1NKMU5QUmRXOGdYMGlIMjRULWRUTW1zOEM5d1lINzdzVDlPQlo5eXVaVjc1RHc?oc=5"
+      "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QTGd4VVlxV0wzSUoxbUltbml5cDNRb2xTd3BJVWxUSkp5aFVUakV6dk5hYkFodkxwLVVqVHdGZGFSTnBQTzFtSFcxcV9tZFpKRDRKQjg2WHVWZzNnNWMwQkI1Ulh0UWJGNm1qY3FmRnZQZmlJ?oc=5"
     ],
     "fetched_at": "2026-12-08"
   },
@@ -96,54 +97,54 @@
         "platform": "YouTube",
         "trending_keywords": [
           {
-            "keyword": "robert downey jr",
-            "volume": "2000+",
-            "growth": 96.9
-          },
-          {
-            "keyword": "capitals vs canucks",
-            "volume": "500+",
-            "growth": 25.4
-          },
-          {
-            "keyword": "brian bosworth",
+            "keyword": "dylan sprouse",
             "volume": "200+",
-            "growth": 55.8
+            "growth": 90.1
           },
           {
-            "keyword": "wrestlepalooza 2026",
+            "keyword": "anya taylor-joy",
+            "volume": "500+",
+            "growth": 110.1
+          },
+          {
+            "keyword": "new moon december 2026",
             "volume": "200+",
-            "growth": -8.8
+            "growth": 19.9
           },
           {
-            "keyword": "troy aikman",
-            "volume": "5000+",
-            "growth": 11.3
-          },
-          {
-            "keyword": "seattle",
-            "volume": "500+",
-            "growth": 90.5
-          },
-          {
-            "keyword": "melissa mccarthy",
-            "volume": "500+",
-            "growth": 61.9
-          },
-          {
-            "keyword": "usaid",
-            "volume": "500+",
-            "growth": -3.2
-          },
-          {
-            "keyword": "wheeloffortune",
-            "volume": "500+",
-            "growth": 84.1
-          },
-          {
-            "keyword": "lw automotive",
+            "keyword": "blake lively",
             "volume": "200+",
-            "growth": 16.1
+            "growth": 15.7
+          },
+          {
+            "keyword": "nfl standings cowboys",
+            "volume": "20000+",
+            "growth": 21.6
+          },
+          {
+            "keyword": "wow forever hotfixes",
+            "volume": "1000+",
+            "growth": 21.2
+          },
+          {
+            "keyword": "larry david",
+            "volume": "500+",
+            "growth": 18.6
+          },
+          {
+            "keyword": "dermot mulroney",
+            "volume": "200+",
+            "growth": 55.0
+          },
+          {
+            "keyword": "nissan skyline",
+            "volume": "200+",
+            "growth": 94.5
+          },
+          {
+            "keyword": "nfr round 5 results",
+            "volume": "500+",
+            "growth": 90.4
           }
         ],
         "business_opportunity": "YouTube平台\"Body Care\"相关搜索趋势上升，跨境电商卖家可关注该品类的选品和营销布局机会",
@@ -194,17 +195,17 @@
         "trending_keywords": [
           {
             "keyword": "#CarTok",
-            "volume": "10B views",
+            "volume": "39B views",
             "growth": 11.3
           },
           {
             "keyword": "#CarAccessories",
-            "volume": "8B views",
+            "volume": "51B views",
             "growth": 127.8
           },
           {
             "keyword": "#AutoDetail",
-            "volume": "41B views",
+            "volume": "32B views",
             "growth": 47.4
           }
         ],
@@ -252,18 +253,6 @@
         "source": "Everything-PR"
       },
       {
-        "title": "Guarding Home Turf, Capturing European Markets: How Indonesia can Compete-and Win-Under the IEU-CEPA - Independent Obser",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNYWlqdEVCNENYQjM5ZDNiakMtMjdjQ3p3YmZNWWtBWVR5ejFyMWZLd3JkdU1MTk13T29YZURGcUhwNjIydEJvVkc0UlIwRHRrZklkTzVYRzVvYUtwenBhNGtIYnROWkR2N3FOWE9tX1o4ZTBmS25sbm9kUHZEcENtWEhrVS1FNFZBeGF0MXlYVkdTVHVZWEhuTk5SaVpCblE?oc=5\" target=\"_blank\">Guarding Hom",
-        "country": "EU",
-        "policy_type": "compliance",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYWlqdEVCNENYQjM5ZDNiakMtMjdjQ3p3YmZNWWtBWVR5ejFyMWZLd3JkdU1MTk13T29YZURGcUhwNjIydEJvVkc0UlIwRHRrZklkTzVYRzVvYUtwenBhNGtIYnROWkR2N3FOWE9tX1o4ZTBmS25sbm9kUHZEcENtWEhrVS1FNFZBeGF0MXlYVkdTVHVZWEhuTk5SaVpCblE?oc=5",
-        "published": "Mon, 07 Dec 2026",
-        "source": "Independent Observer"
-      },
-      {
         "title": "Cosmeceuticals Market Size, Share & Forecast 2036 - Fact.MR",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BLWczMG1nc3JXOTRBUjVHaVNkNTdiTVNEVG5oemtYcDQxZHJvV1Z5d1lnYmRVd0tlWFNlU01MYjY5LTVvbTFMSng4c01UNDU4S0FhMjlORkNOenlBbFVwMg?oc=5\" target=\"_blank\">Cosmeceuticals Market Size, Share & Forecast 2036</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fact.MR</f",
         "country": "EU",
@@ -276,16 +265,16 @@
         "source": "Fact.MR"
       },
       {
-        "title": "CAIT Urges Centre To Introduce National Retail Trade Policy, Cites E-Commerce Concerns - BW Businessworld",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSmMzeEV0Z0xTOEhyZjJabU1VUGZOQkQxWVRSSXJpZ0ZuMVBBMW5HY2FIMzljbGxINWo3TUR5U0hheEdoa1FNWVJNRWxXb0VDQU00bjduTlhUYmFIQlBGRHpvTmZpS01CZHAzczlqODduUEtmRW5yeGNMb2NkT2Mwak1PRXpJX0JCWHBqSW5GMnZ4SXA1N2pKcHJnYjBjUW1TLXN5QUVCREJHQjRBX1dmTWJFWEQtb2JsLT",
-        "country": "US",
+        "title": "Guarding Home Turf, Capturing European Markets: How Indonesia can Compete-and Win-Under the IEU-CEPA - Independent Obser",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNYWlqdEVCNENYQjM5ZDNiakMtMjdjQ3p3YmZNWWtBWVR5ejFyMWZLd3JkdU1MTk13T29YZURGcUhwNjIydEJvVkc0UlIwRHRrZklkTzVYRzVvYUtwenBhNGtIYnROWkR2N3FOWE9tX1o4ZTBmS25sbm9kUHZEcENtWEhrVS1FNFZBeGF0MXlYVkdTVHVZWEhuTk5SaVpCblE?oc=5\" target=\"_blank\">Guarding Hom",
+        "country": "EU",
         "policy_type": "compliance",
         "impact": "neutral",
         "impact_score": 0.3,
         "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSmMzeEV0Z0xTOEhyZjJabU1VUGZOQkQxWVRSSXJpZ0ZuMVBBMW5HY2FIMzljbGxINWo3TUR5U0hheEdoa1FNWVJNRWxXb0VDQU00bjduTlhUYmFIQlBGRHpvTmZpS01CZHAzczlqODduUEtmRW5yeGNMb2NkT2Mwak1PRXpJX0JCWHBqSW5GMnZ4SXA1N2pKcHJnYjBjUW1TLXN5QUVCREJHQjRBX1dmTWJFWEQtb2JsLThMbGNPOU1VbWxtRFpydQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYWlqdEVCNENYQjM5ZDNiakMtMjdjQ3p3YmZNWWtBWVR5ejFyMWZLd3JkdU1MTk13T29YZURGcUhwNjIydEJvVkc0UlIwRHRrZklkTzVYRzVvYUtwenBhNGtIYnROWkR2N3FOWE9tX1o4ZTBmS25sbm9kUHZEcENtWEhrVS1FNFZBeGF0MXlYVkdTVHVZWEhuTk5SaVpCblE?oc=5",
         "published": "Mon, 07 Dec 2026",
-        "source": "BW Businessworld"
+        "source": "Independent Observer"
       },
       {
         "title": "CBIC Strengthens Project Import Scheme: Deemed Registration within 15 Days and Finalisation of Contracts within 60 Days ",
@@ -312,6 +301,18 @@
         "source": "Eye Radio"
       },
       {
+        "title": "Plant Extracts Market Size, Share & Forecast 2036 - Fact.MR",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nMXpPR2tGaGxYUWRjdEVrcWlFdnVFOUlFTlRrdFBKbHJfMW1oLS1LcjRXOXNwaHFvV3Z5b2ZKZHlyZXFCUXVrNEVHYzVWRWlfeXhValdQaGNyT1RyQ1dxNA?oc=5\" target=\"_blank\">Plant Extracts Market Size, Share & Forecast 2036</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fact.MR</f",
+        "country": "Unknown",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nMXpPR2tGaGxYUWRjdEVrcWlFdnVFOUlFTlRrdFBKbHJfMW1oLS1LcjRXOXNwaHFvV3Z5b2ZKZHlyZXFCUXVrNEVHYzVWRWlfeXhValdQaGNyT1RyQ1dxNA?oc=5",
+        "published": "Sun, 06 Dec 2026",
+        "source": "Fact.MR"
+      },
+      {
         "title": "Six co-working firms form industry body - India Business Trade",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE10MXk3UzZwRmx5SzNtQnVGd2htVVJOMzRScjhyWnNMdzNEY2VUVlNOQmlvOHdQVG9rV2VwU3NqR180TUd4NHRiY3JXeE45VDNtWGZKdGNybGlLMW80NWdVZEgzRG1tYnQtaFZBSDF4bVRzbVlBN09udkhuUTcyZw?oc=5\" target=\"_blank\">Six co-working firms form industry body</a>&nbsp;&nbsp;<f",
         "country": "US",
@@ -324,16 +325,16 @@
         "source": "India Business Trade"
       },
       {
-        "title": "Plant Extracts Market Size, Share & Forecast 2036 - Fact.MR",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nMXpPR2tGaGxYUWRjdEVrcWlFdnVFOUlFTlRrdFBKbHJfMW1oLS1LcjRXOXNwaHFvV3Z5b2ZKZHlyZXFCUXVrNEVHYzVWRWlfeXhValdQaGNyT1RyQ1dxNA?oc=5\" target=\"_blank\">Plant Extracts Market Size, Share & Forecast 2036</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fact.MR</f",
+        "title": "Supreme Court Upholds MERC Tariff Regulation Fixing Stringent Station Heat Rate for Dahanu TPS — No Discrimination Found",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xc0thaC1JRmlYRlJJYkxJRWhtdE02UHhDWGpPR0JlRVN1anRYTTlGcFdyY2xfemY3a1JVMmpQeDd5dlhlcHdaVm9vTVl4SEV4R0hr?oc=5\" target=\"_blank\">Supreme Court Upholds MERC Tariff Regulation Fixing Stringent Station Heat Rate for Dahanu TPS — No Discrimination ",
         "country": "Unknown",
-        "policy_type": "compliance",
+        "policy_type": "tariff",
         "impact": "neutral",
         "impact_score": 0.3,
         "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nMXpPR2tGaGxYUWRjdEVrcWlFdnVFOUlFTlRrdFBKbHJfMW1oLS1LcjRXOXNwaHFvV3Z5b2ZKZHlyZXFCUXVrNEVHYzVWRWlfeXhValdQaGNyT1RyQ1dxNA?oc=5",
-        "published": "Sun, 06 Dec 2026",
-        "source": "Fact.MR"
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xc0thaC1JRmlYRlJJYkxJRWhtdE02UHhDWGpPR0JlRVN1anRYTTlGcFdyY2xfemY3a1JVMmpQeDd5dlhlcHdaVm9vTVl4SEV4R0hr?oc=5",
+        "published": "Wed, 02 Dec 2026",
+        "source": "Lawtext"
       }
     ],
     "country_summary": {
@@ -354,6 +355,7 @@
       "Unknown": {
         "trend": "neutral",
         "key_policies": [
+          "tariff",
           "compliance"
         ],
         "impact": "neutral"

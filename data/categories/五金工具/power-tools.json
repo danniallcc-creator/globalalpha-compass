@@ -35,9 +35,10 @@
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 65,
+      "interest_score": 55,
       "trend_direction": "up",
-      "source": "deterministic_fallback",
+      "related_topics": [],
+      "source": "google_suggest_api",
       "fetched_at": "2026-12-08"
     }
   },
@@ -96,54 +97,54 @@
         "platform": "YouTube",
         "trending_keywords": [
           {
-            "keyword": "robert downey jr",
-            "volume": "2000+",
-            "growth": 96.9
-          },
-          {
-            "keyword": "capitals vs canucks",
-            "volume": "500+",
-            "growth": 25.4
-          },
-          {
-            "keyword": "brian bosworth",
+            "keyword": "new moon december 2026",
             "volume": "200+",
-            "growth": 55.8
+            "growth": 19.9
           },
           {
-            "keyword": "wrestlepalooza 2026",
+            "keyword": "blake lively",
             "volume": "200+",
-            "growth": -8.8
+            "growth": 15.7
           },
           {
-            "keyword": "troy aikman",
-            "volume": "5000+",
-            "growth": 11.3
+            "keyword": "nfl standings cowboys",
+            "volume": "20000+",
+            "growth": 21.6
           },
           {
-            "keyword": "seattle",
-            "volume": "500+",
-            "growth": 90.5
+            "keyword": "wow forever hotfixes",
+            "volume": "1000+",
+            "growth": 21.2
           },
           {
-            "keyword": "melissa mccarthy",
-            "volume": "500+",
-            "growth": 61.9
-          },
-          {
-            "keyword": "usaid",
-            "volume": "500+",
-            "growth": -3.2
-          },
-          {
-            "keyword": "wheeloffortune",
-            "volume": "500+",
-            "growth": 84.1
-          },
-          {
-            "keyword": "lw automotive",
+            "keyword": "larry david",
             "volume": "200+",
-            "growth": 16.1
+            "growth": 18.6
+          },
+          {
+            "keyword": "dermot mulroney",
+            "volume": "200+",
+            "growth": 55.0
+          },
+          {
+            "keyword": "nissan skyline",
+            "volume": "200+",
+            "growth": 94.5
+          },
+          {
+            "keyword": "nfc playoff picture",
+            "volume": "1000+",
+            "growth": -2.0
+          },
+          {
+            "keyword": "nfr round 5 results",
+            "volume": "500+",
+            "growth": 90.4
+          },
+          {
+            "keyword": "health care fraud",
+            "volume": "200+",
+            "growth": 110.8
           }
         ],
         "business_opportunity": "YouTube平台\"Power Tools\"相关搜索趋势上升，跨境电商卖家可关注该品类的选品和营销布局机会",
@@ -194,17 +195,17 @@
         "trending_keywords": [
           {
             "keyword": "#ToolTok",
-            "volume": "60B views",
+            "volume": "56B views",
             "growth": 106.4
           },
           {
             "keyword": "#DIYProjects",
-            "volume": "53B views",
+            "volume": "58B views",
             "growth": 25.4
           },
           {
             "keyword": "#WorkshopSetup",
-            "volume": "41B views",
+            "volume": "46B views",
             "growth": 57.9
           }
         ],
@@ -215,6 +216,18 @@
   },
   "policy_updates": {
     "articles": [
+      {
+        "title": "Data center regulations find support at Oregon Business Leadership Summit - Oregon Public Broadcasting - OPB",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPYUktWXNhZ2lxcDcyNXVMNG1Bd202a1NuMmlHSTB6aGpuQWZlQTNZcGxzZnFOVVU0dmRlX0ZmZUlkeEctU3NIQVZWZG1RaGZVR29MNGlHSVBwSXRBd1dxZ2RacGZ1anFiaDhzMWtLV3dHVy00RVdZWXZ1dG9hYms0QkFKYWdBa1Rrdlg3LXJrSW1CVk15elFWVEJnQlI?oc=5\" target=\"_blank\">Data center regu",
+        "country": "US",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYUktWXNhZ2lxcDcyNXVMNG1Bd202a1NuMmlHSTB6aGpuQWZlQTNZcGxzZnFOVVU0dmRlX0ZmZUlkeEctU3NIQVZWZG1RaGZVR29MNGlHSVBwSXRBd1dxZ2RacGZ1anFiaDhzMWtLV3dHVy00RVdZWXZ1dG9hYms0QkFKYWdBa1Rrdlg3LXJrSW1CVk15elFWVEJnQlI?oc=5",
+        "published": "Tue, 08 Dec 2026",
+        "source": "Oregon Public Broadcasting - OPB"
+      },
       {
         "title": "Returns Above All? The EU Return Regulation and the Constitutional Limits of Policy Linkage - www.iconnectblog.com",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOT1IzdExha0dUTDQxZkdCOFlrQVo4dWpmMGVKMXJQNHBiNTZYZ29QUW5xaUdieFdYYURBOGhkMURkWVhoS3hNalg3aGlZLWtqcGtTTGN4emRDUS1jdjdNc0tmSmdLTGdCSzU3SHAyenV2WDIxd05EVi12Y1M4ZlZYUzdoQkVUWkNLcUxzRFlkNUhFbjNWTXhBazREU21YbVlOZ3pCQW5Xbi1McGpqTlZEZVBhQS1fWGxEek",
@@ -228,16 +241,16 @@
         "source": "www.iconnectblog.com"
       },
       {
-        "title": "Borderlands Mexico: Breaking the border’s ‘digital wall’ could transform trucking gateways - FreightWaves",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQdHVOWV9leFMtTlVWYnpCRXpvWHZkZTNKbnlkMmIwYVlhR08yZFhzNFlEVVVzSVVxWWlHT3pLZ2E5UlpfaWttUjBqZWZ3UGVYT0xLT0Jqb3F4RnVQQVJyYjVkQXp6UnJWbExkalFWa1Zrb2JOOTVtSTZjQTVYRGhPZXdPMElfNDRaQjJ1VmxwWWpaRGw5R0k2V05CWlh6SkpZdENYdFdfdEdvR241azlRUGhLbWlUSjZzb2",
-        "country": "US",
+        "title": "20 Model Energy Policies That Tackle Affordability and Utility Accountability - Institute for Local Self-Reliance",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQbG16SW1DdjRTWG12UHNHYmRTbzdsLWZrRTVxaG1IWFp3T1NSYjE0djBVY3JzTmFtaklGcjJIaDkwWnJHWnZ4enMwemJUM3dvNHVYcWtvR0pidXItYWltbWVNanlyVm5vOElSeThWUlNodDRZVkF3TGJiNG9YX1RNZ1pwQkhWS3FHWnVpMHF0UV9CZHZKa1lUTHlVaDc3Y0U3SDZaTEhKTlBtZExWUDdLOA?oc=5\" targe",
+        "country": "Unknown",
         "policy_type": "compliance",
-        "impact": "neutral",
-        "impact_score": 0.3,
+        "impact": "positive",
+        "impact_score": 0.2,
         "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdHVOWV9leFMtTlVWYnpCRXpvWHZkZTNKbnlkMmIwYVlhR08yZFhzNFlEVVVzSVVxWWlHT3pLZ2E5UlpfaWttUjBqZWZ3UGVYT0xLT0Jqb3F4RnVQQVJyYjVkQXp6UnJWbExkalFWa1Zrb2JOOTVtSTZjQTVYRGhPZXdPMElfNDRaQjJ1VmxwWWpaRGw5R0k2V05CWlh6SkpZdENYdFdfdEdvR241azlRUGhLbWlUSjZzb2tHcQ?oc=5",
-        "published": "Sun, 06 Dec 2026",
-        "source": "FreightWaves"
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbG16SW1DdjRTWG12UHNHYmRTbzdsLWZrRTVxaG1IWFp3T1NSYjE0djBVY3JzTmFtaklGcjJIaDkwWnJHWnZ4enMwemJUM3dvNHVYcWtvR0pidXItYWltbWVNanlyVm5vOElSeThWUlNodDRZVkF3TGJiNG9YX1RNZ1pwQkhWS3FHWnVpMHF0UV9CZHZKa1lUTHlVaDc3Y0U3SDZaTEhKTlBtZExWUDdLOA?oc=5",
+        "published": "Mon, 07 Dec 2026",
+        "source": "Institute for Local Self-Reliance"
       },
       {
         "title": "Economy of Japan | Post-World War II Growth, Agriculture, Manufacturing, & Trade - Britannica",
@@ -288,15 +301,15 @@
         "source": "Canal Solar"
       },
       {
-        "title": "World Electric Hybrid Construction Equipment - Market Analysis, Forecast, Size, Trends and Insights - IndexBox",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxNOXFONEpVeDJJZUNvOEVVeWFVMk9PODdxWU9kNWQ5RWNmYlBfMk9qSExuc2FjejhIQjBsZ2ozdUNqeHBUdEMwX2laSk1nemxwTUlXdjhob2lFd3FhdE9jZWNRTmxLX3NmRng2WlBaamExZTFiZ3JDY3pIRTcxTm1MMzhKeHpWNE91eG5pOGt5ckRtOElMVmpzdk5PMGt0Qy1nTzl5alBwM19ubHVwck9Tc0xHelExS2c4Ti",
-        "country": "Unknown",
+        "title": "Frequency Converters Market To 2035: Renewable Grid Integration and Motor Efficiency Retrofits Fuel Expansion - News and",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxNT0pVdllvWXJiVUdqakNkRVB3Y2ppV21jZTBtMUlaOU8zUnVNOXdabWoyemtyZEtuSU1VUVhVS1NHVVZQZ2tDaFRaeXBwa3lMQUwxYnVwekl3MzJ2STBscFhld2Nwdk85WDdGZzJsVm1CbzNMbGZwbUJPdkJPLUNZRXFiZU9IVTBLUkdJRHFYVGczdzJxTXBZTklfOGtzbzJBeGVHYjVrbW9qdDZRMkpRNC1MZWhvbmU5OV",
+        "country": "US",
         "policy_type": "compliance",
         "impact": "neutral",
         "impact_score": 0.3,
         "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOXFONEpVeDJJZUNvOEVVeWFVMk9PODdxWU9kNWQ5RWNmYlBfMk9qSExuc2FjejhIQjBsZ2ozdUNqeHBUdEMwX2laSk1nemxwTUlXdjhob2lFd3FhdE9jZWNRTmxLX3NmRng2WlBaamExZTFiZ3JDY3pIRTcxTm1MMzhKeHpWNE91eG5pOGt5ckRtOElMVmpzdk5PMGt0Qy1nTzl5alBwM19ubHVwck9Tc0xHelExS2c4Ti0zejJLeGExZ3dIbnVJcnNKT25YZm8?oc=5",
-        "published": "Sun, 06 Dec 2026",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNT0pVdllvWXJiVUdqakNkRVB3Y2ppV21jZTBtMUlaOU8zUnVNOXdabWoyemtyZEtuSU1VUVhVS1NHVVZQZ2tDaFRaeXBwa3lMQUwxYnVwekl3MzJ2STBscFhld2Nwdk85WDdGZzJsVm1CbzNMbGZwbUJPdkJPLUNZRXFiZU9IVTBLUkdJRHFYVGczdzJxTXBZTklfOGtzbzJBeGVHYjVrbW9qdDZRMkpRNC1MZWhvbmU5OVBXaVdqcGZfZm9wcmxlZzJuVDI0OW52V1FtZjluQzViVGwxQXNqMTlmWQ?oc=5",
+        "published": "Tue, 08 Dec 2026",
         "source": "IndexBox"
       },
       {
@@ -322,18 +335,6 @@
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SS2pBNG9wV0pOcy1CUHpzWng3WGZEc0h6RHVodi1UUE81NWhZZ2JmTWROR0IzZTBHQXZUdUJyMTlfVHlXMFBneW1VcjVfNnl2Wmlnb1FubWh6SkctX3c?oc=5",
         "published": "Tue, 01 Dec 2026",
         "source": "Britannica"
-      },
-      {
-        "title": "Presentation - Commission de régulation de l'énergie | CRE",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOcGoxeFdZTGUtUTRsWVZSODBYaXBJTWkxMVByd01UNXhBdmVGb29DVmE1UEt0RUh1OTY3ZnJqOW9hSEE0VWx5NVNEY1gyMHhVeFJZNkZxaC1lc1A5VkJYMHNVQXRvVlZ3eWpEUndaeEk1enRkX2xOdTZzNHZaQk1OUFRGNA?oc=5\" target=\"_blank\">Presentation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\"",
-        "country": "EU",
-        "policy_type": "compliance",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcGoxeFdZTGUtUTRsWVZSODBYaXBJTWkxMVByd01UNXhBdmVGb29DVmE1UEt0RUh1OTY3ZnJqOW9hSEE0VWx5NVNEY1gyMHhVeFJZNkZxaC1lc1A5VkJYMHNVQXRvVlZ3eWpEUndaeEk1enRkX2xOdTZzNHZaQk1OUFRGNA?oc=5",
-        "published": "Wed, 02 Dec 2026",
-        "source": "Commission de régulation de l'énergie | CRE"
       }
     ],
     "country_summary": {
@@ -343,6 +344,13 @@
           "compliance"
         ],
         "impact": "neutral"
+      },
+      "Unknown": {
+        "trend": "opening",
+        "key_policies": [
+          "compliance"
+        ],
+        "impact": "positive"
       },
       "JP": {
         "trend": "neutral",
@@ -355,13 +363,6 @@
         "trend": "neutral",
         "key_policies": [
           "tariff",
-          "compliance"
-        ],
-        "impact": "neutral"
-      },
-      "Unknown": {
-        "trend": "neutral",
-        "key_policies": [
           "compliance"
         ],
         "impact": "neutral"
