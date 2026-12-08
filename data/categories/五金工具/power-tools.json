@@ -35,10 +35,9 @@
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 55,
+      "interest_score": 65,
       "trend_direction": "up",
-      "related_topics": [],
-      "source": "google_suggest_api",
+      "source": "deterministic_fallback",
       "fetched_at": "2026-12-08"
     }
   },
@@ -55,25 +54,24 @@
   "last_updated": "2026-12-08",
   "data_source": "base_generated",
   "news_sentiment": {
-    "article_count": 5,
+    "article_count": 4,
     "sentiment": {
       "overall": "neutral",
-      "positive_pct": 20.0,
-      "negative_pct": 20.0,
-      "neutral_pct": 60.0,
-      "articles_analyzed": 5
+      "positive_pct": 25.0,
+      "negative_pct": 25.0,
+      "neutral_pct": 50.0,
+      "articles_analyzed": 4
     },
     "top_headlines": [
-      "Japan seeks comment by Dec 24 on how carbon costs enter baseload power price caps - Tokyo Brief",
-      "Auxiliary Tools And Equipment Market in Australia: Size, Trends and Forecast to 2035 - IndexBox",
+      "US trade gap in goods balloons to nearly $150B as demand for AI equipment booms - New York Post",
       "SoftBank books ¥597bn charge on US AI power equipment as half-year loss reaches ¥768bn - Tokyo Brief",
-      "Heavy Cordless Tools Market in Canada: Size, Trends and Forecast to 2035 - IndexBox",
-      "Impact Driver Set Market To 2035: Professional Cordless Adoption and DIY Demand Drive Growth - News "
+      "Auxiliary Tools And Equipment Market in Australia: Size, Trends and Forecast to 2035 - IndexBox",
+      "Japan seeks comment by Dec 24 on how carbon costs enter baseload power price caps - Tokyo Brief"
     ],
     "source_urls": [
-      "https://news.google.com/rss/articles/CBMijAFBVV95cUxQd2k4aGxKQTBuQTFkWXhmVmY5VmRsbEU3QnJfa1g0SFY5UEQ2MFl3V0hRck4zaFJhUktXQngyVndZN0ItYlFIMDFGSk9fd3NGellHSVZWNHVxZWdmUGdvcW9tcDJiZFRwSHZBVTd0em5YSU01TEZCLXVuMDltRmUyQkV1dUJzcV9jSnpoaQ?oc=5",
-      "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcERtdkQ4OXl3MDV4ZzdrZVhoZV82M0hBaWF3Sm5jNWlGQzRoUDdkOW12YVNkZjFKQlJJc0ljUXJaRXN0UjUzd3J1bXhKRlFQdHhhS3EybnZ4bnhqSzdxY3VkWHQ5MlVkTVhlUUVBbThtaVdNRHJLZGxsTlU4eHpIQTNkbndYMDNlU19hTGU1Sm1mUjllLUNBb0tRVlUzOGhRMUZxTnNzOFh5NmUwWUJuVVNDdzlLT21Oa1c2aA?oc=5",
-      "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPak9IanJ3eUhtN3FuQVBnbVJSNGM5NzdTbTd4SzNJY3B5RFBRTXVPbFo0a3l0UjBMOWd3LXVHeV9RY1ZHV2I2SEpyMUhPUjJId1pEXzJuc2dJYzB2ZGg5eGQwelpsUDQ4N0hTZjVkYUdlYVNDa0tEYzg1cExIUUN4UDEtRDRUbWVlOVV3?oc=5"
+      "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeHFPUm1xbDNtUUVqX01OcnBHMnozTC15SVc3dmxrNXQ5R0hORXN1QU1PVnBhSlZKaTNRSHFVQjVUaEhSYzVEYVY1RE1XTzNxZDMtU0VTSU9lZWJXbkFPdHk0OEVrNjlnaEpEYTc3MVV6bTJYVG5GdE42LWNvMFVCOTNUUG9UYmp0eUs5NHNiT0ZHTmRnRG5mcnJ4N1ZmZ3o2ZTdZTGtMYUJKVzRvdjgwMjgtZUpMR2E1TWc?oc=5",
+      "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPak9IanJ3eUhtN3FuQVBnbVJSNGM5NzdTbTd4SzNJY3B5RFBRTXVPbFo0a3l0UjBMOWd3LXVHeV9RY1ZHV2I2SEpyMUhPUjJId1pEXzJuc2dJYzB2ZGg5eGQwelpsUDQ4N0hTZjVkYUdlYVNDa0tEYzg1cExIUUN4UDEtRDRUbWVlOVV3?oc=5",
+      "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcERtdkQ4OXl3MDV4ZzdrZVhoZV82M0hBaWF3Sm5jNWlGQzRoUDdkOW12YVNkZjFKQlJJc0ljUXJaRXN0UjUzd3J1bXhKRlFQdHhhS3EybnZ4bnhqSzdxY3VkWHQ5MlVkTVhlUUVBbThtaVdNRHJLZGxsTlU4eHpIQTNkbndYMDNlU19hTGU1Sm1mUjllLUNBb0tRVlUzOGhRMUZxTnNzOFh5NmUwWUJuVVNDdzlLT21Oa1c2aA?oc=5"
     ],
     "fetched_at": "2026-12-08"
   },
@@ -97,54 +95,54 @@
         "platform": "YouTube",
         "trending_keywords": [
           {
-            "keyword": "caitlin clark indiana fever contract",
-            "volume": "100+",
-            "growth": 28.9
-          },
-          {
-            "keyword": "aaron taylor johnson",
-            "volume": "100+",
-            "growth": 95.4
-          },
-          {
-            "keyword": "radio",
-            "volume": "1000+",
-            "growth": 22.9
-          },
-          {
-            "keyword": "broadcom stock",
-            "volume": "100+",
-            "growth": 30.2
-          },
-          {
-            "keyword": "loans",
-            "volume": "100+",
-            "growth": 107.2
-          },
-          {
-            "keyword": "motorcycle",
-            "volume": "100+",
-            "growth": 21.2
-          },
-          {
-            "keyword": "costco stock",
+            "keyword": "bruins vs panthers",
             "volume": "200+",
-            "growth": 25.0
+            "growth": -2.3
           },
           {
-            "keyword": "walmart stock",
-            "volume": "100+",
-            "growth": 11.2
+            "keyword": "umbc basketball",
+            "volume": "200+",
+            "growth": 42.4
           },
           {
-            "keyword": "miles teller",
-            "volume": "100+",
-            "growth": 63.6
+            "keyword": "cloudflare stock",
+            "volume": "500+",
+            "growth": -10.7
           },
           {
-            "keyword": "cyber attack",
+            "keyword": "celtics vs hawks",
             "volume": "1000+",
-            "growth": 31.3
+            "growth": 15.4
+          },
+          {
+            "keyword": "tax",
+            "volume": "2000+",
+            "growth": 119.7
+          },
+          {
+            "keyword": "james carville",
+            "volume": "500+",
+            "growth": 85.9
+          },
+          {
+            "keyword": "houston basketball",
+            "volume": "200+",
+            "growth": 4.8
+          },
+          {
+            "keyword": "star wars: starfighter",
+            "volume": "500+",
+            "growth": 33.8
+          },
+          {
+            "keyword": "universitario - alianza lima",
+            "volume": "2000+",
+            "growth": 62.8
+          },
+          {
+            "keyword": "wwe star bronson reed passes",
+            "volume": "1000+",
+            "growth": 22.4
           }
         ],
         "business_opportunity": "YouTube平台\"Power Tools\"相关搜索趋势上升，跨境电商卖家可关注该品类的选品和营销布局机会",
@@ -195,17 +193,17 @@
         "trending_keywords": [
           {
             "keyword": "#ToolTok",
-            "volume": "43B views",
+            "volume": "50B views",
             "growth": 106.4
           },
           {
             "keyword": "#DIYProjects",
-            "volume": "26B views",
+            "volume": "5B views",
             "growth": 25.4
           },
           {
             "keyword": "#WorkshopSetup",
-            "volume": "46B views",
+            "volume": "42B views",
             "growth": 57.9
           }
         ],
@@ -217,18 +215,6 @@
   "policy_updates": {
     "articles": [
       {
-        "title": "Data center regulations find support at Oregon Business Leadership Summit - Oregon Public Broadcasting - OPB",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPYUktWXNhZ2lxcDcyNXVMNG1Bd202a1NuMmlHSTB6aGpuQWZlQTNZcGxzZnFOVVU0dmRlX0ZmZUlkeEctU3NIQVZWZG1RaGZVR29MNGlHSVBwSXRBd1dxZ2RacGZ1anFiaDhzMWtLV3dHVy00RVdZWXZ1dG9hYms0QkFKYWdBa1Rrdlg3LXJrSW1CVk15elFWVEJnQlI?oc=5\" target=\"_blank\">Data center regu",
-        "country": "US",
-        "policy_type": "compliance",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYUktWXNhZ2lxcDcyNXVMNG1Bd202a1NuMmlHSTB6aGpuQWZlQTNZcGxzZnFOVVU0dmRlX0ZmZUlkeEctU3NIQVZWZG1RaGZVR29MNGlHSVBwSXRBd1dxZ2RacGZ1anFiaDhzMWtLV3dHVy00RVdZWXZ1dG9hYms0QkFKYWdBa1Rrdlg3LXJrSW1CVk15elFWVEJnQlI?oc=5",
-        "published": "Tue, 08 Dec 2026",
-        "source": "Oregon Public Broadcasting - OPB"
-      },
-      {
         "title": "Returns Above All? The EU Return Regulation and the Constitutional Limits of Policy Linkage - www.iconnectblog.com",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOT1IzdExha0dUTDQxZkdCOFlrQVo4dWpmMGVKMXJQNHBiNTZYZ29QUW5xaUdieFdYYURBOGhkMURkWVhoS3hNalg3aGlZLWtqcGtTTGN4emRDUS1jdjdNc0tmSmdLTGdCSzU3SHAyenV2WDIxd05EVi12Y1M4ZlZYUzdoQkVUWkNLcUxzRFlkNUhFbjNWTXhBazREU21YbVlOZ3pCQW5Xbi1McGpqTlZEZVBhQS1fWGxEek",
         "country": "US",
@@ -239,6 +225,18 @@
         "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT1IzdExha0dUTDQxZkdCOFlrQVo4dWpmMGVKMXJQNHBiNTZYZ29QUW5xaUdieFdYYURBOGhkMURkWVhoS3hNalg3aGlZLWtqcGtTTGN4emRDUS1jdjdNc0tmSmdLTGdCSzU3SHAyenV2WDIxd05EVi12Y1M4ZlZYUzdoQkVUWkNLcUxzRFlkNUhFbjNWTXhBazREU21YbVlOZ3pCQW5Xbi1McGpqTlZEZVBhQS1fWGxEekxHYQ?oc=5",
         "published": "Sat, 05 Dec 2026",
         "source": "www.iconnectblog.com"
+      },
+      {
+        "title": "Data center regulations find support at Oregon Business Leadership Summit - Oregon Public Broadcasting - OPB",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPYUktWXNhZ2lxcDcyNXVMNG1Bd202a1NuMmlHSTB6aGpuQWZlQTNZcGxzZnFOVVU0dmRlX0ZmZUlkeEctU3NIQVZWZG1RaGZVR29MNGlHSVBwSXRBd1dxZ2RacGZ1anFiaDhzMWtLV3dHVy00RVdZWXZ1dG9hYms0QkFKYWdBa1Rrdlg3LXJrSW1CVk15elFWVEJnQlI?oc=5\" target=\"_blank\">Data center regu",
+        "country": "US",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYUktWXNhZ2lxcDcyNXVMNG1Bd202a1NuMmlHSTB6aGpuQWZlQTNZcGxzZnFOVVU0dmRlX0ZmZUlkeEctU3NIQVZWZG1RaGZVR29MNGlHSVBwSXRBd1dxZ2RacGZ1anFiaDhzMWtLV3dHVy00RVdZWXZ1dG9hYms0QkFKYWdBa1Rrdlg3LXJrSW1CVk15elFWVEJnQlI?oc=5",
+        "published": "Tue, 08 Dec 2026",
+        "source": "Oregon Public Broadcasting - OPB"
       },
       {
         "title": "20 Model Energy Policies That Tackle Affordability and Utility Accountability - Institute for Local Self-Reliance",
@@ -253,6 +251,18 @@
         "source": "Institute for Local Self-Reliance"
       },
       {
+        "title": "First Shift: Cyber disruption and trade risk - Supply Chain Management Review",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE90UUx3bHlZbFhGTS1CVm1DV1VpSTVXdGRRdEJybXNHanJHSEZ6WTNzNGZ2LS1BQWItTzdSVjJMZEZQZTdWck1HRWNGRGNVZW42UDVydFJmMm1vU1VqWXJldDh3NEE3UkRzZUpXRWxib3pFRDNzOE53WUtRdnM?oc=5\" target=\"_blank\">First Shift: Cyber disruption and trade risk</a>&nbsp;&nbsp;",
+        "country": "GB",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90UUx3bHlZbFhGTS1CVm1DV1VpSTVXdGRRdEJybXNHanJHSEZ6WTNzNGZ2LS1BQWItTzdSVjJMZEZQZTdWck1HRWNGRGNVZW42UDVydFJmMm1vU1VqWXJldDh3NEE3UkRzZUpXRWxib3pFRDNzOE53WUtRdnM?oc=5",
+        "published": "Tue, 08 Dec 2026",
+        "source": "Supply Chain Management Review"
+      },
+      {
         "title": "US Tightens Customs Requirements for Foreign Importers - Mexico Business News",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPN2xFd1A3dy0wT0w3QXNYdnR6Rk9lWjlIbTlPUU42NDZ0TGJ3ZUwzZzJqeUdNLVRVN3BmckJVYnRZeTFuajUzTUJHaFFIUy1WMXNELXp6NTF4UndoMDViQ2JFRG04aFFNNGdNNmphZWZ5VUNURFBWMm9sZUlKYkxCTEFXQmVySjRfbF9HU0tBSWpaUzBvOUlnX2F0d0tCNWJ0WWs0bHFUQQ?oc=5\" target=\"_blank\">U",
         "country": "US",
@@ -263,6 +273,18 @@
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPN2xFd1A3dy0wT0w3QXNYdnR6Rk9lWjlIbTlPUU42NDZ0TGJ3ZUwzZzJqeUdNLVRVN3BmckJVYnRZeTFuajUzTUJHaFFIUy1WMXNELXp6NTF4UndoMDViQ2JFRG04aFFNNGdNNmphZWZ5VUNURFBWMm9sZUlKYkxCTEFXQmVySjRfbF9HU0tBSWpaUzBvOUlnX2F0d0tCNWJ0WWs0bHFUQQ?oc=5",
         "published": "Mon, 07 Dec 2026",
         "source": "Mexico Business News"
+      },
+      {
+        "title": "Ayça Özbay: EU's new export regulations could reshape global scrap trade in 2027 - SteelOrbis",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdV83cFJza296OGxWY0xyYU5JYndfVTZrUVRCVzB2Y3cxaVJiNDBoTkdUSjE0dFRsVk1fYUpmRnpPNlFXWkZ3V2t2YmFpM3Rfd0VfRmxtbzJYOTZXcWNtUTdHY0NJQVRtSXhCNVg4SF9SbVRCcjFseVp6RWh5dTJMMS1xTmlFYmZaRmtsZnlwZmEtN215azE3aHJYSVlnYjZ5dWNZWTc0cUdzRFlUVVJ2UWxjdXRKOVdDRF",
+        "country": "US",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdV83cFJza296OGxWY0xyYU5JYndfVTZrUVRCVzB2Y3cxaVJiNDBoTkdUSjE0dFRsVk1fYUpmRnpPNlFXWkZ3V2t2YmFpM3Rfd0VfRmxtbzJYOTZXcWNtUTdHY0NJQVRtSXhCNVg4SF9SbVRCcjFseVp6RWh5dTJMMS1xTmlFYmZaRmtsZnlwZmEtN215azE3aHJYSVlnYjZ5dWNZWTc0cUdzRFlUVVJ2UWxjdXRKOVdDRFd2cDZxOW5HYmxDZF9ZZ2V6MDBxZE1EbHlGOUx1VQ?oc=5",
+        "published": "Tue, 08 Dec 2026",
+        "source": "SteelOrbis"
       },
       {
         "title": "Economy of Japan | Post-World War II Growth, Agriculture, Manufacturing, & Trade - Britannica",
@@ -277,6 +299,18 @@
         "source": "Britannica"
       },
       {
+        "title": "Borderlands Mexico: Breaking the border’s ‘digital wall’ could transform trucking gateways - FreightWaves",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQdHVOWV9leFMtTlVWYnpCRXpvWHZkZTNKbnlkMmIwYVlhR08yZFhzNFlEVVVzSVVxWWlHT3pLZ2E5UlpfaWttUjBqZWZ3UGVYT0xLT0Jqb3F4RnVQQVJyYjVkQXp6UnJWbExkalFWa1Zrb2JOOTVtSTZjQTVYRGhPZXdPMElfNDRaQjJ1VmxwWWpaRGw5R0k2V05CWlh6SkpZdENYdFdfdEdvR241azlRUGhLbWlUSjZzb2",
+        "country": "US",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdHVOWV9leFMtTlVWYnpCRXpvWHZkZTNKbnlkMmIwYVlhR08yZFhzNFlEVVVzSVVxWWlHT3pLZ2E5UlpfaWttUjBqZWZ3UGVYT0xLT0Jqb3F4RnVQQVJyYjVkQXp6UnJWbExkalFWa1Zrb2JOOTVtSTZjQTVYRGhPZXdPMElfNDRaQjJ1VmxwWWpaRGw5R0k2V05CWlh6SkpZdENYdFdfdEdvR241azlRUGhLbWlUSjZzb2tHcQ?oc=5",
+        "published": "Sun, 06 Dec 2026",
+        "source": "FreightWaves"
+      },
+      {
         "title": "Putting DiversifyEU to the test + Why Jürgen Matthes wants to scrap the IAA - Table.Briefings",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTVnTUVibFVtYVlTYlE5NDlIT2p2UmJJNExsOFZ1Q0lyd052a2tBczN4SzJBVDZ5WDZ5bFhBSlZhT3VNRUktaWhIRkFFU0ZNMmF3V2pvZ2tUdWpFcTZndVVZcDJ6SjgtM3IwUkdxWFRRUXV4ekRya00zTVg1c3h4eHJOVFQwVUxsaHc2QmVXbG83UGhvcGJXRkRJYUN6Xy1iLV9wbDNtT3lYcXd0Q0VxTjVoODczUzJLVm",
         "country": "EU",
@@ -289,18 +323,6 @@
         "source": "Table.Briefings"
       },
       {
-        "title": "Modernization of energy tariffs and the constitutional limits of regulatory power. ANEEL - Canal Solar",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQRWdVT3htYlZPeXkycVZVcEk0N25ZTGxoTzNjeU1CWHdxcm5uTjYzd0E2Mm1oTWJiMTVIMkhTSWlpbUpvbWM3LTNraDR2T04tOUdwVlJlTVJFSEl3TEUxWnFEckJaZjBkUnc0cVRjQ0hrVk9WXzhBd3BJVUVxT3ZKSURlcw?oc=5\" target=\"_blank\">Modernization of energy tariffs and the constitut",
-        "country": "EU",
-        "policy_type": "tariff",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "direct",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRWdVT3htYlZPeXkycVZVcEk0N25ZTGxoTzNjeU1CWHdxcm5uTjYzd0E2Mm1oTWJiMTVIMkhTSWlpbUpvbWM3LTNraDR2T04tOUdwVlJlTVJFSEl3TEUxWnFEckJaZjBkUnc0cVRjQ0hrVk9WXzhBd3BJVUVxT3ZKSURlcw?oc=5",
-        "published": "Tue, 01 Dec 2026",
-        "source": "Canal Solar"
-      },
-      {
         "title": "Frequency Converters Market To 2035: Renewable Grid Integration and Motor Efficiency Retrofits Fuel Expansion - News and",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxNT0pVdllvWXJiVUdqakNkRVB3Y2ppV21jZTBtMUlaOU8zUnVNOXdabWoyemtyZEtuSU1VUVhVS1NHVVZQZ2tDaFRaeXBwa3lMQUwxYnVwekl3MzJ2STBscFhld2Nwdk85WDdGZzJsVm1CbzNMbGZwbUJPdkJPLUNZRXFiZU9IVTBLUkdJRHFYVGczdzJxTXBZTklfOGtzbzJBeGVHYjVrbW9qdDZRMkpRNC1MZWhvbmU5OV",
         "country": "US",
@@ -311,30 +333,6 @@
         "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNT0pVdllvWXJiVUdqakNkRVB3Y2ppV21jZTBtMUlaOU8zUnVNOXdabWoyemtyZEtuSU1VUVhVS1NHVVZQZ2tDaFRaeXBwa3lMQUwxYnVwekl3MzJ2STBscFhld2Nwdk85WDdGZzJsVm1CbzNMbGZwbUJPdkJPLUNZRXFiZU9IVTBLUkdJRHFYVGczdzJxTXBZTklfOGtzbzJBeGVHYjVrbW9qdDZRMkpRNC1MZWhvbmU5OVBXaVdqcGZfZm9wcmxlZzJuVDI0OW52V1FtZjluQzViVGwxQXNqMTlmWQ?oc=5",
         "published": "Tue, 08 Dec 2026",
         "source": "IndexBox"
-      },
-      {
-        "title": "Mining Equipment Market Size, Share & Forecast 2036 - Fact.MR",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5LMXN0a2xwanotakttQVVmd05kbDJLU0FYYW5xSW5KT2JIYXVwNzVaaG5UYmZRMy1QNm5nTUVGX0ZvSmtuTjlKNWNmYUJnVVNWMU9SWE9uYkt1R1BVLUNFQkpNNA?oc=5\" target=\"_blank\">Mining Equipment Market Size, Share & Forecast 2036</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fact",
-        "country": "Unknown",
-        "policy_type": "compliance",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5LMXN0a2xwanotakttQVVmd05kbDJLU0FYYW5xSW5KT2JIYXVwNzVaaG5UYmZRMy1QNm5nTUVGX0ZvSmtuTjlKNWNmYUJnVVNWMU9SWE9uYkt1R1BVLUNFQkpNNA?oc=5",
-        "published": "Sun, 06 Dec 2026",
-        "source": "Fact.MR"
-      },
-      {
-        "title": "Presentation - Commission de régulation de l'énergie | CRE",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOcGoxeFdZTGUtUTRsWVZSODBYaXBJTWkxMVByd01UNXhBdmVGb29DVmE1UEt0RUh1OTY3ZnJqOW9hSEE0VWx5NVNEY1gyMHhVeFJZNkZxaC1lc1A5VkJYMHNVQXRvVlZ3eWpEUndaeEk1enRkX2xOdTZzNHZaQk1OUFRGNA?oc=5\" target=\"_blank\">Presentation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\"",
-        "country": "EU",
-        "policy_type": "compliance",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcGoxeFdZTGUtUTRsWVZSODBYaXBJTWkxMVByd01UNXhBdmVGb29DVmE1UEt0RUh1OTY3ZnJqOW9hSEE0VWx5NVNEY1gyMHhVeFJZNkZxaC1lc1A5VkJYMHNVQXRvVlZ3eWpEUndaeEk1enRkX2xOdTZzNHZaQk1OUFRGNA?oc=5",
-        "published": "Wed, 02 Dec 2026",
-        "source": "Commission de régulation de l'énergie | CRE"
       }
     ],
     "country_summary": {
@@ -352,6 +350,13 @@
         ],
         "impact": "positive"
       },
+      "GB": {
+        "trend": "neutral",
+        "key_policies": [
+          "compliance"
+        ],
+        "impact": "neutral"
+      },
       "JP": {
         "trend": "neutral",
         "key_policies": [
@@ -362,8 +367,7 @@
       "EU": {
         "trend": "neutral",
         "key_policies": [
-          "compliance",
-          "tariff"
+          "compliance"
         ],
         "impact": "neutral"
       }
