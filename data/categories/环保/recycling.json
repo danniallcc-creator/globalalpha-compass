@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "回收：海外社媒「environmental industry report」增速 250%，搜索端「environmental wholesale supplier」热度上行，US Amazon BSR Top-12，Environment, Land & Resources关注「UK and EU Agree to Link Emissions...」。",
+    "trend_summary": "回收：海外社媒「green tech factory tour」增速 252%，搜索端「green tech b2b export」热度上行，US Amazon BSR Top-12，Environment, Land & Resources关注「UK and EU Agree to Link Emissions...」。",
     "product_profile": {
       "外观": "工业设备 / 模块化集装箱式 / 撬装",
       "成分": "不锈钢 304 / PVDF 膜 / 活性炭",
@@ -48,45 +48,45 @@
     },
     "reasons": [
       "欧盟 CE 标志强制准入 → 回收 出口需通过合规认证",
-      "海外社媒「environmental industry report」增速 250% 领跑 → 回收社媒种草热度爆发"
+      "海外社媒「green tech factory tour」增速 252% 领跑 → 回收社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
+        "platform": "youtube",
+        "kw": "green tech factory tour",
+        "growth": 252.0,
+        "vol": "711K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "x",
+        "kw": "environmental supply chain",
+        "growth": 225.5,
+        "vol": "263K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
         "platform": "google",
-        "kw": "environmental industry report",
-        "growth": 249.5,
-        "vol": "787K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "youtube",
-        "kw": "environmental review 2026",
-        "growth": 241.5,
-        "vol": "300K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "youtube",
-        "kw": "environmental tutorial",
-        "growth": 238.5,
-        "vol": "386K",
-        "hits": 0
-      },
-      {
-        "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "environmental wholesale supplier",
-        "growth": 159.5,
+        "kw": "green tech b2b export",
+        "growth": 219.0,
+        "vol": "270K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "green tech b2b export",
-        "growth": 151.0,
+        "growth": 216.0,
+        "hits": 0
+      },
+      {
+        "dim": "搜索",
+        "source": "Google Trends",
+        "kw": "environmental market 2026",
+        "growth": 117.5,
         "hits": 0
       },
       {
@@ -123,7 +123,7 @@
       }
     ],
     "domain": "environmental",
-    "generated_at": "2026-12-08",
+    "generated_at": "2026-12-09",
     "l1_ref": "环保"
   }
 }
