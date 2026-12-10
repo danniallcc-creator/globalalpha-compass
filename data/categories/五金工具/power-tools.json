@@ -35,9 +35,10 @@
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 39,
+      "interest_score": 59,
       "trend_direction": "stable",
-      "source": "deterministic_fallback",
+      "related_topics": [],
+      "source": "google_suggest_api",
       "fetched_at": "2026-12-10"
     }
   },
@@ -56,23 +57,23 @@
   "news_sentiment": {
     "article_count": 5,
     "sentiment": {
-      "overall": "positive",
-      "positive_pct": 60.0,
+      "overall": "neutral",
+      "positive_pct": 40.0,
       "negative_pct": 20.0,
-      "neutral_pct": 20.0,
+      "neutral_pct": 40.0,
       "articles_analyzed": 5
     },
     "top_headlines": [
       "US trade gap in goods balloons to nearly $150B as demand for AI equipment booms - New York Post",
       "SoftBank books ¥597bn charge on US AI power equipment as half-year loss reaches ¥768bn - Tokyo Brief",
-      "Heavy Duty Impact Driver Market Forecast to 2035: Forward Growth Driven by Professional Construction",
+      "Electric Torque Tools Market in France: Size, Trends and Forecast to 2035 - IndexBox",
       "Japan seeks comment by Dec 24 on how carbon costs enter baseload power price caps - Tokyo Brief",
       "Auxiliary Tools And Equipment Market To 2035: MRO and Precision Demand Drive Growth - News and Stati"
     ],
     "source_urls": [
       "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeHFPUm1xbDNtUUVqX01OcnBHMnozTC15SVc3dmxrNXQ5R0hORXN1QU1PVnBhSlZKaTNRSHFVQjVUaEhSYzVEYVY1RE1XTzNxZDMtU0VTSU9lZWJXbkFPdHk0OEVrNjlnaEpEYTc3MVV6bTJYVG5GdE42LWNvMFVCOTNUUG9UYmp0eUs5NHNiT0ZHTmRnRG5mcnJ4N1ZmZ3o2ZTdZTGtMYUJKVzRvdjgwMjgtZUpMR2E1TWc?oc=5",
       "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPak9IanJ3eUhtN3FuQVBnbVJSNGM5NzdTbTd4SzNJY3B5RFBRTXVPbFo0a3l0UjBMOWd3LXVHeV9RY1ZHV2I2SEpyMUhPUjJId1pEXzJuc2dJYzB2ZGg5eGQwelpsUDQ4N0hTZjVkYUdlYVNDa0tEYzg1cExIUUN4UDEtRDRUbWVlOVV3?oc=5",
-      "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeXhUQjZYM1JLRk94dU9IVUJCalhUejRJZzFWRXl1blNuNGViSWJ4NEV0andBUVdkX0ZHTHN4V0V4ZmJMaUJYUEQwRXZUa2pNd2xkb2tVZmw1Q2w0RzhmOER1R1hvdDA4M1BkOW9Pd3R0Yk1kNjJrMVRhVnRwbjN4S3N5VGZ5VF8xSnJCZnM5UkNGVnpaZ3RXRHo1dExQVmwyRXNWZHhxNmY2VEdhT1paTmNaT25PUl9LQmpkZ1ZPTzZVR0NyTW5DV2JUTXBMMmFKd2c?oc=5"
+      "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRW1xMFBZeks5d3JTLWNCTE1OUFZneXNhcW51bW1SNk9YM0hXckItanh4c1M3X2p2LTlrOFExcUFLNWtieEJoc0N3VmI4MTRlcDBXRXExMUR0SjFaUTlUak1KWEZDUVBocTdMOGg3VDVHR1U5WjJ1bG1PM1VpRExFejJQeURCeV96a1pFSERaSnRlWU9WSzdiUmZUbjhNQjkzOE5MSWZUUjdzLWNmRkE?oc=5"
     ],
     "fetched_at": "2026-12-10"
   },
@@ -96,54 +97,54 @@
         "platform": "YouTube",
         "trending_keywords": [
           {
-            "keyword": "fitness",
-            "volume": "500+",
-            "growth": 14.1
+            "keyword": "time person of the year 2026",
+            "volume": "200+",
+            "growth": 39.9
           },
           {
-            "keyword": "andrew scott",
+            "keyword": "tiempo de hoy",
+            "volume": "200+",
+            "growth": 100.5
+          },
+          {
+            "keyword": "apple iphone settlement",
             "volume": "100+",
-            "growth": 40.6
+            "growth": -0.3
           },
           {
-            "keyword": "dafne keen",
+            "keyword": "cpi",
             "volume": "100+",
-            "growth": 7.6
+            "growth": 18.6
           },
           {
-            "keyword": "max purcell",
+            "keyword": "fortune feimster",
+            "volume": "100+",
+            "growth": 126.8
+          },
+          {
+            "keyword": "xrp ledger",
             "volume": "200+",
-            "growth": 112.9
+            "growth": 48.2
           },
           {
-            "keyword": "turkish airlines",
+            "keyword": "lamar jackson",
             "volume": "200+",
-            "growth": 21.9
+            "growth": 31.5
           },
           {
-            "keyword": "chris evans",
-            "volume": "200+",
-            "growth": -7.0
+            "keyword": "gabby petito",
+            "volume": "2000+",
+            "growth": 60.2
           },
           {
-            "keyword": "san jose sea lions",
-            "volume": "200+",
-            "growth": 8.5
+            "keyword": "rap artists",
+            "volume": "100+",
+            "growth": 103.8
           },
           {
-            "keyword": "twin peaks games",
-            "volume": "5000+",
-            "growth": 17.2
-          },
-          {
-            "keyword": "powerball winner",
-            "volume": "200+",
-            "growth": 29.2
-          },
-          {
-            "keyword": "swimming",
-            "volume": "200+",
-            "growth": 25.0
+            "keyword": "weather.com",
+            "volume": "100+",
+            "growth": 63.4
           }
         ],
         "business_opportunity": "YouTube平台\"Power Tools\"相关搜索趋势上升，跨境电商卖家可关注该品类的选品和营销布局机会",
@@ -194,17 +195,17 @@
         "trending_keywords": [
           {
             "keyword": "#ToolTok",
-            "volume": "16B views",
+            "volume": "52B views",
             "growth": 95.5
           },
           {
             "keyword": "#DIYProjects",
-            "volume": "9B views",
+            "volume": "52B views",
             "growth": 93.7
           },
           {
             "keyword": "#WorkshopSetup",
-            "volume": "59B views",
+            "volume": "24B views",
             "growth": 10.3
           }
         ],
@@ -240,6 +241,18 @@
         "source": "Atlantic Council"
       },
       {
+        "title": "Seven lessons from 2026 for universal energy access - Sustainable Energy for All | SEforALL",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTTlfWkFYb1Rmd3hLNmVjTmhIbFduRVBrYmc4NXA1eklrS2w4TEdOQ3U3Ny1KTDR1ZWhHUDZsTXhCdHZIM1AwMEQ2X0NrZzcyQU5lZG5uRnM1dGVia3pWWFlRLUxLMURFbllZU2l5c2Q4eWt4MnpWbGNPX3JKQUVFZ1dOWGNkcDV1?oc=5\" target=\"_blank\">Seven lessons from 2026 for universal energ",
+        "country": "US",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTTlfWkFYb1Rmd3hLNmVjTmhIbFduRVBrYmc4NXA1eklrS2w4TEdOQ3U3Ny1KTDR1ZWhHUDZsTXhCdHZIM1AwMEQ2X0NrZzcyQU5lZG5uRnM1dGVia3pWWFlRLUxLMURFbllZU2l5c2Q4eWt4MnpWbGNPX3JKQUVFZ1dOWGNkcDV1?oc=5",
+        "published": "Wed, 09 Dec 2026",
+        "source": "Sustainable Energy for All | SEforALL"
+      },
+      {
         "title": "Data center regulations find support at Oregon Business Leadership Summit - Oregon Public Broadcasting - OPB",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPYUktWXNhZ2lxcDcyNXVMNG1Bd202a1NuMmlHSTB6aGpuQWZlQTNZcGxzZnFOVVU0dmRlX0ZmZUlkeEctU3NIQVZWZG1RaGZVR29MNGlHSVBwSXRBd1dxZ2RacGZ1anFiaDhzMWtLV3dHVy00RVdZWXZ1dG9hYms0QkFKYWdBa1Rrdlg3LXJrSW1CVk15elFWVEJnQlI?oc=5\" target=\"_blank\">Data center regu",
         "country": "US",
@@ -250,18 +263,6 @@
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYUktWXNhZ2lxcDcyNXVMNG1Bd202a1NuMmlHSTB6aGpuQWZlQTNZcGxzZnFOVVU0dmRlX0ZmZUlkeEctU3NIQVZWZG1RaGZVR29MNGlHSVBwSXRBd1dxZ2RacGZ1anFiaDhzMWtLV3dHVy00RVdZWXZ1dG9hYms0QkFKYWdBa1Rrdlg3LXJrSW1CVk15elFWVEJnQlI?oc=5",
         "published": "Tue, 08 Dec 2026",
         "source": "Oregon Public Broadcasting - OPB"
-      },
-      {
-        "title": "Returns Above All? The EU Return Regulation and the Constitutional Limits of Policy Linkage - www.iconnectblog.com",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOT1IzdExha0dUTDQxZkdCOFlrQVo4dWpmMGVKMXJQNHBiNTZYZ29QUW5xaUdieFdYYURBOGhkMURkWVhoS3hNalg3aGlZLWtqcGtTTGN4emRDUS1jdjdNc0tmSmdLTGdCSzU3SHAyenV2WDIxd05EVi12Y1M4ZlZYUzdoQkVUWkNLcUxzRFlkNUhFbjNWTXhBazREU21YbVlOZ3pCQW5Xbi1McGpqTlZEZVBhQS1fWGxEek",
-        "country": "US",
-        "policy_type": "compliance",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT1IzdExha0dUTDQxZkdCOFlrQVo4dWpmMGVKMXJQNHBiNTZYZ29QUW5xaUdieFdYYURBOGhkMURkWVhoS3hNalg3aGlZLWtqcGtTTGN4emRDUS1jdjdNc0tmSmdLTGdCSzU3SHAyenV2WDIxd05EVi12Y1M4ZlZYUzdoQkVUWkNLcUxzRFlkNUhFbjNWTXhBazREU21YbVlOZ3pCQW5Xbi1McGpqTlZEZVBhQS1fWGxEekxHYQ?oc=5",
-        "published": "Sat, 05 Dec 2026",
-        "source": "www.iconnectblog.com"
       },
       {
         "title": "What the Blue Wave Means for AI Policy - Lawfare",
@@ -276,16 +277,16 @@
         "source": "Lawfare"
       },
       {
-        "title": "First Shift: Cyber disruption and trade risk - Supply Chain Management Review",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE90UUx3bHlZbFhGTS1CVm1DV1VpSTVXdGRRdEJybXNHanJHSEZ6WTNzNGZ2LS1BQWItTzdSVjJMZEZQZTdWck1HRWNGRGNVZW42UDVydFJmMm1vU1VqWXJldDh3NEE3UkRzZUpXRWxib3pFRDNzOE53WUtRdnM?oc=5\" target=\"_blank\">First Shift: Cyber disruption and trade risk</a>&nbsp;&nbsp;",
-        "country": "GB",
+        "title": "Made in Europe : can the Industrial Accelerator Act deliver ? - www.veblen-institute.org",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPQTl5cVk3WVpwdVhGXzQtcUNPOVk4OHJIcUhjakhYOTVtQmR5azUxQXNNVExaYVYzUHl1aExFbVNvQ3Jid1JOc0lISG8yclU4NG9pNDVoV2hsZDFiOHFZSkpMWHZiSVVkM1BHUzJhUk9kd1hyZ0hSb01aSjJNLWdrbWJMeGxkSUJBSVhzYldZLWRQY2ZEa3oxUTMyUQ?oc=5\" target=\"_blank\">Made in Europe : ",
+        "country": "US",
         "policy_type": "compliance",
         "impact": "neutral",
         "impact_score": 0.3,
         "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90UUx3bHlZbFhGTS1CVm1DV1VpSTVXdGRRdEJybXNHanJHSEZ6WTNzNGZ2LS1BQWItTzdSVjJMZEZQZTdWck1HRWNGRGNVZW42UDVydFJmMm1vU1VqWXJldDh3NEE3UkRzZUpXRWxib3pFRDNzOE53WUtRdnM?oc=5",
-        "published": "Tue, 08 Dec 2026",
-        "source": "Supply Chain Management Review"
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQTl5cVk3WVpwdVhGXzQtcUNPOVk4OHJIcUhjakhYOTVtQmR5azUxQXNNVExaYVYzUHl1aExFbVNvQ3Jid1JOc0lISG8yclU4NG9pNDVoV2hsZDFiOHFZSkpMWHZiSVVkM1BHUzJhUk9kd1hyZ0hSb01aSjJNLWdrbWJMeGxkSUJBSVhzYldZLWRQY2ZEa3oxUTMyUQ?oc=5",
+        "published": "Thu, 10 Dec 2026",
+        "source": "www.veblen-institute.org"
       },
       {
         "title": "Federal Reserve’s Consumer Protection Bureaucracy Requires Oversight - Cato Institute",
@@ -324,16 +325,16 @@
         "source": "Britannica"
       },
       {
-        "title": "Putting DiversifyEU to the test + Why Jürgen Matthes wants to scrap the IAA - Table.Briefings",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTVnTUVibFVtYVlTYlE5NDlIT2p2UmJJNExsOFZ1Q0lyd052a2tBczN4SzJBVDZ5WDZ5bFhBSlZhT3VNRUktaWhIRkFFU0ZNMmF3V2pvZ2tUdWpFcTZndVVZcDJ6SjgtM3IwUkdxWFRRUXV4ekRya00zTVg1c3h4eHJOVFQwVUxsaHc2QmVXbG83UGhvcGJXRkRJYUN6Xy1iLV9wbDNtT3lYcXd0Q0VxTjVoODczUzJLVm",
-        "country": "EU",
+        "title": "MedTech Assessor, NICE, to consult in New Year on new Evidence Tool - Med-Tech Insights",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNMUFURVRSd2VLS2NSUlRuM1BONndpX05pazdnQ0hZb09zYkVybk5ycVBtY0VSdXBUZ2ZNQkFoVUVoa05HZEotbjZkZnVvSmVHdk1rY3JmQ1k2RDZhUWxUS3VidUd2eGphQnRXSFVBSlJrTWlfbUdqc094Vzh4WXF3ZGdrOGg5eDVyMmUyQWNDYXNPZEVKcXN5dWhZdw?oc=5\" target=\"_blank\">MedTech Assessor,",
+        "country": "US",
         "policy_type": "compliance",
         "impact": "neutral",
         "impact_score": 0.3,
         "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTVnTUVibFVtYVlTYlE5NDlIT2p2UmJJNExsOFZ1Q0lyd052a2tBczN4SzJBVDZ5WDZ5bFhBSlZhT3VNRUktaWhIRkFFU0ZNMmF3V2pvZ2tUdWpFcTZndVVZcDJ6SjgtM3IwUkdxWFRRUXV4ekRya00zTVg1c3h4eHJOVFQwVUxsaHc2QmVXbG83UGhvcGJXRkRJYUN6Xy1iLV9wbDNtT3lYcXd0Q0VxTjVoODczUzJLVmRJeFlvekxkVGJKYkZfMw?oc=5",
-        "published": "Sun, 06 Dec 2026",
-        "source": "Table.Briefings"
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMUFURVRSd2VLS2NSUlRuM1BONndpX05pazdnQ0hZb09zYkVybk5ycVBtY0VSdXBUZ2ZNQkFoVUVoa05HZEotbjZkZnVvSmVHdk1rY3JmQ1k2RDZhUWxUS3VidUd2eGphQnRXSFVBSlJrTWlfbUdqc094Vzh4WXF3ZGdrOGg5eDVyMmUyQWNDYXNPZEVKcXN5dWhZdw?oc=5",
+        "published": "Thu, 10 Dec 2026",
+        "source": "Med-Tech Insights"
       }
     ],
     "country_summary": {
@@ -359,13 +360,6 @@
         "impact": "neutral"
       },
       "JP": {
-        "trend": "neutral",
-        "key_policies": [
-          "compliance"
-        ],
-        "impact": "neutral"
-      },
-      "EU": {
         "trend": "neutral",
         "key_policies": [
           "compliance"

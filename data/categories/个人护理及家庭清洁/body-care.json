@@ -35,9 +35,10 @@
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 56,
+      "interest_score": 76,
       "trend_direction": "up",
-      "source": "deterministic_fallback",
+      "related_topics": [],
+      "source": "google_suggest_api",
       "fetched_at": "2026-12-10"
     }
   },
@@ -95,54 +96,54 @@
         "platform": "YouTube",
         "trending_keywords": [
           {
-            "keyword": "fitness",
-            "volume": "500+",
-            "growth": 14.1
+            "keyword": "time person of the year 2026",
+            "volume": "200+",
+            "growth": 39.9
           },
           {
-            "keyword": "andrew scott",
+            "keyword": "tiempo de hoy",
+            "volume": "200+",
+            "growth": 100.5
+          },
+          {
+            "keyword": "apple iphone settlement",
             "volume": "100+",
-            "growth": 40.6
+            "growth": -0.3
           },
           {
-            "keyword": "dafne keen",
+            "keyword": "cpi",
             "volume": "100+",
-            "growth": 7.6
+            "growth": 18.6
           },
           {
-            "keyword": "max purcell",
+            "keyword": "fortune feimster",
+            "volume": "100+",
+            "growth": 126.8
+          },
+          {
+            "keyword": "xrp ledger",
             "volume": "200+",
-            "growth": 112.9
+            "growth": 48.2
           },
           {
-            "keyword": "turkish airlines",
+            "keyword": "lamar jackson",
             "volume": "200+",
-            "growth": 21.9
+            "growth": 31.5
           },
           {
-            "keyword": "chris evans",
-            "volume": "200+",
-            "growth": -7.0
+            "keyword": "gabby petito",
+            "volume": "2000+",
+            "growth": 60.2
           },
           {
-            "keyword": "san jose sea lions",
-            "volume": "200+",
-            "growth": 8.5
+            "keyword": "rap artists",
+            "volume": "100+",
+            "growth": 103.8
           },
           {
-            "keyword": "twin peaks games",
-            "volume": "5000+",
-            "growth": 17.2
-          },
-          {
-            "keyword": "powerball winner",
-            "volume": "200+",
-            "growth": 29.2
-          },
-          {
-            "keyword": "swimming",
-            "volume": "200+",
-            "growth": 25.0
+            "keyword": "weather.com",
+            "volume": "100+",
+            "growth": 63.4
           }
         ],
         "business_opportunity": "YouTube平台\"Body Care\"相关搜索趋势上升，跨境电商卖家可关注该品类的选品和营销布局机会",
@@ -193,7 +194,7 @@
         "trending_keywords": [
           {
             "keyword": "#CarTok",
-            "volume": "41B views",
+            "volume": "6B views",
             "growth": 101.2
           },
           {
@@ -203,7 +204,7 @@
           },
           {
             "keyword": "#AutoDetail",
-            "volume": "34B views",
+            "volume": "8B views",
             "growth": 112.9
           }
         ],
@@ -275,6 +276,18 @@
         "source": "The AgriBiz"
       },
       {
+        "title": "CAIT Urges Centre To Introduce National Retail Trade Policy, Cites E-Commerce Concerns - BW Businessworld",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSmMzeEV0Z0xTOEhyZjJabU1VUGZOQkQxWVRSSXJpZ0ZuMVBBMW5HY2FIMzljbGxINWo3TUR5U0hheEdoa1FNWVJNRWxXb0VDQU00bjduTlhUYmFIQlBGRHpvTmZpS01CZHAzczlqODduUEtmRW5yeGNMb2NkT2Mwak1PRXpJX0JCWHBqSW5GMnZ4SXA1N2pKcHJnYjBjUW1TLXN5QUVCREJHQjRBX1dmTWJFWEQtb2JsLT",
+        "country": "US",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSmMzeEV0Z0xTOEhyZjJabU1VUGZOQkQxWVRSSXJpZ0ZuMVBBMW5HY2FIMzljbGxINWo3TUR5U0hheEdoa1FNWVJNRWxXb0VDQU00bjduTlhUYmFIQlBGRHpvTmZpS01CZHAzczlqODduUEtmRW5yeGNMb2NkT2Mwak1PRXpJX0JCWHBqSW5GMnZ4SXA1N2pKcHJnYjBjUW1TLXN5QUVCREJHQjRBX1dmTWJFWEQtb2JsLThMbGNPOU1VbWxtRFpydQ?oc=5",
+        "published": "Mon, 07 Dec 2026",
+        "source": "BW Businessworld"
+      },
+      {
         "title": "CBIC Strengthens Project Import Scheme: Deemed Registration within 15 Days and Finalisation of Contracts within 60 Days ",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwJBVV95cUxQZ1h2SUlBQ1Qyd1lHWUtHVE8zS3FXdU4ybjZxNnNMeDlpTkhiWDh1Y3c0U0MwWm9fdTZJTHVXYndMUEJTWlZIMW1lTm9Rd0hpN1pvSjRZSDlaeE5HWlEtT3RuNE1EcG9fUUVEMnIyTVlFb3J6aEk5dUhNaUR0bV9tci1JMl92eFl6N3lEOW9adnFXV0RvMVhURDZyaG1vMGhuS3FZY3dSb2dLcXd2TXFBdHBNN0Q0b3RUMF",
         "country": "US",
@@ -311,28 +324,16 @@
         "source": "Fact.MR"
       },
       {
-        "title": "Costume Jewelry Market Size, Share & Forecast 2036 - Fact.MR",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE51bW80UTNIbWRPRUtDeTNLWlpjUkxXdjVNS0wtSjhCTnNOaTdCd2ExUzF3ZE01RlRfOXQ1ajZ1M1NxVVdqb3JkeVJZay1lNjhqVnNhT3d2Z3c0bFpKN3ZWSnJ3?oc=5\" target=\"_blank\">Costume Jewelry Market Size, Share & Forecast 2036</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fact.MR",
-        "country": "GB",
+        "title": "Supreme Court Dismisses Writ Petition Challenging Liquor Licensing Policy — Upholds Regulatory Authority of Delhi Admini",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tWGJVVmpWSmhaeHpaUlRXb3B6UUpEbWR3QVNBRDYwQV9TaHQzY0d3Y05NLXVwdV9rQVpQSXN1NTZhS1FrY1ppNXhiRVNhbTQ3WjFXMUczQWIwcW5OdHlCdW00Y2dEUQ?oc=5\" target=\"_blank\">Supreme Court Dismisses Writ Petition Challenging Liquor Licensing Policy — Upholds Regul",
+        "country": "EU",
         "policy_type": "compliance",
         "impact": "neutral",
         "impact_score": 0.3,
         "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE51bW80UTNIbWRPRUtDeTNLWlpjUkxXdjVNS0wtSjhCTnNOaTdCd2ExUzF3ZE01RlRfOXQ1ajZ1M1NxVVdqb3JkeVJZay1lNjhqVnNhT3d2Z3c0bFpKN3ZWSnJ3?oc=5",
-        "published": "Tue, 08 Dec 2026",
-        "source": "Fact.MR"
-      },
-      {
-        "title": "Cosmetovigilance Market Size, Share & Forecast 2036 - Fact.MR",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTFByV3pjVnVhaURZOTFmR01uT3YyY0JaZzhpaE5jdDJmbkRCQUVjbWk4T19lMTFKZkJ1UGV5UkhqbGFzZTBIT05sVWxFb1FfZ04zbkREOGFQcHktUEQzdEZDTVpwRQ?oc=5\" target=\"_blank\">Cosmetovigilance Market Size, Share & Forecast 2036</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fact",
-        "country": "GB",
-        "policy_type": "compliance",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByV3pjVnVhaURZOTFmR01uT3YyY0JaZzhpaE5jdDJmbkRCQUVjbWk4T19lMTFKZkJ1UGV5UkhqbGFzZTBIT05sVWxFb1FfZ04zbkREOGFQcHktUEQzdEZDTVpwRQ?oc=5",
-        "published": "Tue, 08 Dec 2026",
-        "source": "Fact.MR"
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tWGJVVmpWSmhaeHpaUlRXb3B6UUpEbWR3QVNBRDYwQV9TaHQzY0d3Y05NLXVwdV9rQVpQSXN1NTZhS1FrY1ppNXhiRVNhbTQ3WjFXMUczQWIwcW5OdHlCdW00Y2dEUQ?oc=5",
+        "published": "Sat, 05 Dec 2026",
+        "source": "Lawtext"
       }
     ],
     "country_summary": {
@@ -351,13 +352,6 @@
         "impact": "neutral"
       },
       "Unknown": {
-        "trend": "neutral",
-        "key_policies": [
-          "compliance"
-        ],
-        "impact": "neutral"
-      },
-      "GB": {
         "trend": "neutral",
         "key_policies": [
           "compliance"
