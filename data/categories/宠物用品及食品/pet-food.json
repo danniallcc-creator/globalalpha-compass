@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "宠物食品：海外社媒「pet food aesthetic」增速 235%，搜索端「pet food b2b export」热度上行，SA Amazon BSR Top-41，PetfoodIndustry关注「China tops US in Asian pet food export...」。",
+    "trend_summary": "宠物食品：海外社媒「pet food must have」增速 250%，搜索端「pet food b2b export」热度上行，SA Amazon BSR Top-32，PetfoodIndustry关注「China tops US in Asian pet food export...」。",
     "product_profile": {
       "外观": "可爱萌系 / 人宠同款 / 模块化",
       "成分": "食品级不锈钢 / 天然橡胶 / 有机配方粮",
@@ -49,45 +49,45 @@
     "reasons": [
       "欧盟 CE 标志强制准入 → 宠物食品 出口需通过合规认证",
       "美国 FDA 注册要求 → 宠物食品 进入北美市场必备门槛",
-      "海外社媒「pet food aesthetic」增速 235% 领跑 → 宠物食品社媒种草热度爆发"
+      "海外社媒「pet food must have」增速 250% 领跑 → 宠物食品社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
         "platform": "instagram",
-        "kw": "pet food aesthetic",
-        "growth": 235.0,
-        "vol": "297K",
-        "hits": 2
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "youtube",
-        "kw": "pet food unboxing",
-        "growth": 219.0,
-        "vol": "6K",
+        "kw": "pet food must have",
+        "growth": 250.0,
+        "vol": "784K",
         "hits": 2
       },
       {
         "dim": "海外社媒",
         "platform": "x",
         "kw": "pet food market alert",
-        "growth": 192.0,
-        "vol": "485K",
+        "growth": 231.0,
+        "vol": "255K",
+        "hits": 2
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "x",
+        "kw": "pet food industry news",
+        "growth": 226.0,
+        "vol": "622K",
         "hits": 2
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "pet food b2b export",
-        "growth": 70.0,
+        "growth": 195.0,
         "hits": 2
       },
       {
         "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "pet wholesale supplier",
-        "growth": 138.5,
+        "source": "Linkedin",
+        "kw": "pet products export opportunity emerging markets",
+        "growth": 88,
         "hits": 0
       },
       {
@@ -107,24 +107,24 @@
       {
         "dim": "Amazon",
         "market": "SA",
-        "rank": 41,
+        "rank": 32,
         "title": "Top pet - Compact Edition",
-        "price": "$276.8",
-        "rating": 4.2,
+        "price": "$68.8",
+        "rating": 4.9,
         "hits": 0
       },
       {
         "dim": "Amazon",
         "market": "US",
-        "rank": 26,
+        "rank": 8,
         "title": "Top pet - Premium Edition",
-        "price": "$121.0",
-        "rating": 4.4,
+        "price": "$74.0",
+        "rating": 4.1,
         "hits": 0
       }
     ],
     "domain": "pet_products",
-    "generated_at": "2026-12-09",
+    "generated_at": "2026-12-10",
     "l1_ref": "宠物用品及食品"
   }
 }

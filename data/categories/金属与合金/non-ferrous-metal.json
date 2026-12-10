@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "有色金属：海外社媒「metal industry news」增速 246%，搜索端「aluminum wholesale supplier」热度上行，US Amazon BSR Top-12，Shanghai Metals Market关注「Tantalum and Niobium | Who Leads Global...」。",
+    "trend_summary": "有色金属：海外社媒「steel viral hack」增速 241%，搜索端「steel b2b export」热度上行，US Amazon BSR Top-12，The Economist关注「Do blacklisted Russian firms still...」。",
     "product_profile": {
       "外观": "工业标准卷材/板材/棒材 / 定制切割",
       "成分": "低碳钢 / 再生铝 / 镍基高温合金 / 无铅黄铜",
@@ -50,52 +50,52 @@
       "欧盟 REACH 法规限制有害化学物 → 驱动 有色金属 供应链合规升级",
       "欧盟 RoHS 限制有害物质 → 无铅/无卤 有色金属 成主流",
       "欧盟 CE 标志强制准入 → 有色金属 出口需通过合规认证",
-      "海外社媒「metal industry news」增速 246% 领跑 → 有色金属社媒种草热度爆发"
+      "海外社媒「steel viral hack」增速 241% 领跑 → 有色金属社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "x",
-        "kw": "metal industry news",
-        "growth": 246.0,
-        "vol": "315K",
+        "platform": "tiktok",
+        "kw": "steel viral hack",
+        "growth": 241.0,
+        "vol": "285K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "youtube",
+        "kw": "metal review 2026",
+        "growth": 240.5,
+        "vol": "51K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "instagram",
-        "kw": "metal #trending",
-        "growth": 228.5,
-        "vol": "399K",
+        "kw": "steel aesthetic",
+        "growth": 225.0,
+        "vol": "588K",
         "hits": 0
       },
       {
-        "dim": "海外社媒",
-        "platform": "x",
-        "kw": "metal breaking",
-        "growth": 227.5,
-        "vol": "728K",
+        "dim": "搜索",
+        "source": "Google Trends",
+        "kw": "steel b2b export",
+        "growth": 111.0,
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "aluminum wholesale supplier",
-        "growth": 157.5,
-        "hits": 0
-      },
-      {
-        "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "metal market 2026",
-        "growth": 134.5,
+        "growth": 87.5,
         "hits": 0
       },
       {
         "dim": "媒体",
-        "title": "Tantalum and Niobium | Who Leads Global Imports and Exports? - Shanghai Metals Market",
-        "source": "Shanghai Metals Market",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdzdVbFRWaFhKVHIwbGpaVXNncUUzUG5fZ1lFT2VZRS1ybldJTjNZX0JWOEY0d1NfX2FPZ3VXWWlHVzYwMWFYbnlqRkRxd1pGcG9ndWNxWjJjNGxxakR3M0luSVREQlNlTThKN1BDaFR6bWIwWUJhaUJLdEZNTGF0Y1laaEtYWjFyTDJmRUVqQkxVSUNjLVBfdnNHT3ZieG82b1dqWE5jaVBQbVFMcEphREhGSC0zSDYwSTFNUmY3TG1WblZpc1p6TEp2cV8?oc=5",
+        "title": "Do blacklisted Russian firms still channel a vital alloy to America? - The Economist",
+        "source": "The Economist",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaGxKTDg0eG50T2FjVm1ibmE5LTFiVkxVUlMwTGNBQ01Dbm1ybFJqMzhtNG1YZUpWNVBpajdiU3BCRndGNV9ib000d05tRWpBNWk3ZGNwMHFBM0dzZDhwU2wwSzdKUkpMZXBJUFRjMmJSeHZWQkNzd1pxOVdnYmcxYWF0UHExNm9Id0ZocnYzenU5YV82Z2YtMUxOQnNqTWNIMHBuQXRkdDV2VkYxX3RVX2g3TFlQZVBoTjR0VVBTZE80R3ZL?oc=5",
         "hits": 0
       },
       {
@@ -125,7 +125,7 @@
       }
     ],
     "domain": "metals",
-    "generated_at": "2026-12-09",
+    "generated_at": "2026-12-10",
     "l1_ref": "金属与合金"
   }
 }

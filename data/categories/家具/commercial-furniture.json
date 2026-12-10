@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "商用家具：海外社媒「furniture trending now」增速 249%，搜索端「furniture market 2026」热度上行，US Amazon BSR Top-12，Furniture Today关注「Poland to welcome first Africa...」。",
+    "trend_summary": "商用家具：海外社媒「furniture price trend」增速 239%，搜索端「sofa b2b export」热度上行，US Amazon BSR Top-12，Furniture Today关注「Poland to welcome first Africa...」。",
     "product_profile": {
       "外观": "根据目标市场偏好定制（简约/工业风/彩色）",
       "成分": "符合目标市场合规要求（REACH/RoHS/FDA 等）",
@@ -49,45 +49,45 @@
     "reasons": [
       "欧盟 CE 标志强制准入 → 商用家具 出口需通过合规认证",
       "FSC 森林认证 → 纸木类 商用家具 出口欧美刚需",
-      "海外社媒「furniture trending now」增速 249% 领跑 → 商用家具社媒种草热度爆发"
+      "海外社媒「furniture price trend」增速 239% 领跑 → 商用家具社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "tiktok",
-        "kw": "furniture trending now",
-        "growth": 249.0,
-        "vol": "415K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
         "platform": "google",
-        "kw": "furniture market 2026",
-        "growth": 228.5,
-        "vol": "410K",
+        "kw": "furniture price trend",
+        "growth": 239.0,
+        "vol": "350K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
-        "platform": "youtube",
-        "kw": "furniture review 2026",
+        "platform": "x",
+        "kw": "desk supply chain",
         "growth": 228.5,
-        "vol": "521K",
+        "vol": "153K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "instagram",
+        "kw": "sofa aesthetic",
+        "growth": 227.0,
+        "vol": "659K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
-        "kw": "furniture market 2026",
-        "growth": 225.5,
+        "kw": "sofa b2b export",
+        "growth": 210.0,
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "desk wholesale supplier",
-        "growth": 183.5,
+        "growth": 110.5,
         "hits": 0
       },
       {
@@ -124,7 +124,7 @@
       }
     ],
     "domain": "generic",
-    "generated_at": "2026-12-09",
+    "generated_at": "2026-12-10",
     "l1_ref": "家具"
   }
 }
