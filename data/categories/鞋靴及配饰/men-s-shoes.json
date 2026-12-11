@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "男鞋：海外社媒「footwear unboxing」增速 253%，搜索端「shoe market 2026」热度上行，US Amazon BSR Top-12，The Detroit News关注「Top 9 Custom Leather Shoes...」。",
+    "trend_summary": "男鞋：海外社媒「footwear aesthetic」增速 253%，搜索端「sneaker wholesale supplier」热度上行，US Amazon BSR Top-12，Reuters关注「Vietnam seeks US trade deal as tariffs...」。",
     "product_profile": {
       "外观": "Chunky 厚底 / 复古德训 / 飞织鞋面",
       "成分": "EVA 中底 / TPU 支撑片 / 再生橡胶大底 / 飞织 PET",
@@ -50,45 +50,52 @@
       "欧盟 REACH 法规限制有害化学物 → 驱动 男鞋 供应链合规升级",
       "欧盟 CE 标志强制准入 → 男鞋 出口需通过合规认证",
       "欧亚 EAC (CU TR) 认证 → 俄罗斯/中亚 5 国 男鞋 通关",
-      "海外社媒「footwear unboxing」增速 253% 领跑 → 男鞋社媒种草热度爆发"
+      "海外社媒「footwear aesthetic」增速 253% 领跑 → 男鞋社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "youtube",
-        "kw": "footwear unboxing",
+        "platform": "instagram",
+        "kw": "footwear aesthetic",
         "growth": 253.0,
-        "vol": "163K",
+        "vol": "542K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "tiktok",
+        "kw": "shoe trending now",
+        "growth": 251.0,
+        "vol": "177K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "x",
-        "kw": "sneaker supply chain",
-        "growth": 251.5,
-        "vol": "758K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "x",
-        "kw": "footwear market alert",
-        "growth": 239.0,
-        "vol": "522K",
-        "hits": 0
-      },
-      {
-        "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "shoe market 2026",
-        "growth": 138.5,
+        "kw": "shoe breaking",
+        "growth": 248.5,
+        "vol": "322K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "sneaker wholesale supplier",
-        "growth": 96.5,
+        "growth": 185.5,
+        "hits": 0
+      },
+      {
+        "dim": "搜索",
+        "source": "Google Trends",
+        "kw": "footwear b2b export",
+        "growth": 106.0,
+        "hits": 0
+      },
+      {
+        "dim": "媒体",
+        "title": "Vietnam seeks US trade deal as tariffs threaten clothing, footwear exports - Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPS0FSUjN0THdiZzJpSzctaWg1Vks2dVhSTlNVWTJuZElHcEQ5WGNUX3BVWUgxVmdESnJ5WHExUFloSUlWQTdtZ0g4UEtLTUwzczE4bHB1V3lEczBpcE9qeE5aZjZJZ1lXeGlGQTh0NDM1WnlFTjlONFRGd3ViTHJzMEQxOGhkMUZpUmxBd1A0WE1TdTFmTDhJdFVBQ05kY2dHNDZkWURzc2s2MXFnRTUyNTgwZllaTFhSdVpFQjl3?oc=5",
         "hits": 0
       },
       {
@@ -96,13 +103,6 @@
         "title": "Top 9 Custom Leather Shoes Manufacturers 2026: OEM/ODM Development for Business Footwear Buyers - The Detroit News",
         "source": "The Detroit News",
         "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPT2NVdGVKNnh5SjJDRWtxeGFKZTlRQTlRVVdzcFQyclc4VzA5RUFMTWRLcjFTdmVBLTlQMkE0OFJXbEhZRUJtZzg2TmtLUTZFZUx0UGlTZE9rQnN0SnR4NUYyUEM2UVpTOTRHYWk2VnR4ajRLSExQT0xQcmFmTDRjeTM2akp2amFLYXhKWm9pRVA1SVJoOVhKTExHRWliazh5ZlZ0VHlVcGJWR29LbnA2RDVzMkN3em5mc2laaWVRQlRGbWozUm1HOS1wQ1dvc3c4MHRUMHlOMHpzWF9QSUc3MG5QNW0?oc=5",
-        "hits": 0
-      },
-      {
-        "dim": "媒体",
-        "title": "Indonesias leather, footwear exports reach US$7.22 billion - ANTARA News",
-        "source": "ANTARA News",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQUlxRG5iWmd0WE0wUlFwYkNZUFRjZThMLXhyOXVuUFZvZmlLWFpBUTVYcndHNk95bS1GQ1k1aHpiTXd1eVYxUjZQdmQ4ZzJudFloS3I3NW5jQWNTeFJRR1NtWk42bVdMOTFUS3dsem1kd1NMM2tXUlNseXQxVFVEdzFabVcta0ZwUXNOaEtlbnRyRnNpNmhEUNIBngFBVV95cUxNX2lPaE9IOHlYMUFtTGZBeWNVdlp0bXZpMVpCcWZXZkNiZW1mcjZTSkptc2JPN194UjhoaHBmdHMweWNPTV9zR2o4cTdUSEY3cFI4NENOc05yd2ozVEx1Ym11Q2xLVVlSX09FMUpxUjVPcDA3WnVvSFlrRHh1OFB5d2lNN2lvVTJFOWJfVERTS016WDV1RXpEamhvYkpfZw?oc=5",
         "hits": 0
       },
       {
@@ -125,7 +125,7 @@
       }
     ],
     "domain": "footwear",
-    "generated_at": "2026-12-10",
+    "generated_at": "2026-12-11",
     "l1_ref": "鞋靴及配饰"
   }
 }

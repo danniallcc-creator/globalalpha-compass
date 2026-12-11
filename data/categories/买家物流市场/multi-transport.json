@@ -25,11 +25,11 @@
   "export_data": null,
   "global_trends": {
     "google_trends": {
-      "interest_score": 49,
+      "interest_score": 55,
       "trend_direction": "up",
       "related_topics": [],
       "source": "google_suggest_api",
-      "fetched_at": "2026-12-10"
+      "fetched_at": "2026-12-11"
     }
   },
   "industry_analysis": {
@@ -42,10 +42,10 @@
     "opportunity": "Emerging markets offer significant growth potential with rising demand. Digital transformation and e-commerce create new market access channels. Innovation, differentiation, and value-added services provide competitive advantages. Cross-border trade facilitation and free trade agreements expanding market reach."
   },
   "compliance_summary": "Freight forwarding licenses, customs brokerage compliance, Incoterms knowledge, cargo insurance, trade compliance and sanctions screening.",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "多式联运：海外社媒「freight market alert」增速 255%，搜索端「freight b2b export」热度上行，US Amazon BSR Top-12，DHL关注「DHL Trade Atlas 2025: mapping the...」。",
+    "trend_summary": "多式联运：海外社媒「logistics price trend」增速 242%，搜索端「freight b2b export」热度上行，US Amazon BSR Top-12，Plataforma Media关注「Powering Global Automotive Trade: How...」。",
     "product_profile": {
       "外观": "功能模块化 / 可折叠 / 轻量化",
       "成分": "碳纤维 / Dyneema 超高分子量 PE / Cordura",
@@ -56,52 +56,45 @@
     },
     "reasons": [
       "欧盟 CE 标志强制准入 → 多式联运 出口需通过合规认证",
-      "海外社媒「freight market alert」增速 255% 领跑 → 多式联运社媒种草热度爆发"
+      "海外社媒「logistics price trend」增速 242% 领跑 → 多式联运社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "x",
-        "kw": "freight market alert",
-        "growth": 255.0,
-        "vol": "363K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "youtube",
-        "kw": "freight top 10",
-        "growth": 230.5,
-        "vol": "753K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
         "platform": "google",
-        "kw": "freight b2b export",
-        "growth": 215.0,
-        "vol": "380K",
+        "kw": "logistics price trend",
+        "growth": 242.0,
+        "vol": "61K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "instagram",
+        "kw": "shipping viral",
+        "growth": 234.5,
+        "vol": "125K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "x",
+        "kw": "shipping supply chain",
+        "growth": 233.5,
+        "vol": "129K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "freight b2b export",
-        "growth": 212.0,
+        "growth": 217.0,
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "logistics market 2026",
-        "growth": 154.5,
-        "hits": 0
-      },
-      {
-        "dim": "媒体",
-        "title": "DHL Trade Atlas 2025: mapping the landscape of global trade - DHL",
-        "source": "DHL",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWFVwWWZmR2ZZRWIxYVFTYVZWNDN1dVppM2RGcTBYZXdpM25ocjRWX3NUTnYxTlVmeVdheDdPdHV4ME5xcE1Jd2EzTXYzREk3WDdGXzM2S0xTXzRwcTlqNk1rZGxiMExOVmVBUndYNEFpYUxMNlJCMi1mazg2Tmh0blE4by1JMHQ0clVBLVBvUjRpb21pQkl1TEhkNA?oc=5",
+        "growth": 165.5,
         "hits": 0
       },
       {
@@ -109,6 +102,13 @@
         "title": "Powering Global Automotive Trade: How SAHIYOO Streamlines Cross-Border Payments with PhotonPay - Plataforma Media",
         "source": "Plataforma Media",
         "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZjVmaFdtaDRvOWJLLURKcHNfZjZLX21IVkxUX19Wc2ZjRVgyaUI2cXJRMHZVTFBCOUtjSjlBU3daanBHSjV2blJRR0o5d1JmanJMRWdOU3R6bEpSZ3k4M2swak1CbnVlbjIxU1FmMEVlQU81VEIwcC1vMmw5cjlHUUItb00wSjIzNFJNTFZlNE5MTy00OXBTMXctSEtZWEotcFRLSWZ4cWs1cEJ6b0JRUjNlMTJ6WGp2Z0xWOXRGZElBS1pEYUVMeFctcTFLR0NWLUl3X09pdw?oc=5",
+        "hits": 0
+      },
+      {
+        "dim": "媒体",
+        "title": "US-Mexico Cross-Border Logistics Gains Momentum - Mexico Business News",
+        "source": "Mexico Business News",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQc2lLSWdYcFlTLXFfX2NPWXJadVRJQVF2ZlFwRzlRd01iMExfbTljdW1SakltMnVRYzlMenRsaVNTVlREdEc5Vk5yX1RDUEt6dk1GdURSY3BMVFJiNnIxa2N6NmgyTF9ZUkk1WE1LcVRobUhjQUFOZnd5TDdHNDV6NlRGRzUyQzh0TUxISjdWVTd3SmVI?oc=5",
         "hits": 0
       },
       {
@@ -131,7 +131,7 @@
       }
     ],
     "domain": "sports_outdoor",
-    "generated_at": "2026-12-10",
+    "generated_at": "2026-12-11",
     "l1_ref": "买家物流市场"
   }
 }

@@ -24,22 +24,22 @@
   ],
   "export_data": {
     "hs_chapter": "73",
-    "total_export_value_usd": 48092590,
-    "total_net_weight_kg": 17592590,
+    "total_export_value_usd": 4353765,
+    "total_net_weight_kg": 3853765,
     "top_partners": [],
     "record_count": 0,
     "period": "2024",
     "reporter": "China",
     "source": "deterministic_fallback",
-    "fetched_at": "2026-12-10"
+    "fetched_at": "2026-12-11"
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 59,
-      "trend_direction": "stable",
+      "interest_score": 57,
+      "trend_direction": "down",
       "related_topics": [],
       "source": "google_suggest_api",
-      "fetched_at": "2026-12-10"
+      "fetched_at": "2026-12-11"
     }
   },
   "industry_analysis": {
@@ -52,17 +52,26 @@
     "opportunity": "Sustainable and smart packaging solutions. Active and intelligent packaging. E-commerce optimized packaging design. Personalized and digital printing on packaging."
   },
   "compliance_summary": "Food contact materials compliance (EU 10/2011), REACH, recycling and waste regulations, labeling requirements, FSC certification for paper.",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "data_source": "base_generated",
   "customs_2025": {
-    "china_export": {
-      "total_usd": 109333652380.0,
-      "total_kg": 0,
-      "yoy_growth": null,
-      "period": "2024 (proxy)",
-      "source": "UN Comtrade",
-      "data_quality": "estimated"
-    },
-    "imports_from_china": {}
+    "china_export": null,
+    "imports_from_china": {
+      "US": {
+        "value_usd": 10064674764.0,
+        "yoy": null,
+        "share": 54.5
+      },
+      "JP": {
+        "value_usd": 5527161124.805,
+        "yoy": null,
+        "share": 29.9
+      },
+      "CA": {
+        "value_usd": 2878777039.903,
+        "yoy": null,
+        "share": 15.6
+      }
+    }
   }
 }

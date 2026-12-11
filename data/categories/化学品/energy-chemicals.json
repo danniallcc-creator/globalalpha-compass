@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "能源：海外社媒「chemical wholesale supplier」增速 228%，搜索端「chemical wholesale supplier」热度上行，US Amazon BSR Top-12，ET Chemicals关注「Swiss chemical and pharma export growth...」。",
+    "trend_summary": "能源：海外社媒「chemical industry report」增速 248%，搜索端「chemical b2b export」热度上行，US Amazon BSR Top-12，ET Chemicals关注「Swiss chemical and pharma export growth...」。",
     "product_profile": {
       "外观": "工业标准桶 / IBC 吨桶 / 小瓶试剂",
       "成分": "水性 / 无溶剂 / 低 VOC / 生物基替代",
@@ -50,45 +50,45 @@
       "欧盟 REACH 法规限制有害化学物 → 驱动 能源 供应链合规升级",
       "欧盟 CE 标志强制准入 → 能源 出口需通过合规认证",
       "欧亚 EAC (CU TR) 认证 → 俄罗斯/中亚 5 国 能源 通关",
-      "海外社媒「chemical wholesale supplier」增速 228% 领跑 → 能源社媒种草热度爆发"
+      "海外社媒「chemical industry report」增速 248% 领跑 → 能源社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
         "platform": "google",
-        "kw": "chemical wholesale supplier",
-        "growth": 228.5,
-        "vol": "703K",
+        "kw": "chemical industry report",
+        "growth": 248.5,
+        "vol": "34K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
-        "platform": "x",
-        "kw": "chemical industry news",
-        "growth": 218.0,
-        "vol": "236K",
+        "platform": "google",
+        "kw": "chemical price trend",
+        "growth": 236.0,
+        "vol": "665K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
-        "platform": "youtube",
-        "kw": "chemical factory tour",
-        "growth": 209.0,
-        "vol": "10K",
+        "platform": "tiktok",
+        "kw": "chemical tiktok made me buy",
+        "growth": 235.5,
+        "vol": "744K",
+        "hits": 0
+      },
+      {
+        "dim": "搜索",
+        "source": "Google Trends",
+        "kw": "chemical b2b export",
+        "growth": 141.0,
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "chemical wholesale supplier",
-        "growth": 225.5,
-        "hits": 0
-      },
-      {
-        "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "chemical market 2026",
-        "growth": 201.5,
+        "growth": 128.5,
         "hits": 0
       },
       {
@@ -100,9 +100,9 @@
       },
       {
         "dim": "媒体",
-        "title": "GPCA ’26: GCC retains cost edge but faces structural shifts - ICIS",
-        "source": "ICIS",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeTVNS21xSFAtSWlMRWNYcmQtTXk4azJPTGFYeEo5QTF0SFJNNGFJcXF1WEtSUnhiMWp2QWZqRlZBYXdGSG5RVk9xRDNWTmxiUFFIaERsYml5NVdrZGk5dFhWYVFKZ3VnQjJVU1ZaMTBVeTdRRzdFM19LSHI3dEtDbXM0a1p0c2F5OVdRZ084dkVjOGJmd3Q3THRDQUd1MllJRWZpYm9OYkZKSk9jZmdDX1ktb0hVZHJZdHJFd2d6Q0lWU2cx?oc=5",
+        "title": "India's export to FTA nations up 22% in July-Sep quarter of FY 26: NITI Aayog - The Economic Times",
+        "source": "The Economic Times",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOaGNBYUlweGp6cXdxUVhlYjRqZkVnZ3VIdDR5OXR1TlJabVZuYUhxaEVvbHY4eEczdDUyYUNmMFdWZlQzMW5tQWRLX1FuSV96eHkyalRma21RdjA2eDZnR3VTQWJWODVpYzhmdHBHU0p5MnpUcW5ndUZ5NU9tOGhzLTBsYnBRV0NZM3E4ZE5ySnMwbXlSZmFqSmduREFSVUdiMjI1blBtRjRCODlaSDhTa0FaZldVT2JueTQwSzN4ajRlMzFTd2UtcFNORll6aUVYNWFxWGt6Y2gxbjNhMmxRenRib3N5bzhFeHlj0gHwAUFVX3lxTFBBSm5VY1J5RnY3dVQ0RHl1TVBXMVhZaEdEemo1cFN0UkFzU0hNZFc1TTBBUkIxR1R4bzlLZ2lvVHdrcUx2Ym5KV1FZUDlycnRucVN5QVhGd2pMRGhoTkhzN2dwdjhsRzhYdHZsV3QwS2Y0eEIyOTJxVVp1aUsyY28wYjlTamtZemJGWDVnOHBBT1JMeUVPc183UzNtbzdKM0Fka1FJemY4ZE9UdWJYVGZJbHBEaVlMdzZpV2xWYl9sVUZnS1FpckVJVWJlUVVXcHYtTXpYck5JYUtaQThCTnloRVgzd0RFdGZ0bmhsYjlINg?oc=5",
         "hits": 0
       },
       {
@@ -125,7 +125,7 @@
       }
     ],
     "domain": "chemicals",
-    "generated_at": "2026-12-10",
+    "generated_at": "2026-12-11",
     "l1_ref": "化学品"
   }
 }

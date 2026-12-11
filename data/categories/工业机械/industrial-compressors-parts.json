@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "空压机及零件：海外社媒「industrial machinery supply chain」增速 242%，搜索端「industrial machinery b2b export」热度上行，US Amazon BSR Top-12，Bloomberg关注「China Set to Surpass Germany in...」。",
+    "trend_summary": "空压机及零件：海外社媒「industrial machinery unboxing」增速 245%，搜索端「industrial machinery b2b export」热度上行，US Amazon BSR Top-12，Bloomberg.com关注「China Set to Surpass Germany in...」。",
     "product_profile": {
       "外观": "工业涂装（黄/红/蓝品牌色）/ 模块化",
       "成分": "高强度铸钢 / 耐磨合金 / 稀土永磁",
@@ -49,51 +49,51 @@
     "reasons": [
       "欧盟 CE 标志强制准入 → 空压机及零件 出口需通过合规认证",
       "欧盟 ATEX 防爆认证 → 工业 空压机及零件 进入危险环境必备",
-      "海外社媒「industrial machinery supply chain」增速 242% 领跑 → 空压机及零件社媒种草热度爆发"
+      "海外社媒「industrial machinery unboxing」增速 245% 领跑 → 空压机及零件社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
+        "platform": "youtube",
+        "kw": "industrial machinery unboxing",
+        "growth": 245.0,
+        "vol": "706K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
         "platform": "x",
         "kw": "industrial machinery supply chain",
-        "growth": 242.5,
-        "vol": "60K",
+        "growth": 235.5,
+        "vol": "420K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
-        "platform": "instagram",
-        "kw": "industrial machinery must have",
-        "growth": 236.0,
-        "vol": "331K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "instagram",
-        "kw": "industrial machinery aesthetic",
-        "growth": 227.0,
-        "vol": "8K",
+        "platform": "youtube",
+        "kw": "industrial machinery review 2026",
+        "growth": 233.5,
+        "vol": "757K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "industrial machinery b2b export",
-        "growth": 176.0,
+        "growth": 219.0,
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "industrial machinery wholesale supplier",
-        "growth": 109.5,
+        "growth": 199.5,
         "hits": 0
       },
       {
         "dim": "媒体",
-        "title": "China Set to Surpass Germany in Machinery Trade for First Time - Bloomberg",
-        "source": "Bloomberg",
+        "title": "China Set to Surpass Germany in Machinery Trade for First Time - Bloomberg.com",
+        "source": "Bloomberg.com",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcUVXZ3IxNFdZdTd0YlcwOHc2Yi1lYWh5aTNtMmlydUlKNFRuZnB2Yjc5Q09zMTR1Y2hzVW50b01NZC1mUlp6X3VLYmM2elg2SGl2WURXdzhwdm9rY0JFV3RpWGdpUlpKQklzZjQyalBsY3ByU0h2OUt2MFhwQWlsanppWWpXMkozSzJXdm8wUGNQUEt2elptRl9KVXFkYmluaXVMd3QwSGxKTkVxMjRmNWxlQQ?oc=5",
         "hits": 0
       },
@@ -124,7 +124,7 @@
       }
     ],
     "domain": "machinery",
-    "generated_at": "2026-12-10",
+    "generated_at": "2026-12-11",
     "l1_ref": "工业机械"
   }
 }

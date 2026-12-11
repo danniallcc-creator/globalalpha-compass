@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "医用耗材：海外社媒「medical device tiktok made me buy」增速 238%，搜索端「medical device market 2026」热度上行，US Amazon BSR Top-12，Georgia Asian Times关注「US, Thailand sign joint trade statement...」。",
+    "trend_summary": "医用耗材：海外社媒「medical device market 2026」增速 238%，搜索端「medical device market 2026」热度上行，US Amazon BSR Top-12，Korea Biomedical Review关注「Korea’s biohealth exports forecast to...」。",
     "product_profile": {
       "外观": "医疗级白色 / 抗菌涂层 / 人体工学",
       "成分": "医用级 316L 不锈钢 / PEEK / 医用硅胶 / 钛合金",
@@ -50,52 +50,52 @@
       "欧盟 CE 标志强制准入 → 医用耗材 出口需通过合规认证",
       "美国 FDA 注册要求 → 医用耗材 进入北美市场必备门槛",
       "ISO 13485 医疗器械质量体系 → 医用耗材 全球市场准入",
-      "海外社媒「medical device tiktok made me buy」增速 238% 领跑 → 医用耗材社媒种草热度爆发"
+      "海外社媒「medical device market 2026」增速 238% 领跑 → 医用耗材社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "tiktok",
-        "kw": "medical device tiktok made me buy",
+        "platform": "google",
+        "kw": "medical device market 2026",
         "growth": 238.5,
-        "vol": "339K",
+        "vol": "342K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "tiktok",
+        "kw": "medical device #fyp",
+        "growth": 237.5,
+        "vol": "247K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "youtube",
-        "kw": "healthcare equipment factory tour",
-        "growth": 228.0,
-        "vol": "627K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "instagram",
-        "kw": "healthcare equipment must have",
-        "growth": 227.0,
-        "vol": "672K",
+        "kw": "medical device top 10",
+        "growth": 229.5,
+        "vol": "375K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "medical device market 2026",
-        "growth": 174.5,
+        "growth": 235.5,
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "healthcare equipment b2b export",
-        "growth": 120.0,
+        "growth": 159.0,
         "hits": 0
       },
       {
         "dim": "媒体",
-        "title": "US, Thailand sign joint trade statement - Georgia Asian Times",
-        "source": "Georgia Asian Times",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMVhjOE44OFA0U3JpQ2pFTzdTMVZaX1RiOVREYU1IUWZ6cGtjTE1QYVAwVlpmTGFCbmdVdG02aTRmVDlBNkY1dHdJaHJrOE52enlXYWJVdlJKbXhTbFdlR0VpNV9YWmMzNjVmalZVZk5tbDVnWE51R2Noc2RXbFZsVzNXc0NsNmRWeVY0?oc=5",
+        "title": "Korea’s biohealth exports forecast to grow 15% in 2027 as cosmetics drive growth - Korea Biomedical Review",
+        "source": "Korea Biomedical Review",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrdmk1U0V4S1ZzOF9IQk84bHhiT1RzczA1dmR0X01fWlFxSElXTmhka3hRZjJYR2x1WWdQZkg4eEVhMHdhUmdXU2VFYTU2VVdjbWxZcTN0S1YzVTI2UXhyZ28ycmpzeFFuSWlzMk5n0gFyQVVfeXFMTjdJVGlzdXVZRzhXOENsTFdfamloVDFnTTE3NnVTSUtuUHhZaXJHQWpPN2YwNlg5b2FDZVZBdzZtLWhrd1VPMF9mY3FtZ3NmYlpJYnBGR3pTOEx0bmtOUkJXbG5PYmYwcEM1aUdET0JvRm9n?oc=5",
         "hits": 0
       },
       {
@@ -125,7 +125,7 @@
       }
     ],
     "domain": "medical_devices",
-    "generated_at": "2026-12-10",
+    "generated_at": "2026-12-11",
     "l1_ref": "医疗器械和用品"
   }
 }
