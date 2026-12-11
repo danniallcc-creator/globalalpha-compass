@@ -37,7 +37,8 @@
     "google_trends": {
       "interest_score": 65,
       "trend_direction": "stable",
-      "source": "deterministic_fallback",
+      "related_topics": [],
+      "source": "google_suggest_api",
       "fetched_at": "2026-12-11"
     }
   },
@@ -54,18 +55,20 @@
   "last_updated": "2026-12-11",
   "data_source": "base_generated",
   "news_sentiment": {
-    "article_count": 1,
+    "article_count": 2,
     "sentiment": {
-      "overall": "positive",
-      "positive_pct": 100.0,
+      "overall": "neutral",
+      "positive_pct": 50.0,
       "negative_pct": 0.0,
-      "neutral_pct": 0.0,
-      "articles_analyzed": 1
+      "neutral_pct": 50.0,
+      "articles_analyzed": 2
     },
     "top_headlines": [
+      "Tools Market in Spain: Size, Trends and Forecast to 2035 - IndexBox",
       "Auxiliary Tools And Equipment Market To 2035: MRO and Precision Demand Drive Growth - News and Stati"
     ],
     "source_urls": [
+      "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSUZ4RkxSU3hSR1NheWNhd213VTY2S3dWczRla2ZocGVjOEZzd2NKT1RIUHhob0hGQzVrNGltR0J0c1lKa0V6LWZNbDc2U2Q4QVNORzZGeTc3X3lId0M5SlpQSzMyWjVBa1h5dXZKYnBzX3g4Qm5VcFVZQy1IaTNhZXRFM3N0SG8yc1FhcFpRTi1EcnlYSWMw?oc=5",
       "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWWxqUjd6SENQc1g1YXZEUkljTmg5WWpxeEtPR21SZmZWMjAyQzRFX25ydThkWm1QcXFnRU5sTGpVLV9lalI2ZFVOd1dodm9GZDVOV1JIN1ZrbzlzZHdPZHVsbDhCbllZdDV1TGZaVk10b1QzQ25BR0xjeXlVdjMwc3ZlNFBmYnpySWcxX1gxQzhMemh5bXN2YWZVUnl2cUFlWWhBc081aEpBSG9PNFF2am1Gamw5Z1Zid0E?oc=5"
     ],
     "fetched_at": "2026-12-11"
@@ -90,54 +93,54 @@
         "platform": "YouTube",
         "trending_keywords": [
           {
-            "keyword": "brandin podziemski",
+            "keyword": "starbucks news for 2027",
+            "volume": "100+",
+            "growth": 83.9
+          },
+          {
+            "keyword": "john malkovich",
+            "volume": "100+",
+            "growth": 104.2
+          },
+          {
+            "keyword": "land of nod",
+            "volume": "100+",
+            "growth": 24.4
+          },
+          {
+            "keyword": "san jacinto",
+            "volume": "100+",
+            "growth": -17.4
+          },
+          {
+            "keyword": "tqqq",
+            "volume": "100+",
+            "growth": 61.2
+          },
+          {
+            "keyword": "погода завтра",
+            "volume": "100+",
+            "growth": 118.6
+          },
+          {
+            "keyword": "price of gold today",
             "volume": "200+",
-            "growth": 49.0
+            "growth": 55.2
           },
           {
-            "keyword": "aaron gordon",
+            "keyword": "cruise",
             "volume": "200+",
-            "growth": 51.4
+            "growth": -7.4
           },
           {
-            "keyword": "gui santos",
-            "volume": "200+",
-            "growth": 75.2
+            "keyword": "perez hilton",
+            "volume": "100+",
+            "growth": 93.5
           },
           {
-            "keyword": "timberwolves",
-            "volume": "5000+",
-            "growth": 41.9
-          },
-          {
-            "keyword": "nfl playoff picture",
-            "volume": "5000+",
-            "growth": 79.8
-          },
-          {
-            "keyword": "austin reaves",
-            "volume": "500+",
-            "growth": 17.8
-          },
-          {
-            "keyword": "shams",
-            "volume": "200+",
-            "growth": 69.4
-          },
-          {
-            "keyword": "sara ali khan",
-            "volume": "200+",
-            "growth": 32.3
-          },
-          {
-            "keyword": "warriors",
-            "volume": "10000+",
-            "growth": 30.2
-          },
-          {
-            "keyword": "justin timberlake",
-            "volume": "5000+",
-            "growth": 100.9
+            "keyword": "solo leveling season 3 release date",
+            "volume": "100+",
+            "growth": 48.0
           }
         ],
         "business_opportunity": "YouTube平台\"Hand Tools\"相关搜索趋势上升，跨境电商卖家可关注该品类的选品和营销布局机会",
@@ -188,17 +191,17 @@
         "trending_keywords": [
           {
             "keyword": "#ToolTok",
-            "volume": "39B views",
+            "volume": "48B views",
             "growth": 98.8
           },
           {
             "keyword": "#DIYProjects",
-            "volume": "60B views",
+            "volume": "32B views",
             "growth": 95.4
           },
           {
             "keyword": "#WorkshopSetup",
-            "volume": "60B views",
+            "volume": "52B views",
             "growth": 109.3
           }
         ],
@@ -222,16 +225,16 @@
         "source": "Med-Tech Insights"
       },
       {
-        "title": "SARS draft rules would make crypto platforms report local users’ transactions from March 2027 - businessnewssouthafrica.",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQZFFZN2NTQkNxSWdGaEp6VXl4QzR2cDRtYXNjRWFkSU05MUhJVGVuYkFUUy01ZDltekFzN2pPY0V3UExVWEwwUDB4Q1BCcjMwV3VXX3lWQk5XdDRPRWo3a0hNcVFZejFtYWt3VUpzNzVVU283dHRpWk4tSnNrbFRpeU82d2J2RzZFVFhzR3hWRE9HT3dITVB0UWowSjdrXzBLS3lkRlNSamVpcUdoUHc?oc=5\" target=\"",
+        "title": "Syria hands banks control over FX, credit and fees as its central bank moves from micromanager to rule-setter - Enterpri",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRUpCdElQaUFqQjctbEYxZ2tENFJDeDdEZjBqTjdjLVZjdWlRcXUxa00wa1F4Sl9JbWE4WWxkMXM3S2VQeHM0UTlXcDJmTDQ4N3dZSVFZS0twWDJmZ3cxV2FXakVnVDJxMGl6ZTAxNTNUS2lHMTdEQ01oTzlNTnJEc1p1bUNINm0wdWR2NTFzWnh6cUNiM09ncGdrOEdBcWhiMEZsZEo3TWZ0VnpFSEdjaV9OUThQckY4MG",
         "country": "US",
         "policy_type": "compliance",
         "impact": "neutral",
         "impact_score": 0.3,
-        "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZFFZN2NTQkNxSWdGaEp6VXl4QzR2cDRtYXNjRWFkSU05MUhJVGVuYkFUUy01ZDltekFzN2pPY0V3UExVWEwwUDB4Q1BCcjMwV3VXX3lWQk5XdDRPRWo3a0hNcVFZejFtYWt3VUpzNzVVU283dHRpWk4tSnNrbFRpeU82d2J2RzZFVFhzR3hWRE9HT3dITVB0UWowSjdrXzBLS3lkRlNSamVpcUdoUHc?oc=5",
+        "category_relevance": "direct",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRUpCdElQaUFqQjctbEYxZ2tENFJDeDdEZjBqTjdjLVZjdWlRcXUxa00wa1F4Sl9JbWE4WWxkMXM3S2VQeHM0UTlXcDJmTDQ4N3dZSVFZS0twWDJmZ3cxV2FXakVnVDJxMGl6ZTAxNTNUS2lHMTdEQ01oTzlNTnJEc1p1bUNINm0wdWR2NTFzWnh6cUNiM09ncGdrOEdBcWhiMEZsZEo3TWZ0VnpFSEdjaV9OUThQckY4MGFSeGloOHBnSC00SHotb1ZkU1ViUFJ4aVJ5UERYSnVLeGJBaGJienF3aGRRT3NMV2c?oc=5",
         "published": "Thu, 10 Dec 2026",
-        "source": "businessnewssouthafrica.co.za"
+        "source": "EnterpriseAM"
       }
     ],
     "country_summary": {

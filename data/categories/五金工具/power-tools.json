@@ -35,9 +35,10 @@
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 54,
+      "interest_score": 64,
       "trend_direction": "up",
-      "source": "deterministic_fallback",
+      "related_topics": [],
+      "source": "google_suggest_api",
       "fetched_at": "2026-12-11"
     }
   },
@@ -56,23 +57,23 @@
   "news_sentiment": {
     "article_count": 5,
     "sentiment": {
-      "overall": "neutral",
-      "positive_pct": 40.0,
-      "negative_pct": 20.0,
+      "overall": "positive",
+      "positive_pct": 60.0,
+      "negative_pct": 0.0,
       "neutral_pct": 40.0,
       "articles_analyzed": 5
     },
     "top_headlines": [
       "2027 Power and Utilities Industry Outlook - Deloitte",
       "US trade gap in goods balloons to nearly $150B as demand for AI equipment booms - New York Post",
-      "SoftBank books ¥597bn charge on US AI power equipment as half-year loss reaches ¥768bn - Tokyo Brief",
+      "Japan seeks comment by Dec 24 on how carbon costs enter baseload power price caps - Tokyo Brief",
       "Auxiliary Tools And Equipment Market To 2035: MRO and Precision Demand Drive Growth - News and Stati",
-      "Japan seeks comment by Dec 24 on how carbon costs enter baseload power price caps - Tokyo Brief"
+      "Constellation Energy Stock (CEG): What Is CEG and Why Does AI Power Demand Matter? - VT Markets"
     ],
     "source_urls": [
       "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUFdaUUt2aGtYS0NKejNSS0oydHlsejlBMmJ3ODB2R1pYV1p5T0tLOHZMQ095cUZqSjdVMHY2blFVWlpnNzhUS0cyNW12VWFYX0RSU1dkcEY1aXVBaHVZTnFwMUoyUWlkUTVXenJCcFdrb2s3S2NZQTBEcERXaDdteEFmaTBVWDlBYkFmMjByRUtrNVpKbVhwRTNrbEtON2ZtbldjUEduUnkyNjFLbVAw?oc=5",
       "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeHFPUm1xbDNtUUVqX01OcnBHMnozTC15SVc3dmxrNXQ5R0hORXN1QU1PVnBhSlZKaTNRSHFVQjVUaEhSYzVEYVY1RE1XTzNxZDMtU0VTSU9lZWJXbkFPdHk0OEVrNjlnaEpEYTc3MVV6bTJYVG5GdE42LWNvMFVCOTNUUG9UYmp0eUs5NHNiT0ZHTmRnRG5mcnJ4N1ZmZ3o2ZTdZTGtMYUJKVzRvdjgwMjgtZUpMR2E1TWc?oc=5",
-      "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPak9IanJ3eUhtN3FuQVBnbVJSNGM5NzdTbTd4SzNJY3B5RFBRTXVPbFo0a3l0UjBMOWd3LXVHeV9RY1ZHV2I2SEpyMUhPUjJId1pEXzJuc2dJYzB2ZGg5eGQwelpsUDQ4N0hTZjVkYUdlYVNDa0tEYzg1cExIUUN4UDEtRDRUbWVlOVV3?oc=5"
+      "https://news.google.com/rss/articles/CBMijAFBVV95cUxQd2k4aGxKQTBuQTFkWXhmVmY5VmRsbEU3QnJfa1g0SFY5UEQ2MFl3V0hRck4zaFJhUktXQngyVndZN0ItYlFIMDFGSk9fd3NGellHSVZWNHVxZWdmUGdvcW9tcDJiZFRwSHZBVTd0em5YSU01TEZCLXVuMDltRmUyQkV1dUJzcV9jSnpoaQ?oc=5"
     ],
     "fetched_at": "2026-12-11"
   },
@@ -96,54 +97,54 @@
         "platform": "YouTube",
         "trending_keywords": [
           {
-            "keyword": "brandin podziemski",
+            "keyword": "starbucks news for 2027",
+            "volume": "100+",
+            "growth": 83.9
+          },
+          {
+            "keyword": "john malkovich",
+            "volume": "100+",
+            "growth": 104.2
+          },
+          {
+            "keyword": "land of nod",
+            "volume": "100+",
+            "growth": 24.4
+          },
+          {
+            "keyword": "san jacinto",
+            "volume": "100+",
+            "growth": -17.4
+          },
+          {
+            "keyword": "tqqq",
+            "volume": "100+",
+            "growth": 61.2
+          },
+          {
+            "keyword": "погода завтра",
+            "volume": "100+",
+            "growth": 118.6
+          },
+          {
+            "keyword": "price of gold today",
             "volume": "200+",
-            "growth": 49.0
+            "growth": 55.2
           },
           {
-            "keyword": "aaron gordon",
+            "keyword": "cruise",
             "volume": "200+",
-            "growth": 51.4
+            "growth": -7.4
           },
           {
-            "keyword": "gui santos",
-            "volume": "200+",
-            "growth": 75.2
+            "keyword": "perez hilton",
+            "volume": "100+",
+            "growth": 93.5
           },
           {
-            "keyword": "timberwolves",
-            "volume": "5000+",
-            "growth": 41.9
-          },
-          {
-            "keyword": "nfl playoff picture",
-            "volume": "5000+",
-            "growth": 79.8
-          },
-          {
-            "keyword": "austin reaves",
-            "volume": "500+",
-            "growth": 17.8
-          },
-          {
-            "keyword": "shams",
-            "volume": "200+",
-            "growth": 69.4
-          },
-          {
-            "keyword": "sara ali khan",
-            "volume": "200+",
-            "growth": 32.3
-          },
-          {
-            "keyword": "warriors",
-            "volume": "10000+",
-            "growth": 30.2
-          },
-          {
-            "keyword": "justin timberlake",
-            "volume": "5000+",
-            "growth": 100.9
+            "keyword": "solo leveling season 3 release date",
+            "volume": "100+",
+            "growth": 48.0
           }
         ],
         "business_opportunity": "YouTube平台\"Power Tools\"相关搜索趋势上升，跨境电商卖家可关注该品类的选品和营销布局机会",
@@ -194,17 +195,17 @@
         "trending_keywords": [
           {
             "keyword": "#ToolTok",
-            "volume": "15B views",
+            "volume": "50B views",
             "growth": 98.8
           },
           {
             "keyword": "#DIYProjects",
-            "volume": "31B views",
+            "volume": "44B views",
             "growth": 95.4
           },
           {
             "keyword": "#WorkshopSetup",
-            "volume": "51B views",
+            "volume": "34B views",
             "growth": 109.3
           }
         ],
@@ -228,15 +229,15 @@
         "source": "Sandler, Travis & Rosenberg, P.A."
       },
       {
-        "title": "Outlooks on trade and AI at the Miami G20 Leaders’ summit - Atlantic Council",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxObkV4UVEzcjFhNDBkY2M2cF9FVUswWmxFTDdkRndvUThwVHBzd3hJU1NDWVU5VWdwZHFoeFhRQWpsbW9VYlB3QTVTb2hhTjVtNU9ta1Y5RGsyNGdSMC1MY3FseVRibXVhc1NjZS1MYzc3MDZkZjdjOTR1eGJ1d2lSejlhQnQtbzVXQjZVZ3RvZmYxYURxeWdiNklkVVpsTzRCSUlMVW1fVVdUWWpKdFY4cTlONDk?oc=5\" ",
+        "title": "‘Skinny deals’ are the path forward for the US–Mexico economic relationship - Atlantic Council",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxNT3NIdlZVU3A4QWFlbUpqTXV5M3NGSFcwMHlUM0ZicVlhem1Pa0g0eU1hVnViUkV3S0UxR3RnOHNJRndVMUNaQ1FJUUVUN0ZPQi1WeE9fc3YxZWVRREVNdG5NdEM1eVpQT0xIWXk4c05MbEc0bGd5Z0NsY0lpNjROZ1ByNFhseG5tMUdETGZSZHZLT2RNaWxHT3dqM0FUaDRiUU0zN3pVR2FSSktuWkJ2cGxZN29JNmV6dE",
         "country": "US",
         "policy_type": "compliance",
         "impact": "neutral",
         "impact_score": 0.3,
         "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObkV4UVEzcjFhNDBkY2M2cF9FVUswWmxFTDdkRndvUThwVHBzd3hJU1NDWVU5VWdwZHFoeFhRQWpsbW9VYlB3QTVTb2hhTjVtNU9ta1Y5RGsyNGdSMC1MY3FseVRibXVhc1NjZS1MYzc3MDZkZjdjOTR1eGJ1d2lSejlhQnQtbzVXQjZVZ3RvZmYxYURxeWdiNklkVVpsTzRCSUlMVW1fVVdUWWpKdFY4cTlONDk?oc=5",
-        "published": "Thu, 10 Dec 2026",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNT3NIdlZVU3A4QWFlbUpqTXV5M3NGSFcwMHlUM0ZicVlhem1Pa0g0eU1hVnViUkV3S0UxR3RnOHNJRndVMUNaQ1FJUUVUN0ZPQi1WeE9fc3YxZWVRREVNdG5NdEM1eVpQT0xIWXk4c05MbEc0bGd5Z0NsY0lpNjROZ1ByNFhseG5tMUdETGZSZHZLT2RNaWxHT3dqM0FUaDRiUU0zN3pVR2FSSktuWkJ2cGxZN29JNmV6dExDcmJ6VEhVZGRmeE9GLURaZk5fMzZFMHVyOWhRelA0b0JD?oc=5",
+        "published": "Wed, 09 Dec 2026",
         "source": "Atlantic Council"
       },
       {
@@ -276,18 +277,6 @@
         "source": "Oregon Public Broadcasting - OPB"
       },
       {
-        "title": "Made in Europe : can the Industrial Accelerator Act deliver ? - veblen-institute.org",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPQTl5cVk3WVpwdVhGXzQtcUNPOVk4OHJIcUhjakhYOTVtQmR5azUxQXNNVExaYVYzUHl1aExFbVNvQ3Jid1JOc0lISG8yclU4NG9pNDVoV2hsZDFiOHFZSkpMWHZiSVVkM1BHUzJhUk9kd1hyZ0hSb01aSjJNLWdrbWJMeGxkSUJBSVhzYldZLWRQY2ZEa3oxUTMyUQ?oc=5\" target=\"_blank\">Made in Europe : ",
-        "country": "US",
-        "policy_type": "compliance",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQTl5cVk3WVpwdVhGXzQtcUNPOVk4OHJIcUhjakhYOTVtQmR5azUxQXNNVExaYVYzUHl1aExFbVNvQ3Jid1JOc0lISG8yclU4NG9pNDVoV2hsZDFiOHFZSkpMWHZiSVVkM1BHUzJhUk9kd1hyZ0hSb01aSjJNLWdrbWJMeGxkSUJBSVhzYldZLWRQY2ZEa3oxUTMyUQ?oc=5",
-        "published": "Thu, 10 Dec 2026",
-        "source": "veblen-institute.org"
-      },
-      {
         "title": "What the Blue Wave Means for AI Policy - Lawfare",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxPQWd2cWhoTTFROU9JdWxFQnYwSnhDV3ZScUgyb0pGalNXd2E2Z0FsSVZzY2VEZHAxNEJRMG5kdGdFb2pUN285MDlWd3hTSExNWGNObmxua3p4bUNjLS1BWGNoRUJaU0xYODdWQ1hTRzVndDNqNUQ2NFVLVkcxcl9Qag?oc=5\" target=\"_blank\">What the Blue Wave Means for AI Policy</a>&nbsp;&nbsp",
         "country": "Unknown",
@@ -312,16 +301,16 @@
         "source": "Deloitte"
       },
       {
-        "title": "Federal Reserve’s Consumer Protection Bureaucracy Requires Oversight - Cato Institute",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOUUNVRWdUcUlrTTNJMjBqaWJUV2M2VTU3cDloTW54OVJFTElJMHhCUk9JVHlKeVR6TGxFX1FieE5sbHYxUDJmN2VtMVN1cXk3X2JKRXRzVWtCbG5DWGkySnF0RGRtSlBXdUZ1Z2Yxakhqenl5VHMwX2ZBSlUwWW9wU2NWbkJMZVB3VFc0dE5qZFpXOVJSZklwaWZ2ZFFDYkpUaFNlb1Fn?oc=5\" target=\"_blank\">Fed",
-        "country": "GB",
+        "title": "Made in Europe : can the Industrial Accelerator Act deliver ? - veblen-institute.org",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPQTl5cVk3WVpwdVhGXzQtcUNPOVk4OHJIcUhjakhYOTVtQmR5azUxQXNNVExaYVYzUHl1aExFbVNvQ3Jid1JOc0lISG8yclU4NG9pNDVoV2hsZDFiOHFZSkpMWHZiSVVkM1BHUzJhUk9kd1hyZ0hSb01aSjJNLWdrbWJMeGxkSUJBSVhzYldZLWRQY2ZEa3oxUTMyUQ?oc=5\" target=\"_blank\">Made in Europe : ",
+        "country": "US",
         "policy_type": "compliance",
         "impact": "neutral",
         "impact_score": 0.3,
         "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUUNVRWdUcUlrTTNJMjBqaWJUV2M2VTU3cDloTW54OVJFTElJMHhCUk9JVHlKeVR6TGxFX1FieE5sbHYxUDJmN2VtMVN1cXk3X2JKRXRzVWtCbG5DWGkySnF0RGRtSlBXdUZ1Z2Yxakhqenl5VHMwX2ZBSlUwWW9wU2NWbkJMZVB3VFc0dE5qZFpXOVJSZklwaWZ2ZFFDYkpUaFNlb1Fn?oc=5",
-        "published": "Wed, 09 Dec 2026",
-        "source": "Cato Institute"
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQTl5cVk3WVpwdVhGXzQtcUNPOVk4OHJIcUhjakhYOTVtQmR5azUxQXNNVExaYVYzUHl1aExFbVNvQ3Jid1JOc0lISG8yclU4NG9pNDVoV2hsZDFiOHFZSkpMWHZiSVVkM1BHUzJhUk9kd1hyZ0hSb01aSjJNLWdrbWJMeGxkSUJBSVhzYldZLWRQY2ZEa3oxUTMyUQ?oc=5",
+        "published": "Thu, 10 Dec 2026",
+        "source": "veblen-institute.org"
       },
       {
         "title": "Regulatory hurdles ‘the number one killer’ for Europe’s deeptech food and ag startups - AgFunderNews",
@@ -334,6 +323,18 @@
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbGdhZHIzVlhOb0cxemJMYkpfSl9QdWw4WlFtZzJhSUpiTzZMNVBoaUxTNlpVTDY2NEg3TnhDQ0V3WFhQV09SSFF5NzlJazF4Wm5sclRMYjM5MzJjMmZRc3NNbk9YWmk4cTRjV1ZkaEo2MDV1TXdUTE1jTGRFN3RFM3JuVkR2cDVQM2VVZk01bjVRbXZmTTRpOXg1WEVoX3dHR2VWQUNrV05LZlU?oc=5",
         "published": "Thu, 10 Dec 2026",
         "source": "AgFunderNews"
+      },
+      {
+        "title": "Federal Reserve’s Consumer Protection Bureaucracy Requires Oversight - Cato Institute",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOUUNVRWdUcUlrTTNJMjBqaWJUV2M2VTU3cDloTW54OVJFTElJMHhCUk9JVHlKeVR6TGxFX1FieE5sbHYxUDJmN2VtMVN1cXk3X2JKRXRzVWtCbG5DWGkySnF0RGRtSlBXdUZ1Z2Yxakhqenl5VHMwX2ZBSlUwWW9wU2NWbkJMZVB3VFc0dE5qZFpXOVJSZklwaWZ2ZFFDYkpUaFNlb1Fn?oc=5\" target=\"_blank\">Fed",
+        "country": "GB",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUUNVRWdUcUlrTTNJMjBqaWJUV2M2VTU3cDloTW54OVJFTElJMHhCUk9JVHlKeVR6TGxFX1FieE5sbHYxUDJmN2VtMVN1cXk3X2JKRXRzVWtCbG5DWGkySnF0RGRtSlBXdUZ1Z2Yxakhqenl5VHMwX2ZBSlUwWW9wU2NWbkJMZVB3VFc0dE5qZFpXOVJSZklwaWZ2ZFFDYkpUaFNlb1Fn?oc=5",
+        "published": "Wed, 09 Dec 2026",
+        "source": "Cato Institute"
       }
     ],
     "country_summary": {
@@ -351,14 +352,14 @@
         ],
         "impact": "neutral"
       },
-      "GB": {
+      "EU": {
         "trend": "neutral",
         "key_policies": [
           "compliance"
         ],
         "impact": "neutral"
       },
-      "EU": {
+      "GB": {
         "trend": "neutral",
         "key_policies": [
           "compliance"
