@@ -35,10 +35,9 @@
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 50,
+      "interest_score": 60,
       "trend_direction": "stable",
-      "related_topics": [],
-      "source": "google_suggest_api",
+      "source": "deterministic_fallback",
       "fetched_at": "2026-12-11"
     }
   },

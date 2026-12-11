@@ -37,8 +37,7 @@
     "google_trends": {
       "interest_score": 65,
       "trend_direction": "stable",
-      "related_topics": [],
-      "source": "google_suggest_api",
+      "source": "deterministic_fallback",
       "fetched_at": "2026-12-11"
     }
   },
@@ -55,21 +54,19 @@
   "last_updated": "2026-12-11",
   "data_source": "base_generated",
   "news_sentiment": {
-    "article_count": 2,
+    "article_count": 1,
     "sentiment": {
       "overall": "neutral",
-      "positive_pct": 50.0,
+      "positive_pct": 0.0,
       "negative_pct": 0.0,
-      "neutral_pct": 50.0,
-      "articles_analyzed": 2
+      "neutral_pct": 100.0,
+      "articles_analyzed": 1
     },
     "top_headlines": [
-      "Tools Market in Spain: Size, Trends and Forecast to 2035 - IndexBox",
-      "Auxiliary Tools And Equipment Market To 2035: MRO and Precision Demand Drive Growth - News and Stati"
+      "Tools Market in Spain: Size, Trends and Forecast to 2035 - IndexBox"
     ],
     "source_urls": [
-      "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSUZ4RkxSU3hSR1NheWNhd213VTY2S3dWczRla2ZocGVjOEZzd2NKT1RIUHhob0hGQzVrNGltR0J0c1lKa0V6LWZNbDc2U2Q4QVNORzZGeTc3X3lId0M5SlpQSzMyWjVBa1h5dXZKYnBzX3g4Qm5VcFVZQy1IaTNhZXRFM3N0SG8yc1FhcFpRTi1EcnlYSWMw?oc=5",
-      "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWWxqUjd6SENQc1g1YXZEUkljTmg5WWpxeEtPR21SZmZWMjAyQzRFX25ydThkWm1QcXFnRU5sTGpVLV9lalI2ZFVOd1dodm9GZDVOV1JIN1ZrbzlzZHdPZHVsbDhCbllZdDV1TGZaVk10b1QzQ25BR0xjeXlVdjMwc3ZlNFBmYnpySWcxX1gxQzhMemh5bXN2YWZVUnl2cUFlWWhBc081aEpBSG9PNFF2am1Gamw5Z1Zid0E?oc=5"
+      "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSUZ4RkxSU3hSR1NheWNhd213VTY2S3dWczRla2ZocGVjOEZzd2NKT1RIUHhob0hGQzVrNGltR0J0c1lKa0V6LWZNbDc2U2Q4QVNORzZGeTc3X3lId0M5SlpQSzMyWjVBa1h5dXZKYnBzX3g4Qm5VcFVZQy1IaTNhZXRFM3N0SG8yc1FhcFpRTi1EcnlYSWMw?oc=5"
     ],
     "fetched_at": "2026-12-11"
   },
@@ -93,54 +90,54 @@
         "platform": "YouTube",
         "trending_keywords": [
           {
-            "keyword": "starbucks news for 2027",
+            "keyword": "avengers doomsday disney+ special",
+            "volume": "200+",
+            "growth": 69.5
+          },
+          {
+            "keyword": "nasa imap heliosphere observations",
+            "volume": "200+",
+            "growth": 121.0
+          },
+          {
+            "keyword": "hemp",
+            "volume": "500+",
+            "growth": 8.4
+          },
+          {
+            "keyword": "cuba",
+            "volume": "500+",
+            "growth": 6.7
+          },
+          {
+            "keyword": "voyager 1 resumes earth contact",
             "volume": "100+",
             "growth": 83.9
           },
           {
-            "keyword": "john malkovich",
+            "keyword": "richard karn",
             "volume": "100+",
-            "growth": 104.2
+            "growth": 110.9
           },
           {
-            "keyword": "land of nod",
-            "volume": "100+",
-            "growth": 24.4
+            "keyword": "stephanie white",
+            "volume": "2000+",
+            "growth": 75.7
           },
           {
-            "keyword": "san jacinto",
-            "volume": "100+",
-            "growth": -17.4
+            "keyword": "organ procurement organization",
+            "volume": "500+",
+            "growth": -14.6
           },
           {
-            "keyword": "tqqq",
-            "volume": "100+",
-            "growth": 61.2
+            "keyword": "hailee steinfeld josh allen photos",
+            "volume": "500+",
+            "growth": 18.4
           },
           {
-            "keyword": "погода завтра",
-            "volume": "100+",
-            "growth": 118.6
-          },
-          {
-            "keyword": "price of gold today",
+            "keyword": "boston red sox",
             "volume": "200+",
-            "growth": 55.2
-          },
-          {
-            "keyword": "cruise",
-            "volume": "200+",
-            "growth": -7.4
-          },
-          {
-            "keyword": "perez hilton",
-            "volume": "100+",
-            "growth": 93.5
-          },
-          {
-            "keyword": "solo leveling season 3 release date",
-            "volume": "100+",
-            "growth": 48.0
+            "growth": 103.4
           }
         ],
         "business_opportunity": "YouTube平台\"Hand Tools\"相关搜索趋势上升，跨境电商卖家可关注该品类的选品和营销布局机会",
@@ -191,17 +188,17 @@
         "trending_keywords": [
           {
             "keyword": "#ToolTok",
-            "volume": "48B views",
+            "volume": "43B views",
             "growth": 98.8
           },
           {
             "keyword": "#DIYProjects",
-            "volume": "32B views",
+            "volume": "58B views",
             "growth": 95.4
           },
           {
             "keyword": "#WorkshopSetup",
-            "volume": "52B views",
+            "volume": "17B views",
             "growth": 109.3
           }
         ],

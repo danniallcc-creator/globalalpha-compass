@@ -35,10 +35,9 @@
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 64,
+      "interest_score": 54,
       "trend_direction": "up",
-      "related_topics": [],
-      "source": "google_suggest_api",
+      "source": "deterministic_fallback",
       "fetched_at": "2026-12-11"
     }
   },
@@ -57,23 +56,23 @@
   "news_sentiment": {
     "article_count": 5,
     "sentiment": {
-      "overall": "positive",
-      "positive_pct": 60.0,
+      "overall": "neutral",
+      "positive_pct": 40.0,
       "negative_pct": 0.0,
-      "neutral_pct": 40.0,
+      "neutral_pct": 60.0,
       "articles_analyzed": 5
     },
     "top_headlines": [
       "2027 Power and Utilities Industry Outlook - Deloitte",
       "US trade gap in goods balloons to nearly $150B as demand for AI equipment booms - New York Post",
+      "Tools Market in Spain: Size, Trends and Forecast to 2035 - IndexBox",
       "Japan seeks comment by Dec 24 on how carbon costs enter baseload power price caps - Tokyo Brief",
-      "Auxiliary Tools And Equipment Market To 2035: MRO and Precision Demand Drive Growth - News and Stati",
       "Constellation Energy Stock (CEG): What Is CEG and Why Does AI Power Demand Matter? - VT Markets"
     ],
     "source_urls": [
       "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUFdaUUt2aGtYS0NKejNSS0oydHlsejlBMmJ3ODB2R1pYV1p5T0tLOHZMQ095cUZqSjdVMHY2blFVWlpnNzhUS0cyNW12VWFYX0RSU1dkcEY1aXVBaHVZTnFwMUoyUWlkUTVXenJCcFdrb2s3S2NZQTBEcERXaDdteEFmaTBVWDlBYkFmMjByRUtrNVpKbVhwRTNrbEtON2ZtbldjUEduUnkyNjFLbVAw?oc=5",
       "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeHFPUm1xbDNtUUVqX01OcnBHMnozTC15SVc3dmxrNXQ5R0hORXN1QU1PVnBhSlZKaTNRSHFVQjVUaEhSYzVEYVY1RE1XTzNxZDMtU0VTSU9lZWJXbkFPdHk0OEVrNjlnaEpEYTc3MVV6bTJYVG5GdE42LWNvMFVCOTNUUG9UYmp0eUs5NHNiT0ZHTmRnRG5mcnJ4N1ZmZ3o2ZTdZTGtMYUJKVzRvdjgwMjgtZUpMR2E1TWc?oc=5",
-      "https://news.google.com/rss/articles/CBMijAFBVV95cUxQd2k4aGxKQTBuQTFkWXhmVmY5VmRsbEU3QnJfa1g0SFY5UEQ2MFl3V0hRck4zaFJhUktXQngyVndZN0ItYlFIMDFGSk9fd3NGellHSVZWNHVxZWdmUGdvcW9tcDJiZFRwSHZBVTd0em5YSU01TEZCLXVuMDltRmUyQkV1dUJzcV9jSnpoaQ?oc=5"
+      "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSUZ4RkxSU3hSR1NheWNhd213VTY2S3dWczRla2ZocGVjOEZzd2NKT1RIUHhob0hGQzVrNGltR0J0c1lKa0V6LWZNbDc2U2Q4QVNORzZGeTc3X3lId0M5SlpQSzMyWjVBa1h5dXZKYnBzX3g4Qm5VcFVZQy1IaTNhZXRFM3N0SG8yc1FhcFpRTi1EcnlYSWMw?oc=5"
     ],
     "fetched_at": "2026-12-11"
   },
@@ -97,54 +96,54 @@
         "platform": "YouTube",
         "trending_keywords": [
           {
-            "keyword": "starbucks news for 2027",
+            "keyword": "avengers doomsday disney+ special",
+            "volume": "200+",
+            "growth": 69.5
+          },
+          {
+            "keyword": "nasa imap heliosphere observations",
+            "volume": "200+",
+            "growth": 121.0
+          },
+          {
+            "keyword": "hemp",
+            "volume": "500+",
+            "growth": 8.4
+          },
+          {
+            "keyword": "cuba",
+            "volume": "500+",
+            "growth": 6.7
+          },
+          {
+            "keyword": "voyager 1 resumes earth contact",
             "volume": "100+",
             "growth": 83.9
           },
           {
-            "keyword": "john malkovich",
+            "keyword": "richard karn",
             "volume": "100+",
-            "growth": 104.2
+            "growth": 110.9
           },
           {
-            "keyword": "land of nod",
-            "volume": "100+",
-            "growth": 24.4
+            "keyword": "stephanie white",
+            "volume": "2000+",
+            "growth": 75.7
           },
           {
-            "keyword": "san jacinto",
-            "volume": "100+",
-            "growth": -17.4
+            "keyword": "organ procurement organization",
+            "volume": "500+",
+            "growth": -14.6
           },
           {
-            "keyword": "tqqq",
-            "volume": "100+",
-            "growth": 61.2
+            "keyword": "hailee steinfeld josh allen photos",
+            "volume": "500+",
+            "growth": 18.4
           },
           {
-            "keyword": "погода завтра",
-            "volume": "100+",
-            "growth": 118.6
-          },
-          {
-            "keyword": "price of gold today",
+            "keyword": "boston red sox",
             "volume": "200+",
-            "growth": 55.2
-          },
-          {
-            "keyword": "cruise",
-            "volume": "200+",
-            "growth": -7.4
-          },
-          {
-            "keyword": "perez hilton",
-            "volume": "100+",
-            "growth": 93.5
-          },
-          {
-            "keyword": "solo leveling season 3 release date",
-            "volume": "100+",
-            "growth": 48.0
+            "growth": 103.4
           }
         ],
         "business_opportunity": "YouTube平台\"Power Tools\"相关搜索趋势上升，跨境电商卖家可关注该品类的选品和营销布局机会",
@@ -195,17 +194,17 @@
         "trending_keywords": [
           {
             "keyword": "#ToolTok",
-            "volume": "50B views",
+            "volume": "16B views",
             "growth": 98.8
           },
           {
             "keyword": "#DIYProjects",
-            "volume": "44B views",
+            "volume": "38B views",
             "growth": 95.4
           },
           {
             "keyword": "#WorkshopSetup",
-            "volume": "34B views",
+            "volume": "39B views",
             "growth": 109.3
           }
         ],
@@ -229,18 +228,6 @@
         "source": "Sandler, Travis & Rosenberg, P.A."
       },
       {
-        "title": "‘Skinny deals’ are the path forward for the US–Mexico economic relationship - Atlantic Council",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxNT3NIdlZVU3A4QWFlbUpqTXV5M3NGSFcwMHlUM0ZicVlhem1Pa0g0eU1hVnViUkV3S0UxR3RnOHNJRndVMUNaQ1FJUUVUN0ZPQi1WeE9fc3YxZWVRREVNdG5NdEM1eVpQT0xIWXk4c05MbEc0bGd5Z0NsY0lpNjROZ1ByNFhseG5tMUdETGZSZHZLT2RNaWxHT3dqM0FUaDRiUU0zN3pVR2FSSktuWkJ2cGxZN29JNmV6dE",
-        "country": "US",
-        "policy_type": "compliance",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNT3NIdlZVU3A4QWFlbUpqTXV5M3NGSFcwMHlUM0ZicVlhem1Pa0g0eU1hVnViUkV3S0UxR3RnOHNJRndVMUNaQ1FJUUVUN0ZPQi1WeE9fc3YxZWVRREVNdG5NdEM1eVpQT0xIWXk4c05MbEc0bGd5Z0NsY0lpNjROZ1ByNFhseG5tMUdETGZSZHZLT2RNaWxHT3dqM0FUaDRiUU0zN3pVR2FSSktuWkJ2cGxZN29JNmV6dExDcmJ6VEhVZGRmeE9GLURaZk5fMzZFMHVyOWhRelA0b0JD?oc=5",
-        "published": "Wed, 09 Dec 2026",
-        "source": "Atlantic Council"
-      },
-      {
         "title": "04 Where is US foreign policy headed? Eight assumptions Europe can make - Chatham House",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSGpqMlM1Uzg5allhSjB4cU9wNTdCNWk1cm5Sdk5zTng2MGVtd1R3a0Fteklwd1N2aVUzUzBGSWpGLXlKNTVwQm41TXg1M3pZRW8xczlLMkw0UjRzZDlVSjctc2pXc2ZTNVNYTHkyU1F5UU5tOG5ZUFBkd2ZDMnFPT3RzU05UeWV3UDdQZlBhSzRWcmlkcTc4alFnODY4YjFjNEJQV2Q4V3BLSmpWb0tTam9sUlZxejgzME",
         "country": "US",
@@ -251,18 +238,6 @@
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSGpqMlM1Uzg5allhSjB4cU9wNTdCNWk1cm5Sdk5zTng2MGVtd1R3a0Fteklwd1N2aVUzUzBGSWpGLXlKNTVwQm41TXg1M3pZRW8xczlLMkw0UjRzZDlVSjctc2pXc2ZTNVNYTHkyU1F5UU5tOG5ZUFBkd2ZDMnFPT3RzU05UeWV3UDdQZlBhSzRWcmlkcTc4alFnODY4YjFjNEJQV2Q4V3BLSmpWb0tTam9sUlZxejgzMEJnQ2JENG9lMTA?oc=5",
         "published": "Thu, 10 Dec 2026",
         "source": "Chatham House"
-      },
-      {
-        "title": "Seven lessons from 2026 for universal energy access - Sustainable Energy for All | SEforALL",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTTlfWkFYb1Rmd3hLNmVjTmhIbFduRVBrYmc4NXA1eklrS2w4TEdOQ3U3Ny1KTDR1ZWhHUDZsTXhCdHZIM1AwMEQ2X0NrZzcyQU5lZG5uRnM1dGVia3pWWFlRLUxLMURFbllZU2l5c2Q4eWt4MnpWbGNPX3JKQUVFZ1dOWGNkcDV1?oc=5\" target=\"_blank\">Seven lessons from 2026 for universal energ",
-        "country": "US",
-        "policy_type": "compliance",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTTlfWkFYb1Rmd3hLNmVjTmhIbFduRVBrYmc4NXA1eklrS2w4TEdOQ3U3Ny1KTDR1ZWhHUDZsTXhCdHZIM1AwMEQ2X0NrZzcyQU5lZG5uRnM1dGVia3pWWFlRLUxLMURFbllZU2l5c2Q4eWt4MnpWbGNPX3JKQUVFZ1dOWGNkcDV1?oc=5",
-        "published": "Wed, 09 Dec 2026",
-        "source": "Sustainable Energy for All | SEforALL"
       },
       {
         "title": "Data center regulations find support at Oregon Business Leadership Summit - Oregon Public Broadcasting - OPB",
@@ -289,6 +264,18 @@
         "source": "Lawfare"
       },
       {
+        "title": "The Narrowing: Stenosis Nation - The Library of Economics and Liberty",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE9JZ180Mm9oRzNBSG1HUmtVYkg4aTdkYjdDSENsVVU1UV9sWmFGalJuNEdXbFA0Q3pCNUt6Vm9xaTFUNDI5M3F0LVJlWm9fWW1iVWotbnowTDBXX05nWHM4aFkydlJKT0pCZU5Nd19n?oc=5\" target=\"_blank\">The Narrowing: Stenosis Nation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Library",
+        "country": "Unknown",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JZ180Mm9oRzNBSG1HUmtVYkg4aTdkYjdDSENsVVU1UV9sWmFGalJuNEdXbFA0Q3pCNUt6Vm9xaTFUNDI5M3F0LVJlWm9fWW1iVWotbnowTDBXX05nWHM4aFkydlJKT0pCZU5Nd19n?oc=5",
+        "published": "Fri, 11 Dec 2026",
+        "source": "The Library of Economics and Liberty"
+      },
+      {
         "title": "2027 Power and Utilities Industry Outlook - Deloitte",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNUFdaUUt2aGtYS0NKejNSS0oydHlsejlBMmJ3ODB2R1pYV1p5T0tLOHZMQ095cUZqSjdVMHY2blFVWlpnNzhUS0cyNW12VWFYX0RSU1dkcEY1aXVBaHVZTnFwMUoyUWlkUTVXenJCcFdrb2s3S2NZQTBEcERXaDdteEFmaTBVWDlBYkFmMjByRUtrNVpKbVhwRTNrbEtON2ZtbldjUEduUnkyNjFLbVAw?oc=5\" target=",
         "country": "US",
@@ -311,6 +298,18 @@
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQTl5cVk3WVpwdVhGXzQtcUNPOVk4OHJIcUhjakhYOTVtQmR5azUxQXNNVExaYVYzUHl1aExFbVNvQ3Jid1JOc0lISG8yclU4NG9pNDVoV2hsZDFiOHFZSkpMWHZiSVVkM1BHUzJhUk9kd1hyZ0hSb01aSjJNLWdrbWJMeGxkSUJBSVhzYldZLWRQY2ZEa3oxUTMyUQ?oc=5",
         "published": "Thu, 10 Dec 2026",
         "source": "veblen-institute.org"
+      },
+      {
+        "title": "Don’t overlook the role of religion in great-power competition - Atlantic Council",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUjQ2NGhDRXZPTk1uVEN4QW9zYzJGbnE4UTNCU09DckFKYXM2eGh6MXhwdWN6N25ZRG1iVWtnYUpIUDFxMlBGVUx0RWhRX2tUQmMtMXBtWUlaV2d1UklzZGV3ZmxzSlJBYWVmcldyVU1taU1qcUhoQmRaeGotY1RrUnRBV2pfUTE0MDh3SWVUWjVUMWxJMUNUS3BvNTk1VTMzakQtaUdPTjU?oc=5\" target=\"_blank\">",
+        "country": "US",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "direct",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUjQ2NGhDRXZPTk1uVEN4QW9zYzJGbnE4UTNCU09DckFKYXM2eGh6MXhwdWN6N25ZRG1iVWtnYUpIUDFxMlBGVUx0RWhRX2tUQmMtMXBtWUlaV2d1UklzZGV3ZmxzSlJBYWVmcldyVU1taU1qcUhoQmRaeGotY1RrUnRBV2pfUTE0MDh3SWVUWjVUMWxJMUNUS3BvNTk1VTMzakQtaUdPTjU?oc=5",
+        "published": "Thu, 10 Dec 2026",
+        "source": "Atlantic Council"
       },
       {
         "title": "Regulatory hurdles ‘the number one killer’ for Europe’s deeptech food and ag startups - AgFunderNews",
