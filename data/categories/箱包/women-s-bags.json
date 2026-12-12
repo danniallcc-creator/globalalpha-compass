@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "女士包袋：海外社媒「backpack must try」增速 248%，搜索端「backpack b2b export」热度上行，US Amazon BSR Top-12，Reuters关注「COMMENTARY: Have US energy exports...」。",
+    "trend_summary": "女士包袋：海外社媒「backpack industry report」增速 250%，搜索端「luggage market 2026」热度上行，US Amazon BSR Top-12，Reuters关注「COMMENTARY: Have US energy exports...」。",
     "product_profile": {
       "外观": "极简通勤风 / 多功能模块化 / 可折叠",
       "成分": "RPET 再生面料 / 素皮（苹果皮/仙人掌皮）/ 弹道尼龙",
@@ -50,45 +50,45 @@
       "欧盟 REACH 法规限制有害化学物 → 驱动 女士包袋 供应链合规升级",
       "欧盟 CE 标志强制准入 → 女士包袋 出口需通过合规认证",
       "欧亚 EAC (CU TR) 认证 → 俄罗斯/中亚 5 国 女士包袋 通关",
-      "海外社媒「backpack must try」增速 248% 领跑 → 女士包袋社媒种草热度爆发"
+      "海外社媒「backpack industry report」增速 250% 领跑 → 女士包袋社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "tiktok",
-        "kw": "backpack must try",
-        "growth": 248.5,
-        "vol": "405K",
+        "platform": "google",
+        "kw": "backpack industry report",
+        "growth": 250.5,
+        "vol": "467K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
-        "platform": "tiktok",
-        "kw": "luggage #fyp",
-        "growth": 247.5,
-        "vol": "223K",
+        "platform": "instagram",
+        "kw": "luggage #trending",
+        "growth": 248.5,
+        "vol": "115K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "youtube",
         "kw": "backpack unboxing",
-        "growth": 231.0,
-        "vol": "263K",
+        "growth": 241.0,
+        "vol": "620K",
+        "hits": 0
+      },
+      {
+        "dim": "搜索",
+        "source": "Google Trends",
+        "kw": "luggage market 2026",
+        "growth": 210.5,
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "backpack b2b export",
-        "growth": 148.0,
-        "hits": 0
-      },
-      {
-        "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "bag wholesale supplier",
-        "growth": 80.5,
+        "growth": 188.0,
         "hits": 0
       },
       {
@@ -100,9 +100,9 @@
       },
       {
         "dim": "媒体",
-        "title": "Espírito Santo coffee exports generate US$119 million in November - Global Coffee Report",
-        "source": "Global Coffee Report",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQV9tOVoxUmxwR1BLc1dJbDY2c1NBNjJQS1hUem81VEktY21yaTd0UkdldS1wQ0c3VGpQSnM1Z1hTNXZlYi1xaVZoUms1MWE0Xy1CTlZheVdiY1ZNSlZWbjh3dmo5NVl2R3NxdUs0aWFxSVhhVjc0NlFOa19oMTJ3WGVZQ3JaZ1FXcmI1cnhuUmlEZw?oc=5",
+        "title": "South Dakota leaders travel to Australia for first-ever state trade mission - KOTA Territory News",
+        "source": "KOTA Territory News",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdGVQNy1oSEtxcTFJUlJNVmxsYXlISGxteDkyMzZzODRNVkk0QjNIazZ3RFR3QjBpMFNUcFJKZmRNWjRudklLX3V1TzV5TTUtYlo5c1A0SnJSMUJ1Y3haUEtfZ0FFOXdJaDdaWWpOZjQ1S0NNZ1M0U0p1UmJydVh4N3A2QXhTdHpvQ2lWSmxRREJkNzBiSzRKZHlXVEEwcE5LM290UE5B0gG6AUFVX3lxTE5MYzZNRDZMZGpGUFdRYmFTTl8xckI1MU1NejAtdlN4a2xaUW90NEVya1JPeHJUTFphXy03ZzBCbGdFYXF6Mmtrd2ctTHJ1aVFrM1JNaGw1WkxmdDk0THJrRnBBOXhMX1JkRFdSMzA4RUJvUkR6aDNwQzgyTXNDOEoxN2ZwZ0pzTFhmY192ZEJ1UVVXRkh4aGdCM21TOG4tWUpGZk9GZkI2cHRpSF9nMEZfdUgyaWM4VHN1Zw?oc=5",
         "hits": 0
       },
       {
@@ -125,7 +125,7 @@
       }
     ],
     "domain": "bags_luggage",
-    "generated_at": "2026-12-11",
+    "generated_at": "2026-12-12",
     "l1_ref": "箱包"
   }
 }

@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "金属和金属制品：海外社媒「aluminum wholesale supplier」增速 242%，搜索端「aluminum wholesale supplier」热度上行，US Amazon BSR Top-12，The Economist关注「Do blacklisted Russian firms still...」。",
+    "trend_summary": "金属和金属制品：海外社媒「steel new arrival」增速 248%，搜索端「metal market 2026」热度上行，US Amazon BSR Top-12，Shanghai Metals Market关注「General Administration of Customs: In...」。",
     "product_profile": {
       "外观": "工业标准卷材/板材/棒材 / 定制切割",
       "成分": "低碳钢 / 再生铝 / 镍基高温合金 / 无铅黄铜",
@@ -50,45 +50,52 @@
       "欧盟 REACH 法规限制有害化学物 → 驱动 金属和金属制品 供应链合规升级",
       "欧盟 RoHS 限制有害物质 → 无铅/无卤 金属和金属制品 成主流",
       "欧盟 CE 标志强制准入 → 金属和金属制品 出口需通过合规认证",
-      "海外社媒「aluminum wholesale supplier」增速 242% 领跑 → 金属和金属制品社媒种草热度爆发"
+      "海外社媒「steel new arrival」增速 248% 领跑 → 金属和金属制品社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "google",
-        "kw": "aluminum wholesale supplier",
-        "growth": 242.5,
-        "vol": "385K",
+        "platform": "instagram",
+        "kw": "steel new arrival",
+        "growth": 247.5,
+        "vol": "773K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "youtube",
-        "kw": "aluminum tutorial",
-        "growth": 235.5,
-        "vol": "478K",
+        "kw": "steel unboxing",
+        "growth": 238.0,
+        "vol": "344K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
-        "platform": "google",
-        "kw": "metal market 2026",
-        "growth": 233.5,
-        "vol": "418K",
-        "hits": 0
-      },
-      {
-        "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "aluminum wholesale supplier",
-        "growth": 239.5,
+        "platform": "tiktok",
+        "kw": "steel must try",
+        "growth": 232.5,
+        "vol": "203K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "metal market 2026",
-        "growth": 230.5,
+        "growth": 211.5,
+        "hits": 0
+      },
+      {
+        "dim": "搜索",
+        "source": "Google Trends",
+        "kw": "steel b2b export",
+        "growth": 190.0,
+        "hits": 0
+      },
+      {
+        "dim": "媒体",
+        "title": "General Administration of Customs: In the first 11 months, copper semis imports fell 3.5%, rare earth imports rose 2.1%, and aluminum semis ",
+        "source": "Shanghai Metals Market",
+        "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNTVM0TmFMV0pNNkhjemtKdi1NOTQ3d2NIWXhhbjR1UEpkMGUzenpsa1NCOUZOdzR0dl9fdnJNWkp0dHd2SnZManREQzFhNXJ3ejkya3BON2xEUHlZSVFTbExIckhTa1FYcXJtUmVXOUFPS3c0OGVibUFlakxiSGJnTDRuUXhCT3ZEeEFFcTZOUE9EaUE3eG1VQkxuUzBGMkFFMGNfUTBka1QtRTlHX2lnNjVEdFBsSWpMSjZoWFlGLTFsQzlPLUYtUXNnclZTTlFBbkZJSGhqbmQxWThlM3phZHN4QjZ2MWdQUjYyUXdrTXd3SGVUMXFjX0NwbU9GS2tPTmlzUU5vZUNkS0loRXJVNl9Zb3NUcmJoQWxsOWNyV1NTODdTS3BYM3pWYmpqTG90dGZtWWxkVFJ1czVZNG4teHpkaFBBZw?oc=5",
         "hits": 0
       },
       {
@@ -96,13 +103,6 @@
         "title": "Do blacklisted Russian firms still channel a vital alloy to America? - The Economist",
         "source": "The Economist",
         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaGxKTDg0eG50T2FjVm1ibmE5LTFiVkxVUlMwTGNBQ01Dbm1ybFJqMzhtNG1YZUpWNVBpajdiU3BCRndGNV9ib000d05tRWpBNWk3ZGNwMHFBM0dzZDhwU2wwSzdKUkpMZXBJUFRjMmJSeHZWQkNzd1pxOVdnYmcxYWF0UHExNm9Id0ZocnYzenU5YV82Z2YtMUxOQnNqTWNIMHBuQXRkdDV2VkYxX3RVX2g3TFlQZVBoTjR0VVBTZE80R3ZL?oc=5",
-        "hits": 0
-      },
-      {
-        "dim": "媒体",
-        "title": "[SMM Steel] Indian HRC export trade stays quiet as Vietnam offers hold - Shanghai Metals Market",
-        "source": "Shanghai Metals Market",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVW15bHR3UzZETGc1VXpwS0ZGd3VzSHZSaldmaHdhcDZBYVZYSUJSLWFIb0QzbE9uTWRpWTlZVU05ODlNQThxT0NzSks1LUZ4MWE0cW01OHYxS0VPbFF5OFJsRXBjOWNRQjRXUnZjeUlraTNlajQtUHAtTDZudHVrck0xaHltbDdDREhWRDc0NzdicUkwcmw1ZGszUFlXSUdOWlFpM3lySTgtNk50QmNYei1nZlhwM3hyR3c0cTl2MktRb1JheFpIZU4wVEJEQU9IRFFnaV85cWkta0E?oc=5",
         "hits": 0
       },
       {
@@ -125,7 +125,7 @@
       }
     ],
     "domain": "metals",
-    "generated_at": "2026-12-11",
+    "generated_at": "2026-12-12",
     "l1_ref": "金属与合金"
   }
 }

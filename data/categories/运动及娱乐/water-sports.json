@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "水上运动：海外社媒「outdoor industry report」增速 242%，搜索端「outdoor b2b export」热度上行，US Amazon BSR Top-12，IndexBox关注「Kids Insulated Jacket Market To 2035:...」。",
+    "trend_summary": "水上运动：海外社媒「fitness tiktok made me buy」增速 252%，搜索端「sports market 2026」热度上行，US Amazon BSR Top-12，MarketBeat关注「Outdoor Stocks To Research - December...」。",
     "product_profile": {
       "外观": "功能模块化 / 可折叠 / 轻量化",
       "成分": "碳纤维 / Dyneema 超高分子量 PE / Cordura",
@@ -48,52 +48,52 @@
     },
     "reasons": [
       "欧盟 CE 标志强制准入 → 水上运动 出口需通过合规认证",
-      "海外社媒「outdoor industry report」增速 242% 领跑 → 水上运动社媒种草热度爆发"
+      "海外社媒「fitness tiktok made me buy」增速 252% 领跑 → 水上运动社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
+        "platform": "tiktok",
+        "kw": "fitness tiktok made me buy",
+        "growth": 252.5,
+        "vol": "123K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "instagram",
+        "kw": "sports must have",
+        "growth": 251.0,
+        "vol": "607K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
         "platform": "google",
-        "kw": "outdoor industry report",
-        "growth": 241.5,
-        "vol": "769K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "x",
-        "kw": "sports industry news",
-        "growth": 236.0,
-        "vol": "241K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "youtube",
-        "kw": "fitness tutorial",
-        "growth": 224.5,
-        "vol": "717K",
+        "kw": "sports price trend",
+        "growth": 243.0,
+        "vol": "635K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
-        "kw": "outdoor b2b export",
-        "growth": 172.0,
+        "kw": "sports market 2026",
+        "growth": 169.5,
         "hits": 0
       },
       {
         "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "fitness wholesale supplier",
-        "growth": 105.5,
+        "source": "Linkedin",
+        "kw": "sports outdoor market trend 2026",
+        "growth": 92,
         "hits": 0
       },
       {
         "dim": "媒体",
-        "title": "Kids Insulated Jacket Market To 2035: Growth Driven by Performance Outerwear and Active Lifestyles - News and Statistics - IndexBox",
-        "source": "IndexBox",
-        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdDBhSlhTTU1hN2pOOU4td2JCbFRaUEFXcmZFT0VyMm5wRExyMWxmWE42WEFYVVNuSjg4WEZhVXZKUEZMQlZQcEs4aFM2S0ZXTXZLYUg1YUtGTnZHM1dwbGxicFlWazc3UENwNHZHZ0xZQ2plRFRkSmFVZ3ZmRVBlOFV5bHBiWlBYZ19PVy16VmRQZVNBb2txeHVqVlBMRHBaUGdsMGpMcGJoTTNVV2REakxFdENFSy1LOV9LMllvY0FuM1VVSUtrSXJFTEVuQmVIN3lvT19rOC10Y3ZuUV9KcE5xWkM?oc=5",
+        "title": "Outdoor Stocks To Research - December 8th - MarketBeat",
+        "source": "MarketBeat",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTXVNTjJFVkZMV0pIOHFLYzd1UnlFTkVDVUwyWmhvRm1xZy1Vc0Z4MV9BcXhuXzFoLUlMUlBib1hSUWMxTnVXLUxJdHpmZEdfMzg3NGhfOWVGcWNSVllhVnBLRHpjLWZFdTh2Z21USzBfcDc4cVFMYzBITF9hN3F2WUNHZUhWbW53eklOZGpzcnp6MjZzMlpwRURMTUR6alk?oc=5",
         "hits": 0
       },
       {
@@ -123,7 +123,7 @@
       }
     ],
     "domain": "sports_outdoor",
-    "generated_at": "2026-12-11",
+    "generated_at": "2026-12-12",
     "l1_ref": "运动及娱乐"
   }
 }
