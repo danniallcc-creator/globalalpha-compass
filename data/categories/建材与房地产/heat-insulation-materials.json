@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "隔热材料：海外社媒「building breaking」增速 240%，搜索端「building market 2026」热度上行，US Amazon BSR Top-12，Yahoo Finance关注「Vietnam Export Stocks Worth Watching As...」。",
+    "trend_summary": "隔热材料：海外社媒「cement market alert」增速 252%，搜索端「building market 2026」热度上行，US Amazon BSR Top-12，China Briefing关注「US-China Relations in the Trump 2.0...」。",
     "product_profile": {
       "外观": "大板岩纹 / 微水泥 / 哑光大理石纹",
       "成分": "再生骨料 / 低碳水泥 / 无甲醛胶黏剂",
@@ -48,45 +48,52 @@
     },
     "reasons": [
       "欧盟 CE 标志强制准入 → 隔热材料 出口需通过合规认证",
-      "海外社媒「building breaking」增速 240% 领跑 → 隔热材料社媒种草热度爆发"
+      "海外社媒「cement market alert」增速 252% 领跑 → 隔热材料社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
         "platform": "x",
-        "kw": "building breaking",
-        "growth": 240.5,
-        "vol": "476K",
+        "kw": "cement market alert",
+        "growth": 252.0,
+        "vol": "601K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
-        "platform": "google",
-        "kw": "building industry report",
-        "growth": 239.5,
-        "vol": "107K",
+        "platform": "youtube",
+        "kw": "building tutorial",
+        "growth": 249.5,
+        "vol": "71K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "tiktok",
-        "kw": "cement viral hack",
-        "growth": 238.0,
-        "vol": "386K",
+        "kw": "building #fyp",
+        "growth": 236.5,
+        "vol": "265K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "building market 2026",
-        "growth": 177.5,
+        "growth": 191.5,
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "cement b2b export",
-        "growth": 135.0,
+        "growth": 171.0,
+        "hits": 0
+      },
+      {
+        "dim": "媒体",
+        "title": "US-China Relations in the Trump 2.0 Era: A Timeline - China Briefing",
+        "source": "China Briefing",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVl9rOHkwQl9VYldidlJVajgtZzY4VE5TQmt6eEQ2czIxaTk5N3Ywd3diVXdCT3dKVmhUNmxMRjJ0UnJKdGE2TUtuNklrdWx4UTVGZG5kY1pvWnNEWUhkdmZ5WkV3R0plREV6aTlGc1JEUHVQeG02VzRsVE82OERteXhsMGNfTEVPMllnN0p3?oc=5",
         "hits": 0
       },
       {
@@ -94,13 +101,6 @@
         "title": "Vietnam Export Stocks Worth Watching As Trade Rules Tighten - Yahoo Finance",
         "source": "Yahoo Finance",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdE5ibF9pcTdiRHZ3Mno0ZHJ3ZEpsdExJb1RBaDRxRmpRd1ZFdDdSc0VEVXRRRmI1aFZtS1VsTEhsc25uNGhReTRyV3B0d2JQUklKSHctLWF0cVcyRlVyaDZPU21XUUljRmItUUZkVjk0Zk9MblNBZnBIQ3AwdkFPZzNXY3Fqbk5mbUYwQ1JXY3BidmNTV3RHbmZEMjB0LWJ1bkY0?oc=5",
-        "hits": 0
-      },
-      {
-        "dim": "媒体",
-        "title": "The Trade War Is Back, and US Farmers Are Paying the Price - The Equation - Union of Concerned Scientists",
-        "source": "The Equation - Union of Concerned Scientists",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeEQteXozSzVuOTZ5VUI2TkxYcGxzOFpJWWMzdDI0VFFGZEVSOXhOUklQSGotMm5LazhpbXI1YVNzblh0N08zNWxDbEpWa3JHTFVsNTZTeEVrblM3N0JMVVZ0TXV6SlQ3M0pzdnhlOEwyTmhhdFJfQW1YU1hYTFhUbjQxT3gwNmxKZnQ4eE9HR1R0Z2ZiUnVEYWZqS3dYRUl2?oc=5",
         "hits": 0
       },
       {
@@ -123,7 +123,7 @@
       }
     ],
     "domain": "building_materials",
-    "generated_at": "2026-12-12",
+    "generated_at": "2026-12-13",
     "l1_ref": "建材与房地产"
   }
 }

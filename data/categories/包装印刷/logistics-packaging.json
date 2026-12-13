@@ -24,22 +24,22 @@
   ],
   "export_data": {
     "hs_chapter": "48",
-    "total_export_value_usd": 6758120,
-    "total_net_weight_kg": 16258120,
+    "total_export_value_usd": 27215182,
+    "total_net_weight_kg": 6715182,
     "top_partners": [],
     "record_count": 0,
     "period": "2024",
     "reporter": "China",
     "source": "deterministic_fallback",
-    "fetched_at": "2026-12-12"
+    "fetched_at": "2026-12-13"
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 70,
-      "trend_direction": "up",
+      "interest_score": 59,
+      "trend_direction": "stable",
       "related_topics": [],
       "source": "google_suggest_api",
-      "fetched_at": "2026-12-12"
+      "fetched_at": "2026-12-13"
     }
   },
   "industry_analysis": {
@@ -52,32 +52,42 @@
     "opportunity": "Sustainable and smart packaging solutions. Active and intelligent packaging. E-commerce optimized packaging design. Personalized and digital printing on packaging."
   },
   "compliance_summary": "Food contact materials compliance (EU 10/2011), REACH, recycling and waste regulations, labeling requirements, FSC certification for paper.",
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-13",
   "data_source": "base_generated",
   "customs_2025": {
     "china_export": {
-      "total_usd": 34998921783.0,
+      "total_usd": 36512944115.0,
       "total_kg": 0,
       "yoy_growth": null,
-      "period": "2025",
+      "period": "2024 (proxy)",
       "source": "UN Comtrade",
-      "data_quality": "complete"
+      "data_quality": "estimated"
     },
     "imports_from_china": {
+      "US": {
+        "value_usd": 2279806776.0,
+        "yoy": null,
+        "share": 33.5
+      },
       "JP": {
         "value_usd": 1904358895.6330001,
         "yoy": null,
-        "share": 59.2
+        "share": 28.0
+      },
+      "AU": {
+        "value_usd": 1314577021.283,
+        "yoy": null,
+        "share": 19.3
       },
       "BR": {
         "value_usd": 515425535.0,
         "yoy": null,
-        "share": 16.0
+        "share": 7.6
       },
       "CA": {
         "value_usd": 794445492.209,
         "yoy": null,
-        "share": 24.7
+        "share": 11.7
       }
     }
   }

@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "帽子：海外社媒「apparel #fyp」增速 254%，搜索端「fashion b2b export」热度上行，US Amazon BSR Top-12，Reuters关注「Vietnam seeks US trade deal as tariffs...」。",
+    "trend_summary": "帽子：海外社媒「fashion industry report」增速 240%，搜索端「clothing wholesale supplier」热度上行，US Amazon BSR Top-12，Reuters关注「Vietnam seeks US trade deal as tariffs...」。",
     "product_profile": {
       "外观": "宽松廓形（Oversize）/ 无缝一体织 / 多口袋工装",
       "成分": "再生 PET 面料 / 有机棉 GOTS / 莱卡弹力纤维 / Cordura",
@@ -50,45 +50,45 @@
       "欧盟 REACH 法规限制有害化学物 → 驱动 帽子 供应链合规升级",
       "欧盟 CE 标志强制准入 → 帽子 出口需通过合规认证",
       "欧亚 EAC (CU TR) 认证 → 俄罗斯/中亚 5 国 帽子 通关",
-      "海外社媒「apparel #fyp」增速 254% 领跑 → 帽子社媒种草热度爆发"
+      "海外社媒「fashion industry report」增速 240% 领跑 → 帽子社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
+        "platform": "google",
+        "kw": "fashion industry report",
+        "growth": 239.5,
+        "vol": "149K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "youtube",
+        "kw": "apparel factory tour",
+        "growth": 233.0,
+        "vol": "506K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
         "platform": "tiktok",
-        "kw": "apparel #fyp",
-        "growth": 254.5,
-        "vol": "638K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "x",
-        "kw": "fashion analyst",
-        "growth": 240.5,
-        "vol": "323K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "instagram",
-        "kw": "fashion aesthetic",
-        "growth": 236.0,
-        "vol": "394K",
-        "hits": 0
-      },
-      {
-        "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "fashion b2b export",
-        "growth": 219.0,
+        "kw": "apparel trending now",
+        "growth": 221.0,
+        "vol": "93K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "clothing wholesale supplier",
-        "growth": 147.5,
+        "growth": 182.5,
+        "hits": 0
+      },
+      {
+        "dim": "搜索",
+        "source": "Google Trends",
+        "kw": "apparel market 2026",
+        "growth": 172.5,
         "hits": 0
       },
       {
@@ -100,9 +100,9 @@
       },
       {
         "dim": "媒体",
-        "title": "State of Fashion 2027: Designing the next wave of growth - McKinsey & Company",
-        "source": "McKinsey & Company",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ndVBlLTlsYy1uTjJ3eWhmWXRPcHYyckpRM0hHMnJieUR0UnF5UGNjczZOTDNuTVI2Z3lIUEZpektKamtkdXEyY204dVlJQ09wVGpkTG5kM1ZibVpzNXU4MXNZSmxRZkpFYjUxQlJsdjVhNTFoTV9QREZodWU?oc=5",
+        "title": "Tariffs, tensions and trade: India's T&A industry fights back - Fibre2Fashion",
+        "source": "Fibre2Fashion",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbmt0YmlWeGhCRER2M0U3T1RiWWFiTFdQSklWY004ZXpyWkp5MURDR1djVmFXVHJyZC1uUjFZc0M0dkpERWdUTllOeFR3Q0NPVnpnOXpjdkk1azk4UmZ0OTZLTTVEbzhsRGRQbG5tcTltSUhQemUyRWJrRjVBODB3bTY5UGxhVk9Zb2FJdDNKX3h4Y1kwMUdCQXUyeVRzRlVrU2kya1lFT1ZpaWJwenpBTEpvYnRtUjB6QkVOdGtnWVY2dUNIVDh1eUpB?oc=5",
         "hits": 0
       },
       {
@@ -125,7 +125,7 @@
       }
     ],
     "domain": "apparel_fashion",
-    "generated_at": "2026-12-12",
+    "generated_at": "2026-12-13",
     "l1_ref": "服装及配饰"
   }
 }
