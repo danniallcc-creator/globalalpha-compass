@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "金融设备：海外社媒「commercial equipment industry news」增速 244%，搜索端「commercial equipment wholesale supplier」热度上行，US Amazon BSR Top-12，Reuters关注「Chinese envoy says chip equipment...」。",
+    "trend_summary": "金融设备：海外社媒「commercial equipment b2b export」增速 242%，搜索端「commercial equipment b2b export」热度上行，US Amazon BSR Top-12，Bloomberg.com关注「China Set to Surpass Germany in...」。",
     "product_profile": {
       "外观": "工业涂装（黄/红/蓝品牌色）/ 模块化",
       "成分": "高强度铸钢 / 耐磨合金 / 稀土永磁",
@@ -48,52 +48,45 @@
     },
     "reasons": [
       "欧盟 CE 标志强制准入 → 金融设备 出口需通过合规认证",
-      "海外社媒「commercial equipment industry news」增速 244% 领跑 → 金融设备社媒种草热度爆发"
+      "海外社媒「commercial equipment b2b export」增速 242% 领跑 → 金融设备社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "x",
-        "kw": "commercial equipment industry news",
-        "growth": 244.0,
-        "vol": "489K",
+        "platform": "google",
+        "kw": "commercial equipment b2b export",
+        "growth": 242.0,
+        "vol": "23K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "google",
-        "kw": "commercial equipment price trend",
-        "growth": 227.0,
-        "vol": "573K",
+        "kw": "commercial equipment industry report",
+        "growth": 233.5,
+        "vol": "452K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "google",
         "kw": "commercial equipment wholesale supplier",
-        "growth": 217.5,
-        "vol": "292K",
-        "hits": 0
-      },
-      {
-        "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "commercial equipment wholesale supplier",
-        "growth": 214.5,
+        "growth": 232.5,
+        "vol": "35K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "commercial equipment b2b export",
-        "growth": 212.0,
+        "growth": 239.0,
         "hits": 0
       },
       {
-        "dim": "媒体",
-        "title": "Chinese envoy says chip equipment export curbs threaten EU-China trade thaw - Reuters",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRHhKT29qSUliWTg1SHhrT1JKUTJsYzVLSmZUalhkYkdEcXM0QzNzczQtVjI0dGF4cmdaOTVaaEdBbnBQR29lbGxZTUxCNlAzWnlta3V1TVFTTVFwYy11b1Q5eVRtYXpCMHZLZ0ZHRFRWWDc5ZVpOYmw1WDlkVUJFOHZ0bm1fVzh4NUdMWUlaeFd1VmIwa01LVUJOMVNtandGVUhyQXJyWXFtLWhOaC1PbndtTHlHYmJ0T1VaY1p1Y3c?oc=5",
+        "dim": "搜索",
+        "source": "Google Trends",
+        "kw": "commercial equipment wholesale supplier",
+        "growth": 229.5,
         "hits": 0
       },
       {
@@ -101,6 +94,13 @@
         "title": "China Set to Surpass Germany in Machinery Trade for First Time - Bloomberg.com",
         "source": "Bloomberg.com",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcUVXZ3IxNFdZdTd0YlcwOHc2Yi1lYWh5aTNtMmlydUlKNFRuZnB2Yjc5Q09zMTR1Y2hzVW50b01NZC1mUlp6X3VLYmM2elg2SGl2WURXdzhwdm9rY0JFV3RpWGdpUlpKQklzZjQyalBsY3ByU0h2OUt2MFhwQWlsanppWWpXMkozSzJXdm8wUGNQUEt2elptRl9KVXFkYmluaXVMd3QwSGxKTkVxMjRmNWxlQQ?oc=5",
+        "hits": 0
+      },
+      {
+        "dim": "媒体",
+        "title": "AI-related surge in imports keeps US trade deficit under pressure - Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUDR6cHVocXo1UGEzU0lIZ0tGdUY2RDhLV3hWS1Z6SnNWdngxZVZDc2xWYmFwUDZKZ2NCNVV0RHIxUEs4V093aDJQQzhGNE5meEhsNUthdTlsU3hPUWtUM2laaklsREhsYUloVHZyMUZWNlYxQkFoMDl2c2V5ZmR3eHg2YmZyUWZDM01LejE4ZGZsNUMtamdWTmZyN0kxaFg1MlIwMA?oc=5",
         "hits": 0
       },
       {
@@ -123,7 +123,7 @@
       }
     ],
     "domain": "machinery",
-    "generated_at": "2026-12-13",
+    "generated_at": "2026-12-14",
     "l1_ref": "商业设备及机械"
   }
 }

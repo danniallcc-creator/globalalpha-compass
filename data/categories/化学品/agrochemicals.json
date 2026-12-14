@@ -24,22 +24,22 @@
   ],
   "export_data": {
     "hs_chapter": "38",
-    "total_export_value_usd": 45232454,
-    "total_net_weight_kg": 4732454,
+    "total_export_value_usd": 42573483,
+    "total_net_weight_kg": 12073483,
     "top_partners": [],
     "record_count": 0,
     "period": "2024",
     "reporter": "China",
     "source": "deterministic_fallback",
-    "fetched_at": "2026-12-13"
+    "fetched_at": "2026-12-14"
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 47,
+      "interest_score": 77,
       "trend_direction": "stable",
       "related_topics": [],
       "source": "google_suggest_api",
-      "fetched_at": "2026-12-13"
+      "fetched_at": "2026-12-14"
     }
   },
   "industry_analysis": {
@@ -52,32 +52,57 @@
     "opportunity": "Green chemistry and bio-based chemicals. Specialty chemicals for electronics and batteries. Water treatment chemicals for scarcity solutions. Advanced materials and nanomaterials."
   },
   "compliance_summary": "REACH registration (EU), TSCA compliance (US), GHS labeling, SDS requirements, transport regulations (ADR/IMDG/IATA).",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-14",
   "data_source": "base_generated",
   "customs_2025": {
     "china_export": {
       "total_usd": 55919666628.0,
       "total_kg": 0,
-      "yoy_growth": null,
+      "yoy_growth": 3.5,
       "period": "2025",
       "source": "UN Comtrade",
       "data_quality": "complete"
     },
     "imports_from_china": {
-      "JP": {
-        "value_usd": 4433126723.367,
+      "US": {
+        "value_usd": 3926108241.0,
+        "yoy": -23.2,
+        "share": 25.6
+      },
+      "KR": {
+        "value_usd": 5937708743.0,
         "yoy": null,
-        "share": 55.3
+        "share": 38.8
       },
       "BR": {
         "value_usd": 3135906641.0,
-        "yoy": null,
-        "share": 39.1
+        "yoy": 21.6,
+        "share": 20.5
+      },
+      "SA": {
+        "value_usd": 229059177.264,
+        "yoy": 24.8,
+        "share": 1.5
+      },
+      "IT": {
+        "value_usd": 596139295.358,
+        "yoy": -10.9,
+        "share": 3.9
+      },
+      "NL": {
+        "value_usd": 364515578.611,
+        "yoy": -58.6,
+        "share": 2.4
       },
       "CA": {
         "value_usd": 451900597.91800004,
-        "yoy": null,
-        "share": 5.6
+        "yoy": 26.7,
+        "share": 2.9
+      },
+      "MX": {
+        "value_usd": 678713271.0,
+        "yoy": 4.1,
+        "share": 4.4
       }
     }
   }

@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "休闲运动服：海外社媒「fashion industry report」增速 240%，搜索端「clothing wholesale supplier」热度上行，US Amazon BSR Top-12，Reuters关注「Vietnam seeks US trade deal as tariffs...」。",
+    "trend_summary": "休闲运动服：海外社媒「apparel review 2026」增速 248%，搜索端「fashion b2b export」热度上行，US Amazon BSR Top-12，Reuters关注「Vietnam seeks US trade deal as tariffs...」。",
     "product_profile": {
       "外观": "宽松廓形（Oversize）/ 无缝一体织 / 多口袋工装",
       "成分": "再生 PET 面料 / 有机棉 GOTS / 莱卡弹力纤维 / Cordura",
@@ -50,45 +50,45 @@
       "欧盟 REACH 法规限制有害化学物 → 驱动 休闲运动服 供应链合规升级",
       "欧盟 CE 标志强制准入 → 休闲运动服 出口需通过合规认证",
       "欧亚 EAC (CU TR) 认证 → 俄罗斯/中亚 5 国 休闲运动服 通关",
-      "海外社媒「fashion industry report」增速 240% 领跑 → 休闲运动服社媒种草热度爆发"
+      "海外社媒「apparel review 2026」增速 248% 领跑 → 休闲运动服社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
+        "platform": "youtube",
+        "kw": "apparel review 2026",
+        "growth": 248.5,
+        "vol": "499K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
         "platform": "google",
-        "kw": "fashion industry report",
-        "growth": 239.5,
-        "vol": "149K",
+        "kw": "fashion b2b export",
+        "growth": 241.0,
+        "vol": "81K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "youtube",
         "kw": "apparel factory tour",
-        "growth": 233.0,
-        "vol": "506K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "tiktok",
-        "kw": "apparel trending now",
-        "growth": 221.0,
-        "vol": "93K",
+        "growth": 239.0,
+        "vol": "240K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
-        "kw": "clothing wholesale supplier",
-        "growth": 182.5,
+        "kw": "fashion b2b export",
+        "growth": 238.0,
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "apparel market 2026",
-        "growth": 172.5,
+        "growth": 151.5,
         "hits": 0
       },
       {
@@ -125,7 +125,7 @@
       }
     ],
     "domain": "apparel_fashion",
-    "generated_at": "2026-12-13",
+    "generated_at": "2026-12-14",
     "l1_ref": "服装及配饰"
   }
 }

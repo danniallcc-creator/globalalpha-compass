@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "APP开发：海外社媒「software outsourcing b2b export」增速 250%，搜索端「software outsourcing b2b export」热度上行，US Amazon BSR Top-12，Sandler, Travis & Rosenberg, P.A.关注「Defense Export Controls to be Further...」。",
+    "trend_summary": "APP开发：海外社媒「tech service supply chain」增速 246%，搜索端「tech service wholesale supplier」热度上行，US Amazon BSR Top-12，Yahoo Finance关注「US trade deficit topped $120 billion in...」。",
     "product_profile": {
       "外观": "根据目标市场偏好定制（简约/工业风/彩色）",
       "成分": "符合目标市场合规要求（REACH/RoHS/FDA 等）",
@@ -48,52 +48,45 @@
     },
     "reasons": [
       "欧盟 CE 标志强制准入 → APP开发 出口需通过合规认证",
-      "海外社媒「software outsourcing b2b export」增速 250% 领跑 → APP开发社媒种草热度爆发"
+      "海外社媒「tech service supply chain」增速 246% 领跑 → APP开发社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "google",
-        "kw": "software outsourcing b2b export",
-        "growth": 250.0,
-        "vol": "542K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "tiktok",
-        "kw": "tech service tiktok made me buy",
-        "growth": 249.5,
-        "vol": "347K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
         "platform": "x",
-        "kw": "tech service analyst",
-        "growth": 249.5,
-        "vol": "78K",
+        "kw": "tech service supply chain",
+        "growth": 246.5,
+        "vol": "525K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "instagram",
+        "kw": "tech service #trending",
+        "growth": 238.5,
+        "vol": "685K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "youtube",
+        "kw": "tech service tutorial",
+        "growth": 237.5,
+        "vol": "742K",
+        "hits": 0
+      },
+      {
+        "dim": "搜索",
+        "source": "Google Trends",
+        "kw": "tech service wholesale supplier",
+        "growth": 146.5,
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "software outsourcing b2b export",
-        "growth": 247.0,
-        "hits": 0
-      },
-      {
-        "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "tech service market 2026",
-        "growth": 243.5,
-        "hits": 0
-      },
-      {
-        "dim": "媒体",
-        "title": "Defense Export Controls to be Further Eased - Sandler, Travis & Rosenberg, P.A.",
-        "source": "Sandler, Travis & Rosenberg, P.A.",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdzV1VUdweEMycUcxRUNMeERxdTlQeGl5RjNiVFQ1WXpxRFUzb1ZTM0dQN3VOWlUycXdwekRvRlhWY1pMRzBuNjlLNHBQY1IwRlhudTIyVWlwVnQ3Z0N4R0JrUllNTi0waWEyVzlhS2hJYmdpZGRoWmladzJpME9CbDE0LUR2QWJQOHR5QUJJMHQ5UWFFOC0ydks5SjFyaVE5SDVoR0Foend6OEcwckxiMXczcVB1Zw?oc=5",
+        "growth": 146.0,
         "hits": 0
       },
       {
@@ -101,6 +94,13 @@
         "title": "US trade deficit topped $120 billion in October, a 19-month high - Yahoo Finance",
         "source": "Yahoo Finance",
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNDc4b3BvY2o4MXVBZjFiVUJQV0V6WjZRMlBQa2tpbU1oTWZpXzNlUHpsbHhpdTZmcko3YUdpcUJNTTZleTlsUUZCNVM1a2FPYy1rQ1pQR3Fkc2JEMHE0Q0MwZTdrSU42Uk83RV9EbXVkRC1vcW1TaGJtN3JaanIwZ1Q5Yk5QcVNpQWhERzdIaERFSjdfa1VrWHBaaGZjTDNvQVlEVEs4VXdyOGVQN1RHNDJuM0FvLXhvRlhr?oc=5",
+        "hits": 0
+      },
+      {
+        "dim": "媒体",
+        "title": "What’s happening this week in economics? - Deloitte",
+        "source": "Deloitte",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcV9VYnV0R0RPcWN0d2g1SHJIVlNmaVA1TV9nXzRKdVlFcWtSMjQ1T1B0djE4dDNRanZvSVFGX0ZBNUd6cnZkVnAtenFuMnFzdU9zYzg5cFdkTVRxU1F5YVVXVFhVWGdhd2RsTDBkNS1Xcm9ub1FnMFp5NnB3WVBYa3JJa1FVbG5IT0ZRRHphTUhtNThkenVJS1ZrdWNDdw?oc=5",
         "hits": 0
       },
       {
@@ -123,7 +123,7 @@
       }
     ],
     "domain": "generic",
-    "generated_at": "2026-12-13",
+    "generated_at": "2026-12-14",
     "l1_ref": "开发与技术服务"
   }
 }
