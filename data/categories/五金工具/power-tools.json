@@ -35,9 +35,10 @@
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 60,
+      "interest_score": 40,
       "trend_direction": "up",
-      "source": "deterministic_fallback",
+      "related_topics": [],
+      "source": "google_suggest_api",
       "fetched_at": "2026-12-14"
     }
   },
@@ -57,22 +58,22 @@
     "article_count": 5,
     "sentiment": {
       "overall": "neutral",
-      "positive_pct": 20.0,
+      "positive_pct": 40.0,
       "negative_pct": 0.0,
-      "neutral_pct": 80.0,
+      "neutral_pct": 60.0,
       "articles_analyzed": 5
     },
     "top_headlines": [
       "US trade gap in goods balloons to nearly $150B as demand for AI equipment booms - New York Post",
       "Home Depot Valuation Looks Expensive: Opportunity or Warning Sign? - TradingView",
-      "Tools Market in Spain: Size, Trends and Forecast to 2035 - IndexBox",
       "Japan seeks comment by Dec 24 on how carbon costs enter baseload power price caps - Tokyo Brief",
+      "Heavy Duty Reciprocating Saw Market To 2035: Construction Demand Supports Growth - News and Statisti",
       "Primer: Nichiden Corp (9902 JP) - Dec 2026 - Smartkarma"
     ],
     "source_urls": [
       "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeHFPUm1xbDNtUUVqX01OcnBHMnozTC15SVc3dmxrNXQ5R0hORXN1QU1PVnBhSlZKaTNRSHFVQjVUaEhSYzVEYVY1RE1XTzNxZDMtU0VTSU9lZWJXbkFPdHk0OEVrNjlnaEpEYTc3MVV6bTJYVG5GdE42LWNvMFVCOTNUUG9UYmp0eUs5NHNiT0ZHTmRnRG5mcnJ4N1ZmZ3o2ZTdZTGtMYUJKVzRvdjgwMjgtZUpMR2E1TWc?oc=5",
       "https://news.google.com/rss/articles/CBMivAFBVV95cUxORmlfNG42eXpBd0RNd256aWFlUl9HMm5tM0QxUEpXT3BDbjY2UmU1WHRrOE5yQjRYQVd6TlJTOWlLM1BfcGY1Z1VtZVRyTktUWG5YSnZRMm5OQlcxTmIzWUo5QmRETkd2M185UGh6UFg4eE9DYlRsNldnNVRESkhZVHJnc0xSTGY3YnRTQWtXNGw4Y2Fyd2dnWUlOSkFnMWJXTUtiVWVweE9xY0JlNmwwTS1JSEwwTFZUWVlBUA?oc=5",
-      "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSUZ4RkxSU3hSR1NheWNhd213VTY2S3dWczRla2ZocGVjOEZzd2NKT1RIUHhob0hGQzVrNGltR0J0c1lKa0V6LWZNbDc2U2Q4QVNORzZGeTc3X3lId0M5SlpQSzMyWjVBa1h5dXZKYnBzX3g4Qm5VcFVZQy1IaTNhZXRFM3N0SG8yc1FhcFpRTi1EcnlYSWMw?oc=5"
+      "https://news.google.com/rss/articles/CBMijAFBVV95cUxQd2k4aGxKQTBuQTFkWXhmVmY5VmRsbEU3QnJfa1g0SFY5UEQ2MFl3V0hRck4zaFJhUktXQngyVndZN0ItYlFIMDFGSk9fd3NGellHSVZWNHVxZWdmUGdvcW9tcDJiZFRwSHZBVTd0em5YSU01TEZCLXVuMDltRmUyQkV1dUJzcV9jSnpoaQ?oc=5"
     ],
     "fetched_at": "2026-12-14"
   },
@@ -96,54 +97,54 @@
         "platform": "YouTube",
         "trending_keywords": [
           {
-            "keyword": "kings vs pelicans",
-            "volume": "500+",
-            "growth": 51.5
-          },
-          {
-            "keyword": "jim kelly",
-            "volume": "10000+",
-            "growth": 29.2
-          },
-          {
-            "keyword": "pelicans",
-            "volume": "2000+",
-            "growth": 76.2
-          },
-          {
-            "keyword": "joe brady",
-            "volume": "1000+",
-            "growth": 127.3
-          },
-          {
-            "keyword": "gilded age season 4 episode 8",
-            "volume": "5000+",
-            "growth": 115.6
-          },
-          {
-            "keyword": "jj watt",
-            "volume": "1000+",
-            "growth": 106.3
-          },
-          {
-            "keyword": "spurs game tonight",
-            "volume": "1000+",
-            "growth": 64.3
-          },
-          {
-            "keyword": "roberto alvarado",
-            "volume": "500+",
-            "growth": 128.7
-          },
-          {
-            "keyword": "nicolas ibañez",
+            "keyword": "avengers endgame",
             "volume": "200+",
-            "growth": -5.9
+            "growth": 118.5
           },
           {
-            "keyword": "diego campillo",
+            "keyword": "kick",
+            "volume": "1000+",
+            "growth": 128.9
+          },
+          {
+            "keyword": "internet outage",
+            "volume": "200+",
+            "growth": 27.9
+          },
+          {
+            "keyword": "new orleans pelicans vs sacramento kings",
+            "volume": "10000+",
+            "growth": 39.4
+          },
+          {
+            "keyword": "trump news",
+            "volume": "5000+",
+            "growth": 49.9
+          },
+          {
+            "keyword": "instagram crash",
             "volume": "500+",
-            "growth": 51.8
+            "growth": 128.8
+          },
+          {
+            "keyword": "willer ditta",
+            "volume": "1000+",
+            "growth": 125.9
+          },
+          {
+            "keyword": "jordan carrillo",
+            "volume": "200+",
+            "growth": 88.0
+          },
+          {
+            "keyword": "bills nfl standings",
+            "volume": "200000+",
+            "growth": 107.5
+          },
+          {
+            "keyword": "la granja vip",
+            "volume": "500+",
+            "growth": 47.4
           }
         ],
         "business_opportunity": "YouTube平台\"Power Tools\"相关搜索趋势上升，跨境电商卖家可关注该品类的选品和营销布局机会",
@@ -194,17 +195,17 @@
         "trending_keywords": [
           {
             "keyword": "#ToolTok",
-            "volume": "15B views",
+            "volume": "46B views",
             "growth": 15.1
           },
           {
             "keyword": "#DIYProjects",
-            "volume": "29B views",
+            "volume": "30B views",
             "growth": 10.6
           },
           {
             "keyword": "#WorkshopSetup",
-            "volume": "26B views",
+            "volume": "33B views",
             "growth": 129.7
           }
         ],
@@ -228,18 +229,6 @@
         "source": "Sandler, Travis & Rosenberg, P.A."
       },
       {
-        "title": "Strip Presidents of Their Tariff Power - Cato Institute",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBLT25Ma1BJX1FEMTNaNXNXUUZlLWw1U1EwVEdlbm5JaHBFM1F6eHlGZFB5Mk1oYWphWDFGeVdMMTE5S0VUUTVJWVc0Q2w1NTNLY05HMFpZY3VQU1AyTC1obnFDUlJHUEFnSnJuVzUzM01NM1htVlE?oc=5\" target=\"_blank\">Strip Presidents of Their Tariff Power</a>&nbsp;&nbsp;<font color=\"#",
-        "country": "Unknown",
-        "policy_type": "tariff",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "direct",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLT25Ma1BJX1FEMTNaNXNXUUZlLWw1U1EwVEdlbm5JaHBFM1F6eHlGZFB5Mk1oYWphWDFGeVdMMTE5S0VUUTVJWVc0Q2w1NTNLY05HMFpZY3VQU1AyTC1obnFDUlJHUEFnSnJuVzUzM01NM1htVlE?oc=5",
-        "published": "Thu, 10 Dec 2026",
-        "source": "Cato Institute"
-      },
-      {
         "title": "Data center regulations find support at Oregon Business Leadership Summit - Oregon Public Broadcasting - OPB",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPYUktWXNhZ2lxcDcyNXVMNG1Bd202a1NuMmlHSTB6aGpuQWZlQTNZcGxzZnFOVVU0dmRlX0ZmZUlkeEctU3NIQVZWZG1RaGZVR29MNGlHSVBwSXRBd1dxZ2RacGZ1anFiaDhzMWtLV3dHVy00RVdZWXZ1dG9hYms0QkFKYWdBa1Rrdlg3LXJrSW1CVk15elFWVEJnQlI?oc=5\" target=\"_blank\">Data center regu",
         "country": "US",
@@ -252,18 +241,6 @@
         "source": "Oregon Public Broadcasting - OPB"
       },
       {
-        "title": "What the Blue Wave Means for AI Policy - Lawfare",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxPQWd2cWhoTTFROU9JdWxFQnYwSnhDV3ZScUgyb0pGalNXd2E2Z0FsSVZzY2VEZHAxNEJRMG5kdGdFb2pUN285MDlWd3hTSExNWGNObmxua3p4bUNjLS1BWGNoRUJaU0xYODdWQ1hTRzVndDNqNUQ2NFVLVkcxcl9Qag?oc=5\" target=\"_blank\">What the Blue Wave Means for AI Policy</a>&nbsp;&nbsp",
-        "country": "Unknown",
-        "policy_type": "compliance",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQWd2cWhoTTFROU9JdWxFQnYwSnhDV3ZScUgyb0pGalNXd2E2Z0FsSVZzY2VEZHAxNEJRMG5kdGdFb2pUN285MDlWd3hTSExNWGNObmxua3p4bUNjLS1BWGNoRUJaU0xYODdWQ1hTRzVndDNqNUQ2NFVLVkcxcl9Qag?oc=5",
-        "published": "Mon, 07 Dec 2026",
-        "source": "Lawfare"
-      },
-      {
         "title": "The Narrowing: Stenosis Nation - The Library of Economics and Liberty",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE9JZ180Mm9oRzNBSG1HUmtVYkg4aTdkYjdDSENsVVU1UV9sWmFGalJuNEdXbFA0Q3pCNUt6Vm9xaTFUNDI5M3F0LVJlWm9fWW1iVWotbnowTDBXX05nWHM4aFkydlJKT0pCZU5Nd19n?oc=5\" target=\"_blank\">The Narrowing: Stenosis Nation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Library",
         "country": "Unknown",
@@ -274,6 +251,18 @@
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JZ180Mm9oRzNBSG1HUmtVYkg4aTdkYjdDSENsVVU1UV9sWmFGalJuNEdXbFA0Q3pCNUt6Vm9xaTFUNDI5M3F0LVJlWm9fWW1iVWotbnowTDBXX05nWHM4aFkydlJKT0pCZU5Nd19n?oc=5",
         "published": "Fri, 11 Dec 2026",
         "source": "The Library of Economics and Liberty"
+      },
+      {
+        "title": "What the Blue Wave Means for AI Policy - Lawfare",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxPQWd2cWhoTTFROU9JdWxFQnYwSnhDV3ZScUgyb0pGalNXd2E2Z0FsSVZzY2VEZHAxNEJRMG5kdGdFb2pUN285MDlWd3hTSExNWGNObmxua3p4bUNjLS1BWGNoRUJaU0xYODdWQ1hTRzVndDNqNUQ2NFVLVkcxcl9Qag?oc=5\" target=\"_blank\">What the Blue Wave Means for AI Policy</a>&nbsp;&nbsp",
+        "country": "Unknown",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQWd2cWhoTTFROU9JdWxFQnYwSnhDV3ZScUgyb0pGalNXd2E2Z0FsSVZzY2VEZHAxNEJRMG5kdGdFb2pUN285MDlWd3hTSExNWGNObmxua3p4bUNjLS1BWGNoRUJaU0xYODdWQ1hTRzVndDNqNUQ2NFVLVkcxcl9Qag?oc=5",
+        "published": "Mon, 07 Dec 2026",
+        "source": "Lawfare"
       },
       {
         "title": "What are EU plans to cut high-risk reliance on countries like China? - Reuters",
@@ -300,18 +289,6 @@
         "source": "Atlantic Council"
       },
       {
-        "title": "United Kingdom - Economy, Trade, Manufacturing - Britannica",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOczNVUHEwRDVqQk1ha1JfbFlmb21kelpXWjFrUWVKdXl6VDV4NTNraGF3VW9zU0VUaXNFcDNzeks1Q3RQbm9QSGlVUUl3RVByZjV5Y2I3RjVZUy1FNU05SVQwclp0QQ?oc=5\" target=\"_blank\">United Kingdom - Economy, Trade, Manufacturing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Brita",
-        "country": "Unknown",
-        "policy_type": "compliance",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOczNVUHEwRDVqQk1ha1JfbFlmb21kelpXWjFrUWVKdXl6VDV4NTNraGF3VW9zU0VUaXNFcDNzeks1Q3RQbm9QSGlVUUl3RVByZjV5Y2I3RjVZUy1FNU05SVQwclp0QQ?oc=5",
-        "published": "Fri, 11 Dec 2026",
-        "source": "Britannica"
-      },
-      {
         "title": "Ayça Özbay: EU's new export regulations could reshape global scrap trade in 2027 - SteelOrbis",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdV83cFJza296OGxWY0xyYU5JYndfVTZrUVRCVzB2Y3cxaVJiNDBoTkdUSjE0dFRsVk1fYUpmRnpPNlFXWkZ3V2t2YmFpM3Rfd0VfRmxtbzJYOTZXcWNtUTdHY0NJQVRtSXhCNVg4SF9SbVRCcjFseVp6RWh5dTJMMS1xTmlFYmZaRmtsZnlwZmEtN215azE3aHJYSVlnYjZ5dWNZWTc0cUdzRFlUVVJ2UWxjdXRKOVdDRF",
         "country": "US",
@@ -324,6 +301,18 @@
         "source": "SteelOrbis"
       },
       {
+        "title": "United Kingdom - Economy, Trade, Manufacturing - Britannica",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOczNVUHEwRDVqQk1ha1JfbFlmb21kelpXWjFrUWVKdXl6VDV4NTNraGF3VW9zU0VUaXNFcDNzeks1Q3RQbm9QSGlVUUl3RVByZjV5Y2I3RjVZUy1FNU05SVQwclp0QQ?oc=5\" target=\"_blank\">United Kingdom - Economy, Trade, Manufacturing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Brita",
+        "country": "Unknown",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOczNVUHEwRDVqQk1ha1JfbFlmb21kelpXWjFrUWVKdXl6VDV4NTNraGF3VW9zU0VUaXNFcDNzeks1Q3RQbm9QSGlVUUl3RVByZjV5Y2I3RjVZUy1FNU05SVQwclp0QQ?oc=5",
+        "published": "Fri, 11 Dec 2026",
+        "source": "Britannica"
+      },
+      {
         "title": "US-Mexico Brokers Adapt to Mexico’s 2026 Digital Customs Mandates - Mexico Business News",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPNjhyTVJ5Wk5mNHdueTNWVGYwbUlfcEl4ZldoUVF5RHpxeDBqLS04SWVWWU9xbG5MNmItQWxnXzU0eW1PZ251ZVBRLVBPMk1YaXNSVEN2TlhPUDNvR0ZRSExWRHJEYnhyZWNyNXY1QWhiaEZ6NWhpeVh1NEJlTUpDXzRORkFHMV9jai1jYkl6OXNHMEZlWkE3MVhhdFRzWjNUdEhuVk96V1hLd0MxVmlpLXc3U0N0dw?oc=",
         "country": "US",
@@ -334,6 +323,18 @@
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNjhyTVJ5Wk5mNHdueTNWVGYwbUlfcEl4ZldoUVF5RHpxeDBqLS04SWVWWU9xbG5MNmItQWxnXzU0eW1PZ251ZVBRLVBPMk1YaXNSVEN2TlhPUDNvR0ZRSExWRHJEYnhyZWNyNXY1QWhiaEZ6NWhpeVh1NEJlTUpDXzRORkFHMV9jai1jYkl6OXNHMEZlWkE3MVhhdFRzWjNUdEhuVk96V1hLd0MxVmlpLXc3U0N0dw?oc=5",
         "published": "Fri, 11 Dec 2026",
         "source": "Mexico Business News"
+      },
+      {
+        "title": "Can Recycling Fuel Help America Realize its Nuclear Ambitions? - SupplyChainBrain",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPT0hWSGFwZVhlWmpKMW9nZkhsQVBlQllNZXJXdjZFd2NrZ20zeTZqR0xtRGJ2QVI2US1LdGFzU1V5TVE3VnpJalRkbTVJVGstLVY5YlF2SGlub01EN3UxaVBlY2hwLVhqMWE4UmtYVFlVOWRzQ0FUYk96NVJ3dzVzZ1lIN3dhR1pOXzVYX0NGRHpObHYtWlJqa1dCUXp4TG5IdV9vUWVJS3pVQUVzcHgxd2xlWXctV3JKen",
+        "country": "US",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPT0hWSGFwZVhlWmpKMW9nZkhsQVBlQllNZXJXdjZFd2NrZ20zeTZqR0xtRGJ2QVI2US1LdGFzU1V5TVE3VnpJalRkbTVJVGstLVY5YlF2SGlub01EN3UxaVBlY2hwLVhqMWE4UmtYVFlVOWRzQ0FUYk96NVJ3dzVzZ1lIN3dhR1pOXzVYX0NGRHpObHYtWlJqa1dCUXp4TG5IdV9vUWVJS3pVQUVzcHgxd2xlWXctV3JKenpjZUZnbU8?oc=5",
+        "published": "Thu, 10 Dec 2026",
+        "source": "SupplyChainBrain"
       }
     ],
     "country_summary": {
@@ -347,7 +348,6 @@
       "Unknown": {
         "trend": "neutral",
         "key_policies": [
-          "tariff",
           "compliance"
         ],
         "impact": "neutral"
