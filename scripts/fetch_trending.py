@@ -2872,6 +2872,223 @@ def load_freight_manual():
         return {}
 
 
+# ============================================================
+# SSE 官方「运价 / 租金 / 准班率」明细表
+# 与综合指数同源（上海航运交易所官网，免费、无需 Key），但给的是真实金额：
+#   cdfi  中国进口干散货程租运价  美元/吨      fdi   期租租金 TCE  美元/天
+#   ctfi  中国进口原油运价        美元/吨/WS    cbofi/cbgfi/cctfi 沿海运价 元/吨
+#   gcspi 全球集装箱班轮准班率    %
+# 各页表头与列序不一致，因此按页写小解析器；解析不出数值就返回空，不补估算值。
+# ============================================================
+SSE_PAGE_FOOT = {
+    'ctfi': 'WS 点数为 Worldscale 百分比，TCE 为标准航速等价期租租金，均按官网原表口径直接搬运，未做换算。',
+    'fdi': '期租租金为航次期租（TCE）报价，单位美元/天；同页另有程租运价（美元/吨），与 CDFI 同源。',
+    'cdfi': '运价为该航线典型船型的程租单位运费（美元/吨），货量栏为官方案例载货量。',
+}
+
+
+_NUM_CELL_RE = re.compile(r'^-?\d+(?:\.\d+)?$')
+
+
+def _sse_table_date(rows):
+    """只认表头行里的日期（形如「本期2026-12-14」）。页面其他位置出现的日期多是导航或新闻日期。"""
+    for r in rows[:3]:
+        ds = re.findall(r'(20\d{2}-\d{2}-\d{2})', ' '.join(r))
+        if ds:
+            return ds[-1]
+    return None
+
+
+def _sse_page_date(html, rows):
+    """发布日期优先取表头；表头没有就取正文标题里的日期。
+    日期输入框的 placeholder 是"今天"，不是发布日期，必须先剔掉。"""
+    d = _sse_table_date(rows)
+    if d:
+        return d
+    txt = re.sub(r'<input[^>]*>', ' ', html or '')
+    txt = re.sub(r'<[^>]+>', ' ', txt)
+    m = re.search(r'20\d{2}-\d{2}-\d{2}', txt)
+    return m.group(0) if m else None
+
+
+def _parse_sse_unit_page(html, want_unit):
+    """行内含指定单位单元格：取该单元格之后的数值列（运价、涨跌）。"""
+    out = []
+    rows = _sse_tables(html)
+    as_of = _sse_page_date(html, rows)
+    for r in rows:
+        if len(r) < 3 or want_unit not in r:
+            continue
+        name = r[0]
+        if not name or name in ('航线', '航线/指数') or '指数' in name:
+            continue
+        ui = r.index(want_unit)
+        tail = [float(c) for c in r[ui + 1:] if _NUM_CELL_RE.match(c)]
+        if not tail:
+            continue
+        out.append({'name': name[:60], 'unit': want_unit, 'value': tail[0],
+                    'chg': tail[1] if len(tail) > 1 else None,
+                    'note': ' '.join(x for x in r[1:ui] if x)[:44], 'as_of': as_of})
+    return out
+
+
+def _parse_sse_coastal(html):
+    """沿海页：单位混在表头里，航线行的数值列依次为 运价(元/吨)、涨跌。"""
+    out = []
+    rows = _sse_tables(html)
+    as_of = _sse_page_date(html, rows)
+    for r in rows:
+        if len(r) < 3:
+            continue
+        head = r[0]
+        if not head or '指数' in head or head in ('航线', '航线/指数'):
+            continue
+        nums = [float(c) for c in r[1:] if _NUM_CELL_RE.match(c)]
+        if not nums:
+            continue
+        out.append({'name': head[:60], 'unit': '元/吨', 'value': nums[0],
+                    'chg': nums[1] if len(nums) > 1 else None,
+                    'note': ' '.join(x for x in r[1:] if not _NUM_CELL_RE.match(x))[:44],
+                    'as_of': as_of})
+    return out
+
+
+def _sse_route_label(head):
+    """SSE 航线名是「中文+英文」连写，截到中文段结尾。"""
+    m = re.match(r'^(.*?[\u4e00-\u9fff)\]])(?=\s*[A-Za-z])', head)
+    return (m.group(1) if m else head).strip()
+
+
+def _parse_sse_ctfi(html):
+    """CTFI 一个航线占多行（点 / WS / 美元每吨 / 美元每天），需沿用上一行航线名。"""
+    out = []
+    cur = None
+    rows = _sse_tables(html)
+    as_of = _sse_page_date(html, rows)
+    label_map = {'美元/吨': '运价 美元/吨', '美元/天(标准航速)': 'TCE 美元/天', 'WS': 'WS 点数'}
+    for r in rows:
+        if len(r) < 2:
+            continue
+        head = r[0]
+        if '—' in head and len(r) >= 6 and head != '综合指数':
+            cur = _sse_route_label(head)
+            nums = [float(c) for c in r if _NUM_CELL_RE.match(c)]
+            if nums:
+                out.append({'name': cur[:60], 'unit': '指数点', 'value': nums[0],
+                            'chg': nums[1] if len(nums) > 1 else None,
+                            'note': ' '.join(x for x in r[1:4] if x)[:44], 'as_of': as_of})
+            continue
+        if head in label_map and cur:
+            nums = [float(c) for c in r[1:] if _NUM_CELL_RE.match(c)]
+            if not nums:
+                continue
+            out.append({'name': cur[:60], 'unit': label_map[head], 'value': nums[0],
+                        'chg': nums[1] if len(nums) > 1 else None, 'note': '', 'as_of': as_of})
+    return out
+
+
+def _parse_sse_reliability(html):
+    """GCSPI：先是综合/分项准班率，再是分航线两列（到离港、收发货）。"""
+    overall, routes = [], []
+    in_routes = False
+    rows = _sse_tables(html)
+    as_of = _sse_page_date(html, rows)
+    for r in rows:
+        if not r:
+            continue
+        head = r[0]
+        if head == '航线' and any('准班率' in c for c in r):
+            in_routes = True
+            continue
+        if head in ('指数', '本期'):
+            continue
+        nums = [float(c) for c in r[1:] if _NUM_CELL_RE.match(c)]
+        if not nums:
+            continue
+        if not in_routes:
+            if '准班率' in head:
+                overall.append({'name': head.replace('(%)', '').replace('指数', ''), 'unit': '%',
+                                'value': nums[0], 'chg': nums[1] if len(nums) > 1 else None,
+                                'note': '全球汇总', 'as_of': as_of})
+        elif len(nums) >= 2 and '-' in head:
+            routes.append({'name': head, 'unit': '%', 'value': nums[0],
+                           'chg': nums[1] if len(nums) > 1 else None, 'note': '到离港', 'as_of': as_of})
+            if len(nums) >= 4:
+                routes.append({'name': head, 'unit': '%', 'value': nums[2], 'chg': nums[3],
+                               'note': '收发货', 'as_of': as_of})
+    return overall, routes
+
+
+def fetch_sse_rate_tables():
+    """抓 SSE 全部运价/租金/准班率明细。返回 (groups, status)。"""
+    groups, status = [], {}
+    simple = [('cdfi', '中国进口干散货运价指数 程租运价', '美元/吨', lambda h: _parse_sse_unit_page(h, '美元/吨')),
+              ('fdi', '远东干散货指数 期租租金 TCE', '美元/天', lambda h: _parse_sse_unit_page(h, '美元/天')),
+              ('ctfi', '中国进口原油运价指数 运价与 TCE', '美元/吨', _parse_sse_ctfi)]
+    for key, title, unit, fn in simple:
+        try:
+            resp = safe_get(SSE_INDEX_URL % key, timeout=15, retries=2)
+            if not resp or resp.status_code != 200:
+                status[key] = 'missing:http'
+                continue
+            recs = fn(resp.text)
+            if not recs:
+                status[key] = 'missing:parse'
+                print('  [WARN] SSE %s 页面结构变化，未解析到运价数值' % title)
+                continue
+            groups.append({'key': key, 'title': title, 'unit': unit, 'rows': recs,
+                           'as_of': recs[0].get('as_of'), 'source': '上海航运交易所官网',
+                           'foot': SSE_PAGE_FOOT.get(key, '')})
+            status[key] = 'live:sse-official'
+            print('  SSE %s: %d 条 (%s)' % (title, len(recs), recs[0].get('as_of')))
+        except Exception as e:
+            print('  [WARN] SSE %s failed: %s' % (key, e))
+            status[key] = 'missing'
+    try:
+        coastal, got = [], []
+        for page, tag in (('cbofi', '金属矿石'), ('cbgfi', '粮食'), ('cctfi_coastal', '成品油')):
+            resp = safe_get(SSE_INDEX_URL % page, timeout=15, retries=2)
+            if not resp or resp.status_code != 200:
+                continue
+            recs = _parse_sse_coastal(resp.text)
+            for rec in recs:
+                rec['note'] = (tag + ' ' + rec['note']).strip()
+            coastal += recs
+            if recs:
+                got.append(page)
+        if coastal:
+            groups.append({'key': 'coastal', 'title': '国内沿海散货与成品油运价', 'unit': '元/吨',
+                           'rows': coastal, 'as_of': coastal[0].get('as_of'),
+                           'source': '上海航运交易所官网'})
+            status['coastal'] = 'live:sse-official:' + '+'.join(got)
+            print('  SSE 国内沿海运价: %d 条' % len(coastal))
+        else:
+            status['coastal'] = 'missing'
+    except Exception as e:
+        print('  [WARN] SSE coastal rates failed: %s' % e)
+        status['coastal'] = 'missing'
+    try:
+        resp = safe_get(SSE_INDEX_URL % 'gcspi', timeout=15, retries=2)
+        if resp and resp.status_code == 200:
+            overall, routes = _parse_sse_reliability(resp.text)
+            if overall:
+                groups.append({'key': 'reliability', 'title': '全球集装箱班轮准班率 GCSPI', 'unit': '%',
+                               'rows': overall + routes, 'overall': overall, 'routes': routes,
+                               'as_of': overall[0].get('as_of'),
+                               'source': '上海航运交易所 GCSPI 全球班轮准班率指数'})
+                status['reliability'] = 'live:sse-official'
+                print('  SSE 准班率: 综合 %s%% / 分航线 %d 条' % (overall[0]['value'], len(routes)))
+            else:
+                status['reliability'] = 'missing:parse'
+                print('  [WARN] SSE 准班率页面结构变化，未解析到综合准班率')
+        else:
+            status['reliability'] = 'missing:http'
+    except Exception as e:
+        print('  [WARN] SSE reliability failed: %s' % e)
+        status['reliability'] = 'missing'
+    return groups, status
+
+
 def fetch_freight_pricing():
     """运价报价板数据。只接受真实/有出处的数值，其余为 None 且标记 missing。
     旧版 seeded_price() 伪随机报价已彻底移除。"""
@@ -2924,11 +3141,22 @@ def fetch_freight_pricing():
                                       'status': 'live' if val is not None else 'missing'}
             if val is not None:
                 live_count += 1
+    # SSE 官方明细：真实金额运价 + 期租租金 + 沿海运价 + 班轮准班率
+    sse_groups, sse_status = fetch_sse_rate_tables()
+    pricing['sse_rates'] = sse_groups
+    pricing['sse_status'] = sse_status
+    sse_live = sum(1 for g in sse_groups for r in (g.get('rows') or [])
+                   if isinstance(r.get('value'), (int, float)))
+    manual_total = sum(len(v) for v in FREIGHT_ROUTE_SCHEMA.values())
     pricing['rates'] = rates
     pricing['rates_meta'] = rates_meta
     pricing['coverage'] = {'live_routes': live_count,
-                           'total_routes': sum(len(v) for v in FREIGHT_ROUTE_SCHEMA.values()),
-                           'note': '未接入免费公开运价接口，可用 data/freight_manual.json 按周录入并注明出处'}
+                           'total_routes': manual_total,
+                           'sse_live_rows': sse_live,
+                           'note': '整箱美元报价、中欧班列、空运美元单价属授权口径（Drewry WCI / Freightos FBX / '
+                                   'TAC Index），免费公开渠道取不到，可用 data/freight_manual.json 按周录入并注明'
+                                   '出处与截止日期；另有上海航运交易所官方明细 %d 条已直接上线（程租运价、期租租金、'
+                                   '沿海运价、原油运价、班轮准班率）' % sse_live}
     return pricing
 
 

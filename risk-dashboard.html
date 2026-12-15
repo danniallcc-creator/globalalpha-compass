@@ -547,8 +547,13 @@ input[type=range]{accent-color:var(--c-cyan)}
       <div class="text-xs text-gray-400 mt-1">CCFI 出口集运运价指数</div>
       <div class="badge badge-neutral mt-2" id="k-ccfi-badge">加载中</div>
     </div>
+    <div class="card p-4 text-center">
+      <div class="text-2xl font-bold text-teal-300" id="k-reliability">--</div>
+      <div class="text-xs text-gray-400 mt-1">全球班轮准班率 (%)</div>
+      <div class="badge badge-neutral mt-2" id="k-reliability-badge">加载中</div>
+    </div>
   </div>
-  <p class="text-xs text-gray-500 mb-8">读数来源：SCFI / CCFI / CBFI 取自<b>上海航运交易所官网</b>公开指数（每周五发布，脚本每日抓取并核对上期值）；伦敦金 / DXY / USD-CNY 取自公开汇率接口实时值，VIX / 布伦特原油 / 美债10Y / 黄金 依次尝试 FRED → Yahoo → CNBC 公开行情 → 新浪 / CBOE / 腾讯（均免费、无需 Key），并校验行情日期，过期读数不采用；若某指标的所有免费源都被出口网络拦截，该卡显示「抓取源未返回」而不填估算值（可在仓库 Secrets 配置 Twelve Data 免费 Key 作为可选补源）。<b>「全球准班率」与「平均港口延误」已下架</b>：该两项仅有 Drewry / Sea-Intelligence / PortCast 等付费来源，IMF PortWatch 免费但仅提供逐港原始数据、无全球汇总口径，故不再以静态值占位。</p>
+  <p class="text-xs text-gray-500 mb-8">读数来源：SCFI / CCFI / CBFI 取自<b>上海航运交易所官网</b>公开指数（每周五发布，脚本每日抓取并核对上期值）；伦敦金 / DXY / USD-CNY 取自公开汇率接口实时值，VIX / 布伦特原油 / 美债10Y / 黄金 依次尝试 FRED → Yahoo → CNBC 公开行情 → 新浪 / CBOE / 腾讯（均免费、无需 Key），并校验行情日期，过期读数不采用；若某指标的所有免费源都被出口网络拦截，该卡显示「抓取源未返回」而不填估算值（可在仓库 Secrets 配置 Twelve Data 免费 Key 作为可选补源）。<b>「全球准班率」已用上海航运交易所 GCSPI 官方指数恢复上线</b>（每周发布、免费无需 Key，含分航线到离港与收发货准班率）；<b>「平均港口延误」仍标注数据暂缺</b>：SSE 港口准班率页需登录查询，Drewry / Sea-Intelligence / PortCast 为付费口径，IMF PortWatch 免费但只有逐港原始数据、无全球汇总口径。</p>
 
   <!-- ── 3. 规则化风险评分 ── -->
   <h3 class="font-bold mb-3">&#9888; 风险评分</h3>
@@ -629,26 +634,10 @@ input[type=range]{accent-color:var(--c-cyan)}
   <!-- ── 6. 运价报价板 ── -->
   <div class="card p-6 mb-8">
     <h3 class="font-bold mb-2">&#128230; 全球运价报价看板</h3>
-    <p class="text-xs text-gray-500 mb-1">目标来源: Drewry WCI / Freightos FBX / 中欧班列联盟 / TAC Index</p>
+    <p class="text-xs text-gray-500 mb-1">已接入来源: 上海航运交易所官网（CDFI 进口干散货程租运价、FDI 期租租金、CTFI 进口原油运价、沿海金属矿石/粮食/成品油运价、CCFI 分航线运价指数、GCSPI 全球班轮准班率），免费无需 Key</p>
     <p class="text-xs text-gray-500 mb-4" id="freight-coverage">运价覆盖率: 加载中…</p>
-    <div class="grid md:grid-cols-2 gap-6" id="freight-pricing-board">
-      <div class="bg-slate-800/50 rounded-xl p-5 border border-blue-500/10">
-        <div class="flex items-center gap-2 mb-3"><span class="text-lg">&#128674;</span><h4 class="font-semibold text-sm text-blue-300">集装箱海运 (40'GP)</h4></div>
-        <div id="freight-container" class="space-y-2"></div>
-      </div>
-      <div class="bg-slate-800/50 rounded-xl p-5 border border-green-500/10">
-        <div class="flex items-center gap-2 mb-3"><span class="text-lg">&#9875;</span><h4 class="font-semibold text-sm text-green-300">散货/杂货船运 ($/吨)</h4></div>
-        <div id="freight-bulk" class="space-y-2"></div>
-      </div>
-      <div class="bg-slate-800/50 rounded-xl p-5 border border-purple-500/10">
-        <div class="flex items-center gap-2 mb-3"><span class="text-lg">&#128646;</span><h4 class="font-semibold text-sm text-purple-300">中欧班列 (40'GP)</h4></div>
-        <div id="freight-rail" class="space-y-2"></div>
-      </div>
-      <div class="bg-slate-800/50 rounded-xl p-5 border border-amber-500/10">
-        <div class="flex items-center gap-2 mb-3"><span class="text-lg">&#9992;</span><h4 class="font-semibold text-sm text-amber-300">国际空运 ($/kg)</h4></div>
-        <div id="freight-air" class="space-y-2"></div>
-      </div>
-    </div>
+    <div id="freight-groups" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+    <div id="freight-gaps" class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4"></div>
     <div id="freight-news" class="mt-4 text-xs text-gray-500"></div>
   </div>
 
@@ -4508,6 +4497,13 @@ function renderSourceHealth(status){
   if (!status) { box.innerHTML = '<span class="text-xs text-gray-500">本次抓取未返回来源状态</span>'; return; }
   var label = { scfi:'SCFI 运价指数', scfi_index:'SCFI', oil_price:'布伦特原油', gold_price:'伦敦金',
                 dxy:'DXY 美元指数', vix:'VIX', us_10y:'美债10Y', fx:'汇率(CNY)', ccfi:'CCFI', cbfi:'CBFI' };
+  // SSE 运价明细（程租/期租/原油/沿海/准班率）的抓取状态一并展示
+  var sse = (_RISK_TRENDING && _RISK_TRENDING.freight_pricing && _RISK_TRENDING.freight_pricing.sse_status) || {};
+  var sseLabel = { cdfi:'中国进口干散货运价指数', fdi:'远东干散货指数', ctfi:'中国进口原油运价指数', coastal:'国内沿海散货与成品油运价', reliability:'全球集装箱班轮准班率' };
+  Object.keys(sse).forEach(function(k){
+    status[k] = sse[k];
+    if (!label[k]) label[k] = sseLabel[k] || k;
+  });
   // scfi 与 scfi_index 是同一指数的两条状态记录，只保留一条，避免重复标签
   var keys = Object.keys(status).filter(function(k){ return !(k === 'scfi_index' && status.scfi); });
   box.innerHTML = keys.map(function(k){
@@ -4517,6 +4513,20 @@ function renderSourceHealth(status){
       (label[k] || k) + ': ' + (live ? '实时 ' + s.split(':').slice(1).join('/') : '未取到') + '</span>';
   }).join('');
   box.dataset.count = String(keys.length);
+}
+
+// 本次数据的抓取日期（官网未标发布日期时用它兜底，并明确写"抓取于"）
+function _riskDataDate() {
+  var m = (_RISK_TRENDING && _RISK_TRENDING.meta && _RISK_TRENDING.meta.updated_at) || '';
+  return String(m).slice(0, 10) || '今日';
+}
+
+// 取 SSE 运价明细里的某一组（reliability / cdfi / fdi / ctfi / coastal / ccfi_lanes）
+function _sseGroup(key) {
+  var fp = (_RISK_TRENDING && _RISK_TRENDING.freight_pricing) || {};
+  var gs = fp.sse_rates || [];
+  for (var i = 0; i < gs.length; i++) { if (gs[i].key === key) return gs[i]; }
+  return null;
 }
 
 // 来源状态 -> 卡片角标文案（live:源:符号）
@@ -4558,6 +4568,13 @@ function renderRiskKpis(ri, hotspots){
   _setKpi('k-vix',  _n(ri.vix) === null ? '--' : ri.vix.toFixed(2),
           _srcBadge(st.vix, '抓取源未返回') + (vixChg ? ' ' + vixChg : '') + (ri.vix_as_of ? ' · ' + ri.vix_as_of.slice(5) : ''),
           st.vix === 'missing' ? 'badge-warn' : 'badge-neutral');
+  var rel = _sseGroup('reliability');
+  if (rel && rel.overall && rel.overall.length) {
+    var o = rel.overall[0], ochg = _n(o.chg);
+    _setKpi('k-reliability', _n(o.value) === null ? '--' : o.value.toFixed(2),
+            (ochg === null ? 'SSE GCSPI' : (ochg >= 0 ? '+' : '') + ochg.toFixed(2) + 'pp 周环比') + ' · 官方周度',
+            ochg === null ? 'badge-neutral' : (ochg >= 0 ? 'badge-up' : 'badge-down'));
+  } else { _setKpi('k-reliability', '--', '抓取源未返回', 'badge-warn'); }
   var uc = ri.fx && _n(ri.fx['USD/CNY']) !== null ? ri.fx['USD/CNY'] : null;
   _setKpi('k-usdcny', uc === null ? '--' : uc.toFixed(4), uc === null ? '抓取源未返回' : '即期', uc === null ? 'badge-warn' : 'badge-neutral');
 
@@ -4606,89 +4623,109 @@ function renderScfiChart() {
   });
 }
 // 运价报价看板渲染
-// 运价报价看板：只渲染真实/有出处的数值，其余显式标注"数据暂缺"
+// 全部数值来自上海航运交易所官网（免费、无需 Key）：真实金额运价 / 期租租金 / 沿海运价 / 班轮准班率。
+// 没有免费公开口径的（美元整箱报价、班列、空运单价）单独标注，不用估算值占位。
 function renderFreightPricing() {
-  var el = $el('freight-pricing-board');
-  if (!el) return;
-  var rates = window._freightRates || {};
-  var meta = window._freightRatesMeta || {};
-  var groups = [
-    ['freight-container', 'container_40gp', '箱'],
-    ['freight-bulk', 'bulk_per_ton', '吨'],
-    ['freight-rail', 'rail_40gp', '箱'],
-    ['freight-air', 'air_per_kg', 'kg']
-  ];
-  var liveRoutes = 0, totalRoutes = 0;
-
-  groups.forEach(function(g){
-    var box = $el(g[0]), grp = rates[g[1]] || {}, mgrp = meta[g[1]] || {}, unit = g[2];
-    if (!box) return;
-    var keys = Object.keys(grp);
-    if (!keys.length) {
-      keys = Object.keys(mgrp);
-      keys.forEach(function(k){ if (grp[k] === undefined) grp[k] = null; });
-    }
-    var html = '';
-    keys.forEach(function(k){
-      totalRoutes++;
-      var m = mgrp[k] || {};
-      var v = _n(grp[k]);
-      var chg = _n(m.change);
-      if (v !== null) liveRoutes++;
-      var priceStr = v === null
-        ? '<span class="text-xs text-gray-500">数据暂缺</span>'
-        : '<span class="text-xs font-mono font-semibold text-white">$' + (v < 100 ? v.toFixed(2) : v.toLocaleString()) + '<span class="text-gray-500 font-normal">/' + unit + '</span></span>';
-      var trendHtml = v === null
-        ? '<span class="text-[10px] text-gray-600">待接入数据源</span>'
-        : (chg === null ? '<span class="text-[10px] text-gray-500">涨跌 --</span>'
-            : '<span class="text-xs" style="color:' + (chg >= 0 ? '#f87171' : '#4ade80') + '">' + (chg >= 0 ? '&#9650;' : '&#9660;') + ' ' + Math.abs(chg).toFixed(1) + '%</span>');
-      var srcLine = (v !== null && m.source)
-        ? '<div class="text-[10px] text-gray-600 mt-0.5">出处: ' + m.source + (m.as_of ? ' · ' + m.as_of : '') + '</div>' : '';
-      html += '<div class="py-1.5 border-b border-white/5 last:border-0">' +
-        '<div class="flex justify-between items-center gap-2">' +
-          '<span class="text-xs text-gray-300">' + (m.label || k) + '</span>' +
-          '<div class="flex items-center gap-2">' + priceStr + trendHtml + '</div>' +
-        '</div>' + srcLine + '</div>';
-    });
-    box.innerHTML = html || '<div class="text-xs text-gray-500">运价数据源尚未接入</div>';
-  });
-
-  var cov = $el('freight-coverage');
-  if (cov) {
-    cov.innerHTML = '运价覆盖率: <b class="' + (liveRoutes ? 'text-green-400' : 'text-red-400') + '">' + liveRoutes + '/' + totalRoutes + '</b> 条路线有真实出处数值。' +
-      (liveRoutes < totalRoutes ? ' 美元运价需 Drewry WCI / Freightos FBX / TAC 等授权接口（无免费公开口径），故显示"数据暂缺"；下方已接入<b>上海航运交易所官方分航线运价指数</b>作为真实替代。也可用 <code>data/freight_manual.json</code> 按周录入并注明出处。' : '');
-  }
-  // SSE 官方分航线运价指数（CCFI，真实数据，单位=指数点而非美元）
+  var wrap = $el('freight-groups');
+  if (!wrap) return;
+  var d = (_RISK_TRENDING && _RISK_TRENDING.freight_pricing) || {};
   var ri = (_RISK_TRENDING && _RISK_TRENDING.risk_indicators) || {};
+
+  var esc = function(t) {
+    return String(t === null || t === undefined ? '' : t)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  };
+  var fmtVal = function(v) {
+    if (v === null) return '';
+    return v.toLocaleString('en-US', { minimumFractionDigits: 0, maximumFractionDigits: Math.abs(v) >= 1000 ? 0 : 2 });
+  };
+
+  var groups = (d.sse_rates || []).slice();
   var lanes = ri.ccfi_lanes || {};
   var lk = Object.keys(lanes);
   if (lk.length) {
-    var avg = lk.reduce(function(s,k){ return s + _n(lanes[k]); }, 0) / lk.length;
-    var rows = lk.map(function(k){
-      var v = _n(lanes[k]);
-      var rel = v !== null && avg ? Math.round((v / avg - 1) * 100) : null;
-      return '<div class="flex justify-between items-center py-1 border-b border-white/5 last:border-0">' +
-        '<span class="text-xs text-gray-300">' + k + '</span>' +
-        '<span class="text-xs font-mono text-white">' + (v === null ? '数据暂缺' : v.toLocaleString()) +
-        (rel === null ? '' : ' <span class="text-[10px]" style="color:' + (rel >= 0 ? '#f87171' : '#4ade80') + '">' + (rel >= 0 ? '+' : '') + rel + '% vs 均</span>') +
-        '</span></div>';
-    }).join('');
-    // 插在报价板之后（整行宽度），避免挤进 2 列网格的单个格子
-    var board = $el('freight-pricing-board');
-    if (board && !board._sseLanesAdded) {
-      board._sseLanesAdded = true;
-      board.insertAdjacentHTML('afterend',
-        '<div class="mt-5 pt-4 border-t border-white/10"><div class="text-xs text-gray-400 mb-3 font-semibold">' +
-        '&#128674; SSE 官方分航线运价指数（CCFI' + (ri.ccfi_as_of ? ' · ' + ri.ccfi_as_of : '') +
-        '，单位: 指数点，非美元运价；红/绿为相对 12 条航线均值）</div>' +
-        '<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-0">' + rows + '</div></div>');
-    }
+    groups.unshift({
+      key: 'ccfi_lanes', title: '集装箱分航线运价指数 CCFI', unit: '指数点',
+      source: '上海航运交易所官网', as_of: ri.ccfi_as_of || null,
+      rows: lk.map(function(k) {
+        return { name: k, unit: '指数点', value: _n(lanes[k]), chg: null, note: '', as_of: ri.ccfi_as_of || null };
+      })
+    });
   }
-  var fn = $el('freight-news'), d = _RISK_TRENDING && _RISK_TRENDING.freight_pricing;
-  if (fn && d) {
+
+  var totalRows = 0, liveRows = 0;
+  wrap.innerHTML = groups.map(function(g) {
+    var rows = g.rows || [];
+    var units = {};
+    rows.forEach(function(r) {
+      totalRows++;
+      if (_n(r.value) !== null) liveRows++;
+      units[r.unit || g.unit] = 1;
+    });
+    var mixed = Object.keys(units).length > 1;
+    var vals = rows.map(function(r) { return _n(r.value); }).filter(function(v) { return v !== null; });
+    var avg = vals.length ? vals.reduce(function(a, b) { return a + b; }, 0) / vals.length : null;
+
+    var body = rows.map(function(r) {
+      var v = _n(r.value), chg = _n(r.chg);
+      var rel = (g.key === 'ccfi_lanes' && v !== null && avg) ? Math.round((v / avg - 1) * 100) : null;
+      var trend = chg === null ? '' :
+        '<span class="text-[10px] shrink-0" style="color:' + (chg >= 0 ? '#f87171' : '#4ade80') + '">' +
+        (chg >= 0 ? '+' : '') + fmtVal(chg) + '</span>';
+      var valCell = v === null ? '<span class="text-xs text-gray-500">数据暂缺</span>'
+        : '<span class="text-xs font-mono font-semibold text-white">' + fmtVal(v) +
+          (mixed ? ' <span class="text-[10px] font-normal text-gray-500">' + esc(r.unit || '') + '</span>' : '') +
+          (rel === null ? '' : ' <span class="text-[10px] font-normal" style="color:' + (rel >= 0 ? '#f87171' : '#4ade80') + '">' + (rel >= 0 ? '+' : '') + rel + '% vs 均</span>') +
+          '</span>';
+      return '<div class="py-1.5 border-b border-white/5 last:border-0">' +
+        '<div class="flex justify-between items-center gap-2">' +
+          '<span class="text-xs text-gray-300 min-w-0 flex-1 truncate" title="' + esc(r.name) + ' ' + esc(r.note || '') + '">' + esc(r.name) +
+            (r.note ? ' <span class="text-[10px] text-gray-600">' + esc(r.note) + '</span>' : '') + '</span>' +
+          '<div class="flex items-center gap-2 shrink-0 justify-end">' + valCell + trend + '</div>' +
+        '</div></div>';
+    }).join('');
+
+    return '<div class="bg-slate-800/50 rounded-xl p-5 border border-white/10">' +
+      '<h4 class="font-semibold text-sm" style="color:#7fe9ff">' + esc(g.title) + '</h4>' +
+      '<div class="text-[10px] text-gray-500 mt-0.5 mb-2">单位: ' + esc(g.unit) + ' · ' + esc(g.source || '上海航运交易所官网') +
+      (g.as_of ? ' · 本期 ' + esc(g.as_of) : ' · 官网未标发布日期，抓取于 ' + esc(_riskDataDate())) +
+      ' · ' + rows.length + ' 条</div>' +
+      (body || '<div class="text-xs text-gray-500">本次未解析到数值</div>') +
+      (g.foot ? '<div class="text-[10px] text-gray-600 mt-2 leading-relaxed">' + esc(g.foot) + '</div>' : '') + '</div>';
+  }).join('') || '<div class="text-xs text-gray-500">SSE 运价明细本次未取到，稍后自动重试</div>';
+
+  var cov = $el('freight-coverage');
+  if (cov) {
+    cov.innerHTML = '运价数据覆盖: <b class="' + (liveRows ? 'text-green-400' : 'text-red-400') + '">' + liveRows + '/' + totalRows +
+      '</b> 条为上海航运交易所官方真实数值（程租运价 / 期租租金 / 沿海运价 / 原油运价 / 准班率）。' +
+      '美元整箱报价、中欧班列、国际空运单价无免费公开接口（Drewry WCI / Freightos FBX / TAC Index 均为授权口径），已在下方标注；' +
+      '如需录入人工数据请用 <code>data/freight_manual.json</code> 并注明出处与截止日期。';
+  }
+
+  var gaps = $el('freight-gaps');
+  if (gaps) {
+    var gapCards = [
+      ['集装箱整箱即期报价 (USD/FEU)', 'SSE 官网分航线美元运价单元格留空（对外只公布指数），SCFI 分航线运价、Drewry WCI、Freightos FBX 均需订阅'],
+      ['中欧班列 (USD/40\'GP)', '各班列平台按周对外公布但不提供公开接口，无免费可抓取口径'],
+      ['国际空运 (USD/kg)', 'TAC Index / Freightos FAX 为授权数据库，无免费公开接口']
+    ];
+    gaps.innerHTML = gapCards.map(function(x) {
+      return '<div class="bg-slate-800/30 rounded-xl p-4 border border-white/5">' +
+        '<div class="text-xs font-semibold text-gray-400">' + esc(x[0]) + ' · 数据暂缺</div>' +
+        '<div class="text-[11px] text-gray-600 mt-1">' + esc(x[1]) + '，因此不以估算值填充。</div></div>';
+    }).join('');
+  }
+
+  var fn = $el('freight-news');
+  if (fn) {
     var links = [];
-    ['container','rail','air','bulk'].forEach(function(c){
-      (d[c] || []).slice(0, 2).forEach(function(x){ if (x && x.url && x.title) links.push('<a href="' + x.url + '" target="_blank" rel="noopener" class="underline" style="color:#60a5fa">' + x.title.replace(/</g,'&lt;') + '</a>'); });
+    ['container', 'rail', 'air', 'bulk'].forEach(function(c) {
+      (d[c] || []).slice(0, 2).forEach(function(x) {
+        if (x && x.url && x.title) {
+          links.push('<a href="' + x.url + '" target="_blank" rel="noopener" class="underline" style="color:#60a5fa">' +
+            esc(x.title) + '</a>');
+        }
+      });
     });
     fn.innerHTML = links.length ? '运价动态佐证来源（本次抓取真实标题）: ' + links.slice(0, 5).join(' · ') : '';
   }
