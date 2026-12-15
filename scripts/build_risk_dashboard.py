@@ -133,9 +133,12 @@ def main():
         dropped += 1
     if dropped != len(OTHER_TABS):
         die('预期剥离 %d 个主站模块，实际 %d 个' % (len(OTHER_TABS), dropped))
+    # 主站已不再预加载这些模块数据；这里保留剥离动作以兼容旧版 index.html
     s, pre_cnt = OTHER_PRELOAD_RE.subn('', s)
-    if pre_cnt != 2:
-        die('预期移除 2 条其他模块的 preload，实际 %d 条' % pre_cnt)
+    if re.search(r'data/(demand_matrix_v2|category_index)\.json', s.split('</head>')[0]):
+        die('独立页 </head> 内仍残留其他模块的 preload')
+    if pre_cnt:
+        print('  兼容处理：移除主站旧版 preload %d 条' % pre_cnt)
     # 页内任何回主站的锚点都要清掉（导航区已重建，这里兜底其余位置）
     for rx in BACK_LINK_RES:
         s, _ = rx.subn('', s)

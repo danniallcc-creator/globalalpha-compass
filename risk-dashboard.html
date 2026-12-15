@@ -15,7 +15,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-<!-- ===== 性能优化: 预加载关键 JSON 数据，与 HTML 并行下载 ===== -->
+<!-- ===== 性能优化: 只预加载风险看板首屏需要的 trending.json。
+     原先还预加载 demand_matrix_v2.json(2.3MB) 与 category_index.json(180KB)，
+     属于「跨境智库/市场罗盘」模块，却在每一次冷启动（包括只看风险看板的人）都强行下载，
+     在 github.io 只有几十 KB/s 的网络下会直接把首屏拖成白屏。改为模块内按需 fetch。 ===== -->
 <link rel="preload" href="data/trending.json" as="fetch" type="application/json" crossorigin>
 
 <!-- ===== Tailwind: JIT 编译,首屏需要,保留同步加载 ===== -->
