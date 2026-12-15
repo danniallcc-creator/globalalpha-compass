@@ -19,7 +19,8 @@ SRC = os.path.join(ROOT, 'index.html')
 DST = os.path.join(ROOT, 'risk-dashboard.html')
 
 TITLE_OLD = "<title>载堉视界 Zaiyu's Horizon · 全球跨境情报平台</title>"
-TITLE_NEW = "<title>全球贸易风险监控看板</title>"
+# 用户 2026-12-15 手动把独立页标题改成下面这个，派生时必须沿用，不能再被脚本盖回旧值
+TITLE_NEW = "<title>载堉视界-全球贸易风险看板</title>"
 
 BRAND_OLD = ('<div class="font-bold text-lg tracking-tight glow-text">载堉视界 '
              "<span style=\"color:var(--c-cyan)\">Zaiyu's</span> Horizon</div>\n"
