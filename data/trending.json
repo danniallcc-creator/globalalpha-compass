@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated_at": "2026-12-14T11:20:50.676624Z",
-    "date": "2026-12-14",
+    "updated_at": "2026-12-15T03:56:58.170220Z",
+    "date": "2026-12-15",
     "version": "3.0",
     "sources": [
       "Google Trends",
@@ -3976,10 +3976,32 @@
     }
   ],
   "risk_indicators": {
-    "scfi_index": null,
-    "scfi_change": null,
-    "scfi_source": null,
-    "oil_price": null,
+    "scfi_index": 3715.63,
+    "scfi_change": 3.0,
+    "scfi_source": "SCFI 上海出口集装箱运价指数 · 上海航运交易所官网",
+    "scfi_prev": 3606.44,
+    "scfi_as_of": "2026-12-11",
+    "ccfi": 1917.29,
+    "ccfi_change": 1.7,
+    "ccfi_lanes": {
+      "日本航线": 1085.74,
+      "欧洲航线": 1891.75,
+      "美西航线": 1661.35,
+      "美东航线": 1827.51,
+      "韩国航线": 798.94,
+      "东南亚航线": 1588.05,
+      "地中海航线": 2778.64,
+      "澳新航线": 1756.59,
+      "南非航线": 2593.08,
+      "南美航线": 1212.37,
+      "东西非航线": 1261.6,
+      "波红航线": 3926.99
+    },
+    "ccfi_as_of": "2026-12-11",
+    "cbfi": 1293.75,
+    "cbfi_change": 4.3,
+    "cbfi_as_of": "2026-12-11",
+    "oil_price": 84.631,
     "oil_chg30": null,
     "oil_pctile": null,
     "gold_price": 3700.59,
@@ -3987,20 +4009,29 @@
     "us_10y": null,
     "vix": null,
     "vix_chg30": null,
+    "oil_price_as_of": "2026-12-15",
+    "oil_price_chg1d": -0.18,
+    "vix_as_of": null,
+    "vix_chg1d": null,
+    "gold_as_of": null,
+    "gold_chg1d": null,
     "fx": {
       "USD/CNY": 6.6914,
       "EUR/CNY": 7.1974,
       "GBP/CNY": 8.6175
     },
-    "risk_level": null,
+    "risk_level": "medium",
     "_source_status": {
-      "oil_price": "missing",
+      "oil_price": "live:sina:hf_OIL",
       "us_10y": "missing",
       "vix": "missing",
       "gold_price": "live:fx-api:xau",
       "dxy": "live:fx-api:ice-weighted",
       "fx": "live:fx-api",
-      "scfi_index": "missing"
+      "scfi": "live:sse-official",
+      "ccfi": "live:sse-official",
+      "cbfi": "live:sse-official",
+      "scfi_index": "live:sse-official"
     }
   },
   "freight_pricing": {
@@ -4018,12 +4049,12 @@
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNekp2Y2VqNXdiaW83eVBTYlZmX3R4SjRIMUdCSGQwd2phX2I2QXdMck80MF9TMXh2ckFwYzJKZU1ZYl82aTlHenJqWXpOS3paNUFLbmhKaUlWM2hxSE5IWl9OVXcyNGEtZDFsczYydFVFOHVodHhiblZOT3JoemxzaXlDOTAybk04Z0hhV0kxWTNGbHVFbXVFM0pVemJLR3pf?oc=5"
       },
       {
-        "title": "Container rates fall as trans-Pacific weakness persists, Hormuz risks rise - Home Textiles Today",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdnZrVzVuQXVQWTBXWllfeFJpYXNxeDVVcElJMHlzM0pUV0VrbFB4V28yWTdiaWRYQjhuamRHTkFLYVBXaVROSVdfQjNHcDZoZlRxbDdxbU15aDdsZHZCWDBNZ3U2YWphbjktMGVSUml3S28tLWN1aXpHZGtKNE54em12SVpEOU9vdF94Q1ppc01IOVY3bEU4S3B5SVFEMzhxRGg3LW1wQlUxLW1aV2laYkpNa3pRckwwcGVWOHpKR3I?oc=5"
-      },
-      {
         "title": "Asia-US container rates continue falling; liquid tanker rates ex-US Gulf stable to higher - ICIS",
         "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQ2wwSEQwNGgzOF91ZHc1QVJYYlFnQ0lwb090NkJzYzdjN0FmLS1GQlpJZ2szRHpLaXhfb2RuMXJRaDE1RjJoandtNlBIZE5oTkZacm1ISk5PU0tGMUpEM0xtRkZRUGJXRHVIZzRvQm9NdlhTbkJlcjJOb0duUnhSMjJXY2E4OGhTN1VDMXA2NkJmY0lSaU1hcnJnd2swNDllNlhoS21TaVhHa2FSdGtiWTZ6dXNzc1FqcWU0TDByY2k4S2FqcTl4M0FhckVKUGppSGp2YVFwLXVmQUFPVDJmZUF2d2psTmc?oc=5"
+      },
+      {
+        "title": "Container rates fall as trans-Pacific weakness persists, Hormuz risks rise - Home Textiles Today",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdnZrVzVuQXVQWTBXWllfeFJpYXNxeDVVcElJMHlzM0pUV0VrbFB4V28yWTdiaWRYQjhuamRHTkFLYVBXaVROSVdfQjNHcDZoZlRxbDdxbU15aDdsZHZCWDBNZ3U2YWphbjktMGVSUml3S28tLWN1aXpHZGtKNE54em12SVpEOU9vdF94Q1ppc01IOVY3bEU4S3B5SVFEMzhxRGg3LW1wQlUxLW1aV2laYkpNa3pRckwwcGVWOHpKR3I?oc=5"
       }
     ],
     "bulk": [
@@ -4036,16 +4067,16 @@
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTGJncS1hQlZ3ZTBKY3RscWVwdUtVSDBPOEoxeWZReUdpdFVLd0F4WGQ3ZnFvTkZnZ3JtUTRnbW5mX1ZJeVV2R1hjaEo3WVcteGVfa1JtTUxmOW43Z0FtVHp0aldEcWpEaEVqRUp5M1BCUy1SOW5VSndQamNuTDUyY2Z1RzhjUFBvVmFHdk9CRG1DcXRfTTNHSDF2WmlHaklkRTlkQUF1X1FpWV9OWUg1LW5rT2R0dw?oc=5"
       },
       {
+        "title": "The Iron Ore, Grain and Coal Moving by Ship: $90,000 Across These 3 Dry Bulk Shippers Pays More Than $7,000 a Year - 24/",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQX3cwNWFMMGlkNWhLVXpfeGQyaTBHbmtuaFNGZFpSWTYwXzJUblFjWXMwRnAzRks1SzNOaUZfd2Y2MzRibndIbE5hVzN2MEdpaWwyNGpNNHhCYmNZSWFYRzBQa20wZHFSUDc0b0M1Q2NVZ1NUX3JvYkV5T1hqV3BaUEtFczZWN0w3WF92ZVo1VTBJdGgwb2MwYVFiRjRzazlHYXpPRUdNck9Rbi1oallKY2Q0N1FlRkZ6MHB2ZFpkSUVFWGZnUlM5ZGFKWl9ZSW9SU0RXN01kYTVDTTRsSGVSbS1haWJsVDA?oc=5"
+      },
+      {
         "title": "Dry Bulk Shipping Rates Hit A Two-Month High - Finimize",
         "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd0xQYUQxeGwxNzVpUEJPVE92eWw1ZWJQdzItU2E3ZXRZckZaSkdMOGNSQ1VlRzJzV1pOS1RhYjBzdV94UlFNeXd0Q3YzQXBPbVNZOWlhNGJMOGthVmYyR0h1VTVqS3RFX090NzBCczRDODJzVXZIM2R5NlR3alluUg?oc=5"
       },
       {
         "title": "Broad vessel gains lift Baltic dry bulk index to seven-week high - Baird Maritime",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeENCQmtubHVtRm1HSnhYUm8yai1YOTFFVWNYRDd1ZzA2cFZmX1EyS2RfbWNUcXU5NEtJVmVQYzBnWjg4STRja3R0NnNrbFRvcHBEOVUzMlhTQWxndGR3QUpZSU1nWV9KQkRlSjlTbXhfOVM3dXZFc1VETkNwWEFVVmlJYTIteWpTY0thSUJIdWUybm1Fd2pmdUxVbmp3MEZjREpNakRFcDgzOFNvM3hqWW0yZWNJVDY3TXNLOXN30gHLAUFVX3lxTFBWWTQ1UktPb1l0aGZXTWNzcVRBeDZOVGxXdENGc0s0QUowVWNJME1FWC1KeEVTT0themxncDI5eENXOExJQm84OGdiRHRzR25CLThLWm4zYlIwNE05dXdsVU9GMkgtSTBEejhMWmMwX3dpUnZvQUJTU2JadEYwcU9HQ0dfWEFMQnhiX21KTV9STE9DTE1SSGZpMHdoNU9qaFluLTd0dUJrSWkzMFMzWTdjNHl6dm5tVHdwUlpiMWZNYzR6TndUUWplVEVB?oc=5"
-      },
-      {
-        "title": "The Iron Ore, Grain and Coal Moving by Ship: $90,000 Across These 3 Dry Bulk Shippers Pays More Than $7,000 a Year - 24/",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQX3cwNWFMMGlkNWhLVXpfeGQyaTBHbmtuaFNGZFpSWTYwXzJUblFjWXMwRnAzRks1SzNOaUZfd2Y2MzRibndIbE5hVzN2MEdpaWwyNGpNNHhCYmNZSWFYRzBQa20wZHFSUDc0b0M1Q2NVZ1NUX3JvYkV5T1hqV3BaUEtFczZWN0w3WF92ZVo1VTBJdGgwb2MwYVFiRjRzazlHYXpPRUdNck9Rbi1oallKY2Q0N1FlRkZ6MHB2ZFpkSUVFWGZnUlM5ZGFKWl9ZSW9SU0RXN01kYTVDTTRsSGVSbS1haWJsVDA?oc=5"
       }
     ],
     "rail": [
@@ -4080,16 +4111,16 @@
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNX3NiVVc2b1R6eDg0d0ZxbUpGZGFVUW5fMFRwSTR0eWl0OHJQUnRrY2xpNlJyVFljWDVSbWJBWDBaLTFlYU8xSVdGR2VYcXBlcV9Qcl9fTTY4MGpBYUlQbnlTZG1obkUtWmhiUml3RE9zYVRvTC1kYmJmc0NIeEc4V3pjNDV0eXNtV0RYdjM5S0Nncm9r?oc=5"
       },
       {
+        "title": "Air Cargo Rates Hit Four-Year High Despite Lower Fuel Costs - Bloomberg",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbjJYeXR6RFg3TXZkLVRyeEcyQmpuSkdzT3ZqblQ1dDlOcDZXU2xHN3ZfNEQ0Ylk0Z09aV2FocERraWdBR3VGZGlIdmV5dWZWYVp2bndxWVBOUzYwVmxGQWZlaVBfSGlCZ20wcVpSRTlwVUtIRlhxc18wZFB6T282NGh6OFg0U0FpMjl2UG9TbUdlU3oyM0dDalFR?oc=5"
+      },
+      {
         "title": "Air freight rates spike as peak season, AI demand tighten capacity - Journal of Commerce",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQemg1cHBBdkdaN09UVUVrb1VQS09Oel9SVWx4SFVGQkRBTG5UTFdfaVNDMElIX0tPa1pGNDNVald1UHdpN2VXTFItNmdOZHlEQ1pKMXRDRFhUZjZFTDBxbkRYZXlMa0I0aTlUaFY3dzJ5VVV3M2VTX2JwM1h6d0hCS25aUi01VFR2ODlTOHZRVnZMa2hmcEd0RTg0WURHX2lfRlVj?oc=5"
       },
       {
-        "title": "Global Air Cargo Rates Rise for Seventh Straight Week to $3.49 - Global Trade Magazine",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYmgwTzQxT0g0UERKM2dpLVpxNTJNZW1lX2lmWTlVRjBDczQ1Q2RySGNUWDlxUW5IaDBzM084QkdBNzJ6WVFxZlVrX3pBZDl1cU5Yd1YyOEVGN3RnUExPSHgzRkVUaHZyQ1JlMWRFdEV2OGJPOWJjMGVRNnVpQTlYLUx1M1lEWmh6UjFicm9pSVpnaFZtajY1NQ?oc=5"
-      },
-      {
-        "title": "Air Cargo Rates Hit Four-Year High Despite Lower Fuel Costs - Bloomberg",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbjJYeXR6RFg3TXZkLVRyeEcyQmpuSkdzT3ZqblQ1dDlOcDZXU2xHN3ZfNEQ0Ylk0Z09aV2FocERraWdBR3VGZGlIdmV5dWZWYVp2bndxWVBOUzYwVmxGQWZlaVBfSGlCZ20wcVpSRTlwVUtIRlhxc18wZFB6T282NGh6OFg0U0FpMjl2UG9TbUdlU3oyM0dDalFR?oc=5"
+        "title": "News Global air cargo demand softens, but rates hold firm - The Loadstar",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWTd3LTAzejBjampmbGpCbWVBUDRLZk9MdDFxMGV2bU5vN2JvLUZTVl9taHlTUFBiZmdLNFhIRjY0Z2Yzdm5jS0p6c3VUZlN0WjZ4ajJ4bkx2R3J3Uy1TUWxXTG5OaTllbG10cU1vS2RLemNEVlhlcFRTWjR1QkpUbGVn?oc=5"
       }
     ],
     "rates": {

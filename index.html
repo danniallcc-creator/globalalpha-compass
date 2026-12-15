@@ -626,12 +626,12 @@ input[type=range]{accent-color:var(--c-cyan)}
       <div class="badge badge-neutral mt-2" id="k-vix-badge">加载中</div>
     </div>
     <div class="card p-4 text-center">
-      <div class="text-2xl font-bold text-gray-500">--</div>
-      <div class="text-xs text-gray-400 mt-1">全球准班率 / 港口延误</div>
-      <div class="badge badge-warn mt-2">暂无实时源</div>
+      <div class="text-2xl font-bold text-emerald-300" id="k-ccfi">--</div>
+      <div class="text-xs text-gray-400 mt-1">CCFI 出口集运运价指数</div>
+      <div class="badge badge-neutral mt-2" id="k-ccfi-badge">加载中</div>
     </div>
   </div>
-  <p class="text-xs text-gray-500 mb-8">说明：「全球准班率」与「平均港口延误」需 Drewry / Linerlytica 等付费或需登录数据源，当前未接入，故不再展示历史静态值；上表其余读数均来自每日抓取的真实来源。</p>
+  <p class="text-xs text-gray-500 mb-8">读数来源：SCFI / CCFI / CBFI 取自<b>上海航运交易所官网</b>公开指数（每周五发布，脚本每日抓取并核对上期值）；伦敦金 / DXY / USD-CNY 取自公开汇率接口实时值，原油 / VIX 依次尝试 FRED → Yahoo → 新浪 / CBOE / 腾讯行情接口（免费、无需 Key），并校验行情日期，过期读数不采用。<b>「全球准班率」与「平均港口延误」已下架</b>：该两项仅有 Drewry / Sea-Intelligence / PortCast 等付费来源，IMF PortWatch 免费但仅提供逐港原始数据、无全球汇总口径，故不再以静态值占位。</p>
 
   <!-- ── 3. 规则化风险评分 ── -->
   <h3 class="font-bold mb-3">&#9888; 风险评分</h3>
@@ -4909,14 +4909,26 @@ function renderScoreCard(key, res){
 function renderSourceHealth(status){
   var box = $el('source-health'); if (!box) return;
   if (!status) { box.innerHTML = '<span class="text-xs text-gray-500">本次抓取未返回来源状态</span>'; return; }
-  var label = { scfi_index:'SCFI', oil_price:'布伦特原油', gold_price:'伦敦金', dxy:'DXY 美元指数',
-                vix:'VIX', us_10y:'美债10Y', fx:'汇率(CNY)' };
-  box.innerHTML = Object.keys(status).map(function(k){
+  var label = { scfi:'SCFI 运价指数', scfi_index:'SCFI', oil_price:'布伦特原油', gold_price:'伦敦金',
+                dxy:'DXY 美元指数', vix:'VIX', us_10y:'美债10Y', fx:'汇率(CNY)', ccfi:'CCFI', cbfi:'CBFI' };
+  // scfi 与 scfi_index 是同一指数的两条状态记录，只保留一条，避免重复标签
+  var keys = Object.keys(status).filter(function(k){ return !(k === 'scfi_index' && status.scfi); });
+  box.innerHTML = keys.map(function(k){
     var s = String(status[k] || 'missing'), live = s.indexOf('live') === 0;
     return '<span class="text-[10px] px-2 py-1 rounded-full border" style="border-color:' + (live?'rgba(74,222,128,.35)':'rgba(248,113,113,.35)') +
       ';color:' + (live?'#4ade80':'#f87171') + ';background:' + (live?'rgba(74,222,128,.07)':'rgba(248,113,113,.07)') + '">' +
       (label[k] || k) + ': ' + (live ? '实时 ' + s.split(':').slice(1).join('/') : '未取到') + '</span>';
   }).join('');
+  box.dataset.count = String(keys.length);
+}
+
+// 来源状态 -> 卡片角标文案（live:源:符号）
+function _srcBadge(s, missText){
+  if (!s || String(s).indexOf('live') !== 0) return missText || '源未返回';
+  var p = String(s).split(':');
+  var m = { fred:'FRED', yahoo:'Yahoo', sina:'新浪', tencent:'腾讯', cboe:'CBOE',
+            'fx-api':'汇率API', 'sse-official':'SSE官方', 'news-headline':'新闻提取' };
+  return '实时 · ' + (m[p[1]] || p[1]);
 }
 
 function renderRiskKpis(ri, hotspots){
@@ -4925,18 +4937,30 @@ function renderRiskKpis(ri, hotspots){
   var chg = _n(ri.scfi_change);
   if (_n(ri.scfi_index) !== null) {
     _setKpi('k-scfi', ri.scfi_index.toLocaleString(),
-            chg === null ? '涨跌待积累' : (chg >= 0 ? '+' : '') + chg.toFixed(1) + '% vs 上次读数',
+            (chg === null ? 'SSE 官方' : (chg >= 0 ? '+' : '') + chg.toFixed(1) + '% 周环比') + (ri.scfi_as_of ? ' · ' + ri.scfi_as_of.slice(5) : ''),
             chg === null ? 'badge-neutral' : (chg > 0 ? 'badge-up' : 'badge-down'));
   } else { _setKpi('k-scfi', '--', '抓取源未返回', 'badge-warn'); }
+  var ccfiChg = _n(ri.ccfi_change);
+  if (_n(ri.ccfi) !== null) {
+    _setKpi('k-ccfi', ri.ccfi.toLocaleString(),
+            (ccfiChg === null ? 'SSE 官方' : (ccfiChg >= 0 ? '+' : '') + ccfiChg.toFixed(1) + '% 周环比') + (ri.ccfi_as_of ? ' · ' + ri.ccfi_as_of.slice(5) : ''),
+            ccfiChg === null ? 'badge-neutral' : (ccfiChg > 0 ? 'badge-up' : 'badge-down'));
+  } else { _setKpi('k-ccfi', '--', '抓取源未返回', 'badge-warn'); }
+  var oilChg = _n(ri.oil_chg30) !== null ? _n(ri.oil_chg30) + '%/30d'
+              : (_n(ri.oil_price_chg1d) !== null ? _n(ri.oil_price_chg1d) + '%/日' : null);
   _setKpi('k-oil',  _n(ri.oil_price) === null ? '--' : '$' + ri.oil_price.toFixed(2),
-          st.oil_price === 'missing' ? 'FRED 未返回' : (_n(ri.oil_chg30) === null ? '实时' : (ri.oil_chg30>=0?'+':'') + ri.oil_chg30 + '%/30d'),
+          _srcBadge(st.oil_price, '抓取源未返回') + (oilChg ? ' ' + oilChg : ''),
           st.oil_price === 'missing' ? 'badge-warn' : 'badge-neutral');
   _setKpi('k-gold', _n(ri.gold_price) === null ? '--' : '$' + ri.gold_price.toLocaleString('en-US',{maximumFractionDigits:0}),
-          st.gold_price === 'missing' ? '抓取源未返回' : '实时 FX-API', st.gold_price === 'missing' ? 'badge-warn' : 'badge-neutral');
+          _srcBadge(st.gold_price, '抓取源未返回') + (ri.gold_as_of ? ' · ' + ri.gold_as_of.slice(5) : ''),
+          st.gold_price === 'missing' ? 'badge-warn' : 'badge-neutral');
   _setKpi('k-dxy',  _n(ri.dxy) === null ? '--' : ri.dxy.toFixed(2),
           st.dxy === 'missing' ? '抓取源未返回' : 'ICE 6币种加权', st.dxy === 'missing' ? 'badge-warn' : 'badge-neutral');
+  var vixChg = _n(ri.vix_chg30) !== null ? _n(ri.vix_chg30) + '%/30d'
+              : (_n(ri.vix_chg1d) !== null ? _n(ri.vix_chg1d) + '%/日' : null);
   _setKpi('k-vix',  _n(ri.vix) === null ? '--' : ri.vix.toFixed(2),
-          st.vix === 'missing' ? 'FRED 未返回' : '实时', st.vix === 'missing' ? 'badge-warn' : 'badge-neutral');
+          _srcBadge(st.vix, '抓取源未返回') + (vixChg ? ' ' + vixChg : ''),
+          st.vix === 'missing' ? 'badge-warn' : 'badge-neutral');
   var uc = ri.fx && _n(ri.fx['USD/CNY']) !== null ? ri.fx['USD/CNY'] : null;
   _setKpi('k-usdcny', uc === null ? '--' : uc.toFixed(4), uc === null ? '抓取源未返回' : '即期', uc === null ? 'badge-warn' : 'badge-neutral');
 
@@ -5035,7 +5059,33 @@ function renderFreightPricing() {
   var cov = $el('freight-coverage');
   if (cov) {
     cov.innerHTML = '运价覆盖率: <b class="' + (liveRoutes ? 'text-green-400' : 'text-red-400') + '">' + liveRoutes + '/' + totalRoutes + '</b> 条路线有真实出处数值。' +
-      (liveRoutes < totalRoutes ? ' 未覆盖项为"数据暂缺"，可通过 <code>data/freight_manual.json</code> 按周录入并注明出处（Drewry WCI / Freightos FBX / TAC / 中欧班列联盟）。' : '');
+      (liveRoutes < totalRoutes ? ' 美元运价需 Drewry WCI / Freightos FBX / TAC 等授权接口（无免费公开口径），故显示"数据暂缺"；下方已接入<b>上海航运交易所官方分航线运价指数</b>作为真实替代。也可用 <code>data/freight_manual.json</code> 按周录入并注明出处。' : '');
+  }
+  // SSE 官方分航线运价指数（CCFI，真实数据，单位=指数点而非美元）
+  var ri = (_RISK_TRENDING && _RISK_TRENDING.risk_indicators) || {};
+  var lanes = ri.ccfi_lanes || {};
+  var lk = Object.keys(lanes);
+  if (lk.length) {
+    var avg = lk.reduce(function(s,k){ return s + _n(lanes[k]); }, 0) / lk.length;
+    var rows = lk.map(function(k){
+      var v = _n(lanes[k]);
+      var rel = v !== null && avg ? Math.round((v / avg - 1) * 100) : null;
+      return '<div class="flex justify-between items-center py-1 border-b border-white/5 last:border-0">' +
+        '<span class="text-xs text-gray-300">' + k + '</span>' +
+        '<span class="text-xs font-mono text-white">' + (v === null ? '数据暂缺' : v.toLocaleString()) +
+        (rel === null ? '' : ' <span class="text-[10px]" style="color:' + (rel >= 0 ? '#f87171' : '#4ade80') + '">' + (rel >= 0 ? '+' : '') + rel + '% vs 均</span>') +
+        '</span></div>';
+    }).join('');
+    // 插在报价板之后（整行宽度），避免挤进 2 列网格的单个格子
+    var board = $el('freight-pricing-board');
+    if (board && !board._sseLanesAdded) {
+      board._sseLanesAdded = true;
+      board.insertAdjacentHTML('afterend',
+        '<div class="mt-5 pt-4 border-t border-white/10"><div class="text-xs text-gray-400 mb-3 font-semibold">' +
+        '&#128674; SSE 官方分航线运价指数（CCFI' + (ri.ccfi_as_of ? ' · ' + ri.ccfi_as_of : '') +
+        '，单位: 指数点，非美元运价；红/绿为相对 12 条航线均值）</div>' +
+        '<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-0">' + rows + '</div></div>');
+    }
   }
   var fn = $el('freight-news'), d = _RISK_TRENDING && _RISK_TRENDING.freight_pricing;
   if (fn && d) {
@@ -5085,7 +5135,9 @@ function renderCommodityPanel(ri, hist) {
     ['USD/CNY', ri.fx && _n(ri.fx['USD/CNY']), 4],
     ['EUR/CNY', ri.fx && _n(ri.fx['EUR/CNY']), 4],
     ['GBP/CNY', ri.fx && _n(ri.fx['GBP/CNY']), 4],
-    ['SCFI 运价指数', _n(ri.scfi_index), 0],
+    ['SCFI 上海出口集运指数', _n(ri.scfi_index), 2],
+    ['CCFI 中国出口集运指数', _n(ri.ccfi), 2],
+    ['CBFI 沿海散货运价指数', _n(ri.cbfi), 2],
     ['VIX 恐慌指数', _n(ri.vix), 2]
   ];
   panel.innerHTML = rows.map(function(r){

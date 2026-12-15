@@ -2194,7 +2194,8 @@ def update_macro_history(indicators, keep=240):
         entry = {'date': today}
         hist.append(entry)
     mapping = {'scfi': 'scfi_index', 'oil': 'oil_price', 'gold': 'gold_price',
-               'dxy': 'dxy', 'vix': 'vix', 'us10y': 'us_10y'}
+               'dxy': 'dxy', 'vix': 'vix', 'us10y': 'us_10y',
+               'ccfi': 'ccfi', 'cbfi': 'cbfi'}
     for hk, ik in mapping.items():
         v = indicators.get(ik)
         if v is not None:
@@ -2252,19 +2253,312 @@ def _num_from_scfi_headline(text):
     return None
 
 
+# ============================================================
+# 上海航运交易所(SSE) 官方公开指数 —— 免费、无需 Key、每周更新
+# 来源: https://www.sse.net.cn/index/singleIndex?indexType=scfi
+#   SCFI  上海出口集装箱运价指数(综合)
+#   CCFI  中国出口集装箱运价指数(综合 + 分航线)
+#   CBFI  中国沿海(散货)运价指数(综合)
+# 解析失败一律返回 None，不生成任何估算值。
+# ============================================================
+SSE_INDEX_URL = 'https://www.sse.net.cn/index/singleIndex?indexType=%s'
+_NUM_RE = re.compile(r'^\d+(?:\.\d+)?$')
+
+
+def _sse_tables(html):
+    """把 SSE 页面表格解析为 [行[单元格...]]"""
+    rows = []
+    for tr in re.findall(r'<tr[^>]*>(.*?)</tr>', html, re.S):
+        cells = []
+        for c in re.findall(r'<t[dh][^>]*>(.*?)</t[dh]>', tr, re.S):
+            txt = re.sub(r'<[^>]+>', '', c)
+            txt = txt.replace('&nbsp;', ' ')
+            cells.append(re.sub(r'\s+', ' ', txt).strip())
+        if cells:
+            rows.append(cells)
+    return rows
+
+
+def _row_nums(cells):
+    return [float(c.replace(',', '')) for c in cells if _NUM_RE.match(c.replace(',', ''))]
+
+
+def parse_sse_index(html, want_lanes=False):
+    """通用解析: 定位表头'上期/本期'日期与'综合指数'行，返回 dict 或 None。"""
+    rows = _sse_tables(html)
+    if not rows:
+        return None
+    as_of = prev_as_of = None
+    for r in rows[:3]:
+        joined = ' '.join(r)
+        ds = re.findall(r'(\d{4}-\d{2}-\d{2})', joined)
+        if len(ds) >= 2:
+            prev_as_of, as_of = ds[0], ds[1]
+            break
+    out = {'value': None, 'prev': None, 'change_pct': None,
+           'as_of': as_of, 'prev_as_of': prev_as_of, 'lanes': {}}
+    for r in rows:
+        if not r:
+            continue
+        head = r[0]
+        nums = _row_nums(r)
+        if '综合指数' in head and len(nums) >= 2 and out['value'] is None:
+            prev_v, cur_v = nums[0], nums[1]
+            if prev_v:
+                out['value'] = cur_v
+                out['prev'] = prev_v
+                out['change_pct'] = round((cur_v - prev_v) / prev_v * 100, 1)
+        elif want_lanes and out['value'] is not None and len(nums) >= 2 and head:
+            if ('指数' in head) or ('航线' == head[-2:]):
+                pass
+            name = re.split(r'\s{2,}|\n|\(', head)[0].strip()
+            if not name or name in ('', '综合指数'):
+                continue
+            if len(name) > 24:
+                name = name[:24]
+            out['lanes'][name] = nums[-2] if len(nums) >= 2 else nums[-1]
+    if out['value'] is None:
+        return None
+    return out
+
+
+def fetch_sse_indices():
+    """抓取 SSE 官方 SCFI / CCFI / CBFI。返回 (indicators_patch, status)"""
+    patch, status = {}, {}
+    specs = [('scfi', 'scfi', 'SCFI 上海出口集装箱运价指数', True),
+             ('ccfi', 'ccfi', 'CCFI 中国出口集装箱运价指数', True),
+             ('cbfi', 'cbfi', 'CBFI 中国沿海散货运价指数', False)]
+    for key, itype, label, lanes in specs:
+        try:
+            resp = safe_get(SSE_INDEX_URL % itype, timeout=15, retries=2)
+            if not resp or resp.status_code != 200:
+                status[key] = 'missing:http'
+                continue
+            parsed = parse_sse_index(resp.text, want_lanes=lanes)
+            if not parsed:
+                status[key] = 'missing:parse'
+                print('  [WARN] SSE %s 页面结构变化，未解析到综合指数' % label)
+                continue
+            parsed['source'] = label + ' · 上海航运交易所官网'
+            patch[key] = parsed
+            status[key] = 'live:sse-official'
+            print('  SSE %s = %s (%s, %+.1f%%)' % (key.upper(), parsed['value'],
+                  parsed['as_of'] or 'n/a', parsed['change_pct'] or 0))
+        except Exception as e:
+            print('  [WARN] SSE %s fetch failed: %s' % (key, e))
+    return patch, status
+
+
+# ============================================================
+# Yahoo Finance 公开行情 JSON —— 免费无需 Key，作为 FRED 的备用源
+# (FRED 对部分出口 IP 有反爬拦截；两个来源都失败时保持 None)
+# ============================================================
+YAHOO_CHART_URL = 'https://query1.finance.yahoo.com/v8/finance/chart/%s'
+YAHOO_SYMBOLS = {'oil_price': 'BZ=F', 'vix': '^VIX', 'gold_price': 'GC=F', 'us_10y': '^TNX'}
+
+
+def fetch_yahoo_series(symbol, rng='3mo'):
+    """返回 [(iso_date, value), ...]；被拦截或格式异常返回 []。"""
+    try:
+        url = YAHOO_CHART_URL % symbol.replace('^', '%5E')
+        url = '%s?range=%s&interval=1d' % (url, rng)
+        resp = safe_get(url, timeout=12)
+        if not resp or resp.status_code != 200:
+            return []
+        data = json.loads(resp.text)
+        res = data['chart']['result'][0]
+        ts = res.get('timestamp') or []
+        closes = (res.get('indicators', {}).get('quote', [{}])[0] or {}).get('close') or []
+        out = []
+        for t, c in zip(ts, closes):
+            if c is None:
+                continue
+            out.append((datetime.utcfromtimestamp(t).strftime('%Y-%m-%d'), float(c)))
+        return out
+    except Exception:
+        return []
+
+# ============================================================
+# 新浪 / 腾讯 公开行情接口 —— 免费、无需 Key、对国内出口 IP 稳定
+#   新浪 hf_OIL=布伦特原油  hf_CL=纽约原油  hf_XAU=伦敦金  hf_CAD=伦铜
+#   腾讯 usVIX=标普500波动率指数(.VIX)
+# 防陈旧设计：接口自带行情日期，超过 QUOTE_MAX_AGE_DAYS 的读数一律弃用，
+#   不把两周前的收盘价冒充实时值（实测腾讯 .VIX 会返回过期读数）。
+# ============================================================
+SINA_QUOTE_URL = 'https://hq.sinajs.cn/list=%s'
+TENCENT_QUOTE_URL = 'https://qt.gtimg.cn/q=%s'
+QUOTE_MAX_AGE_DAYS = 5
+_DATE_RE = re.compile(r'(20\d{2}-\d{2}-\d{2})')
+_SINA_LINE_RE = re.compile(r'var hq_str_([\w.$]+)="([^"]*)"')
+
+
+def _quote_is_fresh(dstr, max_age=QUOTE_MAX_AGE_DAYS):
+    """行情日期在 max_age 天内才算有效；无日期视为不新鲜（宁缺毋滥）。"""
+    from datetime import timezone as _tz
+    if not dstr:
+        return False
+    m = _DATE_RE.search(dstr)
+    if not m:
+        return False
+    try:
+        d = datetime.strptime(m.group(1), '%Y-%m-%d').date()
+    except ValueError:
+        return False
+    return (datetime.now(_tz.utc).date() - d).days <= max_age
+
+
+def fetch_sina_quotes(codes):
+    """新浪实时行情。返回 {code: {'value','prev','change_pct','as_of','name'}}，不合格条目丢弃。"""
+    out = {}
+    if not codes:
+        return out
+    try:
+        resp = SESSION.get(SINA_QUOTE_URL % ','.join(codes), timeout=12,
+                           headers={'Referer': 'https://finance.sina.com.cn'})
+        if resp.status_code != 200:
+            return out
+        resp.encoding = 'gbk'
+        for line in resp.text.strip().split('\n'):
+            m = _SINA_LINE_RE.search(line.strip())
+            if not m:
+                continue
+            code, payload = m.group(1), m.group(2)
+            f = [x.strip() for x in payload.split(',')]
+            if len(f) < 13 or not f[0]:
+                continue
+            try:
+                val = float(f[0])
+            except ValueError:
+                continue
+            as_of = next((x for x in f if _DATE_RE.fullmatch(x)), None)
+            if val <= 0 or not _quote_is_fresh(as_of or ''):
+                continue
+            prev = None
+            try:
+                prev = float(f[7]) if f[7] else None
+            except ValueError:
+                prev = None
+            rec = {'value': round(val, 3), 'as_of': as_of, 'name': f[13] if len(f) > 13 else ''}
+            if prev and prev > 0:
+                rec['prev'] = round(prev, 3)
+                rec['change_pct'] = round((val - prev) / prev * 100, 2)
+            out[code] = rec
+    except Exception as e:
+        print("  [WARN] sina quotes failed: %s" % e)
+    return out
+
+
+def fetch_tencent_quotes(codes):
+    """腾讯实时行情（用于 VIX 等指数）。返回 {code: {'value','as_of','name'}}。"""
+    out = {}
+    if not codes:
+        return out
+    try:
+        resp = SESSION.get(TENCENT_QUOTE_URL % ','.join(codes), timeout=12)
+        if resp.status_code != 200:
+            return out
+        resp.encoding = 'gbk'
+        for m in re.finditer(r'v_([A-Za-z0-9_.$]+)="([^"]*)"', resp.text):
+            code, payload = m.group(1), m.group(2)
+            f = payload.split('~')
+            if len(f) < 31:
+                continue
+            try:
+                val = float(f[3])
+            except ValueError:
+                continue
+            as_of = next((x for x in f if _DATE_RE.search(x)), None)
+            if val <= 0 or not _quote_is_fresh(as_of or ''):
+                continue
+            out[code] = {'value': round(val, 2), 'as_of': as_of, 'name': f[1]}
+    except Exception as e:
+        print("  [WARN] tencent quotes failed: %s" % e)
+    return out
+
+
+# ============================================================
+# CBOE 官方延迟行情 —— VIX 的发布方，免费无需 Key
+# 解析失败或行情过期一律返回 None（不用任何估算值）
+# ============================================================
+CBOE_INDICES_URL = 'https://cdn.cboe.com/api/globalDelayedData?region=US&section=Indices'
+
+
+def _find_cbdo_vix(node):
+    """在任意结构的 JSON 里定位 symbol == VIX 的行情节点。"""
+    if isinstance(node, dict):
+        sym = str(node.get('symbol') or node.get('name') or '').upper().replace('.', '')
+        if sym in ('VIX', '^VIX'):
+            return node
+        for v in node.values():
+            hit = _find_cbdo_vix(v)
+            if hit:
+                return hit
+    elif isinstance(node, list):
+        for v in node:
+            hit = _find_cbdo_vix(v)
+            if hit:
+                return hit
+    return None
+
+
+def fetch_cbdo_vix():
+    try:
+        resp = SESSION.get(CBOE_INDICES_URL, timeout=12, headers={
+            'Referer': 'https://www.cboe.com/', 'Accept': 'application/json'})
+        if resp.status_code != 200:
+            return None
+        rec = _find_cbdo_vix(resp.json())
+        if not rec:
+            return None
+        val = None
+        for k in ('current', 'last', 'close', 'value'):
+            try:
+                v = float(str(rec.get(k)).replace(',', ''))
+                if 5 < v < 90:
+                    val = v
+                    break
+            except (TypeError, ValueError):
+                continue
+        if val is None:
+            return None
+        ts = str(rec.get('timestamp') or rec.get('date') or '')
+        if ts.isdigit() and len(ts) == 10:
+            ts = datetime.utcfromtimestamp(int(ts)).strftime('%Y-%m-%d')
+        if not _quote_is_fresh(ts):
+            return None
+        return {'value': round(val, 2), 'as_of': ts[:10]}
+    except Exception:
+        return None
+
+
 def fetch_risk_indicators():
     """航运/宏观风险指标。仅接受真实来源，失败保持 None。附带 _source_status。"""
     indicators = {
         'scfi_index': None, 'scfi_change': None, 'scfi_source': None,
+        'scfi_prev': None, 'scfi_as_of': None,
+        'ccfi': None, 'ccfi_change': None, 'ccfi_lanes': None, 'ccfi_as_of': None,
+        'cbfi': None, 'cbfi_change': None, 'cbfi_as_of': None,
         'oil_price': None, 'oil_chg30': None, 'oil_pctile': None,
         'gold_price': None,
         'dxy': None,
         'us_10y': None,
         'vix': None, 'vix_chg30': None,
+        'oil_price_as_of': None, 'oil_price_chg1d': None,
+        'vix_as_of': None, 'vix_chg1d': None,
+        'gold_as_of': None, 'gold_chg1d': None,
         'fx': None,
         'risk_level': None,
     }
     status = {}
+
+    _sina_box = {}
+
+    def sina_quotes():
+        """新浪实时行情惰性加载：仅在 FRED / Yahoo 都失败时才会真正发起请求。"""
+        if 'loaded' not in _sina_box:
+            _sina_box.update(fetch_sina_quotes(['hf_OIL', 'hf_CL', 'hf_XAU']))
+            _sina_box['loaded'] = True
+        return _sina_box
 
     # ---- 原油 / 10Y / VIX：FRED 真实时序（含30日变化与90日分位）----
     for key, sid in FRED_SERIES.items():
@@ -2278,7 +2572,35 @@ def fetch_risk_indicators():
                 indicators['oil_pctile'] = st['pctile']
             status[key] = 'live:fred:' + sid
         else:
-            status[key] = 'missing'
+            # FRED 未取到 -> Yahoo Finance 公开行情（同样免费无需 Key）
+            yst = series_stats(fetch_yahoo_series(YAHOO_SYMBOLS.get(key, '')),
+                               valid_range={'oil_price': (20, 300), 'us_10y': (0, 15), 'vix': (5, 90)}[key])
+            if yst['value'] is not None:
+                indicators[key] = yst['value']
+                if yst['chg30'] is not None:
+                    indicators[key + '_chg30'] = yst['chg30']
+                if key == 'oil_price':
+                    indicators['oil_pctile'] = yst['pctile']
+                status[key] = 'live:yahoo:' + YAHOO_SYMBOLS.get(key, '')
+            else:
+                # 三级兜底：新浪 / 腾讯 实时行情（同样免费、无需 Key）
+                rec, tag = None, None
+                if key == 'oil_price':
+                    rec, tag = sina_quotes().get('hf_OIL'), 'live:sina:hf_OIL'
+                elif key == 'vix':
+                    rec = fetch_cbdo_vix()
+                    tag = 'live:cboe:VIX'
+                    if not rec:
+                        rec, tag = fetch_tencent_quotes(['usVIX']).get('usVIX'), 'live:tencent:usVIX'
+                if rec and rec.get('value') is not None:
+                    indicators[key] = rec['value']
+                    indicators[key + '_as_of'] = rec.get('as_of')
+                    if rec.get('change_pct') is not None:
+                        indicators[key + '_chg1d'] = rec['change_pct']
+                    status[key] = tag
+                    print('  %s <- %s = %s (%s)' % (key, tag, rec['value'], rec.get('as_of')))
+                else:
+                    status[key] = 'missing'
 
     # ---- 黄金 + DXY + 汇率：同一个真实汇率源 ----
     usd = fetch_usd_snapshot()
@@ -2306,7 +2628,18 @@ def fetch_risk_indicators():
         if indicators.get('dxy') is None:
             status.setdefault('dxy', 'missing')
     else:
-        status['gold_price'] = 'missing'
+        ygold = series_stats(fetch_yahoo_series('GC=F'), valid_range=(500, 20000))
+        if ygold['value'] is not None:
+            indicators['gold_price'] = ygold['value']
+            status['gold_price'] = 'live:yahoo:GC=F'
+        else:
+            xau = sina_quotes().get('hf_XAU')
+            if xau and xau.get('value'):
+                indicators['gold_price'] = xau['value']
+                indicators['gold_as_of'] = xau.get('as_of')
+                status['gold_price'] = 'live:sina:hf_XAU'
+            else:
+                status['gold_price'] = 'missing'
         status['dxy'] = 'missing'
 
     fx = fetch_fx_pairs()
@@ -2316,27 +2649,48 @@ def fetch_risk_indicators():
     else:
         status['fx'] = 'missing'
 
-    # ---- SCFI：仅接受标题中同时含 SCFI/Shanghai 的 4 位数量级数字 ----
-    try:
-        resp = safe_get('https://news.google.com/rss/search?q=SCFI+Shanghai+Container+Freight+Index+when:30d&hl=en-US',
-                        timeout=12, via_proxy=True)
-        if resp:
-            try:
-                soup = BeautifulSoup(resp.text, 'xml')
-            except Exception:
-                soup = BeautifulSoup(resp.text, 'html.parser')
-            for item in soup.find_all('item')[:8]:
-                t = item.find('title').get_text(strip=True) if item.find('title') else ''
-                v = _num_from_scfi_headline(t)
-                if v:
-                    indicators['scfi_index'] = v
-                    indicators['scfi_source'] = t[:120]
-                    status['scfi_index'] = 'live:news-headline'
-                    break
-    except Exception as e:
-        print("  [WARN] SCFI fetch failed: %s" % e)
+    # ---- 航运运价指数：SSE 官方指数优先（权威 / 免费 / 无需 Key / 每周更新）----
+    sse_patch, sse_status = fetch_sse_indices()
+    status.update(sse_status)
+    if 'scfi' in sse_patch:
+        sp = sse_patch['scfi']
+        indicators['scfi_index'] = sp['value']
+        indicators['scfi_prev'] = sp['prev']
+        indicators['scfi_change'] = sp['change_pct']
+        indicators['scfi_as_of'] = sp['as_of']
+        indicators['scfi_source'] = sp['source']
+        status['scfi_index'] = 'live:sse-official'
+    for _k in ('ccfi', 'cbfi'):
+        if _k in sse_patch:
+            _p = sse_patch[_k]
+            indicators[_k] = _p['value']
+            indicators[_k + '_change'] = _p['change_pct']
+            indicators[_k + '_as_of'] = _p['as_of']
+            if _p.get('lanes'):
+                indicators[_k + '_lanes'] = _p['lanes']
+
+    # ---- SCFI 兜底（仅当 SSE 未取到）：从新闻标题严格提取 ----
     if indicators['scfi_index'] is None:
-        status['scfi_index'] = 'missing'
+        try:
+            resp = safe_get('https://news.google.com/rss/search?q=SCFI+Shanghai+Container+Freight+Index+when:30d&hl=en-US',
+                            timeout=12, via_proxy=True)
+            if resp:
+                try:
+                    soup = BeautifulSoup(resp.text, 'xml')
+                except Exception:
+                    soup = BeautifulSoup(resp.text, 'html.parser')
+                for item in soup.find_all('item')[:8]:
+                    t = item.find('title').get_text(strip=True) if item.find('title') else ''
+                    v = _num_from_scfi_headline(t)
+                    if v:
+                        indicators['scfi_index'] = v
+                        indicators['scfi_source'] = t[:120]
+                        status['scfi_index'] = 'live:news-headline'
+                        break
+        except Exception as e:
+            print("  [WARN] SCFI news fallback failed: %s" % e)
+        if indicators['scfi_index'] is None:
+            status['scfi_index'] = 'missing'
 
     # ---- scfi_change 由真实历史计算，不再随机 ----
     if indicators['scfi_index'] is not None:
