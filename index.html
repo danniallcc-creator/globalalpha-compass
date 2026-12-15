@@ -4663,7 +4663,28 @@ function _mapFailNotice(msg) {
 
 function initMap() {
   if (_map) return;
-  if (typeof L === 'undefined') { _mapFailNotice('Leaflet 脚本未加载（assets/vendor/leaflet/leaflet.js）'); return; }
+  if (typeof L === 'undefined') {
+    // defer 脚本可能还没执行完：先等它，最多约 6 秒，仍没有才判定失败
+    if (!window._mapWaiting) {
+      window._mapWaiting = true;
+      var boxW = document.getElementById('world-map');
+      if (boxW && !boxW.childNodes.length) {
+        boxW.innerHTML = '<div style="display:flex;height:100%;align-items:center;justify-content:center;color:#8ea3bd;font-size:12px">正在加载底图脚本…</div>';
+      }
+      var tries = 0;
+      var timer = setInterval(function() {
+        tries++;
+        if (typeof L !== 'undefined') { clearInterval(timer); window._mapWaiting = false; initMap(); return; }
+        if (tries > 40) {
+          clearInterval(timer); window._mapWaiting = false;
+          _mapFailNotice('Leaflet 脚本未加载（assets/vendor/leaflet/leaflet.js）');
+        }
+      }, 150);
+    }
+    return;
+  }
+  var boxE = document.getElementById('world-map');
+  if (boxE && boxE.getAttribute('data-map-error')) return;   // 已判定失败，等下次切页重试
   try {
     _mapInitInner();
   } catch (e) {
@@ -5031,6 +5052,7 @@ function renderRiskKpis(ri, hotspots){
 function renderScfiChart() {
   var ctx = $el('scfi-chart');
   if (!ctx || ctx._done) return;
+  ctx._done = true;   // 同步占位：守卫若留在异步回调里，两次激活会各建一个 Chart 实例
   loadMacroHistory().then(function(hist){
     var pts = (hist || []).filter(function(h){ return _n(h.scfi) !== null; });
     var note = $el('scfi-series-note');
@@ -5048,7 +5070,8 @@ function renderScfiChart() {
       return;
     }
     ctx._done = true; ctx.style.display = '';
-    new Chart(ctx, { type:'line',
+    if (ctx.__chart) { try { ctx.__chart.destroy(); } catch (e) {} }
+    ctx.__chart = new Chart(ctx, { type:'line',
       data:{ labels: pts.map(function(p){ return p.date.slice(5); }),
              datasets:[{ label:'SCFI 综合运价指数', data: pts.map(function(p){ return p.scfi; }),
                borderColor:'#60a5fa', backgroundColor:'rgba(96,165,250,.08)', tension:.3, fill:true,
