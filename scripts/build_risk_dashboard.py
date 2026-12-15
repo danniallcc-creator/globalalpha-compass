@@ -26,13 +26,13 @@ BRAND_OLD = ('<div class="font-bold text-lg tracking-tight glow-text">载堉视�
              "<span style=\"color:var(--c-cyan)\">Zaiyu's</span> Horizon</div>\n"
              '      <div class="text-xs hero-sub" style="letter-spacing:.14em">'
              '全球跨境情报平台 · 实时驱动</div>')
-BRAND_NEW = ('<div class="font-bold text-lg tracking-tight glow-text">全球贸易'
-             '<span style="color:var(--c-cyan)">风险监控</span>看板</div>\n'
+BRAND_NEW = ('<div class="font-bold text-lg tracking-tight glow-text">载堉视界-全球贸易'
+             '<span style="color:var(--c-cyan)">风险</span>看板</div>\n'
              '      <div class="text-xs hero-sub" style="letter-spacing:.14em">'
              '航线风险 · 宏观读数 · 运价监测 · 规则化评分</div>')
 
 H2_OLD = '<h2 class="text-2xl font-bold mb-2">&#127758; 贸易风险与预警中心</h2>'
-H2_NEW = '<h2 class="text-2xl font-bold mb-2">&#127758; 全球贸易风险监控看板</h2>'
+H2_NEW = '<h2 class="text-2xl font-bold mb-2">&#127758; 载堉视界-全球贸易风险看板</h2>'
 
 # 独立看板入口（在主站里指向 risk-dashboard.html，在派生页里指向自身，需移除）
 ENTRY_RE = re.compile(
@@ -66,7 +66,7 @@ INIT_NEW = """document.addEventListener('DOMContentLoaded', function() {
 # 独立页与主站完全切割：只有一枚不可点击的标识，没有任何回主站的链接
 NAV_NEW = ('  <div id="main-nav-pills" class="flex gap-3 flex-wrap items-center mb-6">\n'
            '    <span class="nav-pill active text-sm py-2 px-4" style="cursor:default">'
-           '&#127758; 全球贸易风险监控看板</span>\n'
+           '&#127758; 载堉视界-全球贸易风险看板</span>\n'
            '    <span class="text-xs" style="color:#5f7188">独立页面 &#183; '
            '与主站不互通 &#183; 数据每日自动更新</span>\n'
            '  </div>\n')
