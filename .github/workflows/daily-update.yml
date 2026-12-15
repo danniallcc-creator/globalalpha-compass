@@ -26,6 +26,8 @@ jobs:
         env:
           PYTHONUNBUFFERED: '1'
           GNEWS_API_KEY: ${{ secrets.GNEWS_API_KEY }}
+          # 可选：配置后 VIX / 原油 / 美债10Y 会优先用 Twelve Data 真实日线（无 Key 时自动跳过）
+          TWELVEDATA_API_KEY: ${{ secrets.TWELVEDATA_API_KEY }}
       - name: Aggregate L1 data
         run: python scripts/aggregate_l1_data.py
       - name: Commit and push

@@ -2531,6 +2531,38 @@ def fetch_cbdo_vix():
         return None
 
 
+# ============================================================
+# 可选：Twelve Data 免费档（个人注册即得 Key，每日 800 次）
+# 仅当 GitHub Secrets 里配置了 TWELVEDATA_API_KEY 时才会启用；
+# 没有 Key 时本函数直接返回 None，不影响上面的免费链路。
+# ============================================================
+TWELVEDATA_URL = 'https://api.twelvedata.com/api/time_series?symbol=%s&interval=1day&outputsize=130&apikey=%s'
+
+
+def fetch_twelvedata_series(symbol):
+    key = os.environ.get('TWELVEDATA_API_KEY') or ''
+    if not key or not symbol:
+        return []
+    try:
+        resp = SESSION.get(TWELVEDATA_URL % (symbol, key), timeout=15)
+        if resp.status_code != 200:
+            return []
+        data = resp.json()
+        values = data.get('values') or []
+        if not isinstance(values, list) or data.get('status') == 'error':
+            return []
+        rows = []
+        for rec in values:
+            try:
+                rows.append((str(rec.get('datetime'))[:10], float(rec.get('close'))))
+            except (TypeError, ValueError):
+                continue
+        rows.reverse()  # Twelve Data 是倒序返回，转成时间正序
+        return rows
+    except Exception:
+        return []
+
+
 def fetch_risk_indicators():
     """航运/宏观风险指标。仅接受真实来源，失败保持 None。附带 _source_status。"""
     indicators = {
@@ -2560,17 +2592,24 @@ def fetch_risk_indicators():
             _sina_box['loaded'] = True
         return _sina_box
 
+    KEYED_SERIES = {'vix': 'VIX', 'oil_price': 'BRENT/USD', 'us_10y': 'US10Y'}
+
     # ---- 原油 / 10Y / VIX：FRED 真实时序（含30日变化与90日分位）----
     for key, sid in FRED_SERIES.items():
-        st = series_stats(fetch_fred_series(sid),
-                          valid_range={'oil_price': (20, 300), 'us_10y': (0, 15), 'vix': (5, 90)}[key])
+        vrange = {'oil_price': (20, 300), 'us_10y': (0, 15), 'vix': (5, 90)}[key]
+        rows = fetch_twelvedata_series(KEYED_SERIES.get(key, '')) if os.environ.get('TWELVEDATA_API_KEY') else []
+        src_tag = 'live:twelvedata:' + KEYED_SERIES.get(key, '')
+        if not rows:
+            rows = fetch_fred_series(sid)
+            src_tag = 'live:fred:' + sid
+        st = series_stats(rows, valid_range=vrange)
         if st['value'] is not None:
             indicators[key] = st['value']
             if st['chg30'] is not None:
                 indicators[key + '_chg30'] = st['chg30']
             if key == 'oil_price':
                 indicators['oil_pctile'] = st['pctile']
-            status[key] = 'live:fred:' + sid
+            status[key] = src_tag
         else:
             # FRED 未取到 -> Yahoo Finance 公开行情（同样免费无需 Key）
             yst = series_stats(fetch_yahoo_series(YAHOO_SYMBOLS.get(key, '')),

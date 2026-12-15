@@ -631,7 +631,7 @@ input[type=range]{accent-color:var(--c-cyan)}
       <div class="badge badge-neutral mt-2" id="k-ccfi-badge">加载中</div>
     </div>
   </div>
-  <p class="text-xs text-gray-500 mb-8">读数来源：SCFI / CCFI / CBFI 取自<b>上海航运交易所官网</b>公开指数（每周五发布，脚本每日抓取并核对上期值）；伦敦金 / DXY / USD-CNY 取自公开汇率接口实时值，原油 / VIX 依次尝试 FRED → Yahoo → 新浪 / CBOE / 腾讯行情接口（免费、无需 Key），并校验行情日期，过期读数不采用。<b>「全球准班率」与「平均港口延误」已下架</b>：该两项仅有 Drewry / Sea-Intelligence / PortCast 等付费来源，IMF PortWatch 免费但仅提供逐港原始数据、无全球汇总口径，故不再以静态值占位。</p>
+  <p class="text-xs text-gray-500 mb-8">读数来源：SCFI / CCFI / CBFI 取自<b>上海航运交易所官网</b>公开指数（每周五发布，脚本每日抓取并核对上期值）；伦敦金 / DXY / USD-CNY 取自公开汇率接口实时值，原油 / VIX 依次尝试 FRED → Yahoo → 新浪 / CBOE / 腾讯行情接口（免费、无需 Key），并校验行情日期，过期读数不采用；若某指标的所有免费源都被出口网络拦截，该卡显示「抓取源未返回」而不填估算值（可在仓库 Secrets 配置 Twelve Data 免费 Key 作为可选补源）。<b>「全球准班率」与「平均港口延误」已下架</b>：该两项仅有 Drewry / Sea-Intelligence / PortCast 等付费来源，IMF PortWatch 免费但仅提供逐港原始数据、无全球汇总口径，故不再以静态值占位。</p>
 
   <!-- ── 3. 规则化风险评分 ── -->
   <h3 class="font-bold mb-3">&#9888; 风险评分</h3>
