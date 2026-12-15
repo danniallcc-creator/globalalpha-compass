@@ -1,0 +1,35 @@
+{
+  "_README": "按周人工录入运价真实值并注明出处；文件名改为 freight_manual.json 放在 data/ 下即可被 fetch_trending.py 读取。value 必填，change/as_of/source 建议填写。未填写的路线前端显示“数据暂缺”。",
+  "container_40gp": {
+    "asia_europe_coh": {
+      "value": null,
+      "change": null,
+      "source": "Drewry WCI",
+      "as_of": "YYYY-MM-DD"
+    }
+  },
+  "bulk_per_ton": {
+    "asia_europe": {
+      "value": null,
+      "change": null,
+      "source": "BDI / SSYNET",
+      "as_of": "YYYY-MM-DD"
+    }
+  },
+  "rail_40gp": {
+    "china_poland": {
+      "value": null,
+      "change": null,
+      "source": "中欧班列联盟",
+      "as_of": "YYYY-MM-DD"
+    }
+  },
+  "air_per_kg": {
+    "china_europe": {
+      "value": null,
+      "change": null,
+      "source": "TAC Index",
+      "as_of": "YYYY-MM-DD"
+    }
+  }
+}

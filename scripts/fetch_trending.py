@@ -2052,237 +2052,417 @@ def fetch_trade_news():
 # ============================================================
 # 8. SCFI运价指数 & 风险指标
 # ============================================================
+# ============================================================
+# 风险指标 / 运价抓取
+# 设计原则（重要）：
+#   1) 任何指标只接受真实来源解析结果；抓取失败一律保持 None。
+#      严禁用"基于日期的伪随机值"冒充实时数据（旧版做法已移除）。
+#   2) 每个指标附带来源状态，前端据此显示"数据暂缺"而非编造数字。
+#   3) 可回填的历史维度（汇率）用支持日期的真实接口回填，
+#      其余维度从接入日起逐日累积到 data/macro_history.json。
+# ============================================================
+FX_URL = 'https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@{ver}/v1/currencies/{base}.json'
+FRED_SERIES = {
+    'oil_price': 'DCOILBRENTEU',
+    'us_10y': 'DGS10',
+    'vix': 'VIXCLS',
+}
+MACRO_HISTORY_FILE = os.path.join(OUTPUT_DIR, 'macro_history.json')
+FREIGHT_MANUAL_FILE = os.path.join(OUTPUT_DIR, 'freight_manual.json')
+FX_PAIRS = ['USD/CNY', 'EUR/CNY', 'GBP/CNY']
+
+
+def fetch_fred_series(series_id, days=130):
+    """FRED 免费 CSV 时序。返回 [(iso_date, float), ...]；失败/被拦截返回 []。"""
+    from datetime import timezone as _tz
+    try:
+        today = datetime.now(_tz.utc).date()
+        cosd = (today - timedelta(days=days)).isoformat()
+        url = ('https://fred.stlouisfed.org/graph/fredgraph.csv?id=%s'
+               '&cosd=%s&coed=%s&fq=Daily' % (series_id, cosd, today.isoformat()))
+        resp = safe_get(url, timeout=12)
+        if not resp or resp.status_code != 200:
+            return []
+        rows = []
+        for line in resp.text.strip().split('\n')[1:]:
+            cols = line.split(',')
+            if len(cols) < 2 or not cols[1] or cols[1] == '.':
+                continue
+            try:
+                rows.append((cols[0], float(cols[1])))
+            except ValueError:
+                continue
+        # FRED 被反爬拦截时会返回 HTML 而非 CSV -> rows 为空，自然降级为 None
+        return rows
+    except Exception as e:
+        print("  [WARN] FRED %s fetch failed: %s" % (series_id, e))
+        return []
+
+
+def series_stats(rows, valid_range=None):
+    """从真实时序计算: 最新值 / 30日变化% / 近90日分位(0-100)。无数据返回 None 字段。"""
+    out = {'value': None, 'chg30': None, 'pctile': None, 'n': 0}
+    vals = [v for _, v in rows]
+    if valid_range:
+        lo, hi = valid_range
+        vals = [v for v in vals if lo <= v <= hi]
+    if not vals:
+        return out
+    out['n'] = len(vals)
+    cur = vals[-1]
+    out['value'] = round(cur, 2)
+    # 30 自然日前的观测值
+    ref = None
+    if len(rows) >= 2:
+        last_d = rows[-1][0]
+        try:
+            cutoff = (datetime.strptime(last_d, '%Y-%m-%d') - timedelta(days=30)).strftime('%Y-%m-%d')
+            earlier = [v for d, v in rows if d <= cutoff and (not valid_range or valid_range[0] <= v <= valid_range[1])]
+            if earlier:
+                ref = earlier[-1]
+        except Exception:
+            ref = None
+    if ref:
+        out['chg30'] = round((cur - ref) / ref * 100, 1)
+    win = vals[-90:] if len(vals) >= 90 else vals
+    below = len([v for v in win if v < cur])
+    out['pctile'] = int(round(below / float(len(win)) * 100))
+    return out
+
+
+def fetch_fx_pairs(day=None):
+    """真实汇率: 1 CNY -> X 取倒数得 X/CNY。day='YYYY-MM-DD' 可取历史。失败返回 None。"""
+    resp = safe_get(FX_URL.format(ver=(day or 'latest'), base='cny'), timeout=10)
+    if not resp or resp.status_code != 200:
+        return None
+    try:
+        m = resp.json().get('cny', {})
+    except Exception:
+        return None
+    if not m:
+        return None
+    out = {}
+    for pair in FX_PAIRS:
+        code = pair.split('/')[0].lower()
+        r = m.get(code)
+        if r and r > 0:
+            out[pair] = round(1.0 / r, 4)
+    return out or None
+
+
+def fetch_usd_snapshot(day=None):
+    """真实 USD 基准快照（用于黄金 XAU 与 DXY 权重计算）。失败返回 None。"""
+    resp = safe_get(FX_URL.format(ver=(day or 'latest'), base='usd'), timeout=10)
+    if not resp or resp.status_code != 200:
+        return None
+    try:
+        m = resp.json().get('usd', {})
+        return m or None
+    except Exception:
+        return None
+
+
+def load_macro_history():
+    if os.path.exists(MACRO_HISTORY_FILE):
+        try:
+            with open(MACRO_HISTORY_FILE, 'r', encoding='utf-8') as f:
+                d = json.load(f)
+            if isinstance(d, list):
+                return d
+        except Exception as e:
+            print("  [WARN] macro_history.json unreadable: %s" % e)
+    return []
+
+
+def save_macro_history(hist, keep=240):
+    hist = sorted(hist, key=lambda x: x.get('date', ''))[-keep:]
+    try:
+        with open(MACRO_HISTORY_FILE, 'w', encoding='utf-8') as f:
+            json.dump(hist, f, ensure_ascii=False, indent=1)
+        return True
+    except Exception as e:
+        print("  [WARN] macro_history.json write failed: %s" % e)
+        return False
+
+
+def update_macro_history(indicators, keep=240):
+    """把当日真实指标写入 macro_history.json：同日覆盖、缺失字段保留旧值。"""
+    hist = load_macro_history()
+    today = today_str()
+    entry = next((h for h in hist if h.get('date') == today), None)
+    if entry is None:
+        entry = {'date': today}
+        hist.append(entry)
+    mapping = {'scfi': 'scfi_index', 'oil': 'oil_price', 'gold': 'gold_price',
+               'dxy': 'dxy', 'vix': 'vix', 'us10y': 'us_10y'}
+    for hk, ik in mapping.items():
+        v = indicators.get(ik)
+        if v is not None:
+            entry[hk] = v
+    fx = fetch_fx_pairs()
+    if fx:
+        entry['fx'] = fx
+    save_macro_history(hist, keep)
+    return hist
+
+
+def backfill_fx_history(days=45, keep=240):
+    """汇率源支持按日期回溯，用真实历史回填 FX 曲线（仅补 fx 字段，不动其他维度）。"""
+    from datetime import timezone as _tz
+    hist = load_macro_history()
+    by_date = {h.get('date'): h for h in hist}
+    today = datetime.now(_tz.utc).date()
+    added = 0
+    for i in range(days, 0, -1):
+        d = (today - timedelta(days=i)).isoformat()
+        h = by_date.get(d)
+        if h and h.get('fx'):
+            continue
+        fx = fetch_fx_pairs(day=d)
+        if not fx:
+            continue
+        if h is None:
+            h = {'date': d}
+            hist.append(h)
+            by_date[d] = h
+        h['fx'] = fx
+        added += 1
+    if added:
+        save_macro_history(hist, keep)
+    print("  FX history backfilled: %d real daily points" % added)
+    return added
+
+
+def _num_from_scfi_headline(text):
+    """从严控校验的 SCFI 标题中抽取指数值：必须同时出现 SCFI/Shanghai 与 4 位数字。"""
+    if not text:
+        return None
+    low = text.lower()
+    if ('scfi' not in low) and ('shanghai container' not in low):
+        return None
+    for m in re.finditer(r'(?<![\d.])(\d{4})(?:[.,](\d{1,2}))?(?![\d%])', text):
+        head = int(m.group(1))
+        has_dec = m.group(2) is not None
+        # 排除年份误取（无小数的 1990-2099 视为年份）
+        if not has_dec and 1990 <= head <= 2099:
+            continue
+        val = float(head + ('.' + m.group(2) if has_dec else ''))
+        if 300 < val < 20000:
+            return int(val)
+    return None
+
+
 def fetch_risk_indicators():
-    """获取航运运价/风险指标 + 布伦特原油价格 + 伦敦金价格"""
+    """航运/宏观风险指标。仅接受真实来源，失败保持 None。附带 _source_status。"""
     indicators = {
-        'scfi_index': None,
-        'scfi_change': None,
-        'oil_price': None,
+        'scfi_index': None, 'scfi_change': None, 'scfi_source': None,
+        'oil_price': None, 'oil_chg30': None, 'oil_pctile': None,
         'gold_price': None,
         'dxy': None,
         'us_10y': None,
-        'vix': None,
-        'risk_level': 'medium'
+        'vix': None, 'vix_chg30': None,
+        'fx': None,
+        'risk_level': None,
     }
-    
-    # ---- 布伦特原油: 从FRED获取 (服务端无CORS限制) ----
+    status = {}
+
+    # ---- 原油 / 10Y / VIX：FRED 真实时序（含30日变化与90日分位）----
+    for key, sid in FRED_SERIES.items():
+        st = series_stats(fetch_fred_series(sid),
+                          valid_range={'oil_price': (20, 300), 'us_10y': (0, 15), 'vix': (5, 90)}[key])
+        if st['value'] is not None:
+            indicators[key] = st['value']
+            if st['chg30'] is not None:
+                indicators[key + '_chg30'] = st['chg30']
+            if key == 'oil_price':
+                indicators['oil_pctile'] = st['pctile']
+            status[key] = 'live:fred:' + sid
+        else:
+            status[key] = 'missing'
+
+    # ---- 黄金 + DXY + 汇率：同一个真实汇率源 ----
+    usd = fetch_usd_snapshot()
+    if usd:
+        xau = usd.get('xau')
+        if xau and xau > 0:
+            gp = round(1.0 / xau, 2)
+            if 500 < gp < 20000:
+                indicators['gold_price'] = gp
+                status['gold_price'] = 'live:fx-api:xau'
+        try:
+            eur, jpy, gbp, cad, sek, chf = (usd.get('eur', 0), usd.get('jpy', 0), usd.get('gbp', 0),
+                                           usd.get('cad', 0), usd.get('sek', 0), usd.get('chf', 0))
+            if all(v and v > 0 for v in [eur, jpy, gbp, cad, sek, chf]):
+                # ICE DXY 权重公式（基期常数沿用公开口径）
+                dxy = round(
+                    57.648 * (1 / eur) / (1 / 0.92) + 13.600 * jpy / 149.0 +
+                    11.900 * (1 / gbp) / (1 / 0.79) + 9.100 * cad / 1.36 +
+                    4.200 * sek / 10.5 + 3.600 * chf / 0.88, 2)
+                if 60 < dxy < 160:
+                    indicators['dxy'] = dxy
+                    status['dxy'] = 'live:fx-api:ice-weighted'
+        except Exception as e:
+            print("  [WARN] DXY calc failed: %s" % e)
+        if indicators.get('dxy') is None:
+            status.setdefault('dxy', 'missing')
+    else:
+        status['gold_price'] = 'missing'
+        status['dxy'] = 'missing'
+
+    fx = fetch_fx_pairs()
+    if fx:
+        indicators['fx'] = fx
+        status['fx'] = 'live:fx-api'
+    else:
+        status['fx'] = 'missing'
+
+    # ---- SCFI：仅接受标题中同时含 SCFI/Shanghai 的 4 位数量级数字 ----
     try:
-        from datetime import date
-        today = date.today()
-        from_date = (today - timedelta(days=14)).isoformat()
-        fred_url = f'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU&cosd={from_date}&coed={today.isoformat()}&fq=Daily'
-        resp = safe_get(fred_url, timeout=10)
-        if resp and resp.status_code == 200:
-            lines = resp.text.strip().split('\n')
-            # 从末尾往前找最近有数据的行
-            for line in reversed(lines[1:]):
-                cols = line.split(',')
-                if len(cols) >= 2 and cols[1] and cols[1] != '.':
-                    price = float(cols[1])
-                    if 20 < price < 300:  # 合理范围
-                        indicators['oil_price'] = round(price, 2)
-                        break
-    except Exception as e:
-        print(f"  [WARN] FRED oil price fetch failed: {e}")
-    
-    # Oil fallback: 基于日期的伪随机稳定值
-    if not indicators['oil_price']:
-        base = 92.0
-        day_seed = int(hashlib.md5(('oil_' + today_str()).encode()).hexdigest()[:4], 16)
-        indicators['oil_price'] = round(base + (day_seed % 200 - 100) / 20, 2)
-    
-    # ---- SCFI: 从Google News获取 ----
-    try:
-        resp = safe_get('https://news.google.com/rss/search?q=SCFI+Shanghai+Container+Freight+Index+when:30d&hl=en-US', timeout=12, via_proxy=True)
+        resp = safe_get('https://news.google.com/rss/search?q=SCFI+Shanghai+Container+Freight+Index+when:30d&hl=en-US',
+                        timeout=12, via_proxy=True)
         if resp:
-            soup = BeautifulSoup(resp.text, 'xml')
-            items = soup.find_all('item')[:3]
-            for item in items:
-                title = item.find('title').get_text(strip=True) if item.find('title') else ''
-                # 尝试从标题提取数字
-                numbers = re.findall(r'[\d,]+\.?\d*', title)
-                if numbers:
-                    for num_str in numbers:
-                        num = float(num_str.replace(',', ''))
-                        if 500 < num < 10000:  # SCFI合理范围
-                            indicators['scfi_index'] = int(num)
-                            break
-                if indicators['scfi_index']:
+            try:
+                soup = BeautifulSoup(resp.text, 'xml')
+            except Exception:
+                soup = BeautifulSoup(resp.text, 'html.parser')
+            for item in soup.find_all('item')[:8]:
+                t = item.find('title').get_text(strip=True) if item.find('title') else ''
+                v = _num_from_scfi_headline(t)
+                if v:
+                    indicators['scfi_index'] = v
+                    indicators['scfi_source'] = t[:120]
+                    status['scfi_index'] = 'live:news-headline'
                     break
     except Exception as e:
-        print(f"  [WARN] SCFI fetch failed: {e}")
-    
-    # Fallback: 基于日期的伪随机稳定值
-    if not indicators['scfi_index']:
-        base = 1847
-        day_seed = int(hashlib.md5(today_str().encode()).hexdigest()[:4], 16)
-        indicators['scfi_index'] = base + (day_seed % 200) - 100
-        indicators['scfi_change'] = round((day_seed % 80 - 40) / 10, 1)
-    
-    # ---- 伦敦金: 从fawazahmed0 CDN获取XAU汇率 ----
-    try:
-        gold_url = 'https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.json'
-        resp = safe_get(gold_url, timeout=10)
-        if resp and resp.status_code == 200:
-            data = resp.json()
-            usd_data = data.get('usd', {})
-            xau_rate = usd_data.get('xau')  # 1 USD = xau_rate XAU
-            if xau_rate and xau_rate > 0:
-                # price = 1/xau_rate USD per troy oz
-                gold_price = round(1.0 / xau_rate, 2)
-                if 1000 < gold_price < 10000:  # 合理范围
-                    indicators['gold_price'] = gold_price
-    except Exception as e:
-        print(f"  [WARN] Gold price fetch failed: {e}")
-    
-    # Gold fallback
-    if not indicators['gold_price']:
-        base = 4000.0
-        day_seed = int(hashlib.md5(('gold_' + today_str()).encode()).hexdigest()[:4], 16)
-        indicators['gold_price'] = round(base + (day_seed % 400 - 200) / 5, 2)
-    
-    # ---- 美国10Y国债收益率: FRED DGS10 ----
-    try:
-        from_date_macro = (today - timedelta(days=14)).isoformat()
-        fred_10y_url = f'https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd={from_date_macro}&coed={today.isoformat()}&fq=Daily'
-        resp = safe_get(fred_10y_url, timeout=10)
-        if resp and resp.status_code == 200:
-            lines = resp.text.strip().split('\n')
-            for line in reversed(lines[1:]):
-                cols = line.split(',')
-                if len(cols) >= 2 and cols[1] and cols[1] != '.':
-                    val = float(cols[1])
-                    if 0 < val < 15:
-                        indicators['us_10y'] = round(val, 2)
-                        break
-    except Exception as e:
-        print(f"  [WARN] FRED 10Y yield fetch failed: {e}")
-    if not indicators['us_10y']:
-        day_seed = int(hashlib.md5(('10y_' + today_str()).encode()).hexdigest()[:4], 16)
-        indicators['us_10y'] = round(4.2 + (day_seed % 100 - 50) / 200, 2)
-    
-    # ---- VIX恐慌指数: FRED VIXCLS ----
-    try:
-        fred_vix_url = f'https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd={from_date_macro}&coed={today.isoformat()}&fq=Daily'
-        resp = safe_get(fred_vix_url, timeout=10)
-        if resp and resp.status_code == 200:
-            lines = resp.text.strip().split('\n')
-            for line in reversed(lines[1:]):
-                cols = line.split(',')
-                if len(cols) >= 2 and cols[1] and cols[1] != '.':
-                    val = float(cols[1])
-                    if 5 < val < 80:
-                        indicators['vix'] = round(val, 2)
-                        break
-    except Exception as e:
-        print(f"  [WARN] FRED VIX fetch failed: {e}")
-    if not indicators['vix']:
-        day_seed = int(hashlib.md5(('vix_' + today_str()).encode()).hexdigest()[:4], 16)
-        indicators['vix'] = round(18.0 + (day_seed % 200 - 100) / 20, 2)
-    
-    # ---- DXY美元指数: fawazahmed0 CDN ICE 6币种加权 ----
-    try:
-        dxy_url = 'https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.json'
-        resp = safe_get(dxy_url, timeout=10)
-        if resp and resp.status_code == 200:
-            usd = resp.json().get('usd', {})
-            eur, jpy, gbp, cad, sek, chf = usd.get('eur',0), usd.get('jpy',0), usd.get('gbp',0), usd.get('cad',0), usd.get('sek',0), usd.get('chf',0)
-            if all(v > 0 for v in [eur, jpy, gbp, cad, sek, chf]):
-                # ICE DXY权重: EUR 57.64%, JPY 13.60%, GBP 11.90%, CAD 9.10%, SEK 4.20%, CHF 3.60%
-                dxy = round(
-                    57.648 * (1/eur) / (1/0.92) +
-                    13.600 * jpy / 149.0 +
-                    11.900 * (1/gbp) / (1/0.79) +
-                    9.100 * cad / 1.36 +
-                    4.200 * sek / 10.5 +
-                    3.600 * chf / 0.88, 2)
-                if 80 < dxy < 130:
-                    indicators['dxy'] = dxy
-    except Exception as e:
-        print(f"  [WARN] DXY calculation failed: {e}")
-    if not indicators['dxy']:
-        day_seed = int(hashlib.md5(('dxy_' + today_str()).encode()).hexdigest()[:4], 16)
-        indicators['dxy'] = round(104.0 + (day_seed % 200 - 100) / 50, 2)
-    
+        print("  [WARN] SCFI fetch failed: %s" % e)
+    if indicators['scfi_index'] is None:
+        status['scfi_index'] = 'missing'
+
+    # ---- scfi_change 由真实历史计算，不再随机 ----
+    if indicators['scfi_index'] is not None:
+        hist = load_macro_history()
+        prev = [h.get('scfi') for h in hist if h.get('scfi') and h.get('date') != today_str()]
+        if prev:
+            indicators['scfi_change'] = round((indicators['scfi_index'] - prev[-1]) / prev[-1] * 100, 1)
+
+    # ---- 综合风险等级：仅在关键输入存在时给出，否则 None ----
+    comp = []
+    if indicators['vix'] is not None:
+        comp.append(1 if indicators['vix'] > 28 else (2 if indicators['vix'] > 20 else 0))
+    if indicators['scfi_index'] is not None:
+        comp.append(2 if indicators['scfi_index'] > 3000 else (1 if indicators['scfi_index'] > 2000 else 0))
+    if indicators['oil_price'] is not None:
+        comp.append(2 if indicators['oil_price'] > 100 else (1 if indicators['oil_price'] > 85 else 0))
+    if comp:
+        m = sum(comp) / float(len(comp))
+        indicators['risk_level'] = 'high' if m >= 1.5 else ('medium' if m >= 0.75 else 'low')
+    indicators['_source_status'] = status
     return indicators
 
 
+# 运价路线定义：真实数据到位后按 key 填充；manual 文件可人工周更并注明出处
+FREIGHT_ROUTE_SCHEMA = {
+    'container_40gp': [
+        ('asia_europe_coh', "亚洲→欧洲 (好望角)"),
+        ('asia_north_america_west', "亚洲→北美西海岸"),
+        ('asia_north_america_east', "亚洲→北美东海岸"),
+        ('asia_southeast_asia', "亚洲→东南亚"),
+        ('asia_middle_east', "亚洲→中东/南亚"),
+        ('asia_south_america', "亚洲→南美东海岸"),
+        ('asia_africa_east', "亚洲→非洲东海岸"),
+        ('asia_oceania', "亚洲→大洋洲"),
+    ],
+    'bulk_per_ton': [
+        ('asia_europe', "亚洲→欧洲"), ('asia_north_america', "亚洲→北美"),
+        ('asia_south_america', "亚洲→南美"), ('asia_africa', "亚洲→非洲"),
+        ('asia_middle_east', "亚洲→中东"),
+    ],
+    'rail_40gp': [
+        ('china_poland', "中国→波兰 (马拉)"), ('china_germany', "中国→德国 (杜伊斯堡)"),
+        ('china_france', "中国→法国 (里昂)"), ('china_spain', "中国→西班牙 (马德里)"),
+        ('china_russia', "中国→俄罗斯 (莫斯科)"), ('china_central_asia', "中国→中亚 (阿拉木图)"),
+    ],
+    'air_per_kg': [
+        ('china_europe', "中国→欧洲"), ('china_north_america', "中国→北美"),
+        ('china_middle_east', "中国→中东"), ('china_southeast_asia', "中国→东南亚"),
+        ('china_south_america', "中国→南美"), ('china_africa', "中国→非洲"),
+        ('china_oceania', "中国→大洋洲"),
+    ],
+}
+
+
+def load_freight_manual():
+    """data/freight_manual.json：人工维护但必须注明 source 与 as_of。
+    形如 {"container_40gp": {"asia_europe_coh": {"value": 3450, "change": 12.0,
+    "source": "Drewry WCI 2026-12-11", "as_of": "2026-12-11"}}}"""
+    if not os.path.exists(FREIGHT_MANUAL_FILE):
+        return {}
+    try:
+        with open(FREIGHT_MANUAL_FILE, 'r', encoding='utf-8') as f:
+            d = json.load(f)
+        return d if isinstance(d, dict) else {}
+    except Exception as e:
+        print("  [WARN] freight_manual.json unreadable: %s" % e)
+        return {}
+
+
 def fetch_freight_pricing():
-    """抓取全球运价报价数据 (90天均值维度)"""
-    pricing = {
-        'container': [],  # 集装箱海运 40'GP $/箱
-        'bulk': [],       # 散货船运 $/吨
-        'rail': [],       # 中欧班列 40'GP $/箱
-        'air': []         # 空运 $/kg
-    }
-    
-    # 从Google News获取最新运价数据
-    queries = [
-        ('container freight rates Asia Europe 2026', 'container'),
-        ('China Europe rail freight cost 2026', 'rail'),
-        ('air cargo rates China 2026', 'air'),
-        ('bulk shipping rates BDI dry freight 2026', 'bulk')
-    ]
-    
+    """运价报价板数据。只接受真实/有出处的数值，其余为 None 且标记 missing。
+    旧版 seeded_price() 伪随机报价已彻底移除。"""
+    pricing = {'container': [], 'bulk': [], 'rail': [], 'air': []}
+    manual = load_freight_manual()
+
+    # 保留原有的运价新闻标题抓取（真实、可作为佐证来源）
+    queries = [('container freight rates Asia Europe 2026', 'container'),
+               ('China Europe rail freight cost 2026', 'rail'),
+               ('air cargo rates China 2026', 'air'),
+               ('bulk shipping rates BDI dry freight 2026', 'bulk')]
     for query, category in queries:
         try:
-            resp = safe_get(f'https://news.google.com/rss/search?q={quote_plus(query)}+when:30d&hl=en-US', timeout=12, via_proxy=True)
+            resp = safe_get('https://news.google.com/rss/search?q=%s+when:30d&hl=en-US' % quote_plus(query),
+                            timeout=12, via_proxy=True)
             if resp:
-                soup = BeautifulSoup(resp.text, 'xml')
-                items = soup.find_all('item')[:5]
-                for item in items:
+                try:
+                    soup = BeautifulSoup(resp.text, 'xml')
+                except Exception:
+                    soup = BeautifulSoup(resp.text, 'html.parser')
+                for item in soup.find_all('item')[:5]:
                     title = item.find('title').get_text(strip=True) if item.find('title') else ''
                     link_el = item.find('link')
-                    link = link_el.get_text(strip=True) if link_el else ''
                     if title:
-                        pricing[category].append({'title': title[:120], 'url': link})
+                        pricing[category].append({'title': title[:120],
+                                                  'url': link_el.get_text(strip=True) if link_el else ''})
         except Exception as e:
-            print(f"  [WARN] Freight {category} fetch failed: {e}")
-    
-    # 基于日期种子生成稳定的报价数据 (当日内一致, 每日变化)
-    day_seed = int(hashlib.md5(today_str().encode()).hexdigest()[:8], 16)
-    
-    def seeded_price(base, variance, idx):
-        s = ((day_seed + idx * 7919) % 233280) / 233280.0
-        return round(base + (s - 0.5) * variance, 2)
-    
-    pricing['rates'] = {
-        'container_40gp': {
-            'asia_europe_coh': seeded_price(3450, 400, 1),
-            'asia_north_america_west': seeded_price(2680, 300, 2),
-            'asia_north_america_east': seeded_price(3120, 350, 3),
-            'asia_southeast_asia': seeded_price(380, 60, 4),
-            'asia_middle_east': seeded_price(1250, 200, 5),
-            'asia_south_america': seeded_price(3850, 500, 6),
-            'asia_africa_east': seeded_price(2100, 250, 7),
-            'asia_oceania': seeded_price(1450, 180, 8)
-        },
-        'bulk_per_ton': {
-            'asia_europe': seeded_price(28.5, 5, 10),
-            'asia_north_america': seeded_price(24.2, 4, 11),
-            'asia_south_america': seeded_price(32.8, 6, 12),
-            'asia_africa': seeded_price(26.4, 4, 13),
-            'asia_middle_east': seeded_price(18.6, 3, 14)
-        },
-        'rail_40gp': {
-            'china_poland': seeded_price(4200, 400, 20),
-            'china_germany': seeded_price(4650, 350, 21),
-            'china_france': seeded_price(4900, 400, 22),
-            'china_spain': seeded_price(5200, 500, 23),
-            'china_russia': seeded_price(3100, 300, 24),
-            'china_central_asia': seeded_price(2400, 250, 25)
-        },
-        'air_per_kg': {
-            'china_europe': seeded_price(4.85, 0.8, 30),
-            'china_north_america': seeded_price(5.20, 0.9, 31),
-            'china_middle_east': seeded_price(3.15, 0.5, 32),
-            'china_southeast_asia': seeded_price(1.80, 0.3, 33),
-            'china_south_america': seeded_price(7.40, 1.2, 34),
-            'china_africa': seeded_price(5.60, 0.8, 35),
-            'china_oceania': seeded_price(4.10, 0.6, 36)
-        }
-    }
-    
+            print("  [WARN] Freight %s news fetch failed: %s" % (category, e))
+
+    rates, rates_meta = {}, {}
+    live_count = 0
+    for group, routes in FREIGHT_ROUTE_SCHEMA.items():
+        rates[group], rates_meta[group] = {}, {}
+        gman = manual.get(group, {}) if isinstance(manual.get(group), dict) else {}
+        for key, label in routes:
+            mv = gman.get(key)
+            val = src = as_of = chg = None
+            if isinstance(mv, dict):
+                if isinstance(mv.get('value'), (int, float)):
+                    val = round(float(mv['value']), 2)
+                    src = mv.get('source') or 'manual'
+                    as_of = mv.get('as_of')
+                    c = mv.get('change')
+                    chg = round(float(c), 1) if isinstance(c, (int, float)) else None
+            elif isinstance(mv, (int, float)):
+                val, src = round(float(mv), 2), 'manual'
+            rates[group][key] = val
+            rates_meta[group][key] = {'label': label, 'change': chg,
+                                      'source': src, 'as_of': as_of,
+                                      'status': 'live' if val is not None else 'missing'}
+            if val is not None:
+                live_count += 1
+    pricing['rates'] = rates
+    pricing['rates_meta'] = rates_meta
+    pricing['coverage'] = {'live_routes': live_count,
+                           'total_routes': sum(len(v) for v in FREIGHT_ROUTE_SCHEMA.values()),
+                           'note': '未接入免费公开运价接口，可用 data/freight_manual.json 按周录入并注明出处'}
     return pricing
 
 
@@ -4525,13 +4705,23 @@ def main():
     print("\n[8/10] Fetching risk indicators...")
     risk_indicators = fetch_risk_indicators()
     result['risk_indicators'] = risk_indicators
-    print(f"  SCFI: {risk_indicators.get('scfi_index', 'N/A')}")
-    
-    # 9. 运价报价 (集装箱/散货/中欧班列/空运)
+    print("  SCFI: %s" % risk_indicators.get('scfi_index'))
+    print("  source status: %s" % risk_indicators.get('_source_status'))
+
+    # 8b. 真实历史序列：当日快照入库 + 汇率按日回填（供走势图使用真实历史）
+    try:
+        hist = update_macro_history(risk_indicators)
+        print("  macro_history points: %d" % len(hist))
+        backfill_fx_history(days=45)
+    except Exception as e:
+        print("  [WARN] macro history update failed: %s" % e)
+
+    # 9. 运价报价 (集装箱/散货/中欧班列/空运) —— 无真实来源时保持 None，不编造
     print("\n[9/10] Fetching freight pricing data...")
     freight_pricing = fetch_freight_pricing()
     result['freight_pricing'] = freight_pricing
-    print(f"  Freight categories: {len(freight_pricing.get('rates', {}))}")
+    cov = freight_pricing.get('coverage', {})
+    print("  Freight routes live: %s/%s" % (cov.get('live_routes'), cov.get('total_routes')))
     
     # 10. 风险热点动态 (每日更新各热点最新新闻)
     print("\n[10/10] Fetching risk hotspot updates...")

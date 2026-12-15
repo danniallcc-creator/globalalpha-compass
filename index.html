@@ -238,6 +238,7 @@ nav,.max-w-7xl,.tab-content,header,main,footer{position:relative;z-index:1}
 .badge{font-size:.7rem;padding:2px 9px;border-radius:99px;font-weight:600;font-family:var(--font-mono);letter-spacing:.04em}
 .badge-up{background:rgba(62,236,174,.12);color:#5cf2bd;border:1px solid rgba(62,236,174,.3);box-shadow:0 0 8px rgba(62,236,174,.15)}
 .badge-warn{background:rgba(255,181,71,.12);color:#ffd17a;border:1px solid rgba(255,181,71,.3);box-shadow:0 0 8px rgba(255,181,71,.15)}
+  .badge-neutral{background:rgba(148,163,184,.12);color:#94a3b8;border:1px solid rgba(148,163,184,.25)}
 .badge-down{background:rgba(255,94,138,.12);color:#ff8aae;border:1px solid rgba(255,94,138,.3);box-shadow:0 0 8px rgba(255,94,138,.15)}
 .badge-info{background:rgba(0,229,255,.12);color:#7fe9ff;border:1px solid rgba(0,229,255,.3);box-shadow:0 0 8px rgba(0,229,255,.15)}
 
@@ -483,9 +484,7 @@ input[type=range]{accent-color:var(--c-cyan)}
     <button class="nav-pill" onclick="switchTab('tab-tools',this)">&#128295; 工具箱</button>
     <button class="nav-pill" onclick="switchTab('tab-compass',this)">&#127914; 市场罗盘</button>
     <button class="nav-pill" onclick="switchTab('tab-categories',this)">&#128203; 全品类分析</button>
-    <button class="nav-pill" onclick="switchTab('tab-map',this)">&#127758; 全球风险地图</button>
-    <button class="nav-pill" onclick="switchTab('tab-risk',this)">&#9888; 风险预警看板</button>
-    <button class="nav-pill" onclick="switchTab('tab-news',this)">&#128240; 实时情报流</button>
+    <button class="nav-pill" onclick="switchTab('tab-risk',this)">&#127758; 贸易风险与预警中心</button>
   </div>
 
 <!-- ==================== TAB 1: 市场罗盘 ==================== -->
@@ -566,12 +565,16 @@ input[type=range]{accent-color:var(--c-cyan)}
   </div>
 </div>
 
-<!-- ==================== TAB 2: 全球风险地图 ==================== -->
-<div id="tab-map" class="tab-content">
+<!-- ==================== TAB 2 (已合并): 贸易风险与预警中心 ==================== -->
+<!-- 原「全球贸易风险地图」与「AI 风险预警看板」两个 Tab 合并为单一板块 -->
+<div id="tab-risk" class="tab-content">
   <div class="mb-6">
-    <h2 class="text-2xl font-bold mb-2">&#127758; 全球贸易风险地图</h2>
-    <p class="text-gray-400 text-sm">实时标注主要航线状态、热点风险区域与海峡通道</p>
+    <h2 class="text-2xl font-bold mb-2">&#127758; 贸易风险与预警中心</h2>
+    <p class="text-gray-400 text-sm">航线风险地图 · 实时宏观读数 · 运价监测 · 规则化风险评分（原「风险地图」与「风险预警看板」已合并）</p>
+    <div class="text-xs text-gray-500 mt-2">数据更新: <span id="risk-updated-at">加载中…</span> <span id="risk-stale-flag"></span></div>
   </div>
+
+  <!-- ── 1. 风险地图 ── -->
   <div class="card p-4 mb-6">
     <div id="map-layer-btns" class="flex gap-3 mb-4 flex-wrap">
       <button class="nav-pill active text-sm py-2 px-4" id="btn-shipping" onclick="showLayer('shipping',this)">&#128674; 航运线路</button>
@@ -580,138 +583,155 @@ input[type=range]{accent-color:var(--c-cyan)}
     </div>
     <div id="world-map"></div>
   </div>
-  <div class="grid md:grid-cols-4 gap-4 mb-8">
-    <div class="card p-4 text-center">
-      <div class="text-2xl font-bold text-blue-400" id="m-shipping-idx">1,847</div>
-      <div class="text-xs text-gray-400 mt-1">SCFI 综合运价指数</div>
-      <div class="badge badge-up mt-2">+2.3%</div>
-    </div>
-    <div class="card p-4 text-center">
-      <div class="text-2xl font-bold text-red-400">67.2%</div>
-      <div class="text-xs text-gray-400 mt-1">全球准班率</div>
-      <div class="badge badge-down mt-2">-5.1pp</div>
-    </div>
-    <div class="card p-4 text-center">
-      <div class="text-2xl font-bold text-yellow-400">4.7天</div>
-      <div class="text-xs text-gray-400 mt-1">平均港口延误</div>
-      <div class="badge badge-warn mt-2">偏高</div>
-    </div>
-    <div class="card p-4 text-center">
-      <div class="text-2xl font-bold text-green-400">3</div>
-      <div class="text-xs text-gray-400 mt-1">高风险航线</div>
-      <div class="badge badge-down mt-2">红色预警</div>
-    </div>
-  </div>
-  <!-- SCFI 90日走势 (交互式) -->
-  <div class="card p-6 mb-8">
-    <div class="flex justify-between items-center mb-4">
-      <h3 class="font-bold">&#128202; 近 90 日 SCFI 综合运价走势</h3>
-      <div class="text-xs text-gray-500" id="scfi-hover-info">鼠标悬停查看具体价格</div>
-    </div>
-    <canvas id="scfi-chart" height="90"></canvas>
-  </div>
-  <!-- 四大运价报价板块 -->
-  <div class="card p-6 mb-8">
-    <h3 class="font-bold mb-2">&#128230; 全球运价报价看板 <span class="text-xs text-gray-500 font-normal">(近90天均价·按大洲拆分)</span></h3>
-    <p class="text-xs text-gray-500 mb-4">数据来源: Drewry WCI / Freightos FBX / 中欧班列联盟 / TAC Index</p>
-    <div class="grid md:grid-cols-2 gap-6" id="freight-pricing-board">
-      <!-- 集装箱运价 -->
-      <div class="bg-slate-800/50 rounded-xl p-5 border border-blue-500/10">
-        <div class="flex items-center gap-2 mb-3">
-          <span class="text-lg">🚢</span>
-          <h4 class="font-semibold text-sm text-blue-300">集装箱海运 (40'GP)</h4>
-        </div>
-        <div id="freight-container" class="space-y-2"></div>
-      </div>
-      <!-- 散货船运费 -->
-      <div class="bg-slate-800/50 rounded-xl p-5 border border-green-500/10">
-        <div class="flex items-center gap-2 mb-3">
-          <span class="text-lg">&#9875;</span>
-          <h4 class="font-semibold text-sm text-green-300">散货/杂货船运 ($/吨)</h4>
-        </div>
-        <div id="freight-bulk" class="space-y-2"></div>
-      </div>
-      <!-- 中欧班列 -->
-      <div class="bg-slate-800/50 rounded-xl p-5 border border-purple-500/10">
-        <div class="flex items-center gap-2 mb-3">
-          <span class="text-lg">&#128646;</span>
-          <h4 class="font-semibold text-sm text-purple-300">中欧班列 (40'GP)</h4>
-        </div>
-        <div id="freight-rail" class="space-y-2"></div>
-      </div>
-      <!-- 空运费 -->
-      <div class="bg-slate-800/50 rounded-xl p-5 border border-amber-500/10">
-        <div class="flex items-center gap-2 mb-3">
-          <span class="text-lg">&#9992;</span>
-          <h4 class="font-semibold text-sm text-amber-300">国际空运 ($/kg)</h4>
-        </div>
-        <div id="freight-air" class="space-y-2"></div>
-      </div>
-    </div>
-  </div>
-</div>
 
-<!-- ==================== TAB 3: 风险预警看板 ==================== -->
-<div id="tab-risk" class="tab-content">
-  <div class="mb-6">
-    <h2 class="text-2xl font-bold mb-2">&#9888; AI 风险预警看板</h2>
-    <p class="text-gray-400 text-sm">实时监测能源、航运、外汇、地缘四大维度，AI 自动评分</p>
+  <!-- ── 2. 实时读数 KPI（全部真实来源；无源显示"暂无实时源"）── -->
+  <div class="grid md:grid-cols-4 gap-4 mb-6">
+    <div class="card p-4 text-center">
+      <div class="text-2xl font-bold text-blue-400" id="k-scfi">--</div>
+      <div class="text-xs text-gray-400 mt-1">SCFI 综合运价指数</div>
+      <div class="badge badge-neutral mt-2" id="k-scfi-badge">加载中</div>
+    </div>
+    <div class="card p-4 text-center">
+      <div class="text-2xl font-bold text-green-400" id="k-routes">--</div>
+      <div class="text-xs text-gray-400 mt-1">红色级风险热点</div>
+      <div class="badge badge-neutral mt-2" id="k-routes-badge">统计中</div>
+    </div>
+    <div class="card p-4 text-center">
+      <div class="text-2xl font-bold text-yellow-400" id="k-oil">--</div>
+      <div class="text-xs text-gray-400 mt-1">布伦特原油 ($/桶)</div>
+      <div class="badge badge-neutral mt-2" id="k-oil-badge">加载中</div>
+    </div>
+    <div class="card p-4 text-center">
+      <div class="text-2xl font-bold text-amber-300" id="k-gold">--</div>
+      <div class="text-xs text-gray-400 mt-1">伦敦金 ($/盎司)</div>
+      <div class="badge badge-neutral mt-2" id="k-gold-badge">加载中</div>
+    </div>
+    <div class="card p-4 text-center">
+      <div class="text-2xl font-bold text-purple-300" id="k-dxy">--</div>
+      <div class="text-xs text-gray-400 mt-1">DXY 美元指数 (ICE加权)</div>
+      <div class="badge badge-neutral mt-2" id="k-dxy-badge">加载中</div>
+    </div>
+    <div class="card p-4 text-center">
+      <div class="text-2xl font-bold text-cyan-300" id="k-usdcny">--</div>
+      <div class="text-xs text-gray-400 mt-1">USD/CNY 即期</div>
+      <div class="badge badge-neutral mt-2" id="k-usdcny-badge">加载中</div>
+    </div>
+    <div class="card p-4 text-center">
+      <div class="text-2xl font-bold text-red-300" id="k-vix">--</div>
+      <div class="text-xs text-gray-400 mt-1">VIX 恐慌指数</div>
+      <div class="badge badge-neutral mt-2" id="k-vix-badge">加载中</div>
+    </div>
+    <div class="card p-4 text-center">
+      <div class="text-2xl font-bold text-gray-500">--</div>
+      <div class="text-xs text-gray-400 mt-1">全球准班率 / 港口延误</div>
+      <div class="badge badge-warn mt-2">暂无实时源</div>
+    </div>
   </div>
-  <!-- KPI row -->
-  <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
+  <p class="text-xs text-gray-500 mb-8">说明：「全球准班率」与「平均港口延误」需 Drewry / Linerlytica 等付费或需登录数据源，当前未接入，故不再展示历史静态值；上表其余读数均来自每日抓取的真实来源。</p>
+
+  <!-- ── 3. 规则化风险评分 ── -->
+  <h3 class="font-bold mb-3">&#9888; 风险评分</h3>
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-3">
     <div class="card p-5">
       <div class="text-xs text-gray-400 mb-1">综合风险指数</div>
-      <div class="text-3xl font-bold text-red-400">78</div>
-      <div class="risk-bar mt-2"><div class="risk-fill bg-red-400" style="width:78%"></div></div>
-      <div class="text-xs text-gray-500 mt-2">高风险 &#8593;16</div>
+      <div class="text-3xl font-bold text-gray-400" id="s-composite">--</div>
+      <div class="risk-bar mt-2"><div id="s-composite-bar" class="risk-fill bg-gray-400" style="width:0%"></div></div>
+      <div class="text-xs text-gray-500 mt-2" id="s-composite-note">计算中…</div>
     </div>
     <div class="card p-5">
       <div class="text-xs text-gray-400 mb-1">贸易政策风险</div>
-      <div class="text-3xl font-bold text-red-400">91</div>
-      <div class="risk-bar mt-2"><div class="risk-fill bg-red-400" style="width:91%"></div></div>
-      <div class="text-xs text-gray-500 mt-2">关税战极端风险</div>
+      <div class="text-3xl font-bold text-gray-400" id="s-policy">--</div>
+      <div class="risk-bar mt-2"><div id="s-policy-bar" class="risk-fill bg-gray-400" style="width:0%"></div></div>
+      <div class="text-xs text-gray-500 mt-2" id="s-policy-note">计算中…</div>
     </div>
     <div class="card p-5">
       <div class="text-xs text-gray-400 mb-1">汇率波动风险</div>
-      <div class="text-3xl font-bold text-yellow-400" id="fx-risk-score">55</div>
-      <div class="risk-bar mt-2"><div id="fx-risk-bar" class="risk-fill bg-yellow-400" style="width:55%"></div></div>
-      <div class="text-xs text-gray-500 mt-2">人民币承压</div>
+      <div class="text-3xl font-bold text-gray-400" id="s-fx">--</div>
+      <div class="risk-bar mt-2"><div id="s-fx-bar" class="risk-fill bg-gray-400" style="width:0%"></div></div>
+      <div class="text-xs text-gray-500 mt-2" id="s-fx-note">计算中…</div>
     </div>
     <div class="card p-5">
       <div class="text-xs text-gray-400 mb-1">地缘政治风险</div>
-      <div class="text-3xl font-bold text-red-400">82</div>
-      <div class="risk-bar mt-2"><div class="risk-fill bg-red-400" style="width:82%"></div></div>
-      <div class="text-xs text-gray-500 mt-2">多点冲突高位</div>
+      <div class="text-3xl font-bold text-gray-400" id="s-geo">--</div>
+      <div class="risk-bar mt-2"><div id="s-geo-bar" class="risk-fill bg-gray-400" style="width:0%"></div></div>
+      <div class="text-xs text-gray-500 mt-2" id="s-geo-note">计算中…</div>
     </div>
   </div>
-  <!-- Warning list -->
-  <div class="grid md:grid-cols-2 gap-6 mb-8">
+  <p class="text-xs text-gray-500 mb-4" id="score-formula">评分口径：贸易政策 = 50 × 近30天高风险贸易类新闻占比 + 50 × 高制裁/301类新闻占比；汇率波动 = min(100, 30日 |USD/CNY| 变动% × 20)；地缘政治 = 50 × 高风险地缘类新闻占比 + 50 × 红色热点近期活跃比；航运运价 = 当前 SCFI 在已积累真实读数中的分位（需 ≥10 个读数）；综合 = 上述可用分项按 0.35/0.25/0.25/0.15 权重归一。分项缺真实数据时显示"数据不足"，不以估算值填充。本页为<b>规则化指数</b>，非模型预测。</p>
+  <div class="card p-4 mb-8">
+    <div class="text-xs text-gray-400 mb-2 font-semibold">数据源健康度（每次抓取实际结果）</div>
+    <div id="source-health" class="flex flex-wrap gap-2"><span class="text-xs text-gray-500">加载中…</span></div>
+  </div>
+
+  <!-- ── 4. 预警清单 ── -->
+  <div class="grid md:grid-cols-2 gap-6 mb-6">
     <div class="card p-6">
-      <h3 class="font-bold mb-4 text-red-400">&#128308; 红色预警</h3>
-      <div id="red-warnings" class="space-y-3"></div>
+      <h3 class="font-bold mb-1 text-red-400">&#128308; 实时高风险事件</h3>
+      <p class="text-xs text-gray-500 mb-4">来源：每日抓取的 trade_news 中 risk=high 条目</p>
+      <div id="live-alerts" class="space-y-3"></div>
     </div>
     <div class="card p-6">
-      <h3 class="font-bold mb-4 text-yellow-400">&#128992; 橙色预警</h3>
-      <div id="orange-warnings" class="space-y-3"></div>
+      <h3 class="font-bold mb-1 text-yellow-400">&#128992; 结构性风险清单（人工维护）</h3>
+      <p class="text-xs text-gray-500 mb-4">法规/合规类长期风险，非实时监测结果</p>
+      <div id="structural-warnings" class="space-y-3"></div>
     </div>
   </div>
-  <!-- Green opportunities -->
   <div class="card p-6 mb-6">
-    <h3 class="font-bold mb-4 text-green-400">&#9989; 绿色机遇窗口</h3>
+    <h3 class="font-bold mb-1 text-green-400">&#9989; 绿色机遇窗口（人工维护）</h3>
+    <p class="text-xs text-gray-500 mb-4">自贸协定与投资政策机会，按季度人工更新</p>
     <div id="green-opportunities" class="grid md:grid-cols-3 gap-3"></div>
   </div>
-  <!-- Charts row -->
+
+  <!-- ── 5. 走势图（真实历史）── -->
+  <div class="card p-6 mb-6">
+    <div class="flex justify-between items-center mb-4 flex-wrap gap-2">
+      <h3 class="font-bold">&#128202; SCFI 运价走势</h3>
+      <div class="text-xs text-gray-500" id="scfi-hover-info">鼠标悬停查看具体数值</div>
+    </div>
+    <canvas id="scfi-chart" height="90"></canvas>
+    <div class="text-xs text-gray-500 mt-2" id="scfi-series-note"></div>
+  </div>
   <div class="grid md:grid-cols-2 gap-6 mb-8">
     <div class="card p-6">
-      <h3 class="font-bold mb-4">&#9981; 汇率实时走势 (vs CNY)</h3>
+      <h3 class="font-bold mb-4">&#9981; 汇率走势 (vs CNY)</h3>
       <canvas id="fx-chart" height="120"></canvas>
+      <div class="text-xs text-gray-500 mt-2" id="fx-series-note"></div>
     </div>
     <div class="card p-6">
-      <h3 class="font-bold mb-4">&#9974; 大宗商品价格雷达</h3>
-      <canvas id="commodity-chart" height="120"></canvas>
+      <h3 class="font-bold mb-4">&#9974; 宏观指标读数</h3>
+      <div id="commodity-panel"></div>
+      <canvas id="commodity-chart" height="120" style="display:none"></canvas>
+      <div class="text-xs text-gray-500 mt-2" id="commodity-note"></div>
     </div>
   </div>
-  <div class="text-xs text-gray-500 text-right">数据更新: 2026-Q2 | 风险评分基于AI多维度综合评估</div>
+
+  <!-- ── 6. 运价报价板 ── -->
+  <div class="card p-6 mb-8">
+    <h3 class="font-bold mb-2">&#128230; 全球运价报价看板</h3>
+    <p class="text-xs text-gray-500 mb-1">目标来源: Drewry WCI / Freightos FBX / 中欧班列联盟 / TAC Index</p>
+    <p class="text-xs text-gray-500 mb-4" id="freight-coverage">运价覆盖率: 加载中…</p>
+    <div class="grid md:grid-cols-2 gap-6" id="freight-pricing-board">
+      <div class="bg-slate-800/50 rounded-xl p-5 border border-blue-500/10">
+        <div class="flex items-center gap-2 mb-3"><span class="text-lg">&#128674;</span><h4 class="font-semibold text-sm text-blue-300">集装箱海运 (40'GP)</h4></div>
+        <div id="freight-container" class="space-y-2"></div>
+      </div>
+      <div class="bg-slate-800/50 rounded-xl p-5 border border-green-500/10">
+        <div class="flex items-center gap-2 mb-3"><span class="text-lg">&#9875;</span><h4 class="font-semibold text-sm text-green-300">散货/杂货船运 ($/吨)</h4></div>
+        <div id="freight-bulk" class="space-y-2"></div>
+      </div>
+      <div class="bg-slate-800/50 rounded-xl p-5 border border-purple-500/10">
+        <div class="flex items-center gap-2 mb-3"><span class="text-lg">&#128646;</span><h4 class="font-semibold text-sm text-purple-300">中欧班列 (40'GP)</h4></div>
+        <div id="freight-rail" class="space-y-2"></div>
+      </div>
+      <div class="bg-slate-800/50 rounded-xl p-5 border border-amber-500/10">
+        <div class="flex items-center gap-2 mb-3"><span class="text-lg">&#9992;</span><h4 class="font-semibold text-sm text-amber-300">国际空运 ($/kg)</h4></div>
+        <div id="freight-air" class="space-y-2"></div>
+      </div>
+    </div>
+    <div id="freight-news" class="mt-4 text-xs text-gray-500"></div>
+  </div>
+
+  <div class="text-xs text-gray-500 text-right">数据更新: <span id="risk-footer-updated">--</span> | 评分为规则化指数（口径见上），标注"暂无实时源/数据暂缺"的项目不参与计算</div>
 </div>
 
 <!-- ==================== TAB 4: 实时情报流 ==================== -->
@@ -3554,25 +3574,54 @@ function show(id){var e=document.getElementById(id);if(e)e.style.display='';}
 function hide(id){var e=document.getElementById(id);if(e)e.style.display='none';}
 function $el(id){return document.getElementById(id);}
 
+// Tab 深链接：合并后的风险板块可用 #risk-center 直接分享
+var TAB_HASH = { '#risk-center':'tab-risk', '#risk':'tab-risk', '#map':'tab-risk',
+                 '#compass':'tab-compass', '#news':'tab-news', '#think':'tab-think',
+                 '#tools':'tab-tools', '#categories':'tab-categories' };
+var HASH_TAB = { 'tab-risk':'#risk-center', 'tab-compass':'#compass', 'tab-news':'#news',
+                 'tab-think':'#think', 'tab-tools':'#tools', 'tab-categories':'#categories' };
+// 反向映射：保留首选规范 hash（tab-risk 统一用 #risk-center，不被 #map/#risk 覆盖）
+Object.keys(TAB_HASH).forEach(function(h){
+  var id = TAB_HASH[h];
+  if (!HASH_TAB[id] || (id === 'tab-risk' && h === '#risk-center')) HASH_TAB[id] = h;
+});
+
 function switchTab(id, btn) {
-  document.querySelectorAll('.tab-content').forEach(function(t){t.classList.remove('active');});
-  document.querySelectorAll('#main-nav-pills .nav-pill').forEach(function(b){b.classList.remove('active');});
+  if (id === 'tab-map') id = 'tab-risk'; // 旧链接别名
+  document.querySelectorAll('.tab-content').forEach(function(t){ t.classList.remove('active'); });
+  document.querySelectorAll('#main-nav-pills .nav-pill').forEach(function(b){ b.classList.remove('active'); });
   var el = document.getElementById(id);
-  if(el) el.classList.add('active');
-  if(btn) btn.classList.add('active');
-  if(id === 'tab-map') {
-    if(!window._mapInited) { initMap(); window._mapInited=true; }
-    else { document.getElementById('btn-shipping').classList.add('active'); }
+  if (el) el.classList.add('active');
+  if (btn) btn.classList.add('active');
+  else {
+    var auto = document.querySelector('#main-nav-pills .nav-pill[onclick*="' + id + '"]');
+    if (auto) auto.classList.add('active');
   }
-  if(id === 'tab-risk') { renderWarnings(); renderFxChart(); renderCommodityChart(); }
-  if(id === 'tab-news') {
+  if (id === 'tab-risk') {
+    if (!window._mapInited) { initMap(); window._mapInited = true; }
+    else { var bs = document.getElementById('btn-shipping'); if (bs) bs.classList.add('active'); }
+    renderRiskCenter(null);
+    drawRiskCharts();
+  }
+  if (id === 'tab-news') {
     renderNews('all');
     var allBtn = document.querySelector('#tab-news .nav-pill');
-    if(allBtn) allBtn.classList.add('active');
+    if (allBtn) allBtn.classList.add('active');
   }
-  if(id === 'tab-think') { loadEnrichedData().then(function(){ renderThinkTab(); }); }
-  if(id === 'tab-tools') { loadEnrichedData().then(function(){ renderToolsTab(); }); }
-  if(id === 'tab-categories') { initCategorySection(); }
+  if (id === 'tab-think') { loadEnrichedData().then(function(){ renderThinkTab(); }); }
+  if (id === 'tab-tools') { loadEnrichedData().then(function(){ renderToolsTab(); }); }
+  if (id === 'tab-categories') { initCategorySection(); }
+  var h = HASH_TAB[id];
+  if (h && history.replaceState && location.hash !== h) { try { history.replaceState(null, '', h); } catch(e){} }
+}
+
+function activateTabFromHash() {
+  var id = TAB_HASH[location.hash] || TAB_HASH['#' + location.hash.replace(/^#/, '')];
+  if (!id) return false;
+  var el = document.getElementById(id);
+  if (!el) return false;
+  switchTab(id, null);
+  return true;
 }
 
 // ============================================================
@@ -3611,37 +3660,44 @@ function _getTrendingPromise() {
 function fetchNews() {
   _getTrendingPromise()
     .then(function(d) {
-      if (!d) { renderNews(currentNewsFilter); return; }
-      if(d.trade_news && d.trade_news.length) {
+      if (!d) {
+        renderNews(currentNewsFilter);
+        renderRiskCenter(null);
+        var nf = $el('news-update-time');
+        if (nf) nf.textContent = '数据更新: 抓取失败（trending.json 未取到）';
+        return;
+      }
+      if (d.trade_news && d.trade_news.length) {
         var parsed = d.trade_news.map(function(a){
           return {tag:a.tag||'trade', risk:a.risk||'med', title:a.title,
             summary:a.summary||'', time:a.pub_time ? formatNewsTime(a.pub_time) : '今日',
-            src:a.src||'Unknown', src_full:a.src_full||a.src||'', url:a.url||''};
+            src:a.src||'Unknown', src_full:a.src_full||a.src||'', url:a.url||'', pub_time:a.pub_time||''};
         });
         allNews = parsed.concat(NEWS_STATIC);
       }
-      // SCFI由fetchScfi()独立管理，此处仅同步地图Tab的运价指标
-      if(d.risk_indicators && d.risk_indicators.scfi_index) {
+      // 地图 Tab 的 SCFI 读数：仅在真实取到时覆盖，否则保留"数据暂缺"
+      if (d.risk_indicators && d.risk_indicators.scfi_index) {
         var scfiMap = $el('m-shipping-idx');
-        if(scfiMap) scfiMap.textContent = d.risk_indicators.scfi_index.toLocaleString();
-        renderMacroDashboard(d.risk_indicators);
+        if (scfiMap) scfiMap.textContent = d.risk_indicators.scfi_index.toLocaleString();
       }
-      // 缓存运价数据供地图Tab使用
-      if(d.freight_pricing && d.freight_pricing.rates) {
-        window._freightRates = d.freight_pricing.rates;
+      if (d.risk_indicators) renderMacroDashboard(d.risk_indicators);
+      // 运价数据（真实值 + 出处元数据）缓存给风险中心使用
+      if (d.freight_pricing) {
+        window._freightRates = d.freight_pricing.rates || {};
+        window._freightRatesMeta = d.freight_pricing.rates_meta || {};
+        window._freightCoverage = d.freight_pricing.coverage || null;
       }
-      // 动态更新风险热点popup内容
-      if(d.risk_hotspots) {
-        updateRiskHotspots(d.risk_hotspots);
-      }
-      // 更新时间戳
-      if(d.meta && d.meta.updated_at) {
+      if (d.risk_hotspots) updateRiskHotspots(d.risk_hotspots);
+      if (d.meta && d.meta.updated_at) {
         var upd = new Date(d.meta.updated_at);
         var timeEl = $el('news-update-time');
-        if(timeEl) timeEl.textContent = '数据更新: ' + upd.toLocaleString('zh-CN', {timeZone:'Asia/Shanghai'});
+        if (timeEl) timeEl.textContent = '数据更新: ' + upd.toLocaleString('zh-CN', {timeZone:'Asia/Shanghai'});
       }
       renderNews(currentNewsFilter);
-    });
+      // 合并后的风险中心统一编排（原 tab-map / tab-risk 两个板块）
+      renderRiskCenter(d);
+    })
+    .catch(function(e){ console.error('[fetchNews] failed:', e && e.message || e); renderRiskCenter(null); });
 }
 
 function formatNewsTime(iso) {
@@ -4661,6 +4717,7 @@ function initMap() {
     });
     // 保存引用用于动态更新
     window._riskMarkers[h.id] = {marker:marker, data:h, color:color};
+    window._riskHotspotLevels = Object.keys(window._riskMarkers).map(function(k){ return window._riskMarkers[k].data.level; });
   });
   // 国家标注
   COUNTRIES.forEach(function(c){
@@ -4721,208 +4778,406 @@ function showLayer(name, btn) {
 // ============================================================
 // 图表
 // ============================================================
+// ============================================================
+// 贸易风险与预警中心 —— 全部读数/评分基于真实抓取数据
+// 原则：真实数据缺失时显示"数据暂缺/数据不足"，不生成估算值
+// ============================================================
+var _MACRO_HIST = null, _MACRO_LOADING = null, _RISK_TRENDING = null;
+
+function loadMacroHistory() {
+  if (_MACRO_HIST) return Promise.resolve(_MACRO_HIST);
+  if (_MACRO_LOADING) return _MACRO_LOADING;
+  _MACRO_LOADING = fetch('data/macro_history.json?' + _dailyCacheKey())
+    .then(function(r){ if(!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(function(d){ _MACRO_HIST = Array.isArray(d) ? d : []; _MACRO_LOADING = null; return _MACRO_HIST; })
+    .catch(function(e){ console.error('[macro_history.json] load failed:', e && e.message || e); _MACRO_LOADING = null; return []; });
+  return _MACRO_LOADING;
+}
+
+function _n(v){ return (typeof v === 'number' && isFinite(v)) ? v : null; }
+function _fmt(v, dp){ v = _n(v); return v === null ? '数据暂缺' : v.toLocaleString('en-US', {minimumFractionDigits: dp||0, maximumFractionDigits: dp||0}); }
+function _setKpi(id, text, badge, cls){
+  var e = $el(id); if(e) e.textContent = text;
+  var b = $el(id + '-badge');
+  if(b){ b.textContent = badge || ''; b.className = 'badge mt-2 ' + (cls || 'badge-neutral'); }
+}
+function _riskCls(v){ return v >= 75 ? 'red' : v >= 60 ? 'orange' : v >= 40 ? 'yellow' : 'green'; }
+function _riskColor(v){ var m = {red:'#f87171', orange:'#fb923c', yellow:'#fbbf24', green:'#4ade80'}; return m[_riskCls(v)] || '#94a3b8'; }
+
+// —— 规则化评分（口径在页面公开展示，非模型预测）——
+var KW_TRADE = /trade|tariff|301|sanction|ofac|duty|antidump|anti-dump|ustr|cbam|tariffs/i;
+var KW_SANCTION = /301|sanction|ofac|sdn|anti-dump|antidump|avoidance|export control/i;
+var KW_GEO = /red.?sea|middle.?east|israel|gaza|hothi|taiwan|ukraine|russia|nato|black.?sea|south.?china|panama|conflict|war|geopolit/i;
+
+function computeRiskScores(ri, news, hotspots, hist) {
+  var out = {};
+  var live = (news || []).filter(function(a){ return a && (a.pub_time || a.pubDate); });
+
+  var trade = live.filter(function(a){ return KW_TRADE.test((a.tag||'') + ' ' + (a.src||'') + ' ' + (a.title||'')); });
+  if (trade.length >= 5) {
+    var hiShare = trade.filter(function(a){ return a.risk === 'high'; }).length / trade.length;
+    var sanShare = trade.filter(function(a){ return KW_SANCTION.test((a.tag||'') + ' ' + (a.title||'')); }).length / trade.length;
+    out.policy = { v: Math.round(50 * hiShare + 50 * Math.min(1, sanShare * 1.6)),
+                   note: '样本 ' + trade.length + ' 条贸易类新闻，高风险占 ' + Math.round(hiShare*100) + '%、制裁/301 类占 ' + Math.round(sanShare*100) + '%' };
+  }
+
+  var fxPts = (hist || []).filter(function(h){ return h.fx && _n(h.fx['USD/CNY']) !== null; });
+  if (fxPts.length >= 2) {
+    var now = fxPts[fxPts.length-1].fx['USD/CNY'], base = fxPts[0].fx['USD/CNY'];
+    var pctChg = Math.abs(now - base) / base * 100;
+    out.fx = { v: Math.round(Math.min(100, pctChg * 20)),
+               note: 'USD/CNY 区间 ' + fxPts[0].date + ' → ' + fxPts[fxPts.length-1].date + ' 变动 ' + pctChg.toFixed(2) + '%（' + fxPts.length + ' 个真实交易日）' };
+  }
+
+  var geo = live.filter(function(a){ return KW_GEO.test((a.tag||'') + ' ' + (a.title||'')); });
+  var spots = (hotspots && Object.keys(hotspots).length) ? Object.keys(hotspots).map(function(k){ return hotspots[k]; }) : [];
+  if (geo.length >= 3 || spots.length) {
+    var gHi = geo.length ? geo.filter(function(a){ return a.risk === 'high'; }).length / geo.length : 0;
+    var now2 = Date.now(), fresh = 0;
+    spots.forEach(function(s){ var t = s && s.latest_date ? Date.parse(s.latest_date) : NaN; if(!isNaN(t) && (now2 - t) < 14*864e5) fresh++; });
+    var fShare = spots.length ? fresh / spots.length : 0;
+    out.geo = { v: Math.round(50 * gHi + 50 * fShare),
+                note: (geo.length ? '地缘类新闻 ' + geo.length + ' 条，高风险占 ' + Math.round(gHi*100) + '%；' : '') +
+                      (spots.length ? spots.length + ' 个热点中 ' + fresh + ' 个近14天有新动态' : '热点动态缺失') };
+  }
+
+  var scfiPts = (hist || []).filter(function(h){ return _n(h.scfi) !== null; });
+  var curScfi = ri ? _n(ri.scfi_index) : null;
+  if (curScfi !== null && scfiPts.length >= 10) {
+    var below = scfiPts.filter(function(h){ return h.scfi < curScfi; }).length;
+    out.shipping = { v: Math.round(below / scfiPts.length * 100),
+                     note: '当前 SCFI 位于近 ' + scfiPts.length + ' 个读数中第 ' + Math.round(below / scfiPts.length * 100) + ' 分位' };
+  }
+
+  var w = { policy: 0.35, fx: 0.25, geo: 0.25, shipping: 0.15 }, sw = 0, acc = 0, used = [];
+  ['policy','fx','geo','shipping'].forEach(function(k){ if (out[k]) { acc += out[k].v * w[k]; sw += w[k]; used.push(k); } });
+  out.available = used;
+  if (sw >= 0.5) { out.composite = { v: Math.round(acc / sw), note: '由 ' + used.length + '/4 个可用分项加权归一（缺项不参与）' }; }
+  else { out.composite = null; }
+  return out;
+}
+
+function renderScoreCard(key, res){
+  var el = $el('s-' + key), bar = $el('s-' + key + '-bar'), note = $el('s-' + key + '-note');
+  if (!el) return;
+  if (!res || _n(res.v) === null) {
+    el.textContent = '—'; el.className = 'text-3xl font-bold text-gray-500';
+    if (bar) bar.style.width = '0%';
+    if (note) note.textContent = '数据不足（缺真实输入，不以估算值填充）';
+    return;
+  }
+  var v = res.v, c = _riskColor(v);
+  el.textContent = v; el.className = 'text-3xl font-bold'; el.style.color = c;
+  if (bar) { bar.style.width = v + '%'; bar.style.background = c; }
+  if (note) note.textContent = res.note || '';
+}
+
+function renderSourceHealth(status){
+  var box = $el('source-health'); if (!box) return;
+  if (!status) { box.innerHTML = '<span class="text-xs text-gray-500">本次抓取未返回来源状态</span>'; return; }
+  var label = { scfi_index:'SCFI', oil_price:'布伦特原油', gold_price:'伦敦金', dxy:'DXY 美元指数',
+                vix:'VIX', us_10y:'美债10Y', fx:'汇率(CNY)' };
+  box.innerHTML = Object.keys(status).map(function(k){
+    var s = String(status[k] || 'missing'), live = s.indexOf('live') === 0;
+    return '<span class="text-[10px] px-2 py-1 rounded-full border" style="border-color:' + (live?'rgba(74,222,128,.35)':'rgba(248,113,113,.35)') +
+      ';color:' + (live?'#4ade80':'#f87171') + ';background:' + (live?'rgba(74,222,128,.07)':'rgba(248,113,113,.07)') + '">' +
+      (label[k] || k) + ': ' + (live ? '实时 ' + s.split(':').slice(1).join('/') : '未取到') + '</span>';
+  }).join('');
+}
+
+function renderRiskKpis(ri, hotspots){
+  ri = ri || {};
+  var st = ri._source_status || {};
+  var chg = _n(ri.scfi_change);
+  if (_n(ri.scfi_index) !== null) {
+    _setKpi('k-scfi', ri.scfi_index.toLocaleString(),
+            chg === null ? '涨跌待积累' : (chg >= 0 ? '+' : '') + chg.toFixed(1) + '% vs 上次读数',
+            chg === null ? 'badge-neutral' : (chg > 0 ? 'badge-up' : 'badge-down'));
+  } else { _setKpi('k-scfi', '--', '抓取源未返回', 'badge-warn'); }
+  _setKpi('k-oil',  _n(ri.oil_price) === null ? '--' : '$' + ri.oil_price.toFixed(2),
+          st.oil_price === 'missing' ? 'FRED 未返回' : (_n(ri.oil_chg30) === null ? '实时' : (ri.oil_chg30>=0?'+':'') + ri.oil_chg30 + '%/30d'),
+          st.oil_price === 'missing' ? 'badge-warn' : 'badge-neutral');
+  _setKpi('k-gold', _n(ri.gold_price) === null ? '--' : '$' + ri.gold_price.toLocaleString('en-US',{maximumFractionDigits:0}),
+          st.gold_price === 'missing' ? '抓取源未返回' : '实时 FX-API', st.gold_price === 'missing' ? 'badge-warn' : 'badge-neutral');
+  _setKpi('k-dxy',  _n(ri.dxy) === null ? '--' : ri.dxy.toFixed(2),
+          st.dxy === 'missing' ? '抓取源未返回' : 'ICE 6币种加权', st.dxy === 'missing' ? 'badge-warn' : 'badge-neutral');
+  _setKpi('k-vix',  _n(ri.vix) === null ? '--' : ri.vix.toFixed(2),
+          st.vix === 'missing' ? 'FRED 未返回' : '实时', st.vix === 'missing' ? 'badge-warn' : 'badge-neutral');
+  var uc = ri.fx && _n(ri.fx['USD/CNY']) !== null ? ri.fx['USD/CNY'] : null;
+  _setKpi('k-usdcny', uc === null ? '--' : uc.toFixed(4), uc === null ? '抓取源未返回' : '即期', uc === null ? 'badge-warn' : 'badge-neutral');
+
+  var markers = window._riskMarkers, redTotal = 0, redFresh = 0, nowT = Date.now();
+  if (markers) { Object.keys(markers).forEach(function(k){ if (markers[k].data.level === 'high') redTotal++; }); }
+  if (redTotal) {
+    Object.keys(markers).forEach(function(k){
+      if (markers[k].data.level !== 'high') return;
+      var dyn = hotspots && hotspots[k], t = dyn && dyn.latest_date ? Date.parse(dyn.latest_date) : NaN;
+      if (!isNaN(t) && (nowT - t) < 14*864e5) redFresh++;
+    });
+    _setKpi('k-routes', String(redTotal), redFresh + ' 个近14天有新动态', 'badge-down');
+  } else { _setKpi('k-routes', '--', '地图未初始化', 'badge-neutral'); }
+}
+
+// —— SCFI 走势：只用真实历史读数，不再伪随机 ——
 function renderScfiChart() {
   var ctx = $el('scfi-chart');
-  if(!ctx || ctx._done) return;
-  ctx._done = true;
-  var labels=[], data=[];
-  // 生成90天SCFI数据 (seed-based伪随机确保刷新一致)
-  var base = 1750, trend = 0;
-  for(var i=89;i>=0;i--){
-    var d=new Date(); d.setDate(d.getDate()-i);
-    labels.push((d.getMonth()+1)+'/'+d.getDate());
-    // 带趋势的随机行走
-    var seed = (d.getFullYear()*10000+d.getMonth()*100+d.getDate());
-    var rng = ((seed * 9301 + 49297) % 233280) / 233280.0;
-    trend += (rng - 0.48) * 30;
-    if(trend > 500) trend -= 20;
-    if(trend < -200) trend += 20;
-    var val = Math.round(base + trend + (rng * 80 - 40));
-    if(val < 1200) val = 1200 + Math.round(rng*100);
-    if(val > 3200) val = 3200 - Math.round(rng*100);
-    data.push(val);
-  }
-  new Chart(ctx,{type:'line',data:{labels:labels,datasets:[{
-    label:'SCFI 综合运价指数',data:data,
-    borderColor:'#60a5fa',backgroundColor:'rgba(96,165,250,.08)',tension:.3,fill:true,
-    pointRadius:0,pointHoverRadius:6,pointHoverBackgroundColor:'#60a5fa',pointHoverBorderColor:'#fff',pointHoverBorderWidth:2
-  }]},
-  options:{
-    responsive:true,
-    interaction:{mode:'index',intersect:false},
-    plugins:{
-      legend:{display:false},
-      tooltip:{
-        backgroundColor:'rgba(15,23,42,.9)',titleColor:'#e2e8f0',bodyColor:'#60a5fa',
-        borderColor:'rgba(96,165,250,.3)',borderWidth:1,
-        padding:12,cornerRadius:8,displayColors:false,
-        callbacks:{
-          title:function(items){return '日期: ' + items[0].label;},
-          label:function(item){return 'SCFI: ' + item.raw.toLocaleString() + ' 点';}
-        }
-      }
-    },
-    scales:{
-      x:{ticks:{color:'#64748b',maxTicksLimit:10,font:{size:10}},grid:{color:'rgba(255,255,255,.03)'}},
-      y:{ticks:{color:'#64748b',font:{size:10},callback:function(v){return v.toLocaleString();}},grid:{color:'rgba(255,255,255,.05)'}}
+  if (!ctx || ctx._done) return;
+  loadMacroHistory().then(function(hist){
+    var pts = (hist || []).filter(function(h){ return _n(h.scfi) !== null; });
+    var note = $el('scfi-series-note');
+    if (pts.length < 2) {
+      ctx.style.display = 'none';
+      var cur = _RISK_TRENDING && _RISK_TRENDING.risk_indicators ? _RISK_TRENDING.risk_indicators.scfi_index : null;
+      if (note) note.innerHTML = cur
+        ? '当前 SCFI 读数 <b>' + cur.toLocaleString() + '</b>（真实抓取）。历史曲线需积累 ≥2 个交易日的真实读数（当前 ' + pts.length + '/2）；为避免绘制虚构走势，此处暂不画线。'
+        : 'SCFI 今日未从抓取源取到数值（见上方"数据源健康度"）。历史曲线将在抓取恢复后逐日累积。';
+      return;
     }
-  }});
+    ctx._done = true; ctx.style.display = '';
+    new Chart(ctx, { type:'line',
+      data:{ labels: pts.map(function(p){ return p.date.slice(5); }),
+             datasets:[{ label:'SCFI 综合运价指数', data: pts.map(function(p){ return p.scfi; }),
+               borderColor:'#60a5fa', backgroundColor:'rgba(96,165,250,.08)', tension:.3, fill:true,
+               pointRadius:0, pointHoverRadius:6, pointHoverBackgroundColor:'#60a5fa', pointHoverBorderColor:'#fff', pointHoverBorderWidth:2 }]},
+      options:{ responsive:true, interaction:{mode:'index',intersect:false},
+        plugins:{ legend:{display:false},
+          tooltip:{ backgroundColor:'rgba(15,23,42,.9)', titleColor:'#e2e8f0', bodyColor:'#60a5fa',
+            borderColor:'rgba(96,165,250,.3)', borderWidth:1, padding:12, cornerRadius:8, displayColors:false,
+            callbacks:{ title:function(i){ return '日期: ' + i[0].label; },
+                        label:function(i){ return 'SCFI: ' + i.raw.toLocaleString() + ' 点'; } } } },
+        scales:{ x:{ticks:{color:'#64748b',maxTicksLimit:10,font:{size:10}},grid:{color:'rgba(255,255,255,.03)'}},
+                 y:{ticks:{color:'#64748b',font:{size:10},callback:function(v){ return v.toLocaleString(); }},grid:{color:'rgba(255,255,255,.05)'}} } } });
+    if (note) note.textContent = '真实每日读数 ' + pts.length + ' 天（' + pts[0].date + ' → ' + pts[pts.length-1].date + '），每日抓取后自动累积。';
+  });
 }
-
 // 运价报价看板渲染
+// 运价报价看板：只渲染真实/有出处的数值，其余显式标注"数据暂缺"
 function renderFreightPricing() {
   var el = $el('freight-pricing-board');
-  if(!el || el._rendered) return;
-  el._rendered = true;
-  // 如果有动态数据则用动态数据覆盖默认值
+  if (!el) return;
   var rates = window._freightRates || {};
-  
-  // 集装箱运价 (40'GP, $/箱, 90天均价)
-  var container = [
-    {route:'亚洲→欧洲 (好望角)',price:rates.container_40gp?rates.container_40gp.asia_europe_coh:3450,change:'+12%',trend:'up'},
-    {route:'亚洲→北美西海岸',price:rates.container_40gp?rates.container_40gp.asia_north_america_west:2680,change:'-3%',trend:'down'},
-    {route:'亚洲→北美东海岸',price:3120,change:'+5%',trend:'up'},
-    {route:'亚洲→东南亚',price:380,change:'+2%',trend:'up'},
-    {route:'亚洲→中东/南亚',price:1250,change:'+18%',trend:'up'},
-    {route:'亚洲→南美东海岸',price:3850,change:'+8%',trend:'up'},
-    {route:'亚洲→非洲东海岸',price:2100,change:'+6%',trend:'up'},
-    {route:'亚洲→大洋洲',price:1450,change:'-1%',trend:'down'}
+  var meta = window._freightRatesMeta || {};
+  var groups = [
+    ['freight-container', 'container_40gp', '箱'],
+    ['freight-bulk', 'bulk_per_ton', '吨'],
+    ['freight-rail', 'rail_40gp', '箱'],
+    ['freight-air', 'air_per_kg', 'kg']
   ];
-  // 散货船运 ($/吨)
-  var bulk = [
-    {route:'亚洲→欧洲',price:28.5,change:'+9%',trend:'up'},
-    {route:'亚洲→北美',price:24.2,change:'-2%',trend:'down'},
-    {route:'亚洲→南美',price:32.8,change:'+11%',trend:'up'},
-    {route:'亚洲→非洲',price:26.4,change:'+5%',trend:'up'},
-    {route:'亚洲→中东',price:18.6,change:'+15%',trend:'up'}
-  ];
-  // 中欧班列 (40'GP, $/箱)
-  var rail = [
-    {route:'中国→波兰 (马拉)',price:4200,change:'-8%',trend:'down'},
-    {route:'中国→德国 (杜伊斯堡)',price:4650,change:'-6%',trend:'down'},
-    {route:'中国→法国 (里昂)',price:4900,change:'-5%',trend:'down'},
-    {route:'中国→西班牙 (马德里)',price:5200,change:'-3%',trend:'down'},
-    {route:'中国→俄罗斯 (莫斯科)',price:3100,change:'+2%',trend:'up'},
-    {route:'中国→中亚 (阿拉木图)',price:2400,change:'+4%',trend:'up'}
-  ];
-  // 空运 ($/kg)
-  var airFreight = [
-    {route:'中国→欧洲',price:4.85,change:'+6%',trend:'up'},
-    {route:'中国→北美',price:5.20,change:'+3%',trend:'up'},
-    {route:'中国→中东',price:3.15,change:'+2%',trend:'up'},
-    {route:'中国→东南亚',price:1.80,change:'-4%',trend:'down'},
-    {route:'中国→南美',price:7.40,change:'+9%',trend:'up'},
-    {route:'中国→非洲',price:5.60,change:'+7%',trend:'up'},
-    {route:'中国→大洋洲',price:4.10,change:'+1%',trend:'up'}
-  ];
+  var liveRoutes = 0, totalRoutes = 0;
 
-  function renderPriceList(containerId, items, unit) {
-    var el = $el(containerId);
-    if(!el) return;
-    var html = items.map(function(item){
-      var trendColor = item.trend==='up'?'#f87171':'#4ade80';
-      var trendIcon = item.trend==='up'?'&#9650;':'&#9660;';
-      var priceStr = typeof item.price === 'number' && item.price < 100
-        ? '$' + item.price.toFixed(2)
-        : '$' + item.price.toLocaleString();
-      return '<div class="flex justify-between items-center py-1.5 border-b border-white/5 last:border-0">' +
-        '<span class="text-xs text-gray-300">' + item.route + '</span>' +
-        '<div class="flex items-center gap-2">' +
-          '<span class="text-xs font-mono font-semibold text-white">' + priceStr + '<span class="text-gray-500 font-normal">/' + unit + '</span></span>' +
-          '<span class="text-xs" style="color:'+trendColor+'">' + trendIcon + ' ' + item.change + '</span>' +
-        '</div></div>';
-    }).join('');
-    // 计算均价
-    var avg = items.reduce(function(s,i){return s+i.price;},0) / items.length;
-    var avgStr = avg < 100 ? '$'+avg.toFixed(2) : '$'+Math.round(avg).toLocaleString();
-    html += '<div class="mt-3 pt-2 border-t border-white/10 flex justify-between">' +
-      '<span class="text-xs text-gray-400">90天综合均价</span>' +
-      '<span class="text-xs font-bold text-blue-300">' + avgStr + '/' + unit + '</span></div>';
-    el.innerHTML = html;
+  groups.forEach(function(g){
+    var box = $el(g[0]), grp = rates[g[1]] || {}, mgrp = meta[g[1]] || {}, unit = g[2];
+    if (!box) return;
+    var keys = Object.keys(grp);
+    if (!keys.length) {
+      keys = Object.keys(mgrp);
+      keys.forEach(function(k){ if (grp[k] === undefined) grp[k] = null; });
+    }
+    var html = '';
+    keys.forEach(function(k){
+      totalRoutes++;
+      var m = mgrp[k] || {};
+      var v = _n(grp[k]);
+      var chg = _n(m.change);
+      if (v !== null) liveRoutes++;
+      var priceStr = v === null
+        ? '<span class="text-xs text-gray-500">数据暂缺</span>'
+        : '<span class="text-xs font-mono font-semibold text-white">$' + (v < 100 ? v.toFixed(2) : v.toLocaleString()) + '<span class="text-gray-500 font-normal">/' + unit + '</span></span>';
+      var trendHtml = v === null
+        ? '<span class="text-[10px] text-gray-600">待接入数据源</span>'
+        : (chg === null ? '<span class="text-[10px] text-gray-500">涨跌 --</span>'
+            : '<span class="text-xs" style="color:' + (chg >= 0 ? '#f87171' : '#4ade80') + '">' + (chg >= 0 ? '&#9650;' : '&#9660;') + ' ' + Math.abs(chg).toFixed(1) + '%</span>');
+      var srcLine = (v !== null && m.source)
+        ? '<div class="text-[10px] text-gray-600 mt-0.5">出处: ' + m.source + (m.as_of ? ' · ' + m.as_of : '') + '</div>' : '';
+      html += '<div class="py-1.5 border-b border-white/5 last:border-0">' +
+        '<div class="flex justify-between items-center gap-2">' +
+          '<span class="text-xs text-gray-300">' + (m.label || k) + '</span>' +
+          '<div class="flex items-center gap-2">' + priceStr + trendHtml + '</div>' +
+        '</div>' + srcLine + '</div>';
+    });
+    box.innerHTML = html || '<div class="text-xs text-gray-500">运价数据源尚未接入</div>';
+  });
+
+  var cov = $el('freight-coverage');
+  if (cov) {
+    cov.innerHTML = '运价覆盖率: <b class="' + (liveRoutes ? 'text-green-400' : 'text-red-400') + '">' + liveRoutes + '/' + totalRoutes + '</b> 条路线有真实出处数值。' +
+      (liveRoutes < totalRoutes ? ' 未覆盖项为"数据暂缺"，可通过 <code>data/freight_manual.json</code> 按周录入并注明出处（Drewry WCI / Freightos FBX / TAC / 中欧班列联盟）。' : '');
   }
-
-  renderPriceList('freight-container', container, '箱');
-  renderPriceList('freight-bulk', bulk, '吨');
-  renderPriceList('freight-rail', rail, '箱');
-  renderPriceList('freight-air', airFreight, 'kg');
+  var fn = $el('freight-news'), d = _RISK_TRENDING && _RISK_TRENDING.freight_pricing;
+  if (fn && d) {
+    var links = [];
+    ['container','rail','air','bulk'].forEach(function(c){
+      (d[c] || []).slice(0, 2).forEach(function(x){ if (x && x.url && x.title) links.push('<a href="' + x.url + '" target="_blank" rel="noopener" class="underline" style="color:#60a5fa">' + x.title.replace(/</g,'&lt;') + '</a>'); });
+    });
+    fn.innerHTML = links.length ? '运价动态佐证来源（本次抓取真实标题）: ' + links.slice(0, 5).join(' · ') : '';
+  }
 }
 
-function renderFxChart() {
+// 汇率走势：真实历史（macro_history.json 的 fx 字段，可按日回溯抓取）
+function renderFxChart(hist) {
   var ctx = $el('fx-chart');
-  if(!ctx || ctx._chartInstance) return;
-  var labels=[]; for(var i=6;i>=0;i--){var d=new Date();d.setDate(d.getDate()-i);labels.push((d.getMonth()+1)+'/'+d.getDate());}
-  ctx._chartInstance = new Chart(ctx,{type:'line',
-    data:{labels:labels,datasets:[
-      {label:'USD/CNY',data:[7.22,7.24,7.25,7.23,7.26,7.25,7.24],borderColor:'#60a5fa',tension:.4,pointRadius:2,fill:false},
-      {label:'EUR/CNY',data:[7.90,7.92,7.95,7.94,7.96,7.93,7.95],borderColor:'#4ade80',tension:.4,pointRadius:2,fill:false},
-      {label:'GBP/CNY',data:[9.28,9.30,9.32,9.31,9.33,9.30,9.29],borderColor:'#a78bfa',tension:.4,pointRadius:2,fill:false}
-    ]},
-    options:{responsive:true,plugins:{legend:{labels:{color:'#94a3b8',boxWidth:12}}},
-      scales:{x:{ticks:{color:'#64748b'}},y:{ticks:{color:'#64748b'}}}}});
+  if (!ctx || ctx._chartInstance) return;
+  var pts = (hist || []).filter(function(h){ return h.fx && _n(h.fx['USD/CNY']) !== null; });
+  var note = $el('fx-series-note');
+  if (pts.length < 2) {
+    ctx.style.display = 'none';
+    if (note) note.textContent = '真实汇率历史不足 2 天，暂不绘制曲线。';
+    return;
+  }
+  var series = [['USD/CNY','#60a5fa'], ['EUR/CNY','#4ade80'], ['GBP/CNY','#a78bfa']];
+  ctx._chartInstance = new Chart(ctx, { type:'line',
+    data:{ labels: pts.map(function(p){ return p.date.slice(5); }),
+      datasets: series.map(function(s){
+        return { label:s[0], data: pts.map(function(p){ return _n(p.fx[s[0]]); }),
+                 borderColor:s[1], backgroundColor:'transparent', tension:.35, pointRadius:0, pointHoverRadius:5, spanGaps:true }; }) },
+    options:{ responsive:true, interaction:{mode:'index',intersect:false},
+      plugins:{ legend:{labels:{color:'#94a3b8',boxWidth:12}},
+        tooltip:{ backgroundColor:'rgba(15,23,42,.9)', borderColor:'rgba(96,165,250,.3)', borderWidth:1,
+          callbacks:{ label:function(i){ return i.dataset.label + ': ' + (i.raw === null ? '缺失' : i.raw.toFixed(4)); } } } },
+      scales:{ x:{ticks:{color:'#64748b',maxTicksLimit:8},grid:{color:'rgba(255,255,255,.03)'}},
+               y:{ticks:{color:'#64748b'},grid:{color:'rgba(255,255,255,.05)'}} } } });
+  if (note) note.textContent = '真实即期汇率 ' + pts.length + ' 个交易日（' + pts[0].date + ' → ' + pts[pts.length-1].date + '），来源: 公开汇率接口按日回溯。';
 }
 
-function renderCommodityChart() {
-  var ctx = $el('commodity-chart');
-  if(!ctx || ctx._chartInstance) return;
-  ctx._chartInstance = new Chart(ctx,{type:'radar',
-    data:{labels:['布伦特原油','伦敦金','铜','铁矿石','大豆','天然气'],
-      datasets:[{label:'2026-Q2当前',data:[88,98,72,61,68,32],
-        borderColor:'#60a5fa',backgroundColor:'rgba(96,165,250,.15)',pointBackgroundColor:'#60a5fa'},
-      {label:'2025-Q4基线',data:[70,82,68,58,65,55],
-        borderColor:'#4ade80',backgroundColor:'rgba(74,222,128,.1)',pointBackgroundColor:'#4ade80'}]},
-    options:{responsive:true,plugins:{legend:{labels:{color:'#94a3b8',boxWidth:12}}},
-      scales:{r:{grid:{color:'rgba(255,255,255,.1)'},ticks:{display:false},
-        pointLabels:{color:'#94a3b8',font:{size:11}}}}}});
+// 宏观读数面板：只显示真实取到的数值；分位雷达需积累足够历史
+function renderCommodityPanel(ri, hist) {
+  var panel = $el('commodity-panel'), note = $el('commodity-note');
+  if (!panel) return;
+  ri = ri || {}; hist = hist || [];
+  var rows = [
+    ['伦敦金 ($/oz)', _n(ri.gold_price), 0],
+    ['布伦特原油 ($/bbl)', _n(ri.oil_price), 2],
+    ['DXY 美元指数', _n(ri.dxy), 2],
+    ['USD/CNY', ri.fx && _n(ri.fx['USD/CNY']), 4],
+    ['EUR/CNY', ri.fx && _n(ri.fx['EUR/CNY']), 4],
+    ['GBP/CNY', ri.fx && _n(ri.fx['GBP/CNY']), 4],
+    ['SCFI 运价指数', _n(ri.scfi_index), 0],
+    ['VIX 恐慌指数', _n(ri.vix), 2]
+  ];
+  panel.innerHTML = rows.map(function(r){
+    var v = _n(r[1]);
+    return '<div class="flex justify-between items-center py-1.5 border-b border-white/5 last:border-0">' +
+      '<span class="text-xs text-gray-400">' + r[0] + '</span>' +
+      (v === null ? '<span class="text-xs text-gray-600">数据暂缺</span>'
+                  : '<span class="text-xs font-mono font-semibold text-white">' + v.toLocaleString('en-US',{minimumFractionDigits:r[2],maximumFractionDigits:r[2]}) + '</span>') +
+      '</div>';
+  }).join('');
+  var goldHist = hist.filter(function(h){ return _n(h.gold) !== null; }).length;
+  var canvas = $el('commodity-chart');
+  if (canvas) canvas.style.display = 'none';
+  if (note) note.textContent = goldHist >= 10
+    ? '已积累 ' + goldHist + ' 个真实读数，可启用历史分位雷达（当前以读数表呈现，避免把归一化强度误读为价格）。'
+    : '历史分位雷达需积累 ≥10 个交易日真实读数（当前 ' + goldHist + ' 天），故先以真实读数表呈现。';
 }
 
+function drawRiskCharts() {
+  loadMacroHistory().then(function(hist){
+    renderFxChart(hist);
+    renderCommodityPanel((_RISK_TRENDING && _RISK_TRENDING.risk_indicators) || {}, hist);
+    renderScfiChart();
+    renderFreightPricing();
+  });
+}
 // ============================================================
 // 风险预警
 // ============================================================
-function renderWarnings() {
-  var red = [
-    {title:'中美关税战升级：对华商品最高145%关税',desc:'2026年4月美国对华全面加征关税，叠加原有301税最高达145%。电子、家电、玩具、服装等几乎所有品类受波及，直接出口美国大幅受阻。建议评估墨西哥/越南转产或转口方案。',tag:'贸易'},
-    {title:'美国UFLPA新疆强制劳动审查升级',desc:'进口商须证明供货链与新疆无任何关联，棉花、多晶硅、番茄、钢铁产品被扣押率大幅上升，举证责任在出口商。需提供完整供应链溯源报告。',tag:'合规'},
-    {title:'欧盟CBAM碳边境税2026年1月全面征收',desc:'钢铁、铝材、水泥、化肥、电力、氢气六大行业须申报嵌入碳排放并购买CBAM证书，首年实际缴纳。无低碳认证企业出口欧盟成本上升15-30%。',tag:'法规'},
-    {title:'欧盟《产品生态设计法规》(ESPR) 2025年起分批实施',desc:'家电、纺织、电子、电池等品类须符合可修复性、可回收性、数字产品护照要求，不达标产品禁止在欧盟销售。2027年前完成全品类覆盖。',tag:'法规'}
-  ];
-  var orange = [
-    {title:'越南、泰国、马来西亚反规避调查风险',desc:'美国针对通过东南亚转口的中国商品发起反规避调查，要求证明实质性制造发生在当地，纯组装不被认可。需满足35%以上本地增加值要求。',tag:'贸易'},
-    {title:'欧盟《强迫劳动法规》2027年执行',desc:'从2027年起禁止由强迫劳动制造的商品在欧盟销售或出口，企业须建立ESG供应链尽职调查体系，否则面临市场禁入。',tag:'合规'},
-    {title:'印度BIS认证扩展+关税壁垒加强',desc:'印度对电子、玩具、LED灯具等品类强制BIS认证，同时对部分品类加征反倾销税。市场准入门槛大幅提升，认证周期延长至6-9个月。',tag:'法规'},
-    {title:'土耳其对中国商品加征额外关税',desc:'2024年起土耳其对电动汽车加征40%额外关税，钢铁、铝、纺织品亦受影响，与欧盟关税同盟规则冲突带来不确定性。',tag:'贸易'},
-    {title:'红海/霍尔木兹航线安全威胁持续',desc:'胡塞武装袭击事件频率未减，亚欧航线绕行好望角成常态，运费较2023年底高65%，船期不确定性增加。',tag:'航运'}
-  ];
-  var green = [
-    {title:'东盟RCEP: 越南/马来西亚FTA优惠扩大',desc:'RCEP框架下中国出口越南、马来西亚零关税品类持续扩大，可借助东南亚工厂作为欧美出口跳板。'},
-    {title:'中东沙特Vision2030: 制造业FDI优惠政策',desc:'沙特对制造业FDI提供15年税收豁免，建立工厂即可绕过GCC进口关税，本土化生产享政府采购优先。'},
-    {title:'巴西工业新政: 绿色转型补贴窗口',desc:'巴西REpowerBR计划对储能、光伏、风电设备免IPI税，同时与中国谈判电动汽车关税互惠，进入窗口期。'}
-  ];
-  var rh = red.map(function(w){
-    return '<div class="bg-red-500/5 border border-red-500/20 rounded-xl p-4">' +
-      '<div class="flex items-start justify-between gap-2">' +
-        '<div class="font-semibold text-sm text-red-300 mb-1">&#128308; ' + w.title + '</div>' +
-        '<span class="text-xs bg-red-500/20 text-red-300 px-2 py-0.5 rounded-full flex-shrink-0">' + w.tag + '</span>' +
-      '</div>' +
-      '<div class="text-xs text-gray-400 mt-1">' + w.desc + '</div></div>';
-  }).join('');
-  var oh = orange.map(function(w){
-    return '<div class="bg-yellow-500/5 border border-yellow-500/20 rounded-xl p-4">' +
-      '<div class="flex items-start justify-between gap-2">' +
-        '<div class="font-semibold text-sm text-yellow-300 mb-1">&#128992; ' + w.title + '</div>' +
-        '<span class="text-xs bg-yellow-500/20 text-yellow-300 px-2 py-0.5 rounded-full flex-shrink-0">' + w.tag + '</span>' +
-      '</div>' +
-      '<div class="text-xs text-gray-400 mt-1">' + w.desc + '</div></div>';
-  }).join('');
-  var gh = green.map(function(w){
-    return '<div class="bg-green-500/5 border border-green-500/20 rounded-xl p-4">' +
-      '<div class="font-semibold text-sm text-green-300 mb-1">&#9989; ' + w.title + '</div>' +
-      '<div class="text-xs text-gray-400">' + w.desc + '</div></div>';
-  }).join('');
-  if($el('red-warnings')) $el('red-warnings').innerHTML = rh;
-  if($el('orange-warnings')) $el('orange-warnings').innerHTML = oh;
-  if($el('green-opportunities')) $el('green-opportunities').innerHTML = gh;
+// ============================================================
+// 预警清单：实时事件来自抓取数据；结构性风险明确标注人工维护
+// ============================================================
+var STRUCTURAL_WARNINGS = [
+  ['red','中美关税战升级：对华商品最高145%关税','2026年4月美国对华全面加征关税，叠加原有301税最高达145%。电子、家电、玩具、服装等品类受波及。建议评估墨西哥/越南转产或转口方案。','贸易'],
+  ['red','美国UFLPA新疆强制劳动审查升级','进口商须证明供货链与新疆无任何关联，棉花、多晶硅、番茄、钢铁产品被扣押率上升，举证责任在出口商。','合规'],
+  ['red','欧盟CBAM碳边境税2026年1月全面征收','钢铁、铝材、水泥、化肥、电力、氢气六大行业须申报嵌入碳排放并购买CBAM证书。无低碳认证企业出口欧盟成本上升15-30%。','法规'],
+  ['red','欧盟《产品生态设计法规》(ESPR) 分批实施','家电、纺织、电子、电池等品类须符合可修复性、可回收性、数字产品护照要求，不达标产品禁止在欧盟销售。','法规'],
+  ['orange','越南、泰国、马来西亚反规避调查风险','美国针对通过东南亚转口的中国商品发起反规避调查，纯组装不被认可，需满足35%以上本地增加值要求。','贸易'],
+  ['orange','欧盟《强迫劳动法规》2027年执行','2027年起禁止由强迫劳动制造的商品在欧盟销售，企业须建立ESG供应链尽职调查体系。','合规'],
+  ['orange','印度BIS认证扩展+关税壁垒加强','印度对电子、玩具、LED灯具等品类强制BIS认证，认证周期延长至6-9个月。','法规'],
+  ['orange','土耳其对中国商品加征额外关税','土耳其对电动汽车加征40%额外关税，钢铁、铝、纺织品亦受影响。','贸易'],
+  ['orange','红海/霍尔木兹航线安全威胁持续','胡塞武装袭击事件频繁，亚欧航线绕行好望角成常态，船期不确定性增加。','航运']
+];
+var GREEN_OPPORTUNITIES = [
+  ['东盟RCEP: 越南/马来西亚FTA优惠扩大','RCEP框架下中国出口越南、马来西亚零关税品类持续扩大，可借助东南亚工厂作为欧美出口跳板。'],
+  ['中东沙特Vision2030: 制造业FDI优惠','沙特对制造业FDI提供15年税收豁免，建立工厂即可绕过GCC进口关税，本土化生产享政府采购优先。'],
+  ['巴西工业新政: 绿色转型补贴窗口','巴西REpowerBR计划对储能、光伏、风电设备免IPI税，同时与中国谈判电动汽车关税互惠。']
+];
+
+function renderStructuralWarnings() {
+  var box = $el('structural-warnings');
+  if (box) {
+    box.innerHTML = STRUCTURAL_WARNINGS.map(function(w){
+      var c = w[0] === 'red' ? '#f87171' : '#fbbf24';
+      var ic = w[0] === 'red' ? '&#128308;' : '&#128992;';
+      return '<div class="rounded-xl p-3 mb-2" style="background:' + c.replace(')', ',.05)').replace('#', 'rgba(') + 'border:1px solid ' + c + '33">' +
+        '<div class="flex items-start justify-between gap-2">' +
+          '<div class="font-semibold text-sm" style="color:' + c + '">' + ic + ' ' + w[1] + '</div>' +
+          '<span class="text-xs px-2 py-0.5 rounded-full flex-shrink-0" style="background:' + c + '22;color:' + c + '">' + w[3] + '</span>' +
+        '</div>' +
+        '<div class="text-xs text-gray-400 mt-1">' + w[2] + '</div></div>';
+    }).join('');
+  }
+  var g = $el('green-opportunities');
+  if (g) {
+    g.innerHTML = GREEN_OPPORTUNITIES.map(function(w){
+      return '<div class="bg-green-500/5 border border-green-500/20 rounded-xl p-4">' +
+        '<div class="font-semibold text-sm text-green-300 mb-1">&#9989; ' + w[0] + '</div>' +
+        '<div class="text-xs text-gray-400">' + w[1] + '</div></div>';
+    }).join('');
+  }
 }
 
+// 实时高风险事件：来自 trending.json 的 trade_news（真实抓取，含原文链接）
+function renderLiveAlerts(news) {
+  var box = $el('live-alerts');
+  if (!box) return;
+  var hi = (news || []).filter(function(a){ return a && a.risk === 'high' && (a.pub_time || a.pubDate); });
+  if (!hi.length) {
+    box.innerHTML = '<div class="text-xs text-gray-500">本次抓取未返回高风险条目（或抓取源未取到数据）。</div>';
+    return;
+  }
+  box.innerHTML = hi.slice(0, 8).map(function(a){
+    var t = a.pub_time ? formatNewsTime(a.pub_time) : '';
+    var src = a.src_full || a.src || '来源';
+    var link = a.url ? '<a href="' + a.url + '" target="_blank" rel="noopener" class="text-[10px] underline" style="color:#60a5fa">原文 ↗</a>' : '';
+    return '<div class="bg-red-500/5 border border-red-500/20 rounded-xl p-3">' +
+      '<div class="font-semibold text-sm text-red-300 mb-1">' + (a.title || '').replace(/</g, '&lt;') + '</div>' +
+      (a.summary ? '<div class="text-xs text-gray-400 mt-1">' + (a.summary || '').replace(/</g, '&lt;').slice(0, 160) + '</div>' : '') +
+      '<div class="flex items-center justify-between gap-2 mt-2"><span class="text-[10px] text-gray-500">' + src + (t ? ' · ' + t : '') + '</span>' + link + '</div></div>';
+  }).join('');
+}
+
+// 兼容旧调用名
+function renderWarnings() { renderStructuralWarnings(); }
+
+// —— 整个风险中心的数据编排入口 ——
+function renderRiskCenter(d) {
+  if (d) _RISK_TRENDING = d;
+  var T = _RISK_TRENDING || {};
+  var ri = T.risk_indicators || {}, news = T.trade_news || [], spots = T.risk_hotspots || {};
+  var st = ri._source_status;
+  renderRiskKpis(ri, spots);
+  renderSourceHealth(st);
+  renderLiveAlerts(news);
+  renderStructuralWarnings();
+  loadMacroHistory().then(function(hist){
+    var sc = computeRiskScores(ri, news, spots, hist);
+    renderScoreCard('composite', sc.composite);
+    renderScoreCard('policy', sc.policy);
+    renderScoreCard('fx', sc.fx);
+    renderScoreCard('geo', sc.geo);
+    renderCommodityPanel(ri, hist);
+  });
+  var ts = T.meta && T.meta.updated_at;
+  var txt = ts ? new Date(ts).toLocaleString('zh-CN', {timeZone:'Asia/Shanghai'}) : '未取到更新时间';
+  var e1 = $el('risk-updated-at'), e2 = $el('risk-footer-updated');
+  if (e1) e1.textContent = txt;
+  if (e2) e2.textContent = txt;
+  var flag = $el('risk-stale-flag');
+  if (flag && ts) {
+    var ageH = (Date.now() - new Date(ts).getTime()) / 36e5;
+    flag.innerHTML = ageH > 30 ? '<span class="text-red-400"> · 数据已 ' + Math.round(ageH/24) + ' 天未更新，抓取可能失败</span>' : '';
+  }
+  if (document.getElementById('tab-risk') && document.getElementById('tab-risk').classList.contains('active')) drawRiskCharts();
+}
 // ============================================================
 // 新闻渲染
 // ============================================================
@@ -5008,21 +5263,19 @@ document.addEventListener('DOMContentLoaded', function() {
   initStarfield();
   updateClock();
   setInterval(updateClock, 1000);
-  // 新闻加载 (不再需要ticker轮询)
   fetchNews();
 
-  // SCFI 图表 + 运价报价板（在地图Tab激活时再画，避免canvas尺寸为0）
-  document.querySelector('[onclick*="tab-map"]').addEventListener('click', function(){
-    setTimeout(function(){ renderScfiChart(); renderFreightPricing(); }, 300);
-  });
+  // 图表改为在合并后的风险板块激活时绘制（避免 canvas 尺寸为 0）
+  window.addEventListener('hashchange', function(){ activateTabFromHash(); });
 
-  // 回车触发
   document.getElementById('search-input').addEventListener('keydown', function(e){
-    if(e.key==='Enter') runCompass();
+    if (e.key === 'Enter') runCompass();
   });
   initThinkCatSelect();
   initComplianceCatSelect();
   loadEnrichedData();
+  // 支持分享深链接（如 #risk-center）
+  activateTabFromHash();
 });
 </script>
 

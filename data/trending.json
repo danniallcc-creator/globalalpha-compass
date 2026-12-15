@@ -3976,14 +3976,32 @@
     }
   ],
   "risk_indicators": {
-    "scfi_index": 3715,
+    "scfi_index": null,
     "scfi_change": null,
-    "oil_price": 91.25,
-    "gold_price": 3729.78,
-    "dxy": 101.4,
-    "us_10y": 4.0,
-    "vix": 17.55,
-    "risk_level": "medium"
+    "scfi_source": null,
+    "oil_price": null,
+    "oil_chg30": null,
+    "oil_pctile": null,
+    "gold_price": 3700.59,
+    "dxy": 101.32,
+    "us_10y": null,
+    "vix": null,
+    "vix_chg30": null,
+    "fx": {
+      "USD/CNY": 6.6914,
+      "EUR/CNY": 7.1974,
+      "GBP/CNY": 8.6175
+    },
+    "risk_level": null,
+    "_source_status": {
+      "oil_price": "missing",
+      "us_10y": "missing",
+      "vix": "missing",
+      "gold_price": "live:fx-api:xau",
+      "dxy": "live:fx-api:ice-weighted",
+      "fx": "live:fx-api",
+      "scfi_index": "missing"
+    }
   },
   "freight_pricing": {
     "container": [
@@ -3996,8 +4014,8 @@
         "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb2p4MFduR0pmX25iWjI2bFFnYXRBZHZOYXNOaGxZYWs5RXFveWFFd1pCUlhtY0hINkRBS0pQQ0VsMWxlNFBULUZ5MXdhN3p6NWNqUl8taWVqMFlGeWVHclNIN1o2Sno4Z0I4RkdHZnRkckFXNGF3bVF5czQ5WUdqa19TQURzUkpTRG1sem1CRkpMLWxyekxXU082VFF0T180a1p5YUZ0QnU?oc=5"
       },
       {
-        "title": "News Container freight futures sales a threat to Asia-Europe rates - The Loadstar",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTWZOblAycFkxS3dLNFZVU3RTTm9pVDNqZ3dyMU5EWFQwa3BPOVAyV21qYjVVT3VfYUNBczhKSFd3Q2dPZ0w3MnZRaEs0V19RX1F0OVVWTXphUFR0ck1McGxNS29yUE15MEJubVVFcVg5eXVOdFh1Z0Nibmx0S0pqUXI4cHdHdHB6MmFCdXJ5UQ?oc=5"
+        "title": "News Container spot rates set to rise as carriers launch peak season surcharges - The Loadstar",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNekp2Y2VqNXdiaW83eVBTYlZmX3R4SjRIMUdCSGQwd2phX2I2QXdMck80MF9TMXh2ckFwYzJKZU1ZYl82aTlHenJqWXpOS3paNUFLbmhKaUlWM2hxSE5IWl9OVXcyNGEtZDFsczYydFVFOHVodHhiblZOT3JoemxzaXlDOTAybk04Z0hhV0kxWTNGbHVFbXVFM0pVemJLR3pf?oc=5"
       },
       {
         "title": "Container rates fall as trans-Pacific weakness persists, Hormuz risks rise - Home Textiles Today",
@@ -4018,16 +4036,16 @@
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTGJncS1hQlZ3ZTBKY3RscWVwdUtVSDBPOEoxeWZReUdpdFVLd0F4WGQ3ZnFvTkZnZ3JtUTRnbW5mX1ZJeVV2R1hjaEo3WVcteGVfa1JtTUxmOW43Z0FtVHp0aldEcWpEaEVqRUp5M1BCUy1SOW5VSndQamNuTDUyY2Z1RzhjUFBvVmFHdk9CRG1DcXRfTTNHSDF2WmlHaklkRTlkQUF1X1FpWV9OWUg1LW5rT2R0dw?oc=5"
       },
       {
+        "title": "Dry Bulk Shipping Rates Hit A Two-Month High - Finimize",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd0xQYUQxeGwxNzVpUEJPVE92eWw1ZWJQdzItU2E3ZXRZckZaSkdMOGNSQ1VlRzJzV1pOS1RhYjBzdV94UlFNeXd0Q3YzQXBPbVNZOWlhNGJMOGthVmYyR0h1VTVqS3RFX090NzBCczRDODJzVXZIM2R5NlR3alluUg?oc=5"
+      },
+      {
         "title": "Broad vessel gains lift Baltic dry bulk index to seven-week high - Baird Maritime",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeENCQmtubHVtRm1HSnhYUm8yai1YOTFFVWNYRDd1ZzA2cFZmX1EyS2RfbWNUcXU5NEtJVmVQYzBnWjg4STRja3R0NnNrbFRvcHBEOVUzMlhTQWxndGR3QUpZSU1nWV9KQkRlSjlTbXhfOVM3dXZFc1VETkNwWEFVVmlJYTIteWpTY0thSUJIdWUybm1Fd2pmdUxVbmp3MEZjREpNakRFcDgzOFNvM3hqWW0yZWNJVDY3TXNLOXN30gHLAUFVX3lxTFBWWTQ1UktPb1l0aGZXTWNzcVRBeDZOVGxXdENGc0s0QUowVWNJME1FWC1KeEVTT0themxncDI5eENXOExJQm84OGdiRHRzR25CLThLWm4zYlIwNE05dXdsVU9GMkgtSTBEejhMWmMwX3dpUnZvQUJTU2JadEYwcU9HQ0dfWEFMQnhiX21KTV9STE9DTE1SSGZpMHdoNU9qaFluLTd0dUJrSWkzMFMzWTdjNHl6dm5tVHdwUlpiMWZNYzR6TndUUWplVEVB?oc=5"
       },
       {
         "title": "The Iron Ore, Grain and Coal Moving by Ship: $90,000 Across These 3 Dry Bulk Shippers Pays More Than $7,000 a Year - 24/",
         "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQX3cwNWFMMGlkNWhLVXpfeGQyaTBHbmtuaFNGZFpSWTYwXzJUblFjWXMwRnAzRks1SzNOaUZfd2Y2MzRibndIbE5hVzN2MEdpaWwyNGpNNHhCYmNZSWFYRzBQa20wZHFSUDc0b0M1Q2NVZ1NUX3JvYkV5T1hqV3BaUEtFczZWN0w3WF92ZVo1VTBJdGgwb2MwYVFiRjRzazlHYXpPRUdNck9Rbi1oallKY2Q0N1FlRkZ6MHB2ZFpkSUVFWGZnUlM5ZGFKWl9ZSW9SU0RXN01kYTVDTTRsSGVSbS1haWJsVDA?oc=5"
-      },
-      {
-        "title": "Iron ore freight rates rise in November compared to October - GMK Center",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdnpXbW04eWpMNmd6YUVfemgxNDlTQjQzU3RXTHBfczhLNjVMUjM3MHJrTm5LN05vdm1COFdGLWY3a3JmaHZObGIzNVIyUXYwYVItbDJwa1NPZlJGVXd0NGZrbUtXWGhGZ2dYbVVqc3YzUEFhYlh1RnlqTFB5MnVfX2J3YjhMLU5hLTF4ZHBqRUfSAZYBQVVfeXFMT0FuN0lrRThBNWcwMjFicE85S0IwenAtb05RZ3piMDVkVzFxdjhoSU5wUnl1OXlvNGJMX3ZxcHRsdFdFbTZUTzlFQldTN2RseGVoWHhPWkl5a2RHdkN1VXdUcC0wb0pBbnhqSnlqOGZkakVkRjdLZTA2aS1WaUVaZjYxRGlzU29ZSlIzaFBFYVBxU0JGZW53?oc=5"
       }
     ],
     "rail": [
@@ -4040,16 +4058,16 @@
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYkx2ZDJKeTlkdUtPVEdjVVRDbW5EdTlyVU5kMjN3aEl5YXdaT3FLX05nVG9TWWlsa0xaMExrVVltbHpKQTZ4Nmxwa2V4SGVldWRDdlhkdkMtSTJyZzA4WHZVQktycko3WDM5eW5idjcxSV93eDVRTTJiRGJaVkVMdzZzT193cGd5SEZPWEZ6NC00XzhYLTBkYjVpMzhSZ3YtVDFpOdIBqgFBVV95cUxPV1BnS3pnT3M3Tm1aQ3c1UzNWa2xmc1p4YVROdU9tX1pnNzRDQlEybmlla2picy1tSUc5eFFjdlozUWRHVWtZRU9ZQmFDWkpkSXgtOWozcmpCYndWRjZJQUI4Yl9MVm1ENnRDLWs2akNWaU1XQVBJOWNzck5TTThiUF9XemtDZENCWi1KUW5oUGpjQ3c2TFVIdmNFeGtqNVNLTkotak5odHNhQQ?oc=5"
       },
       {
-        "title": "War, sanctions and falling freight put Russian railways under pressure - International Railway Journal",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWGdGc1c5MFhBdTNLRkhJcGtXR0tBNlVFbjg3MXQ0bTVRcUcxRlhuSDJhMXdZSkdEVjE4eGN5ZUxUSWpzRldrbWdob3lsOGVOeG1NWFliV21Tbi1LLXgyOFR0YnNfaXUwTkJ5M3RnOV9pRjZJQmJEQXUwWWdMMG55TGhzUW94MTZaYkU4WlZoaTNVdDUyLWRONnR0ZGV5dXR0NmFrMjc4VnBkbUU?oc=5"
+        "title": "Asia–Europe rail freight hit by border bans in both directions - RailFreight.com",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONmtQOWVGcE9raDAwZk1GNUVibjZYYnBLdXIyX3M3OFU0V0FaZXpaM1gybm5MX1R0NS12cTNSbDNidWQ4T282Y3JyeEpUQ3BQbkVMSXVmUTlrM1RSTVZ1T2tBTi1MZXFWVXczamM4Y3M2SUlDUnRkekFUWldVZmFqOXE0S2k4NmFyYksySDVnYkNFMHR4T0pPOVJNb1VBSTh2X3RyODh5SVlVaXNRUVB4U1lNZm0?oc=5"
       },
       {
         "title": "European rail freight is carrying fewer tonnes – and losing customers on reliability - RAILMARKET.com",
         "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb0hWalp4NVJadVVzRnRsN0F5T1NIbHYyWk1FRW1PdC1IUDhfSzJsYVRrbnN1M3daakxSYkFGcFdkOGVydEkzcHlYeTZOa01mQjVjZGRxUkpsNDZZN0pPYlNMZTNzQkdIXzJtX3hScV9ORWN5ZTYzQ0lyOEcweUxkUFlzM3ZsVFJacmxxLTZyT1RQSzN2UWMtbU9GUmJRVjdGcXU5MU1IQ3diVXo2OW9yNjJIWDUxYjhXcUdldlQ0T2Z1Z1JrUXI2bg?oc=5"
       },
       {
-        "title": "Kazakhstan Handles 84% of China-Central Asia Freight as Regional Trade Nearly Triples - The Astana Times",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNajMxMElwYW43dTFKX0cyOTFwOHgtcXBoSXhfRk1hODBibUpaMTZ3VmYzQ2dwYzZjN0RNZnhHZUxqQUpSLVNBQ0R1a2NRMnNIeHp5LUxwVUpDdlphMFpfQkxGLXhKVnVIYmlQWW1jUkU3NXU5Z2Q5MEtZa1p5TTZ0RkhlQUFYZmJseHlwZFo5WlMyTDhZenVtZEVITnBZOWxUaTZXaEp2N0k3cGs2YWZPSS1jMl9wRnJy?oc=5"
+        "title": "War, sanctions and falling freight put Russian railways under pressure - International Railway Journal",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWGdGc1c5MFhBdTNLRkhJcGtXR0tBNlVFbjg3MXQ0bTVRcUcxRlhuSDJhMXdZSkdEVjE4eGN5ZUxUSWpzRldrbWdob3lsOGVOeG1NWFliV21Tbi1LLXgyOFR0YnNfaXUwTkJ5M3RnOV9pRjZJQmJEQXUwWWdMMG55TGhzUW94MTZaYkU4WlZoaTNVdDUyLWRONnR0ZGV5dXR0NmFrMjc4VnBkbUU?oc=5"
       }
     ],
     "air": [
@@ -4062,53 +4080,250 @@
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNX3NiVVc2b1R6eDg0d0ZxbUpGZGFVUW5fMFRwSTR0eWl0OHJQUnRrY2xpNlJyVFljWDVSbWJBWDBaLTFlYU8xSVdGR2VYcXBlcV9Qcl9fTTY4MGpBYUlQbnlTZG1obkUtWmhiUml3RE9zYVRvTC1kYmJmc0NIeEc4V3pjNDV0eXNtV0RYdjM5S0Nncm9r?oc=5"
       },
       {
-        "title": "Air Cargo Rates Hit Four-Year High Despite Lower Fuel Costs - Bloomberg",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbjJYeXR6RFg3TXZkLVRyeEcyQmpuSkdzT3ZqblQ1dDlOcDZXU2xHN3ZfNEQ0Ylk0Z09aV2FocERraWdBR3VGZGlIdmV5dWZWYVp2bndxWVBOUzYwVmxGQWZlaVBfSGlCZ20wcVpSRTlwVUtIRlhxc18wZFB6T282NGh6OFg0U0FpMjl2UG9TbUdlU3oyM0dDalFR?oc=5"
-      },
-      {
-        "title": "News Transatlantic airfreight rates at highest level for four years - The Loadstar",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM201V21fRmx5V011NUpmd1ZUR1d0YlRWY3NTZEtDQkllaVFUeGNqQlNITXBReGNyZlQ2TDJnX1JwMmF6b2VpYklDSWFNLXl5STdHajFzLXN6WjFqaF9LYXNseXlBUmRpNnlTczZtZzFpNzNKQ1RDdlhZQjBKbDI2MGlRajkxN1Z2a2ZnVXJ6NzU?oc=5"
+        "title": "Air freight rates spike as peak season, AI demand tighten capacity - Journal of Commerce",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQemg1cHBBdkdaN09UVUVrb1VQS09Oel9SVWx4SFVGQkRBTG5UTFdfaVNDMElIX0tPa1pGNDNVald1UHdpN2VXTFItNmdOZHlEQ1pKMXRDRFhUZjZFTDBxbkRYZXlMa0I0aTlUaFY3dzJ5VVV3M2VTX2JwM1h6d0hCS25aUi01VFR2ODlTOHZRVnZMa2hmcEd0RTg0WURHX2lfRlVj?oc=5"
       },
       {
         "title": "Global Air Cargo Rates Rise for Seventh Straight Week to $3.49 - Global Trade Magazine",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYmgwTzQxT0g0UERKM2dpLVpxNTJNZW1lX2lmWTlVRjBDczQ1Q2RySGNUWDlxUW5IaDBzM084QkdBNzJ6WVFxZlVrX3pBZDl1cU5Yd1YyOEVGN3RnUExPSHgzRkVUaHZyQ1JlMWRFdEV2OGJPOWJjMGVRNnVpQTlYLUx1M1lEWmh6UjFicm9pSVpnaFZtajY1NQ?oc=5"
+      },
+      {
+        "title": "Air Cargo Rates Hit Four-Year High Despite Lower Fuel Costs - Bloomberg",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbjJYeXR6RFg3TXZkLVRyeEcyQmpuSkdzT3ZqblQ1dDlOcDZXU2xHN3ZfNEQ0Ylk0Z09aV2FocERraWdBR3VGZGlIdmV5dWZWYVp2bndxWVBOUzYwVmxGQWZlaVBfSGlCZ20wcVpSRTlwVUtIRlhxc18wZFB6T282NGh6OFg0U0FpMjl2UG9TbUdlU3oyM0dDalFR?oc=5"
       }
     ],
     "rates": {
       "container_40gp": {
-        "asia_europe_coh": 3598.62,
-        "asia_north_america_west": 2801.65,
-        "asia_north_america_east": 3273.81,
-        "asia_southeast_asia": 408.4,
-        "asia_middle_east": 1151.47,
-        "asia_south_america": 3620.64,
-        "asia_africa_east": 1993.81,
-        "asia_oceania": 1379.65
+        "asia_europe_coh": null,
+        "asia_north_america_west": null,
+        "asia_north_america_east": null,
+        "asia_southeast_asia": null,
+        "asia_middle_east": null,
+        "asia_south_america": null,
+        "asia_africa_east": null,
+        "asia_oceania": null
       },
       "bulk_per_ton": {
-        "asia_europe": 26.89,
-        "asia_north_america": 23.04,
-        "asia_south_america": 31.27,
-        "asia_africa": 25.52,
-        "asia_middle_east": 18.04
+        "asia_europe": null,
+        "asia_north_america": null,
+        "asia_south_america": null,
+        "asia_africa": null,
+        "asia_middle_east": null
       },
       "rail_40gp": {
-        "china_poland": 4206.61,
-        "china_germany": 4667.67,
-        "china_france": 4933.77,
-        "china_spain": 5259.19,
-        "china_russia": 3145.7,
-        "china_central_asia": 2446.57
+        "china_poland": null,
+        "china_germany": null,
+        "china_france": null,
+        "china_spain": null,
+        "china_russia": null,
+        "china_central_asia": null
       },
       "air_per_kg": {
-        "china_europe": 5.13,
-        "china_north_america": 5.55,
-        "china_middle_east": 3.36,
-        "china_southeast_asia": 1.94,
-        "china_south_america": 7.99,
-        "china_africa": 5.22,
-        "china_oceania": 3.84
+        "china_europe": null,
+        "china_north_america": null,
+        "china_middle_east": null,
+        "china_southeast_asia": null,
+        "china_south_america": null,
+        "china_africa": null,
+        "china_oceania": null
       }
+    },
+    "rates_meta": {
+      "container_40gp": {
+        "asia_europe_coh": {
+          "label": "亚洲→欧洲 (好望角)",
+          "change": null,
+          "source": null,
+          "as_of": null,
+          "status": "missing"
+        },
+        "asia_north_america_west": {
+          "label": "亚洲→北美西海岸",
+          "change": null,
+          "source": null,
+          "as_of": null,
+          "status": "missing"
+        },
+        "asia_north_america_east": {
+          "label": "亚洲→北美东海岸",
+          "change": null,
+          "source": null,
+          "as_of": null,
+          "status": "missing"
+        },
+        "asia_southeast_asia": {
+          "label": "亚洲→东南亚",
+          "change": null,
+          "source": null,
+          "as_of": null,
+          "status": "missing"
+        },
+        "asia_middle_east": {
+          "label": "亚洲→中东/南亚",
+          "change": null,
+          "source": null,
+          "as_of": null,
+          "status": "missing"
+        },
+        "asia_south_america": {
+          "label": "亚洲→南美东海岸",
+          "change": null,
+          "source": null,
+          "as_of": null,
+          "status": "missing"
+        },
+        "asia_africa_east": {
+          "label": "亚洲→非洲东海岸",
+          "change": null,
+          "source": null,
+          "as_of": null,
+          "status": "missing"
+        },
+        "asia_oceania": {
+          "label": "亚洲→大洋洲",
+          "change": null,
+          "source": null,
+          "as_of": null,
+          "status": "missing"
+        }
+      },
+      "bulk_per_ton": {
+        "asia_europe": {
+          "label": "亚洲→欧洲",
+          "change": null,
+          "source": null,
+          "as_of": null,
+          "status": "missing"
+        },
+        "asia_north_america": {
+          "label": "亚洲→北美",
+          "change": null,
+          "source": null,
+          "as_of": null,
+          "status": "missing"
+        },
+        "asia_south_america": {
+          "label": "亚洲→南美",
+          "change": null,
+          "source": null,
+          "as_of": null,
+          "status": "missing"
+        },
+        "asia_africa": {
+          "label": "亚洲→非洲",
+          "change": null,
+          "source": null,
+          "as_of": null,
+          "status": "missing"
+        },
+        "asia_middle_east": {
+          "label": "亚洲→中东",
+          "change": null,
+          "source": null,
+          "as_of": null,
+          "status": "missing"
+        }
+      },
+      "rail_40gp": {
+        "china_poland": {
+          "label": "中国→波兰 (马拉)",
+          "change": null,
+          "source": null,
+          "as_of": null,
+          "status": "missing"
+        },
+        "china_germany": {
+          "label": "中国→德国 (杜伊斯堡)",
+          "change": null,
+          "source": null,
+          "as_of": null,
+          "status": "missing"
+        },
+        "china_france": {
+          "label": "中国→法国 (里昂)",
+          "change": null,
+          "source": null,
+          "as_of": null,
+          "status": "missing"
+        },
+        "china_spain": {
+          "label": "中国→西班牙 (马德里)",
+          "change": null,
+          "source": null,
+          "as_of": null,
+          "status": "missing"
+        },
+        "china_russia": {
+          "label": "中国→俄罗斯 (莫斯科)",
+          "change": null,
+          "source": null,
+          "as_of": null,
+          "status": "missing"
+        },
+        "china_central_asia": {
+          "label": "中国→中亚 (阿拉木图)",
+          "change": null,
+          "source": null,
+          "as_of": null,
+          "status": "missing"
+        }
+      },
+      "air_per_kg": {
+        "china_europe": {
+          "label": "中国→欧洲",
+          "change": null,
+          "source": null,
+          "as_of": null,
+          "status": "missing"
+        },
+        "china_north_america": {
+          "label": "中国→北美",
+          "change": null,
+          "source": null,
+          "as_of": null,
+          "status": "missing"
+        },
+        "china_middle_east": {
+          "label": "中国→中东",
+          "change": null,
+          "source": null,
+          "as_of": null,
+          "status": "missing"
+        },
+        "china_southeast_asia": {
+          "label": "中国→东南亚",
+          "change": null,
+          "source": null,
+          "as_of": null,
+          "status": "missing"
+        },
+        "china_south_america": {
+          "label": "中国→南美",
+          "change": null,
+          "source": null,
+          "as_of": null,
+          "status": "missing"
+        },
+        "china_africa": {
+          "label": "中国→非洲",
+          "change": null,
+          "source": null,
+          "as_of": null,
+          "status": "missing"
+        },
+        "china_oceania": {
+          "label": "中国→大洋洲",
+          "change": null,
+          "source": null,
+          "as_of": null,
+          "status": "missing"
+        }
+      }
+    },
+    "coverage": {
+      "live_routes": 0,
+      "total_routes": 26,
+      "note": "未接入免费公开运价接口，可用 data/freight_manual.json 按周录入并注明出处"
     }
   },
   "risk_hotspots": {
