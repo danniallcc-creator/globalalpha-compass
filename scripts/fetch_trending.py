@@ -21,7 +21,7 @@ import hashlib
 import random
 import traceback
 from datetime import datetime, timedelta
-from urllib.parse import quote_plus
+from urllib.parse import quote_plus, quote
 
 try:
     import requests
@@ -2532,6 +2532,57 @@ def fetch_cbdo_vix():
 
 
 # ============================================================
+# CNBC 公开行情接口 —— 免费、无需 Key、无需 Cookie，实测国内出口可达
+#   .VIX   CBOE 恐慌指数     @LCO.1 ICE 布伦特原油   @CL.1 WTI 原油
+#   US10Y  美国10年期国债收益率   @GC.1 COMEX 黄金
+# 返回体自带 last_time（行情时间戳），脚本据此判活：
+#   数值合理但时间戳过期（如腾讯 .VIX 冻结在 2026-11-30）一律弃用。
+# ============================================================
+CNBC_QUOTE_URL = ('https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol'
+                  '?symbols=%s&requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json')
+CNBC_SYMBOLS = {'vix': '.VIX', 'oil_price': '@LCO.1', 'us_10y': 'US10Y', 'gold_price': '@GC.1'}
+
+
+def _cnbc_num(txt):
+    """CNBC 数值是字符串，可能带千分位逗号或百分号。"""
+    if txt is None:
+        return None
+    try:
+        return float(str(txt).replace(',', '').replace('%', '').strip())
+    except ValueError:
+        return None
+
+
+def fetch_cnbc_quotes(symbols):
+    """一次请求取多个行情。返回 {symbol: {'value','prev','change_pct','as_of','name'}}。"""
+    out = {}
+    if not symbols:
+        return out
+    try:
+        resp = SESSION.get(CNBC_QUOTE_URL % quote('|'.join(symbols), safe='|@.'), timeout=15)
+        if resp.status_code != 200:
+            return out
+        quotes = ((resp.json() or {}).get('FormattedQuoteResult') or {}).get('FormattedQuote') or []
+        if isinstance(quotes, dict):
+            quotes = [quotes]
+        for q in quotes:
+            sym = q.get('symbol')
+            val = _cnbc_num(q.get('last'))
+            ltime = str(q.get('last_time') or '')
+            if not sym or val is None or not _quote_is_fresh(ltime):
+                continue
+            rec = {'value': val, 'as_of': ltime[:10], 'name': q.get('name') or ''}
+            prev = _cnbc_num(q.get('previous_day_closing'))
+            if prev:
+                rec['prev'] = prev
+                rec['change_pct'] = round((val - prev) / prev * 100, 2)
+            out[sym] = rec
+    except Exception as e:
+        print("  [WARN] cnbc quotes failed: %s" % e)
+    return out
+
+
+# ============================================================
 # 可选：Twelve Data 免费档（个人注册即得 Key，每日 800 次）
 # 仅当 GitHub Secrets 里配置了 TWELVEDATA_API_KEY 时才会启用；
 # 没有 Key 时本函数直接返回 None，不影响上面的免费链路。
@@ -2583,6 +2634,15 @@ def fetch_risk_indicators():
     }
     status = {}
 
+    _cnbc_box = {}
+
+    def cnbc_quotes():
+        """CNBC 行情惰性加载（一次请求同时取 VIX / 原油 / 10Y / 黄金）。"""
+        if 'loaded' not in _cnbc_box:
+            _cnbc_box.update(fetch_cnbc_quotes(list(CNBC_SYMBOLS.values())))
+            _cnbc_box['loaded'] = True
+        return _cnbc_box
+
     _sina_box = {}
 
     def sina_quotes():
@@ -2622,11 +2682,16 @@ def fetch_risk_indicators():
                     indicators['oil_pctile'] = yst['pctile']
                 status[key] = 'live:yahoo:' + YAHOO_SYMBOLS.get(key, '')
             else:
-                # 三级兜底：新浪 / 腾讯 实时行情（同样免费、无需 Key）
+                # 三级兜底：CNBC -> 新浪 / 腾讯 / CBOE 实时行情（均免费、无需 Key）
                 rec, tag = None, None
-                if key == 'oil_price':
+                _csym = CNBC_SYMBOLS.get(key)
+                if _csym:
+                    rec = cnbc_quotes().get(_csym)
+                    if rec:
+                        tag = 'live:cnbc:' + _csym
+                if not rec and key == 'oil_price':
                     rec, tag = sina_quotes().get('hf_OIL'), 'live:sina:hf_OIL'
-                elif key == 'vix':
+                elif not rec and key == 'vix':
                     rec = fetch_cbdo_vix()
                     tag = 'live:cboe:VIX'
                     if not rec:
@@ -2678,7 +2743,15 @@ def fetch_risk_indicators():
                 indicators['gold_as_of'] = xau.get('as_of')
                 status['gold_price'] = 'live:sina:hf_XAU'
             else:
-                status['gold_price'] = 'missing'
+                gc = cnbc_quotes().get(CNBC_SYMBOLS['gold_price'])
+                if gc and gc.get('value'):
+                    indicators['gold_price'] = gc['value']
+                    indicators['gold_as_of'] = gc.get('as_of')
+                    if gc.get('change_pct') is not None:
+                        indicators['gold_chg1d'] = gc['change_pct']
+                    status['gold_price'] = 'live:cnbc:' + CNBC_SYMBOLS['gold_price']
+                else:
+                    status['gold_price'] = 'missing'
         status['dxy'] = 'missing'
 
     fx = fetch_fx_pairs()

@@ -17,8 +17,6 @@
 
 <!-- ===== 性能优化: 预加载关键 JSON 数据，与 HTML 并行下载 ===== -->
 <link rel="preload" href="data/trending.json" as="fetch" type="application/json" crossorigin>
-<link rel="preload" href="data/demand_matrix_v2.json" as="fetch" type="application/json" crossorigin>
-<link rel="preload" href="data/category_index.json" as="fetch" type="application/json" crossorigin>
 
 <!-- ===== Tailwind: JIT 编译,首屏需要,保留同步加载 ===== -->
 <script src="https://cdn.tailwindcss.com"></script>
@@ -481,87 +479,12 @@ input[type=range]{accent-color:var(--c-cyan)}
 <!-- ===== MAIN NAV TABS ===== -->
 <div class="max-w-7xl mx-auto px-6 pt-8">
     <div id="main-nav-pills" class="flex gap-3 flex-wrap items-center mb-6">
-    <span class="nav-pill active text-sm py-2 px-4" style="cursor:default">&#127758; 风险监控看板</span>
-    <a href="index.html" class="nav-pill text-sm py-2 px-4" style="text-decoration:none">&#8592; 返回载堉视界完整平台</a>
+    <span class="nav-pill active text-sm py-2 px-4" style="cursor:default">&#127758; 全球贸易风险监控看板</span>
+    <span class="text-xs" style="color:#5f7188">独立页面 &#183; 与主站不互通 &#183; 数据每日自动更新</span>
   </div>
 
 <!-- ==================== TAB 1: 市场罗盘 ==================== -->
-<div id="tab-compass" class="tab-content">
 
-  <!-- Hero search -->
-  <div class="text-center mb-12 pt-6">
-    <h1 class="hero-title mb-4">全球 80% 消费地图罗盘</h1>
-    <p class="hero-sub">覆盖 4694 条HS编码 · 50 个一级分类 · 553 个二级分类 · 7513 个叶子级分类 · 15 国实时评分</p>
-  </div>
-  <div class="max-w-2xl mx-auto mb-10 relative">
-    <div class="relative">
-      <input id="search-input" type="text" placeholder="支持叶子级关键词搜索，如：大米、蓝牙耳机、户外储能、玩具..."
-        class="tech-input w-full py-4 px-8 text-base outline-none text-white placeholder-gray-500">
-      <button onclick="runCompass()" class="tech-btn absolute right-2 top-2 text-white font-semibold rounded-full px-8 py-2 cursor-pointer">
-        开启罗盘
-      </button>
-    </div>
-  </div>
-  <div id="search-suggestions" class="hidden mt-3 text-sm max-w-2xl mx-auto"></div>
-
-  <!-- Loading -->
-  <div id="el-loading" style="display:none" class="text-center py-16">
-    <div class="spin inline-block w-10 h-10 border-4 border-blue-400 border-t-transparent rounded-full mb-4"></div>
-    <p class="text-gray-400">智库分析中，正在融合 15 国实时数据...</p>
-  </div>
-
-  <!-- Results -->
-  <div id="el-results" style="display:none">
-    <!-- Country matrix -->
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
-      <div class="card p-6">
-        <div class="flex items-center gap-3 mb-5">
-          <span class="bg-green-500/20 p-2 rounded-xl text-xl">&#128142;</span>
-          <div><h2 class="font-bold">首选利润国</h2><p class="text-xs text-gray-500">按人均 GDP 排序</p></div>
-        </div>
-        <div id="profit-list" class="space-y-3"></div>
-      </div>
-      <div class="card p-6">
-        <div class="flex items-center gap-3 mb-5">
-          <span class="bg-blue-500/20 p-2 rounded-xl text-xl">&#127754;</span>
-          <div><h2 class="font-bold">首选规模国</h2><p class="text-xs text-gray-500">按人口体量排序</p></div>
-        </div>
-        <div id="mass-list" class="space-y-3"></div>
-      </div>
-      <div class="card p-6">
-        <div class="flex items-center gap-3 mb-5">
-          <span class="bg-purple-500/20 p-2 rounded-xl text-xl">&#128640;</span>
-          <div><h2 class="font-bold">首选蓝海国</h2><p class="text-xs text-gray-500">新兴市场综合评分</p></div>
-        </div>
-        <div id="blue-list" class="space-y-3"></div>
-      </div>
-    </div>
-
-    <!-- Compliance -->
-    <div class="card p-8 mb-8">
-      <h2 class="text-xl font-bold mb-6">&#128737; 行业合规转型建议</h2>
-      <div id="compliance-content" class="grid md:grid-cols-2 gap-8"></div>
-    </div>
-
-    <!-- Pricing -->
-    <div class="mb-8">
-      <h2 class="text-xl font-bold mb-5">&#128176; 全球竞品价格监测</h2>
-      <div id="pricing-grid" class="grid grid-cols-2 lg:grid-cols-4 gap-5"></div>
-    </div>
-
-    <!-- Customs -->
-    <div class="card p-8 mb-8">
-      <h2 class="text-xl font-bold mb-6">&#128674; 海关数据看板</h2>
-      <div id="customs-content"></div>
-    </div>
-
-    <!-- Industry Trends from 跨境智库 -->
-    <div class="card p-8 mb-10">
-      <h2 class="text-xl font-bold mb-6">&#128218; 跨境智库 · 行业趋势洞察</h2>
-      <div id="industry-trends-content"></div>
-    </div>
-  </div>
-</div>
 
 <!-- ==================== TAB 2 (已合并): 贸易风险与预警中心 ==================== -->
 <!-- 原「全球贸易风险地图」与「AI 风险预警看板」两个 Tab 合并为单一板块 -->
@@ -625,7 +548,7 @@ input[type=range]{accent-color:var(--c-cyan)}
       <div class="badge badge-neutral mt-2" id="k-ccfi-badge">加载中</div>
     </div>
   </div>
-  <p class="text-xs text-gray-500 mb-8">读数来源：SCFI / CCFI / CBFI 取自<b>上海航运交易所官网</b>公开指数（每周五发布，脚本每日抓取并核对上期值）；伦敦金 / DXY / USD-CNY 取自公开汇率接口实时值，原油 / VIX 依次尝试 FRED → Yahoo → 新浪 / CBOE / 腾讯行情接口（免费、无需 Key），并校验行情日期，过期读数不采用；若某指标的所有免费源都被出口网络拦截，该卡显示「抓取源未返回」而不填估算值（可在仓库 Secrets 配置 Twelve Data 免费 Key 作为可选补源）。<b>「全球准班率」与「平均港口延误」已下架</b>：该两项仅有 Drewry / Sea-Intelligence / PortCast 等付费来源，IMF PortWatch 免费但仅提供逐港原始数据、无全球汇总口径，故不再以静态值占位。</p>
+  <p class="text-xs text-gray-500 mb-8">读数来源：SCFI / CCFI / CBFI 取自<b>上海航运交易所官网</b>公开指数（每周五发布，脚本每日抓取并核对上期值）；伦敦金 / DXY / USD-CNY 取自公开汇率接口实时值，VIX / 布伦特原油 / 美债10Y / 黄金 依次尝试 FRED → Yahoo → CNBC 公开行情 → 新浪 / CBOE / 腾讯（均免费、无需 Key），并校验行情日期，过期读数不采用；若某指标的所有免费源都被出口网络拦截，该卡显示「抓取源未返回」而不填估算值（可在仓库 Secrets 配置 Twelve Data 免费 Key 作为可选补源）。<b>「全球准班率」与「平均港口延误」已下架</b>：该两项仅有 Drewry / Sea-Intelligence / PortCast 等付费来源，IMF PortWatch 免费但仅提供逐港原始数据、无全球汇总口径，故不再以静态值占位。</p>
 
   <!-- ── 3. 规则化风险评分 ── -->
   <h3 class="font-bold mb-3">&#9888; 风险评分</h3>
@@ -733,337 +656,17 @@ input[type=range]{accent-color:var(--c-cyan)}
 </div>
 
 <!-- ==================== TAB 4: 实时情报流 ==================== -->
-<div id="tab-news" class="tab-content">
-  <div class="mb-6">
-    <div class="flex items-center justify-between">
-      <div>
-        <h2 class="text-2xl font-bold mb-2">&#128240; 全球贸易实时情报</h2>
-        <p class="text-gray-400 text-sm">聚合全球权威财经资讯 · AI 评分风险等级 · 点击来源可跳转原文</p>
-      </div>
-      <div class="text-right">
-        <div class="text-xs text-gray-500" id="news-update-time">每日自动更新</div>
-        <div class="text-xs text-blue-400 mt-1">来源: Reuters · Bloomberg · WTO · IMF · USTR · EU</div>
-      </div>
-    </div>
-  </div>
-  <div class="flex gap-3 mb-6 flex-wrap">
-    <button class="nav-pill active text-sm py-2 px-4" onclick="filterNews('all',this)">全部</button>
-    <button class="nav-pill text-sm py-2 px-4" onclick="filterNews('trade',this)">贸易</button>
-    <button class="nav-pill text-sm py-2 px-4" onclick="filterNews('energy',this)">能源</button>
-    <button class="nav-pill text-sm py-2 px-4" onclick="filterNews('shipping',this)">航运</button>
-    <button class="nav-pill text-sm py-2 px-4" onclick="filterNews('policy',this)">政策</button>
-    <button class="nav-pill text-sm py-2 px-4" onclick="filterNews('politics',this)">政治</button>
-    <button class="nav-pill text-sm py-2 px-4" onclick="filterNews('economy',this)">经济</button>
-  </div>
-  <div id="macro-dashboard" class="grid grid-cols-3 md:grid-cols-6 gap-3 mb-6"></div>
-  <div id="news-loading" class="text-center py-10 text-gray-500">
-    <div class="spin inline-block w-6 h-6 border-2 border-blue-400 border-t-transparent rounded-full mb-3"></div>
-    <p>正在加载实时情报...</p>
-  </div>
-  <div id="news-list" class="space-y-4"></div>
-  <div class="text-center mt-6">
-    <button onclick="loadMoreNews()" class="nav-pill text-sm">&#128260; 刷新情报流</button>
-  </div>
-</div>
+
 
 
 <!-- ==================== TAB 5: 跨境智库 ==================== -->
-<div id="tab-think" class="tab-content">
-  <div class="text-center mb-8">
-    <h1 class="text-4xl font-bold mb-3 bg-gradient-to-r from-green-400 to-teal-400 bg-clip-text text-transparent">跨境智库 · 国别情报中心</h1>
-    <p class="text-gray-400">41 国完整数据 · 综合评分算法 · AI 需求分析 · 行业趋势</p>
-  </div>
 
-  <!-- Sub-tabs -->
-  <div class="flex gap-3 flex-wrap mb-6">
-    <button class="nav-pill active text-sm py-2 px-4" onclick="switchThinkTab('country',this)">&#127988; 国别报告</button>
-    <button class="nav-pill text-sm py-2 px-4" onclick="switchThinkTab('demand',this)">&#127919; 需求分析</button>
-    <button class="nav-pill text-sm py-2 px-4" onclick="switchThinkTab('industry',this)">&#128200; 行业趋势</button>
-  </div>
-
-  <!-- Country Report Panel -->
-  <div id="think-country" class="think-sub active">
-    <!-- Product input for scoring -->
-    <div class="card p-6 mb-6">
-      <div class="flex gap-4 items-end flex-wrap">
-        <div class="flex-1 min-w-48">
-          <label class="text-xs text-gray-400 mb-2 block">选择产品品类</label>
-          <select id="think-cat" class="w-full bg-slate-800 border border-white/10 rounded-lg px-4 py-2.5 text-sm text-gray-200 focus:outline-none focus:border-blue-400">
-          </select>
-        </div>
-        <div class="flex-1 min-w-48">
-          <label class="text-xs text-gray-400 mb-2 block">筛选区域</label>
-          <select id="think-region" class="w-full bg-slate-800 border border-white/10 rounded-lg px-4 py-2.5 text-sm text-gray-200 focus:outline-none focus:border-blue-400">
-            <option value="all">全部区域</option>
-            <option value="北美区">北美区</option>
-            <option value="欧洲区">欧洲区</option>
-            <option value="亚太区">亚太区</option>
-            <option value="新兴区">新兴市场</option>
-            <option value="中东区">中东区</option>
-            <option value="非洲区">非洲区</option>
-            <option value="中亚区">中亚区</option>
-          </select>
-        </div>
-        <button onclick="runCountryScore()" class="px-6 py-2.5 rounded-lg text-sm font-semibold" style="background:linear-gradient(135deg,#10b981,#0d9488)">&#128202; 生成评分</button>
-      </div>
-    </div>
-    <!-- Score results -->
-    <div id="country-score-result" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-6"></div>
-    <!-- Country detail modal -->
-    <div id="country-detail" class="card p-6 hidden">
-      <div id="country-detail-content"></div>
-    </div>
-  </div>
-
-  <!-- Demand Analysis Panel -->
-  <div id="think-demand" class="think-sub hidden">
-    <div class="card p-5 mb-5">
-      <div class="flex gap-4 items-end flex-wrap">
-        <div class="flex-1 min-w-48">
-          <label class="text-xs text-gray-400 mb-2 block">选择品类获取需求分析</label>
-          <select id="demand-cat" class="w-full bg-slate-800 border border-white/10 rounded-lg px-4 py-2.5 text-sm text-gray-200 focus:outline-none focus:border-blue-400">
-          </select>
-        </div>
-        <button onclick="runDemandAnalysis()" class="px-6 py-2.5 rounded-lg text-sm font-semibold" style="background:linear-gradient(135deg,#3b82f6,#8b5cf6)">&#128269; 分析需求</button>
-      </div>
-    </div>
-    <div id="demand-result"></div>
-  </div>
-
-  <!-- Industry Trends Panel (Search-driven V2) -->
-  <div id="think-industry" class="think-sub hidden">
-    <!-- Search bar -->
-    <div class="card p-5 mb-5 deco-corners">
-      <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
-      <div class="flex flex-col md:flex-row gap-3 items-stretch md:items-end">
-        <div class="flex-1">
-          <label class="text-xs text-gray-400 mb-2 block tracking-wider">输入品类 / 产品关键词（中英文均可）</label>
-          <input id="industry-search-v2" type="text" placeholder="例如：储能、家电、3C、cosmetics、auto parts..."
-            class="w-full bg-white/5 border border-white/15 rounded-lg px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-cyan-400"
-            onkeydown="if(event.key==='Enter')runIndustryTrendV2();">
-        </div>
-        <button onclick="runIndustryTrendV2()" class="px-6 py-3 rounded-lg text-sm font-semibold whitespace-nowrap" style="background:linear-gradient(135deg,#00e5ff,#7c5cff);color:#04071a">&#128269; 趋势分析</button>
-      </div>
-      <div class="mt-3 flex flex-wrap gap-2 items-center">
-        <span class="text-xs text-gray-500 mr-1">快速入口：</span>
-        <button onclick="runIndustryTrendV2('储能')" class="text-xs px-3 py-1 rounded-full bg-white/5 border border-white/10 text-cyan-300 hover:bg-cyan-400/10">储能</button>
-        <button onclick="runIndustryTrendV2('美妆')" class="text-xs px-3 py-1 rounded-full bg-white/5 border border-white/10 text-cyan-300 hover:bg-cyan-400/10">美妆</button>
-        <button onclick="runIndustryTrendV2('家电')" class="text-xs px-3 py-1 rounded-full bg-white/5 border border-white/10 text-cyan-300 hover:bg-cyan-400/10">家电</button>
-        <button onclick="runIndustryTrendV2('运动户外')" class="text-xs px-3 py-1 rounded-full bg-white/5 border border-white/10 text-cyan-300 hover:bg-cyan-400/10">运动户外</button>
-        <button onclick="runIndustryTrendV2('宠物')" class="text-xs px-3 py-1 rounded-full bg-white/5 border border-white/10 text-cyan-300 hover:bg-cyan-400/10">宠物</button>
-        <button onclick="runIndustryTrendV2('消费电子')" class="text-xs px-3 py-1 rounded-full bg-white/5 border border-white/10 text-cyan-300 hover:bg-cyan-400/10">消费电子</button>
-        <button onclick="runIndustryTrendV2('医疗器械')" class="text-xs px-3 py-1 rounded-full bg-white/5 border border-white/10 text-cyan-300 hover:bg-cyan-400/10">医疗器械</button>
-        <span id="industry-update-time-v2" class="text-gray-500 text-xs ml-auto"></span>
-      </div>
-    </div>
-
-    <!-- Result area -->
-    <div id="industry-result-v2">
-      <div class="text-gray-500 text-sm text-center py-16">
-        <div class="text-4xl opacity-30 mb-3">&#128200;</div>
-        <div class="mb-2">输入关键词开始行业趋势深度分析</div>
-        <div class="text-xs text-gray-600">数据维度：海外社媒（INS / Meta / X / YouTube / TikTok）· 搜索引擎（Google Trends / LinkedIn）· 主流财经媒体（CNBC / Bloomberg / Reuters / WSJ / FT / CNN）· Amazon 多站点 BSR 排行</div>
-      </div>
-    </div>
-  </div>
-</div>
 
 <!-- ==================== TAB 6: 工具箱 ==================== -->
-<div id="tab-tools" class="tab-content">
-  <div class="text-center mb-8">
-    <h1 class="text-4xl font-bold mb-3 bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">工具箱 · 出海必备</h1>
-    <p class="text-gray-400">合规查询 · 关税计算 · AI 趋势选品 三合一工具</p>
-  </div>
 
-  <!-- Sub-tabs -->
-  <div class="flex gap-3 flex-wrap mb-6">
-    <button class="nav-pill active text-sm py-2 px-4" onclick="switchToolTab('compliance',this)">&#9989; 合规查询</button>
-    <button class="nav-pill text-sm py-2 px-4" onclick="switchToolTab('tariff',this)">&#128181; 关税计算</button>
-    <button class="nav-pill text-sm py-2 px-4" onclick="switchToolTab('trending',this)">&#128293; AI 趋势选品</button>
-  </div>
-
-  <!-- Compliance Panel -->
-  <div id="tool-compliance" class="tool-sub active">
-    <div class="card p-6 mb-5">
-      <div class="flex gap-4 items-end flex-wrap">
-        <div class="flex-1 min-w-48">
-          <label class="text-xs text-gray-400 mb-2 block">产品品类</label>
-          <select id="comp-cat" class="w-full bg-slate-800 border border-white/10 rounded-lg px-4 py-2.5 text-sm text-gray-200 focus:outline-none focus:border-blue-400">
-            <option value="">-- 请选择品类 --</option>
-          </select>
-        </div>
-        <div class="flex-1 min-w-48">
-          <label class="text-xs text-gray-400 mb-2 block">目标市场</label>
-          <select id="comp-market" class="w-full bg-slate-800 border border-white/10 rounded-lg px-4 py-2.5 text-sm text-gray-200 focus:outline-none focus:border-blue-400">
-            <optgroup label="北美">
-              <option value="US">美国</option>
-              <option value="CA">加拿大</option>
-            </optgroup>
-            <optgroup label="欧洲">
-              <option value="EU">欧盟(通用)</option>
-              <option value="GB">英国</option>
-              <option value="DE">德国</option>
-              <option value="FR">法国</option>
-            </optgroup>
-            <optgroup label="亚太">
-              <option value="JP">日本</option>
-              <option value="KR">韩国</option>
-              <option value="AU">澳大利亚</option>
-              <option value="IN">印度</option>
-              <option value="SG">新加坡</option>
-            </optgroup>
-            <optgroup label="中东">
-              <option value="SA">沙特/GCC</option>
-              <option value="AE">阿联酋</option>
-              <option value="TR">土耳其</option>
-            </optgroup>
-            <optgroup label="新兴市场">
-              <option value="BR">巴西</option>
-              <option value="MX">墨西哥</option>
-              <option value="ID">印度尼西亚</option>
-            </optgroup>
-            <optgroup label="非洲">
-              <option value="ZA">南非</option>
-              <option value="NG">尼日利亚</option>
-              <option value="KE">肯尼亚</option>
-            </optgroup>
-            <optgroup label="中亚/俄语区">
-              <option value="RU">俄罗斯</option>
-              <option value="KZ">哈萨克斯坦(EAEU)</option>
-            </optgroup>
-          </select>
-        </div>
-        <button onclick="runCompliance()" class="px-6 py-2.5 rounded-lg text-sm font-semibold" style="background:linear-gradient(135deg,#10b981,#0d9488)">&#128269; 查询合规</button>
-      </div>
-    </div>
-    <div id="compliance-result"></div>
-  </div>
-
-  <!-- Tariff Calculator Panel -->
-  <div id="tool-tariff" class="tool-sub hidden">
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-      <div class="card p-6">
-        <h3 class="font-semibold text-sm text-gray-300 mb-4">&#128197; 输入参数</h3>
-        <div class="space-y-4">
-          <div>
-            <label class="text-xs text-gray-400 mb-1 block">HS编码（前4位）</label>
-            <select id="tariff-hs" class="w-full bg-slate-800 border border-white/10 rounded-lg px-3 py-2 text-sm text-gray-200 focus:outline-none focus:border-blue-400">
-            </select>
-          </div>
-          <div>
-            <label class="text-xs text-gray-400 mb-1 block">目的国</label>
-            <select id="tariff-dest" class="w-full bg-slate-800 border border-white/10 rounded-lg px-3 py-2 text-sm text-gray-200 focus:outline-none focus:border-blue-400">
-              <optgroup label="北美">
-                <option value="US">美国</option>
-                <option value="MX">墨西哥</option>
-              </optgroup>
-              <optgroup label="欧洲">
-                <option value="EU">欧盟</option>
-                <option value="UK">英国</option>
-                <option value="TR">土耳其</option>
-              </optgroup>
-              <optgroup label="亚太">
-                <option value="JP">日本</option>
-                <option value="AU">澳大利亚</option>
-                <option value="IN">印度</option>
-                <option value="KR">韩国</option>
-              </optgroup>
-              <optgroup label="中东/南美">
-                <option value="SA">沙特阿拉伯</option>
-                <option value="BR">巴西</option>
-              </optgroup>
-            </select>
-          </div>
-          <div>
-            <label class="text-xs text-gray-400 mb-1 block">FOB价格 (USD)</label>
-            <input type="number" id="tariff-fob" value="10000" class="w-full bg-slate-800 border border-white/10 rounded-lg px-3 py-2 text-sm text-gray-200 focus:outline-none focus:border-blue-400">
-          </div>
-          <div>
-            <label class="text-xs text-gray-400 mb-1 block">运费 (USD)</label>
-            <input type="number" id="tariff-freight" value="800" class="w-full bg-slate-800 border border-white/10 rounded-lg px-3 py-2 text-sm text-gray-200 focus:outline-none focus:border-blue-400">
-          </div>
-          <div>
-            <label class="text-xs text-gray-400 mb-1 block">保险费 (USD)</label>
-            <input type="number" id="tariff-ins" value="50" class="w-full bg-slate-800 border border-white/10 rounded-lg px-3 py-2 text-sm text-gray-200 focus:outline-none focus:border-blue-400">
-          </div>
-          <button onclick="runTariff()" class="w-full py-3 rounded-lg font-semibold text-sm" style="background:linear-gradient(135deg,#3b82f6,#8b5cf6)">&#128181; 计算关税</button>
-        </div>
-      </div>
-      <div class="card p-6">
-        <h3 class="font-semibold text-sm text-gray-300 mb-4">&#128200; 计算结果</h3>
-        <div id="tariff-result">
-          <div class="text-center py-12 text-gray-500 text-sm">请在左侧填入参数后点击计算</div>
-        </div>
-      </div>
-    </div>
-    <div class="mt-6">
-      <div class="card p-5">
-        <h3 class="font-semibold text-sm text-gray-300 mb-3">&#128203; 常用HS编码速查</h3>
-        <div id="hs-quick-list" class="grid grid-cols-2 md:grid-cols-4 gap-2"></div>
-      </div>
-    </div>
-  </div>
-
-  <!-- AI Trending Products Panel -->
-  <div id="tool-trending" class="tool-sub hidden">
-    <div class="flex items-center justify-between mb-4 flex-wrap gap-2">
-      <div class="flex gap-3 flex-wrap">
-        <button class="nav-pill active text-sm py-2 px-4" id="trend-bsr-btn" onclick="switchTrendView('bsr',this)">&#127881; Amazon BSR 热品</button>
-        <button class="nav-pill text-sm py-2 px-4" onclick="switchTrendView('local',this)">&#127760; 本土电商热品</button>
-        <button class="nav-pill text-sm py-2 px-4" onclick="switchTrendView('social',this)">&#128064; 社交热词</button>
-        <button class="nav-pill text-sm py-2 px-4" onclick="switchTrendView('recommend',this)">&#129302; AI 选品建议</button>
-      </div>
-      <div id="trending-update-time" class="text-xs text-gray-500 flex items-center gap-1">
-        <span class="inline-block w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
-        <span>数据每日自动更新</span>
-      </div>
-    </div>
-    <div id="trend-bsr" class="trend-view"></div>
-    <div id="trend-local" class="trend-view hidden"></div>
-    <div id="trend-social" class="trend-view hidden"></div>
-    <div id="trend-recommend" class="trend-view hidden"></div>
-  </div>
-</div>
 
 <!-- ==================== TAB 7: 全品类分析 ==================== -->
-<div id="tab-categories" class="tab-content">
-  <div class="text-center mb-8">
-    <h1 class="text-4xl font-bold mb-3 bg-gradient-to-r from-cyan-400 to-blue-400 bg-clip-text text-transparent">全品类分析 · Category Browser</h1>
-    <p class="text-gray-400">浏览全部品类层级 · 出口数据 · 行业趋势 · 合规要求 · 需求场景</p>
-  </div>
 
-  <!-- Search filter -->
-  <div class="max-w-2xl mx-auto mb-6">
-    <input id="category-search" type="text" placeholder="搜索品类名称、关键词、HS编码..."
-      class="w-full bg-white/5 border border-white/15 rounded-full py-3 px-6 text-sm outline-none focus:ring-2 focus:ring-cyan-500 focus:border-transparent"
-      oninput="filterCategoryTree(this.value)">
-  </div>
-
-  <!-- Two-column layout -->
-  <div class="flex flex-col md:flex-row gap-4" style="min-height:60vh">
-    <!-- Left sidebar: category tree -->
-    <div class="w-full md:w-72 flex-shrink-0">
-      <div class="card p-4 sticky top-24 overflow-y-auto" style="max-height:75vh">
-        <div class="text-xs text-gray-500 mb-3 font-semibold uppercase tracking-wider">L1 品类目录</div>
-        <div id="category-tree">
-          <div class="text-gray-500 text-sm p-4 text-center">点击标签页后加载...</div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Right panel: category detail -->
-    <div class="flex-1">
-      <div class="card p-6">
-        <div id="category-detail">
-          <div class="text-gray-500 text-sm p-8 text-center">
-            <div class="text-3xl mb-3 opacity-30">&#128203;</div>
-            <div>请从左侧目录选择一个品类查看详情</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
 </div><!-- end max-w-7xl -->
 
 <footer class="text-center text-gray-600 text-xs py-8 mt-8 border-t border-white/5">
@@ -4920,7 +4523,7 @@ function renderSourceHealth(status){
 function _srcBadge(s, missText){
   if (!s || String(s).indexOf('live') !== 0) return missText || '源未返回';
   var p = String(s).split(':');
-  var m = { fred:'FRED', yahoo:'Yahoo', sina:'新浪', tencent:'腾讯', cboe:'CBOE',
+  var m = { fred:'FRED', yahoo:'Yahoo', sina:'新浪', tencent:'腾讯', cboe:'CBOE', cnbc:'CNBC',
             'fx-api':'汇率API', 'sse-official':'SSE官方', 'news-headline':'新闻提取' };
   return '实时 · ' + (m[p[1]] || p[1]);
 }
@@ -4953,7 +4556,7 @@ function renderRiskKpis(ri, hotspots){
   var vixChg = _n(ri.vix_chg30) !== null ? _n(ri.vix_chg30) + '%/30d'
               : (_n(ri.vix_chg1d) !== null ? _n(ri.vix_chg1d) + '%/日' : null);
   _setKpi('k-vix',  _n(ri.vix) === null ? '--' : ri.vix.toFixed(2),
-          _srcBadge(st.vix, '抓取源未返回') + (vixChg ? ' ' + vixChg : ''),
+          _srcBadge(st.vix, '抓取源未返回') + (vixChg ? ' ' + vixChg : '') + (ri.vix_as_of ? ' · ' + ri.vix_as_of.slice(5) : ''),
           st.vix === 'missing' ? 'badge-warn' : 'badge-neutral');
   var uc = ri.fx && _n(ri.fx['USD/CNY']) !== null ? ri.fx['USD/CNY'] : null;
   _setKpi('k-usdcny', uc === null ? '--' : uc.toFixed(4), uc === null ? '抓取源未返回' : '即期', uc === null ? 'badge-warn' : 'badge-neutral');
@@ -5132,7 +4735,8 @@ function renderCommodityPanel(ri, hist) {
     ['SCFI 上海出口集运指数', _n(ri.scfi_index), 2],
     ['CCFI 中国出口集运指数', _n(ri.ccfi), 2],
     ['CBFI 沿海散货运价指数', _n(ri.cbfi), 2],
-    ['VIX 恐慌指数', _n(ri.vix), 2]
+    ['VIX 恐慌指数', _n(ri.vix), 2],
+    ['美债10Y 收益率 (%)', _n(ri.us_10y), 3]
   ];
   panel.innerHTML = rows.map(function(r){
     var v = _n(r[1]);
@@ -11936,18 +11540,7 @@ function pickSuggestion(matchKey) {
   });
 })();
 
-// ====== Update hero text with V2 data counts ======
-(function() {
-  loadCustomsExportV2().then(function(v2) {
-    if (!v2) return;
-    var hsCount = v2.meta ? v2.meta.total_hs_codes : Object.keys(v2.hs_data || {}).length;
-    var l1Count = Object.keys(v2.l1_aggregated || {}).length;
-    var heroP = document.querySelector('#tab-compass .text-center.mb-10 p.text-gray-400');
-    if (heroP) {
-      heroP.textContent = '\u8986\u76d6 ' + hsCount + ' \u4e2a\u6d77\u5173\u54c1\u7c7b \u00b7 ' + l1Count + ' \u4e2a\u4e00\u7ea7\u5206\u7c7b \u00b7 15 \u56fd\u5b9e\u65f6\u8bc4\u5206 \u00b7 AI \u5408\u89c4\u5339\u914d';
-    }
-  });
-})();
+
 
 // Social media platform switcher
 var _currentSocialPlatform = 'google';

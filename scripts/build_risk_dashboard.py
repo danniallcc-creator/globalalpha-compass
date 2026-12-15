@@ -62,12 +62,26 @@ INIT_NEW = """document.addEventListener('DOMContentLoaded', function() {
   window.addEventListener('resize', function(){ clearTimeout(_rsz); _rsz = setTimeout(syncMapSize, 220); });
 });"""
 
+# 独立页与主站完全切割：只有一枚不可点击的标识，没有任何回主站的链接
 NAV_NEW = ('  <div id="main-nav-pills" class="flex gap-3 flex-wrap items-center mb-6">\n'
            '    <span class="nav-pill active text-sm py-2 px-4" style="cursor:default">'
-           '&#127758; 风险监控看板</span>\n'
-           '    <a href="index.html" class="nav-pill text-sm py-2 px-4" '
-           'style="text-decoration:none">&#8592; 返回载堉视界完整平台</a>\n'
+           '&#127758; 全球贸易风险监控看板</span>\n'
+           '    <span class="text-xs" style="color:#5f7188">独立页面 &#183; '
+           '与主站不互通 &#183; 数据每日自动更新</span>\n'
            '  </div>\n')
+
+# 需要从独立页剥离的主站模块（DOM 与预取数据都不保留）
+OTHER_TABS = ('compass', 'news', 'think', 'tools', 'categories')
+TAB_HEAD_RE = re.compile(
+    r'<div id="tab-(?:%s)" class="tab-content[^"]*">' % '|'.join(OTHER_TABS))
+OTHER_PRELOAD_RE = re.compile(
+    r'<link rel="preload" href="data/(?:demand_matrix_v2|category_index)\.json"[^\n]*\n')
+# 主站里指向独立页的入口在独立页自身里没有意义；独立页内也不允许出现回主站的链接
+BACK_LINK_RES = (re.compile(r'\n?\s*<a[^>]*href="index\.html"[^>]*>.*?</a>\s*'),
+                 re.compile(r'<a[^>]*href="\.\./index\.html"[^>]*>.*?</a>'))
+
+
+HERO_IIFE_MARKER = '// ====== Update hero text with V2 data counts ======'
 
 
 def die(msg):
@@ -99,6 +113,46 @@ def main():
     if cnt != 1:
         die('独立看板入口未命中（%d 次）' % cnt)
     s = s2
+
+    # 剥离主站其他模块的 DOM 与预取，使独立页真正自洽（只留 #tab-risk）
+    dropped = 0
+    while True:
+        m = TAB_HEAD_RE.search(s)
+        if not m:
+            break
+        depth = 0
+        end = None
+        for tag in re.finditer(r'<div\b|</div>', s[m.start():]):
+            depth += 1 if tag.group(0) != '</div>' else -1
+            if depth == 0:
+                end = m.start() + tag.end()
+                break
+        if end is None:
+            die('%s 模块的 div 未配对，无法安全剥离' % m.group(0)[:40])
+        s = s[:m.start()] + s[end:]
+        dropped += 1
+    if dropped != len(OTHER_TABS):
+        die('预期剥离 %d 个主站模块，实际 %d 个' % (len(OTHER_TABS), dropped))
+    s, pre_cnt = OTHER_PRELOAD_RE.subn('', s)
+    if pre_cnt != 2:
+        die('预期移除 2 条其他模块的 preload，实际 %d 条' % pre_cnt)
+    # 页内任何回主站的锚点都要清掉（导航区已重建，这里兜底其余位置）
+    for rx in BACK_LINK_RES:
+        s, _ = rx.subn('', s)
+    if 'index.html' in s:
+        die('独立页中仍残留指向 index.html 的引用')
+
+    # 主站有一处在解析期就拉取海关大表的 IIFE（只为给已剥离的「市场罗盘」标题填文案）。
+    # 独立页里它只会白拉 70KB 数据，这里连根拔掉，保证独立页不加载主站模块的数据文件。
+    marker = s.find(HERO_IIFE_MARKER)
+    if marker < 0:
+        die('未找到海关表预取 IIFE 标记，独立页可能仍在加载主站数据')
+    tail = s.find('})();', marker)
+    if tail < 0:
+        die('海关表预取 IIFE 未正常闭合')
+    s = s[:marker] + s[tail + len('})();'):]
+    if 'loadCustomsExportV2().then' in s:
+        die('独立页仍残留海关表预取调用')
 
     # 只让风险板块处于 active
     def fix_active(mm):
