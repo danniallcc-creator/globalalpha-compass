@@ -3229,11 +3229,19 @@ function activateTabFromHash() {
 // ============================================================
 
 // 按天级缓存key（避免Date.now()每次都破坏浏览器缓存，静态数据每日更新一次即可）
-function _dailyCacheKey() {
-  var d = new Date();
-  var m = String(d.getMonth()+1).padStart(2,'0');
-  var day = String(d.getDate()).padStart(2,'0');
-  return 'v=' + d.getFullYear() + m + day;
+// 取数缓存键：与 GitHub Actions 的跑批时段(UTC 0/12/16)对齐分桶。
+// 同一轮数据在整个时段内命中缓存（不浪费请求），跨时段自动换成新 URL 取最新，
+// 修掉"当天早些时候打开过页面，之后一整天都看旧数据"的问题。
+function _runBucket(d) {
+  var h = d.getUTCHours();
+  return h < 12 ? 'a' : (h < 16 ? 'b' : 'c');
+}
+
+function _dailyCacheKey(at) {
+  var d = at ? new Date(at) : new Date();   // 可注入时间，便于校验分桶逻辑
+  var m = String(d.getUTCMonth() + 1).padStart(2, '0');
+  var day = String(d.getUTCDate()).padStart(2, '0');
+  return 'v=' + d.getUTCFullYear() + m + day + _runBucket(d);
 }
 
 // 3. 新闻: 从 data/trending.json 加载动态新闻 + 静态备用
