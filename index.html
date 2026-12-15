@@ -588,7 +588,7 @@ input[type=range]{accent-color:var(--c-cyan)}
   </div>
 
   <!-- ── 2. 实时读数 KPI（全部真实来源；无源显示"暂无实时源"）── -->
-  <div class="grid md:grid-cols-4 gap-4 mb-6">
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6">
     <div class="card p-4 text-center">
       <div class="text-2xl font-bold text-blue-400" id="k-scfi">--</div>
       <div class="text-xs text-gray-400 mt-1">SCFI 综合运价指数</div>
@@ -672,7 +672,7 @@ input[type=range]{accent-color:var(--c-cyan)}
   </div>
 
   <!-- ── 4. 预警清单 ── -->
-  <div class="grid md:grid-cols-2 gap-6 mb-6">
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
     <div class="card p-6">
       <h3 class="font-bold mb-1 text-red-400">&#128308; 实时高风险事件</h3>
       <p class="text-xs text-gray-500 mb-4">来源：每日抓取的 trade_news 中 risk=high 条目</p>
@@ -687,7 +687,7 @@ input[type=range]{accent-color:var(--c-cyan)}
   <div class="card p-6 mb-6">
     <h3 class="font-bold mb-1 text-green-400">&#9989; 绿色机遇窗口（人工维护）</h3>
     <p class="text-xs text-gray-500 mb-4">自贸协定与投资政策机会，按季度人工更新</p>
-    <div id="green-opportunities" class="grid md:grid-cols-3 gap-3"></div>
+    <div id="green-opportunities" class="grid grid-cols-1 md:grid-cols-3 gap-3"></div>
   </div>
 
   <!-- ── 5. 走势图（真实历史）── -->
@@ -699,7 +699,7 @@ input[type=range]{accent-color:var(--c-cyan)}
     <canvas id="scfi-chart" height="90"></canvas>
     <div class="text-xs text-gray-500 mt-2" id="scfi-series-note"></div>
   </div>
-  <div class="grid md:grid-cols-2 gap-6 mb-8">
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
     <div class="card p-6">
       <h3 class="font-bold mb-4">&#9981; 汇率走势 (vs CNY)</h3>
       <canvas id="fx-chart" height="120"></canvas>
