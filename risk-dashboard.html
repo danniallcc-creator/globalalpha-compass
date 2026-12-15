@@ -635,7 +635,7 @@ input[type=range]{accent-color:var(--c-cyan)}
   <!-- ── 6. 运价报价板 ── -->
   <div class="card p-6 mb-8">
     <h3 class="font-bold mb-2">&#128230; 全球运价报价看板</h3>
-    <p class="text-xs text-gray-500 mb-1">已接入来源: 上海航运交易所官网（CDFI 进口干散货程租运价、FDI 期租租金、CTFI 进口原油运价、沿海金属矿石/粮食/成品油运价、CCFI 分航线运价指数、GCSPI 全球班轮准班率），免费无需 Key</p>
+    <p class="text-xs text-gray-500 mb-1">已接入来源（均免费、无需 Key）: <b>上海航运交易所官网</b>（CDFI 进口干散货程租运价、FDI 期租租金、CTFI 进口原油运价、沿海金属矿石/粮食/成品油运价、CCFI 分航线运价指数、GCSPI 全球班轮准班率）· <b>Drewry WCI 公开页</b>（集装箱整箱即期报价，美元/FEU，每周四）· <b>api.tacindex.com 公开 JSON</b>（TAC/BAI 空运运价指数，含上海浦东、香港出线）</p>
     <p class="text-xs text-gray-500 mb-4" id="freight-coverage">运价覆盖率: 加载中…</p>
     <div id="freight-groups" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
     <div id="freight-gaps" class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4"></div>
@@ -4244,7 +4244,7 @@ function updateRiskHotspots(hotspotData) {
 }
 
 // 构建标识：便于肉眼确认浏览器里跑的是哪一版前端（配合 Ctrl/Cmd+Shift+R）
-window.__gacBuild = '20261215-1430';
+window.__gacBuild = '20261215-1538';
 
 // 底图没起来必须看得见，不再留一块没有解释的空白
 function _mapFailNotice(msg) {
@@ -4459,15 +4459,29 @@ function showLayer(name, btn) {
 // 贸易风险与预警中心 —— 全部读数/评分基于真实抓取数据
 // 原则：真实数据缺失时显示"数据暂缺/数据不足"，不生成估算值
 // ============================================================
-var _MACRO_HIST = null, _MACRO_LOADING = null, _RISK_TRENDING = null;
+var _MACRO_HIST = null, _MACRO_LOADING = null, _RISK_TRENDING = null, _MACRO_ERROR = null;
+
+function _macroFetch(bustCache) {
+  var u = 'data/macro_history.json?' + _dailyCacheKey() + (bustCache ? '&retry=1' : '');
+  return fetch(u, bustCache ? {cache:'no-store'} : {}).then(function(r){
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    return r.json();
+  });
+}
 
 function loadMacroHistory() {
   if (_MACRO_HIST) return Promise.resolve(_MACRO_HIST);
   if (_MACRO_LOADING) return _MACRO_LOADING;
-  _MACRO_LOADING = fetch('data/macro_history.json?' + _dailyCacheKey())
-    .then(function(r){ if(!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
-    .then(function(d){ _MACRO_HIST = Array.isArray(d) ? d : []; _MACRO_LOADING = null; return _MACRO_HIST; })
-    .catch(function(e){ console.error('[macro_history.json] load failed:', e && e.message || e); _MACRO_LOADING = null; return []; });
+  _MACRO_LOADING = _macroFetch(false)
+    .catch(function(){ return _macroFetch(true); })   // 首次失败先绕开 HTTP 缓存重试一次
+    .then(function(d){ _MACRO_HIST = Array.isArray(d) ? d : []; _MACRO_ERROR = null; _MACRO_LOADING = null; return _MACRO_HIST; })
+    .catch(function(e){
+      // 不缓存 rejected：下次进入本板块仍会重试；同时把失败原因留给界面显示
+      _MACRO_ERROR = (e && e.message) ? String(e.message) : String(e || 'network error');
+      console.error('[macro_history.json] load failed:', _MACRO_ERROR);
+      _MACRO_LOADING = null;
+      return [];
+    });
   return _MACRO_LOADING;
 }
 
@@ -4658,7 +4672,10 @@ function renderScfiChart() {
     if (pts.length < 2) {
       ctx.style.display = 'none';
       var cur = _RISK_TRENDING && _RISK_TRENDING.risk_indicators ? _RISK_TRENDING.risk_indicators.scfi_index : null;
-      if (note) note.innerHTML = cur
+      if (_MACRO_ERROR) {
+        if (note) note.innerHTML = '<span style="color:#ffb4b4">历史序列 data/macro_history.json 本次读取失败（'
+          + escapeHtml(_MACRO_ERROR) + '），曲线暂不绘制；抓取与落盘不受影响，下次进入本板块会自动重试。</span>';
+      } else if (note) note.innerHTML = cur
         ? '当前 SCFI 读数 <b>' + cur.toLocaleString() + '</b>（真实抓取）。历史曲线需积累 ≥2 个交易日的真实读数（当前 ' + pts.length + '/2）；为避免绘制虚构走势，此处暂不画线。'
         : 'SCFI 今日未从抓取源取到数值（见上方"数据源健康度"）。历史曲线将在抓取恢复后逐日累积。';
       return;
@@ -4675,7 +4692,9 @@ function renderScfiChart() {
              datasets:[{ label:'SCFI 综合运价指数', data: pts.map(function(p){ return p.scfi; }),
                borderColor:'#60a5fa', backgroundColor:'rgba(96,165,250,.08)', tension:.3, fill:true,
                pointRadius:0, pointHoverRadius:6, pointHoverBackgroundColor:'#60a5fa', pointHoverBorderColor:'#fff', pointHoverBorderWidth:2 }]},
-      options:{ responsive:true, interaction:{mode:'index',intersect:false},
+      // animation:false —— Chart.js 默认逐帧动画依赖 requestAnimationFrame；页面在后台标签或首屏未可见时
+      // rAF 不触发，画布会一直是空的（实测 alpha≠0 像素为 0，滚动后才出现）。关掉动画即同步绘制。
+      options:{ responsive:true, animation:false, interaction:{mode:'index',intersect:false},
         plugins:{ legend:{display:false},
           tooltip:{ backgroundColor:'rgba(15,23,42,.9)', titleColor:'#e2e8f0', bodyColor:'#60a5fa',
             borderColor:'rgba(96,165,250,.3)', borderWidth:1, padding:12, cornerRadius:8, displayColors:false,
@@ -4684,11 +4703,14 @@ function renderScfiChart() {
         scales:{ x:{ticks:{color:'#64748b',maxTicksLimit:10,font:{size:10}},grid:{color:'rgba(255,255,255,.03)'}},
                  y:{ticks:{color:'#64748b',font:{size:10},callback:function(v){ return v.toLocaleString(); }},grid:{color:'rgba(255,255,255,.05)'}} } } });
     if (note) note.textContent = '官方运价读数 ' + pts.length + ' 期（' + pts[0].date + ' → ' + pts[pts.length-1].date + '）；SSE 每周发布，脚本每日抓取并累积真实期次。';
+    var _sFit = function(){ try { if (ctx.clientWidth) ctx.__chart.resize(); } catch(e){} };
+    setTimeout(_sFit, 80); setTimeout(_sFit, 600);
   });
 }
 // 运价报价看板渲染
-// 全部数值来自上海航运交易所官网（免费、无需 Key）：真实金额运价 / 期租租金 / 沿海运价 / 班轮准班率。
-// 没有免费公开口径的（美元整箱报价、班列、空运单价）单独标注，不用估算值占位。
+// 数值来源（均免费、无需 Key）：上海航运交易所官网（程租运价/期租租金/沿海运价/原油运价/准班率）
+// + Drewry WCI 公开页（集装箱整箱美元即期价）+ api.tacindex.com（TAC/BAI 空运运价指数）。
+// 中欧班列无免费可抓取口径，入口已移除；任何一项抓不到都显示「本次抓取未返回」，不用估算值占位。
 function renderFreightPricing() {
   var wrap = $el('freight-groups');
   if (!wrap) return;
@@ -4705,6 +4727,7 @@ function renderFreightPricing() {
   };
 
   var groups = (d.sse_rates || []).slice();
+  var extras = (d.extra_groups || []).slice();
   var lanes = ri.ccfi_lanes || {};
   var lk = Object.keys(lanes);
   if (lk.length) {
@@ -4716,6 +4739,9 @@ function renderFreightPricing() {
       })
     });
   }
+
+  // 新打通的免费源（Drewry WCI 美元即期价、TAC/BAI 空运运价指数）置顶展示
+  for (var xi = extras.length - 1; xi >= 0; xi--) groups.unshift(extras[xi]);
 
   var totalRows = 0, liveRows = 0;
   wrap.innerHTML = groups.map(function(g) {
@@ -4735,7 +4761,7 @@ function renderFreightPricing() {
       var rel = (g.key === 'ccfi_lanes' && v !== null && avg) ? Math.round((v / avg - 1) * 100) : null;
       var trend = chg === null ? '' :
         '<span class="text-[10px] shrink-0" style="color:' + (chg >= 0 ? '#f87171' : '#4ade80') + '">' +
-        (chg >= 0 ? '+' : '') + fmtVal(chg) + '</span>';
+        (chg >= 0 ? '+' : '') + fmtVal(chg) + (g.chg_pct ? '%' : '') + '</span>';
       var valCell = v === null ? '<span class="text-xs text-gray-500">数据暂缺</span>'
         : '<span class="text-xs font-mono font-semibold text-white">' + fmtVal(v) +
           (mixed ? ' <span class="text-[10px] font-normal text-gray-500">' + esc(r.unit || '') + '</span>' : '') +
@@ -4761,23 +4787,32 @@ function renderFreightPricing() {
   var cov = $el('freight-coverage');
   if (cov) {
     cov.innerHTML = '运价数据覆盖: <b class="' + (liveRows ? 'text-green-400' : 'text-red-400') + '">' + liveRows + '/' + totalRows +
-      '</b> 条为上海航运交易所官方真实数值（程租运价 / 期租租金 / 沿海运价 / 原油运价 / 准班率）。' +
-      '美元整箱报价、中欧班列、国际空运单价无免费公开接口（Drewry WCI / Freightos FBX / TAC Index 均为授权口径），已在下方标注；' +
-      '如需录入人工数据请用 <code>data/freight_manual.json</code> 并注明出处与截止日期。';
+      '</b> 条为公开接口直接返回的真实数值（上海航运交易所程租运价 / 期租租金 / 沿海运价 / 原油运价 / 准班率 + Drewry WCI 美元即期运价 + TAC·BAI 空运运价指数）。' +
+      '整箱美元即期报价改由 <b>Drewry WCI 公开页</b>（每周四、免 Key）供给，空运由 <b>api.tacindex.com</b> 公开 JSON 供给；' +
+      '<b>中欧班列入口已下线</b>——各班列平台只发新闻稿/公众号，无可抓取的免费运价口径，而官方「通道运价指数」是点数而非美元/40\'GP，不混用。' +
+      '如需补充自有渠道价格，用 <code>data/freight_manual.json</code> 按周录入并注明出处与截止日期。';
   }
 
   var gaps = $el('freight-gaps');
   if (gaps) {
-    var gapCards = [
-      ['集装箱整箱即期报价 (USD/FEU)', 'SSE 官网分航线美元运价单元格留空（对外只公布指数），SCFI 分航线运价、Drewry WCI、Freightos FBX 均需订阅'],
-      ['中欧班列 (USD/40\'GP)', '各班列平台按周对外公布但不提供公开接口，无免费可抓取口径'],
-      ['国际空运 (USD/kg)', 'TAC Index / Freightos FAX 为授权数据库，无免费公开接口']
-    ];
-    gaps.innerHTML = gapCards.map(function(x) {
-      return '<div class="bg-slate-800/30 rounded-xl p-4 border border-white/5">' +
-        '<div class="text-xs font-semibold text-gray-400">' + esc(x[0]) + ' · 数据暂缺</div>' +
-        '<div class="text-[11px] text-gray-600 mt-1">' + esc(x[1]) + '，因此不以估算值填充。</div></div>';
-    }).join('');
+    var est = d.extra_status || {};
+    var gapCards = [];
+    if (!extras.some(function(g){ return g.key === 'wci_usd_feu'; })) {
+      gapCards.push(['集装箱整箱即期报价 (USD/FEU)', 'Drewry WCI 公开页本次未解析到数值（状态 ' + (est.drewry_wci || 'missing') + '，多为页面改版或出口被拦）']);
+    }
+    if (!extras.some(function(g){ return g.key === 'tac_air_index'; })) {
+      gapCards.push(['国际空运运价指数 (BAI 点)', 'api.tacindex.com 公开接口本次未返回（状态 ' + (est.tac_bai || 'missing') + '）']);
+    }
+    gaps.innerHTML = gapCards.length
+      ? gapCards.map(function(x) {
+          return '<div class="bg-slate-800/30 rounded-xl p-4 border border-white/5">' +
+            '<div class="text-xs font-semibold text-gray-400">' + esc(x[0]) + ' · 本次抓取未返回</div>' +
+            '<div class="text-[11px] text-gray-600 mt-1">' + esc(x[1]) + '，下次抓取自动重试，不以估算值填充。</div></div>';
+        }).join('')
+      : '<div class="bg-slate-800/20 rounded-xl p-4 border border-white/5 text-[11px] text-gray-500">' +
+        '本板块已无「无源」占位项：整箱美元即期价（Drewry WCI）、空运运价指数（TAC/BAI）与 SSE 官方明细均为免费公开接口自动更新。' +
+        '原「中欧班列 (USD/40\'GP)」入口因无免费可抓取口径已移除。运价单价（美元/公斤）与班列报价属授权口径，需订阅 Key 才能接，' +
+        '如需接入可告诉我，我用仓库 Secrets 挂密钥而不是写进代码。</div>';
   }
 
   var fn = $el('freight-news');
@@ -4803,7 +4838,13 @@ function renderFxChart(hist) {
   var note = $el('fx-series-note');
   if (pts.length < 2) {
     ctx.style.display = 'none';
-    if (note) note.textContent = '真实汇率历史不足 2 天，暂不绘制曲线。';
+    // 区分「接口没通」与「历史真的短」：前者是网络/缓存问题，不该让人误读成数据没积累
+    if (_MACRO_ERROR) {
+      if (note) note.innerHTML = '<span style="color:#ffb4b4">历史序列 data/macro_history.json 本次读取失败（'
+        + escapeHtml(_MACRO_ERROR) + '），曲线暂不绘制；上方即期读数不受影响，切换板块或下次抓取会自动重试。</span>';
+    } else if (note) {
+      note.textContent = '真实汇率历史不足 2 天，暂不绘制曲线。';
+    }
     return;
   }
   if (typeof Chart === 'undefined') {
@@ -4817,13 +4858,17 @@ function renderFxChart(hist) {
       datasets: series.map(function(s){
         return { label:s[0], data: pts.map(function(p){ return _n(p.fx[s[0]]); }),
                  borderColor:s[1], backgroundColor:'transparent', tension:.35, pointRadius:0, pointHoverRadius:5, spanGaps:true }; }) },
-    options:{ responsive:true, interaction:{mode:'index',intersect:false},
+    // 同上：关掉 rAF 动画，保证建图当帧就把曲线画出来
+    options:{ responsive:true, animation:false, interaction:{mode:'index',intersect:false},
       plugins:{ legend:{labels:{color:'#94a3b8',boxWidth:12}},
         tooltip:{ backgroundColor:'rgba(15,23,42,.9)', borderColor:'rgba(96,165,250,.3)', borderWidth:1,
           callbacks:{ label:function(i){ return i.dataset.label + ': ' + (i.raw === null ? '缺失' : i.raw.toFixed(4)); } } } },
       scales:{ x:{ticks:{color:'#64748b',maxTicksLimit:8},grid:{color:'rgba(255,255,255,.03)'}},
                y:{ticks:{color:'#64748b'},grid:{color:'rgba(255,255,255,.05)'}} } } });
   if (note) note.textContent = '真实即期汇率 ' + pts.length + ' 个交易日（' + pts[0].date + ' → ' + pts[pts.length-1].date + '），来源: 公开汇率接口按日回溯。';
+  // 卡片宽度可能在首帧之后才定下来（Tailwind/字体异步），Chart.js 若按 0 宽初始化就会「画了但看不见」
+  var _fxFit = function(){ try { if (ctx.clientWidth) ctx._chartInstance.resize(); } catch(e){} };
+  setTimeout(_fxFit, 80); setTimeout(_fxFit, 600);
 }
 
 // 宏观读数面板：只显示真实取到的数值；分位雷达需积累足够历史
@@ -4861,6 +4906,8 @@ function renderCommodityPanel(ri, hist) {
 }
 
 function drawRiskCharts() {
+  var fn = $el('fx-series-note');
+  if (fn && !fn.textContent && !_MACRO_HIST) fn.textContent = '正在读取公开汇率接口的历史序列…';
   loadMacroHistory().then(function(hist){
     renderFxChart(hist);
     renderCommodityPanel((_RISK_TRENDING && _RISK_TRENDING.risk_indicators) || {}, hist);

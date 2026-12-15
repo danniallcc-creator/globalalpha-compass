@@ -5183,7 +5183,132 @@
       "live_routes": 0,
       "total_routes": 26,
       "sse_live_rows": 72,
-      "note": "整箱美元报价、中欧班列、空运美元单价属授权口径（Drewry WCI / Freightos FBX / TAC Index），免费公开渠道取不到，可用 data/freight_manual.json 按周录入并注明出处与截止日期；另有上海航运交易所官方明细 72 条已直接上线（程租运价、期租租金、沿海运价、原油运价、班轮准班率）"
+      "note": "整箱美元即期报价已接 Drewry WCI 公开页（周更、无需 Key）；空运接 TAC/BAI 公开 JSON 接口的出线运价指数（点，非美元/公斤单价）。中欧班列无免费可抓取口径，已按指示下线该入口。另有上海航运交易所官方明细 72 条（程租运价、期租租金、沿海运价、原油运价、班轮准班率）与空运/整箱补充 12 条。",
+      "extra_live_rows": 12
+    },
+    "extra_groups": [
+      {
+        "key": "wci_usd_feu",
+        "title": "集装箱整箱即期报价（Drewry WCI）",
+        "unit": "美元/FEU",
+        "rows": [
+          {
+            "name": "WCI 综合即期运价",
+            "unit": "美元/FEU",
+            "value": 4358,
+            "chg": 1.0,
+            "note": "8 条主干航线加权",
+            "as_of": "2026-12-10"
+          },
+          {
+            "name": "上海→鹿特丹",
+            "unit": "美元/FEU",
+            "value": 4244,
+            "chg": 6.0,
+            "note": "",
+            "as_of": "2026-12-10"
+          },
+          {
+            "name": "上海→热那亚",
+            "unit": "美元/FEU",
+            "value": 5793,
+            "chg": 4.0,
+            "note": "",
+            "as_of": "2026-12-10"
+          },
+          {
+            "name": "上海→洛杉矶",
+            "unit": "美元/FEU",
+            "value": 6523,
+            "chg": -3.0,
+            "note": "",
+            "as_of": "2026-12-10"
+          },
+          {
+            "name": "上海→纽约",
+            "unit": "美元/FEU",
+            "value": 7386,
+            "chg": null,
+            "note": "",
+            "as_of": "2026-12-10"
+          }
+        ],
+        "as_of": "2026-12-10",
+        "chg_pct": true,
+        "source": "Drewry World Container Index 公开页",
+        "foot": "每周四发布，数值为该日公布即期价（含燃油等附加费，原币种美元，未做汇率折算）；综合值为 8 条主干航线加权，其余为上海出口分航线。历史序列属付费口径，此处只搬运当期公布值。"
+      },
+      {
+        "key": "tac_air_index",
+        "title": "国际空运运价指数（TAC / BAI）",
+        "unit": "指数点",
+        "rows": [
+          {
+            "name": "上海浦东出线（PVG outbound）",
+            "unit": "指数点",
+            "value": 6522.0,
+            "chg": 1.4,
+            "note": "52 周 +2.4%",
+            "as_of": "2026-12-14"
+          },
+          {
+            "name": "香港出线（HKG outbound）",
+            "unit": "指数点",
+            "value": 5219.0,
+            "chg": 1.1,
+            "note": "52 周 +19.6%",
+            "as_of": "2026-12-14"
+          },
+          {
+            "name": "波罗的海空运运价指数 BAI00（全球篮子）",
+            "unit": "指数点",
+            "value": 3089.0,
+            "chg": 3.3,
+            "note": "52 周 +19.7%",
+            "as_of": "2026-12-14"
+          },
+          {
+            "name": "法兰克福出线（FRA outbound）",
+            "unit": "指数点",
+            "value": 1607.0,
+            "chg": 20.5,
+            "note": "52 周 +51.9%",
+            "as_of": "2026-12-14"
+          },
+          {
+            "name": "伦敦希思罗出线（LHR outbound）",
+            "unit": "指数点",
+            "value": 1679.0,
+            "chg": -3.8,
+            "note": "52 周 +45.6%",
+            "as_of": "2026-12-14"
+          },
+          {
+            "name": "芝加哥奥黑尔出线（ORD outbound）",
+            "unit": "指数点",
+            "value": 1563.0,
+            "chg": 9.9,
+            "note": "52 周 +46.6%",
+            "as_of": "2026-12-14"
+          },
+          {
+            "name": "新加坡出线（SIN outbound）",
+            "unit": "指数点",
+            "value": 344.0,
+            "chg": -13.6,
+            "note": "52 周 +79.2%",
+            "as_of": "2026-12-14"
+          }
+        ],
+        "as_of": "2026-12-14",
+        "chg_pct": true,
+        "source": "TAC Index（波罗的海空运运价指数）公开 JSON 接口",
+        "foot": "口径为出线口岸的运价指数点数，不是美元/公斤单价——单价序列 api.tacindex.com/freight/price/ 返回 401 需登录。右侧百分比为 1 周变动，括注为 52 周变动。"
+      }
+    ],
+    "extra_status": {
+      "drewry_wci": "live:drewry-wci-public:5",
+      "tac_bai": "live:tac-bai-public:7"
     }
   },
   "risk_hotspots": {

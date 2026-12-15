@@ -3136,6 +3136,182 @@ def fetch_sse_rate_tables():
     return groups, status
 
 
+# ============================================================
+# 集装箱整箱即期报价（美元/FEU）—— Drewry World Container Index 公开页
+#   每周四发布，正文直接给出综合值与四条主干航线的美元即期价，无需 Key、无需登录
+#   （付费的是历史序列和全航线矩阵；正文这几个数是真实公布值）。
+#   只做正则搬运：解析不到就返回空并标 missing，绝不用估算值补齐。
+# ============================================================
+DREWRY_WCI_URL = ('https://www.drewry.co.uk/supply-chain-advisors/'
+                  'supply-chain-expertise/world-container-index-assessed-by-drewry')
+DREWRY_LANE_LABELS = [
+    ('Shanghai to Rotterdam', '上海→鹿特丹'),
+    ('Shanghai to Genoa', '上海→热那亚'),
+    ('Shanghai to Los Angeles', '上海→洛杉矶'),
+    ('Shanghai to New York', '上海→纽约'),
+]
+_WCI_UP = ('rose', 'increased', 'jumped', 'surged', 'gained', 'climbed', 'edged up')
+_WCI_DOWN = ('fell', 'decreased', 'declined', 'dropped', 'eased', 'slid', 'slipped', 'tumbled')
+# 必须按整词匹配：'increased' 里含子串 'eased'，用 in 判断会把 +4% 误判成 -4%
+_WCI_DOWN_RE = re.compile(r'\b(%s)\b' % '|'.join(_WCI_DOWN))
+_WCI_MONTHS = {'jan': 1, 'feb': 2, 'mar': 3, 'apr': 4, 'may': 5, 'jun': 6,
+               'jul': 7, 'aug': 8, 'sep': 9, 'oct': 10, 'nov': 11, 'dec': 12}
+
+
+def _plain_text(raw):
+    """去标签 + 反转义 + 压空白。Drewry 正文在 <div style=...> 里层层嵌套。"""
+    text = re.sub(r'<(script|style)[^>]*>.*?</\1>', ' ', raw, flags=re.S | re.I)
+    text = re.sub(r'<[^>]+>', ' ', text)
+    try:
+        import html as _html
+        text = _html.unescape(text)
+    except Exception:
+        pass
+    return re.sub(r'\s+', ' ', text)
+
+
+def _wci_float(v):
+    try:
+        f = float(str(v).replace(',', '').replace('%', '').strip())
+        return f
+    except (TypeError, ValueError):
+        return None
+
+
+def _wci_usd(snippet):
+    """取段落里第一个 $金额（美元/40ft）；取不到返回 None，不做任何推算。"""
+    m = re.search(r'\$\s*([0-9][0-9,]*)', snippet or '')
+    return int(m.group(1).replace(',', '')) if m else None
+
+
+def _wci_change(snippet):
+    """周报环比写法：'edged up 1% to $x' / 'fell 3% to $x' / 'remained stable at $x'。
+    百分比只出现在正文里，按动词定正负号；没有百分比就返回 None。"""
+    m = re.search(r'([0-9]+(?:\.[0-9]+)?)\s*%', snippet or '')
+    if not m:
+        return None
+    v = _wci_float(m.group(1))
+    if v is None:
+        return None
+    if _WCI_DOWN_RE.search(snippet or ''):
+        v = -v
+    return round(v, 1)
+
+
+def _wci_as_of(raw):
+    """发布日：优先 'detailed assessment for Thursday, 10 Dec 2026'，
+    退而用文章标题 'World Container Index - 10 Dec' 配页面里的年份。"""
+    text = _plain_text(raw)
+    m = re.search(r'assessment for\s+[A-Za-z]+\s*,\s*([0-9]{1,2})\s+([A-Za-z]{3})[a-z]*\.?\s+([0-9]{4})', text)
+    if not m:
+        m = re.search(r'World Container Index\s*-\s*([0-9]{1,2})\s+([A-Za-z]{3})[a-z]*(?:\s*,?\s*([0-9]{4}))?', text)
+        if not m:
+            return None
+        y = m.group(3) or ([x for x in re.findall(r'20[0-9]{2}', text) + [str(datetime.now().year)]][0])
+    else:
+        y = m.group(3)
+    mo = _WCI_MONTHS.get((m.group(2) or '')[:3].lower())
+    if not mo:
+        return None
+    try:
+        return datetime(int(y), mo, int(m.group(1))).strftime('%Y-%m-%d')
+    except ValueError:
+        return None
+
+
+def fetch_drewry_wci():
+    """返回 (rows, as_of, status)。rows 用前端 group.rows 口径，单位美元/FEU。"""
+    try:
+        resp = safe_get(DREWRY_WCI_URL, timeout=20, retries=2)
+        if not resp or getattr(resp, 'status_code', 0) != 200:
+            return [], None, 'missing:http'
+        raw = resp.text
+        as_of = _wci_as_of(raw)
+        text = _plain_text(raw)
+        rows = []
+        comp = re.search(r'World Container Index \(WCI\)(.{0,240}?)per 40ft', text, re.S)
+        if comp:
+            v = _wci_usd(comp.group(1))
+            if v is not None:
+                rows.append({'name': 'WCI 综合即期运价', 'unit': '美元/FEU', 'value': v,
+                             'chg': _wci_change(comp.group(1)), 'note': '8 条主干航线加权',
+                             'as_of': as_of})
+        for en, cn in DREWRY_LANE_LABELS:
+            i = text.find(en)
+            if i < 0:
+                continue
+            seg = text[i + len(en):i + len(en) + 150].split(', while')[0].split('. ')[0]
+            v = _wci_usd(seg)
+            if v is None:
+                continue
+            rows.append({'name': cn, 'unit': '美元/FEU', 'value': v, 'chg': _wci_change(seg),
+                         'note': '', 'as_of': as_of})
+        if not rows:
+            return [], as_of, 'missing:parse'
+        print('  Drewry WCI: %d 条美元即期运价（本期 %s）' % (len(rows), as_of or '未标日期'))
+        return rows, as_of, 'live:drewry-wci-public:%d' % len(rows)
+    except Exception as e:
+        print('  [WARN] Drewry WCI failed: %s' % e)
+        return [], None, 'missing'
+
+
+# ============================================================
+# 国际空运运价 —— TAC Index / Baltic Air Freight Index 公开 JSON 接口
+#   https://api.tacindex.com/ 根节点直接列出资源地址；freight/bai/ 返回各出线
+#   篮子的当期指数点、发布日与 1 周 / 52 周变动，免费且无需 Key。
+#   口径注意：BAI 是「运价指数点」，不是美元/公斤单价；单价序列
+#   /freight/price/ 返回 HTTP 401 需登录，所以这里不冒充单价。
+# ============================================================
+TAC_BAI_URL = 'https://api.tacindex.com/freight/bai/'
+TAC_BAI_LABELS = [
+    ('BAI80', '上海浦东出线（PVG outbound）'),
+    ('BAI30', '香港出线（HKG outbound）'),
+    ('BAI00', '波罗的海空运运价指数 BAI00（全球篮子）'),
+    ('BAI20', '法兰克福出线（FRA outbound）'),
+    ('BAI40', '伦敦希思罗出线（LHR outbound）'),
+    ('BAI50', '芝加哥奥黑尔出线（ORD outbound）'),
+    ('BAI60', '新加坡出线（SIN outbound）'),
+]
+
+
+def fetch_tac_bai():
+    """返回 (rows, as_of, status)：BAI 各出线篮子运价指数（指数点）。"""
+    try:
+        resp = safe_get(TAC_BAI_URL, timeout=20, retries=2)
+        if not resp or getattr(resp, 'status_code', 0) != 200:
+            return [], None, 'missing:http'
+        data = resp.json()
+        vals = {}
+        for reg in (data.get('results') or []):
+            for r in (reg.get('routes') or []):
+                iv = r.get('index_value') or {}
+                v = _wci_float(iv.get('price'))
+                if v is None:
+                    continue
+                vals[r.get('code')] = {
+                    'value': v,
+                    'as_of': iv.get('date'),
+                    'chg': _wci_float((iv.get('change_1w') or {}).get('percentage')),
+                    'chg52': _wci_float((iv.get('change_52w') or {}).get('percentage')),
+                }
+        rows, as_of = [], None
+        for code, cn in TAC_BAI_LABELS:
+            d = vals.get(code)
+            if not d:
+                continue
+            as_of = as_of or d.get('as_of')
+            note = ('52 周 %+0.1f%%' % d['chg52']) if d.get('chg52') is not None else ''
+            rows.append({'name': cn, 'unit': '指数点', 'value': round(d['value'], 2),
+                         'chg': d.get('chg'), 'note': note, 'as_of': d.get('as_of')})
+        if not rows:
+            return [], None, 'missing:parse'
+        print('  TAC/BAI 空运运价指数: %d 条（本期 %s）' % (len(rows), as_of or '未标日期'))
+        return rows, as_of, 'live:tac-bai-public:%d' % len(rows)
+    except Exception as e:
+        print('  [WARN] TAC BAI failed: %s' % e)
+        return [], None, 'missing'
+
+
 def fetch_freight_pricing():
     """运价报价板数据。只接受真实/有出处的数值，其余为 None 且标记 missing。
     旧版 seeded_price() 伪随机报价已彻底移除。"""
@@ -3194,16 +3370,45 @@ def fetch_freight_pricing():
     pricing['sse_status'] = sse_status
     sse_live = sum(1 for g in sse_groups for r in (g.get('rows') or [])
                    if isinstance(r.get('value'), (int, float)))
+
+    # Drewry WCI（美元/FEU 即期运价）+ TAC/BAI（空运运价指数）：免费、无需 Key
+    extra_groups, extra_status = [], {}
+    wci_rows, wci_as_of, wci_status = fetch_drewry_wci()
+    extra_status['drewry_wci'] = wci_status
+    if wci_rows:
+        extra_groups.append({
+            'key': 'wci_usd_feu', 'title': '集装箱整箱即期报价（Drewry WCI）',
+            'unit': '美元/FEU', 'rows': wci_rows, 'as_of': wci_as_of, 'chg_pct': True,
+            'source': 'Drewry World Container Index 公开页',
+            'foot': '每周四发布，数值为该日公布即期价（含燃油等附加费，原币种美元，未做汇率折算）；'
+                    '综合值为 8 条主干航线加权，其余为上海出口分航线。历史序列属付费口径，此处只搬运当期公布值。'})
+    bai_rows, bai_as_of, bai_status = fetch_tac_bai()
+    extra_status['tac_bai'] = bai_status
+    if bai_rows:
+        extra_groups.append({
+            'key': 'tac_air_index', 'title': '国际空运运价指数（TAC / BAI）',
+            'unit': '指数点', 'rows': bai_rows, 'as_of': bai_as_of, 'chg_pct': True,
+            'source': 'TAC Index（波罗的海空运运价指数）公开 JSON 接口',
+            'foot': '口径为出线口岸的运价指数点数，不是美元/公斤单价——单价序列 api.tacindex.com/freight/price/ 返回 401 需登录。'
+                    '右侧百分比为 1 周变动，括注为 52 周变动。'})
+    pricing['extra_groups'] = extra_groups
+    pricing['extra_status'] = extra_status
+    extra_live = sum(1 for g in extra_groups for r in (g.get('rows') or [])
+                     if isinstance(r.get('value'), (int, float)))
+
     manual_total = sum(len(v) for v in FREIGHT_ROUTE_SCHEMA.values())
     pricing['rates'] = rates
     pricing['rates_meta'] = rates_meta
     pricing['coverage'] = {'live_routes': live_count,
                            'total_routes': manual_total,
                            'sse_live_rows': sse_live,
-                           'note': '整箱美元报价、中欧班列、空运美元单价属授权口径（Drewry WCI / Freightos FBX / '
-                                   'TAC Index），免费公开渠道取不到，可用 data/freight_manual.json 按周录入并注明'
-                                   '出处与截止日期；另有上海航运交易所官方明细 %d 条已直接上线（程租运价、期租租金、'
-                                   '沿海运价、原油运价、班轮准班率）' % sse_live}
+                           'extra_live_rows': extra_live,
+                           'note': '整箱美元即期报价已接 Drewry WCI 公开页（周更、无需 Key）；空运接 '
+                                   'TAC/BAI 公开 JSON 接口的出线运价指数（点，非美元/公斤单价）。'
+                                   '中欧班列无免费可抓取口径，已按指示下线该入口。'
+                                   '另有上海航运交易所官方明细 %d 条（程租运价、期租租金、'
+                                   '沿海运价、原油运价、班轮准班率）与空运/整箱补充 %d 条。'
+                                   % (sse_live, extra_live)}
     return pricing
 
 
