@@ -7,11 +7,7 @@
 
 <!-- ===== 性能优化: DNS prefetch + preconnect 并行握手 ===== -->
 <link rel="dns-prefetch" href="//cdn.tailwindcss.com">
-<link rel="dns-prefetch" href="//cdnjs.cloudflare.com">
-<link rel="dns-prefetch" href="//cdn.jsdelivr.net">
 <link rel="preconnect" href="https://cdn.tailwindcss.com" crossorigin>
-<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
@@ -24,10 +20,12 @@
 <!-- ===== Tailwind: JIT 编译,首屏需要,保留同步加载 ===== -->
 <script src="https://cdn.tailwindcss.com"></script>
 
-<!-- ===== Chart.js / Leaflet: 仅 tab-risk / tab-map 使用,defer 不阻塞首屏 ===== -->
-<script defer src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/>
-<script defer src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<!-- ===== Chart.js / Leaflet: 改为仓库内同源自托管 =====
+     原先从 cdnjs 拉取；一旦该 CDN 被拦、超时或被 DNS 污染，initMap() 里的 L.map()
+     就会抛错，地图区变成一块没有任何提示的空白。同源加载消除这个单点。 -->
+<link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css"/>
+<script defer src="assets/vendor/leaflet/leaflet.js"></script>
+<script defer src="assets/vendor/chart/chart.umd.min.js"></script>
 
 <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -573,7 +571,7 @@ input[type=range]{accent-color:var(--c-cyan)}
   <div class="mb-6">
     <h2 class="text-2xl font-bold mb-2">&#127758; 贸易风险与预警中心</h2>
     <p class="text-gray-400 text-sm">航线风险地图 · 实时宏观读数 · 运价监测 · 规则化风险评分（原「风险地图」与「风险预警看板」已合并）</p>
-    <div class="text-xs text-gray-500 mt-2">数据更新: <span id="risk-updated-at">加载中…</span> <span id="risk-stale-flag"></span></div>
+    <div class="text-xs text-gray-500 mt-2">数据更新: <span id="risk-updated-at">加载中…</span> <span id="risk-stale-flag"></span> <span id="risk-build-tag" style="color:#425670"></span></div>
     <div class="mt-3">
       <a href="risk-dashboard.html" class="text-xs px-3 py-1.5 rounded-full inline-block" style="background:rgba(92,242,189,.1);color:#5cf2bd;border:1px solid rgba(92,242,189,.3);text-decoration:none">本板块独立看板版（无其他模块）&#8594;</a>
     </div>
@@ -4646,7 +4644,34 @@ function updateRiskHotspots(hotspotData) {
   });
 }
 
+// 构建标识：便于肉眼确认浏览器里跑的是哪一版前端（配合 Ctrl/Cmd+Shift+R）
+window.__gacBuild = '20261215-1430';
+
+// 底图没起来必须看得见，不再留一块没有解释的空白
+function _mapFailNotice(msg) {
+  var box = document.getElementById('world-map');
+  if (!box) return;
+  box.setAttribute('data-map-error', '1');
+  box.innerHTML = '<div style="display:flex;height:100%;align-items:center;justify-content:center;'
+    + 'padding:26px;text-align:center;font-size:12px;line-height:2;color:#ffb4b4">'
+    + '底图未能初始化：' + msg
+    + '<br><span style="color:#8ea3bd">航线、风险热点与全部读数不受影响，其余板块照常显示；'
+    + '硬刷新（Ctrl/Cmd+Shift+R）通常即可恢复。</span>'
+    + '<br><span style="color:#5f7188">前端构建 ' + (window.__gacBuild || '未知版本')
+    + ' &#183; 底图与图表已同源自托管</span></div>';
+}
+
 function initMap() {
+  if (_map) return;
+  if (typeof L === 'undefined') { _mapFailNotice('Leaflet 脚本未加载（assets/vendor/leaflet/leaflet.js）'); return; }
+  try {
+    _mapInitInner();
+  } catch (e) {
+    _mapFailNotice(String((e && e.message) || e));
+  }
+}
+
+function _mapInitInner() {
   if(_map) return;
   var VIEW_BOUNDS = [[-58, -175], [76, 178]];
   _map = L.map('world-map', {
@@ -5017,6 +5042,11 @@ function renderScfiChart() {
         : 'SCFI 今日未从抓取源取到数值（见上方"数据源健康度"）。历史曲线将在抓取恢复后逐日累积。';
       return;
     }
+    if (typeof Chart === 'undefined') {
+      ctx._done = true; ctx.style.display = 'none';
+      if (note) note.innerHTML = '<span style="color:#ffb4b4">图表库未加载（assets/vendor/chart/chart.umd.min.js），走势图暂不可用；读数与数据不受影响。</span>';
+      return;
+    }
     ctx._done = true; ctx.style.display = '';
     new Chart(ctx, { type:'line',
       data:{ labels: pts.map(function(p){ return p.date.slice(5); }),
@@ -5031,7 +5061,7 @@ function renderScfiChart() {
                         label:function(i){ return 'SCFI: ' + i.raw.toLocaleString() + ' 点'; } } } },
         scales:{ x:{ticks:{color:'#64748b',maxTicksLimit:10,font:{size:10}},grid:{color:'rgba(255,255,255,.03)'}},
                  y:{ticks:{color:'#64748b',font:{size:10},callback:function(v){ return v.toLocaleString(); }},grid:{color:'rgba(255,255,255,.05)'}} } } });
-    if (note) note.textContent = '真实每日读数 ' + pts.length + ' 天（' + pts[0].date + ' → ' + pts[pts.length-1].date + '），每日抓取后自动累积。';
+    if (note) note.textContent = '官方运价读数 ' + pts.length + ' 期（' + pts[0].date + ' → ' + pts[pts.length-1].date + '）；SSE 每周发布，脚本每日抓取并累积真实期次。';
   });
 }
 // 运价报价看板渲染
@@ -5152,6 +5182,11 @@ function renderFxChart(hist) {
   if (pts.length < 2) {
     ctx.style.display = 'none';
     if (note) note.textContent = '真实汇率历史不足 2 天，暂不绘制曲线。';
+    return;
+  }
+  if (typeof Chart === 'undefined') {
+    ctx.style.display = 'none';
+    if (note) note.innerHTML = '<span style="color:#ffb4b4">图表库未加载，汇率曲线暂不可用；上方读数不受影响。</span>';
     return;
   }
   var series = [['USD/CNY','#60a5fa'], ['EUR/CNY','#4ade80'], ['GBP/CNY','#a78bfa']];
@@ -5302,6 +5337,7 @@ function renderRiskCenter(d) {
   var ts = T.meta && T.meta.updated_at;
   var txt = ts ? new Date(ts).toLocaleString('zh-CN', {timeZone:'Asia/Shanghai'}) : '未取到更新时间';
   var e1 = $el('risk-updated-at'), e2 = $el('risk-footer-updated');
+  var _bt = $el('risk-build-tag'); if (_bt) _bt.textContent = '\u524d\u7aef\u6784\u5efa ' + (window.__gacBuild || '?');
   if (e1) e1.textContent = txt;
   if (e2) e2.textContent = txt;
   var flag = $el('risk-stale-flag');

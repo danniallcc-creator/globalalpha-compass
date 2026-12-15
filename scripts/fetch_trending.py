@@ -2185,6 +2185,32 @@ def save_macro_history(hist, keep=240):
         return False
 
 
+def seed_official_history(indicators, keep=240):
+    """SSE 官网同时公布「上期值」与上期日期，那是官方已发布的真实读数（不是估算）。
+    用它把历史序列往前补一格：否则每周只更新一次的指数要等两周才能画出第二条点。"""
+    hist = load_macro_history()
+    by_date = {h.get('date'): h for h in hist}
+    seeds = [('scfi', indicators.get('scfi_prev'), indicators.get('scfi_prev_as_of')),
+             ('ccfi', indicators.get('ccfi_prev'), indicators.get('ccfi_prev_as_of')),
+             ('cbfi', indicators.get('cbfi_prev'), indicators.get('cbfi_prev_as_of'))]
+    added = 0
+    for key, val, day in seeds:
+        if val is None or not day:
+            continue
+        h = by_date.get(day)
+        if h is None:
+            h = {'date': day}
+            hist.append(h)
+            by_date[day] = h
+        if h.get(key) is None:
+            h[key] = val
+            added += 1
+    if added:
+        save_macro_history(hist, keep)
+        print('  官方上期值补点: %d 个历史读数' % added)
+    return added
+
+
 def update_macro_history(indicators, keep=240):
     """把当日真实指标写入 macro_history.json：同日覆盖、缺失字段保留旧值。"""
     hist = load_macro_history()
@@ -2196,15 +2222,32 @@ def update_macro_history(indicators, keep=240):
     mapping = {'scfi': 'scfi_index', 'oil': 'oil_price', 'gold': 'gold_price',
                'dxy': 'dxy', 'vix': 'vix', 'us10y': 'us_10y',
                'ccfi': 'ccfi', 'cbfi': 'cbfi'}
+    # SSE 三个指数自带官方发布日期，按发布日入库（横轴是真实期次而不是抓取日）；
+    # 其余实时行情按抓取日入库。
+    official_day = {'scfi': indicators.get('scfi_as_of'),
+                    'ccfi': indicators.get('ccfi_as_of'),
+                    'cbfi': indicators.get('cbfi_as_of')}
+    by_date = {h.get('date'): h for h in hist}
+    by_date[today] = entry
     for hk, ik in mapping.items():
         v = indicators.get(ik)
-        if v is not None:
-            entry[hk] = v
+        if v is None:
+            continue
+        tgt = entry
+        day = official_day.get(hk)
+        if day:
+            tgt = by_date.get(day)
+            if tgt is None:
+                tgt = {'date': day}
+                hist.append(tgt)
+                by_date[day] = tgt
+        tgt[hk] = v
     fx = fetch_fx_pairs()
     if fx:
         entry['fx'] = fx
     save_macro_history(hist, keep)
-    return hist
+    seed_official_history(indicators, keep)
+    return load_macro_history()
 
 
 def backfill_fx_history(days=45, keep=240):
@@ -2618,7 +2661,8 @@ def fetch_risk_indicators():
     """航运/宏观风险指标。仅接受真实来源，失败保持 None。附带 _source_status。"""
     indicators = {
         'scfi_index': None, 'scfi_change': None, 'scfi_source': None,
-        'scfi_prev': None, 'scfi_as_of': None,
+        'scfi_prev': None, 'scfi_as_of': None, 'scfi_prev_as_of': None,
+        'ccfi_prev': None, 'ccfi_prev_as_of': None, 'cbfi_prev': None, 'cbfi_prev_as_of': None,
         'ccfi': None, 'ccfi_change': None, 'ccfi_lanes': None, 'ccfi_as_of': None,
         'cbfi': None, 'cbfi_change': None, 'cbfi_as_of': None,
         'oil_price': None, 'oil_chg30': None, 'oil_pctile': None,
@@ -2770,6 +2814,7 @@ def fetch_risk_indicators():
         indicators['scfi_prev'] = sp['prev']
         indicators['scfi_change'] = sp['change_pct']
         indicators['scfi_as_of'] = sp['as_of']
+        indicators['scfi_prev_as_of'] = sp.get('prev_as_of')
         indicators['scfi_source'] = sp['source']
         status['scfi_index'] = 'live:sse-official'
     for _k in ('ccfi', 'cbfi'):
@@ -2778,6 +2823,8 @@ def fetch_risk_indicators():
             indicators[_k] = _p['value']
             indicators[_k + '_change'] = _p['change_pct']
             indicators[_k + '_as_of'] = _p['as_of']
+            indicators[_k + '_prev'] = _p.get('prev')
+            indicators[_k + '_prev_as_of'] = _p.get('prev_as_of')
             if _p.get('lanes'):
                 indicators[_k + '_lanes'] = _p['lanes']
 
