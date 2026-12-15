@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "箱包配件：海外社媒「backpack aesthetic」增速 255%，搜索端「bag wholesale supplier」热度上行，US Amazon BSR Top-12，Reuters关注「COMMENTARY: Have US energy exports...」。",
+    "trend_summary": "箱包配件：海外社媒「bag tutorial」增速 254%，搜索端「backpack b2b export」热度上行，US Amazon BSR Top-12，KarloBag.eu关注「China's Car Exports Exceed 10 Million...」。",
     "product_profile": {
       "外观": "极简通勤风 / 多功能模块化 / 可折叠",
       "成分": "RPET 再生面料 / 素皮（苹果皮/仙人掌皮）/ 弹道尼龙",
@@ -50,52 +50,45 @@
       "欧盟 REACH 法规限制有害化学物 → 驱动 箱包配件 供应链合规升级",
       "欧盟 CE 标志强制准入 → 箱包配件 出口需通过合规认证",
       "欧亚 EAC (CU TR) 认证 → 俄罗斯/中亚 5 国 箱包配件 通关",
-      "海外社媒「backpack aesthetic」增速 255% 领跑 → 箱包配件社媒种草热度爆发"
+      "海外社媒「bag tutorial」增速 254% 领跑 → 箱包配件社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "instagram",
-        "kw": "backpack aesthetic",
-        "growth": 255.0,
-        "vol": "697K",
+        "platform": "youtube",
+        "kw": "bag tutorial",
+        "growth": 253.5,
+        "vol": "109K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "x",
-        "kw": "backpack market alert",
-        "growth": 250.0,
-        "vol": "723K",
+        "kw": "luggage industry news",
+        "growth": 234.0,
+        "vol": "18K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
-        "platform": "tiktok",
-        "kw": "bag tiktok made me buy",
-        "growth": 248.5,
-        "vol": "240K",
-        "hits": 0
-      },
-      {
-        "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "bag wholesale supplier",
-        "growth": 179.5,
+        "platform": "youtube",
+        "kw": "luggage review 2026",
+        "growth": 232.5,
+        "vol": "64K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "backpack b2b export",
-        "growth": 131.0,
+        "growth": 118.0,
         "hits": 0
       },
       {
-        "dim": "媒体",
-        "title": "COMMENTARY: Have US energy exports peaked, or can they grow more? - Reuters",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaFpmRGc3Tlo4NE1qeHVYVmpyU21iN2lJZ3lQUER2MEhfN3oySU1iR2xVNW9xTktzamxmU0VFMDBkTkc4OGc2bGtBNjBXMHFUeW5POVYtT3RlM29TMzJHZDh4NlUyM09MMG14TDBuVWdkRkdDdUI5aXFKclByS1B3QVd4M0NWTUg5d2drYVVRVjFnOW91eUNmYmVUWDBJYno0R2ZCQi10bG1WWU05dGd3c0lJRHgtZGFNNlB1Sw?oc=5",
+        "dim": "搜索",
+        "source": "Google Trends",
+        "kw": "bag wholesale supplier",
+        "growth": 105.5,
         "hits": 0
       },
       {
@@ -103,6 +96,13 @@
         "title": "China's Car Exports Exceed 10 Million Vehicles in 2026 - KarloBag.eu",
         "source": "KarloBag.eu",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZERHVFlUWXl4UTBteURfUzdfeWdtMEg2NS12bVdnUnBaaDlXcUdYUU9NUHFIMDJpREZhaDNVclh3Vm9XMjItSDVWQ1E2X29BZmJGV25Pc1NzWGdqTFp5SVRnS2JuT1pjN1NJRk95TnItdlpNZGxPUlZrdi1aLURHc2JPUlFtQm45T2FCdHY4WVBEaS1CRWRuTjhSVVpnTDh1SDByUllVVFIxckhQOGJxVThicXk2ZTBiUEFIYjRB?oc=5",
+        "hits": 0
+      },
+      {
+        "dim": "媒体",
+        "title": "OPINION | Does the US energy export boom still have room to run? - Baird Maritime",
+        "source": "Baird Maritime",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZk9QVEhiaUhQaGYyZXJjb1RKczlHWnk5Z0xNQjlpM1U0S29ZZGxwakFLNEMzeklrUmIzOVlzUFZKdXJ4M0tUemF0SWxhc0VqVHlBNTQ3MHVDQ0NxcXNlWkg1cXJTaUEtYlNIZEw0VG1SeW83UmJ0NU51dzh0Nk1oWXFqQm04dWVsTmo5cG1kdktSbTFiNVpMcFM3RUJ6WU96OGtZUGNEX0NDWWFw0gG6AUFVX3lxTE85RHdUVzdHSG9tNnlGU1dPcGJ4VjVPamdDSTVJUXp5ZmJuUHhScHVGR3lHSGNvWGxseVlJelcxUkI0SVljWFJ1SHdnaE1BeUZmczhyaG9wX242MklTLWFIWExuY2h1NWpkSmgzbnVGaVlTbXd3b1JickRadnVuTDBkYlhnb2s0YzBEekNpbzFwdDdJb2VXVjg2VGV3ajdZaFpCazF2NW85MmE2VmNEOHNEenU4aUY5Qk5ZQQ?oc=5",
         "hits": 0
       },
       {
@@ -125,7 +125,7 @@
       }
     ],
     "domain": "bags_luggage",
-    "generated_at": "2026-12-14",
+    "generated_at": "2026-12-15",
     "l1_ref": "箱包"
   }
 }

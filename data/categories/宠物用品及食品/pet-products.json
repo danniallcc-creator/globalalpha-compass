@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "宠物用品：海外社媒「pet supply chain」增速 250%，搜索端「pet products export opportunity emerging markets」热度上行，DE Amazon BSR Top-48，PetfoodIndustry关注「China tops US in Asian pet food export...」。",
+    "trend_summary": "宠物用品：海外社媒「pet #trending」增速 252%，搜索端「pet products supply chain resilience」热度上行，SA Amazon BSR Top-29，PetfoodIndustry关注「China tops US in Asian pet food export...」。",
     "product_profile": {
       "外观": "可爱萌系 / 人宠同款 / 模块化",
       "成分": "食品级不锈钢 / 天然橡胶 / 有机配方粮",
@@ -49,45 +49,45 @@
     "reasons": [
       "欧盟 CE 标志强制准入 → 宠物用品 出口需通过合规认证",
       "美国 FDA 注册要求 → 宠物用品 进入北美市场必备门槛",
-      "海外社媒「pet supply chain」增速 250% 领跑 → 宠物用品社媒种草热度爆发"
+      "海外社媒「pet #trending」增速 252% 领跑 → 宠物用品社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "x",
-        "kw": "pet supply chain",
-        "growth": 250.5,
-        "vol": "318K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "google",
-        "kw": "pet market 2026",
-        "growth": 240.5,
-        "vol": "542K",
+        "platform": "instagram",
+        "kw": "pet #trending",
+        "growth": 252.5,
+        "vol": "50K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "youtube",
         "kw": "pet review 2026",
-        "growth": 236.5,
-        "vol": "413K",
+        "growth": 250.5,
+        "vol": "518K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "instagram",
+        "kw": "pet new arrival",
+        "growth": 248.5,
+        "vol": "465K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Linkedin",
-        "kw": "pet products export opportunity emerging markets",
-        "growth": 93,
+        "kw": "pet products supply chain resilience",
+        "growth": 90,
         "hits": 2
       },
       {
         "dim": "搜索",
         "source": "Linkedin",
-        "kw": "pet products supply chain resilience",
-        "growth": 81,
+        "kw": "pet products sustainable manufacturing",
+        "growth": 89,
         "hits": 2
       },
       {
@@ -99,32 +99,32 @@
       },
       {
         "dim": "媒体",
-        "title": "China and Argentina Negotiate New Agricultural Trade Agreements to Expand Food Exports - AgroLatam",
-        "source": "AgroLatam",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ0x2YnJVVUtiOVJtb24taTZfUVVjMFRUSDR2clJuWXFwTTgtZm5CcnNTcnJZQ0tmYWFZWkJTQU1nLVlwbzBuNkEyZjJHcDdnQWZ2c2I2MW9xdG5DMnZjX2ZEb2JoUzctekZBTWRiRlQtSU93SmF2MjJVV1Z4SUNBVXlUZjAwMmgtQk9panM1MTBGTThqakE?oc=5",
+        "title": "US rendered animal proteins approved for use in Moroccan pet food - Pet Food Processing",
+        "source": "Pet Food Processing",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLWRYQ1hTZHF1RGFYYkJES0F0QzJYWVd5TmxLQ01QNVNqSmNuUGswMmV2aGppd05BaE1kTEVaTTdmclBiVTlKWHliY19HckZ3ell4TjhfTmpUZWN3UENqTDZmNHhVQjVPdWRiRWxSUkh0YkItNUlMNjRTQWlnamMyR1BMbnhVT2RFVEFZdnZ2T2xvY1EtWDJ3U1NBTnR2MWp3QVhqekM4a3hKQm9QZkVCZ05NR0E?oc=5",
         "hits": 0
       },
       {
         "dim": "Amazon",
-        "market": "DE",
-        "rank": 48,
-        "title": "Top pet food - Pro Edition",
-        "price": "$198.7",
-        "rating": 4.1,
+        "market": "SA",
+        "rank": 29,
+        "title": "Top pet - Compact Edition",
+        "price": "$29.8",
+        "rating": 4.6,
         "hits": 2
       },
       {
         "dim": "Amazon",
-        "market": "US",
-        "rank": 46,
-        "title": "Top pet food - Heavy-Duty Edition",
-        "price": "$45.5",
-        "rating": 4.2,
+        "market": "DE",
+        "rank": 28,
+        "title": "Top pet food - Pro Edition",
+        "price": "$112.7",
+        "rating": 4.1,
         "hits": 2
       }
     ],
     "domain": "pet_products",
-    "generated_at": "2026-12-14",
+    "generated_at": "2026-12-15",
     "l1_ref": "宠物用品及食品"
   }
 }

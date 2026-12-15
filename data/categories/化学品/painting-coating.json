@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "油漆涂料：海外社媒「chemical tutorial」增速 252%，搜索端「chemical wholesale supplier」热度上行，US Amazon BSR Top-12，ET Chemicals关注「Swiss chemical and pharma export growth...」。",
+    "trend_summary": "油漆涂料：海外社媒「chemical price trend」增速 237%，搜索端「chemical b2b export」热度上行，US Amazon BSR Top-12，ET Chemicals关注「Swiss chemical and pharma export growth...」。",
     "product_profile": {
       "外观": "工业标准桶 / IBC 吨桶 / 小瓶试剂",
       "成分": "水性 / 无溶剂 / 低 VOC / 生物基替代",
@@ -50,45 +50,45 @@
       "欧盟 REACH 法规限制有害化学物 → 驱动 油漆涂料 供应链合规升级",
       "欧盟 CE 标志强制准入 → 油漆涂料 出口需通过合规认证",
       "欧亚 EAC (CU TR) 认证 → 俄罗斯/中亚 5 国 油漆涂料 通关",
-      "海外社媒「chemical tutorial」增速 252% 领跑 → 油漆涂料社媒种草热度爆发"
+      "海外社媒「chemical price trend」增速 237% 领跑 → 油漆涂料社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "youtube",
-        "kw": "chemical tutorial",
-        "growth": 251.5,
-        "vol": "122K",
+        "platform": "google",
+        "kw": "chemical price trend",
+        "growth": 237.0,
+        "vol": "370K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
-        "platform": "instagram",
-        "kw": "chemical must have",
-        "growth": 232.0,
-        "vol": "701K",
+        "platform": "google",
+        "kw": "chemical b2b export",
+        "growth": 227.0,
+        "vol": "401K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "x",
-        "kw": "chemical breaking",
-        "growth": 230.5,
-        "vol": "774K",
+        "kw": "chemical analyst",
+        "growth": 217.5,
+        "vol": "354K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
-        "kw": "chemical wholesale supplier",
-        "growth": 206.5,
+        "kw": "chemical b2b export",
+        "growth": 224.0,
         "hits": 0
       },
       {
         "dim": "搜索",
-        "source": "Linkedin",
-        "kw": "chemicals digital transformation",
-        "growth": 86,
+        "source": "Google Trends",
+        "kw": "chemical market 2026",
+        "growth": 209.5,
         "hits": 0
       },
       {
@@ -100,9 +100,9 @@
       },
       {
         "dim": "媒体",
-        "title": "India's export to FTA nations up 22% in July-Sep quarter of FY 26: NITI Aayog - The Economic Times",
-        "source": "The Economic Times",
-        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOaGNBYUlweGp6cXdxUVhlYjRqZkVnZ3VIdDR5OXR1TlJabVZuYUhxaEVvbHY4eEczdDUyYUNmMFdWZlQzMW5tQWRLX1FuSV96eHkyalRma21RdjA2eDZnR3VTQWJWODVpYzhmdHBHU0p5MnpUcW5ndUZ5NU9tOGhzLTBsYnBRV0NZM3E4ZE5ySnMwbXlSZmFqSmduREFSVUdiMjI1blBtRjRCODlaSDhTa0FaZldVT2JueTQwSzN4ajRlMzFTd2UtcFNORll6aUVYNWFxWGt6Y2gxbjNhMmxRenRib3N5bzhFeHlj0gHwAUFVX3lxTFBBSm5VY1J5RnY3dVQ0RHl1TVBXMVhZaEdEemo1cFN0UkFzU0hNZFc1TTBBUkIxR1R4bzlLZ2lvVHdrcUx2Ym5KV1FZUDlycnRucVN5QVhGd2pMRGhoTkhzN2dwdjhsRzhYdHZsV3QwS2Y0eEIyOTJxVVp1aUsyY28wYjlTamtZemJGWDVnOHBBT1JMeUVPc183UzNtbzdKM0Fka1FJemY4ZE9UdWJYVGZJbHBEaVlMdzZpV2xWYl9sVUZnS1FpckVJVWJlUVVXcHYtTXpYck5JYUtaQThCTnloRVgzd0RFdGZ0bmhsYjlINg?oc=5",
+        "title": "Vietnam, India reach trade deals with US; Hanoi to scrap tariffs on US chemicals - ICIS",
+        "source": "ICIS",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNLXN0ektJMG5qeGV6YkN0Y3gzSl9fVXhVM0VtLWJiODk0OTZ0X0N2WHBudmVDRkFkeExiMGtlY2JLeDl5Y28yU0NtMFN0dkhteE4wUk1LRERhWEd1VHppTEtqTUNVeW1HeGZMUndIbDR6ckR2Q0RTN3o5WDVFaHlIZ0t2MmpvalpTYjdLd1k2RWtFWmdhSkR1dk1UQmt2Q3NCR3RnNUJoWDNRNzRKNFZ3a21JdHZIRDVzZXJOSFJTYmRCMTExMzctOHV4b2xCNF9kVXlVUUNPT0NvUQ?oc=5",
         "hits": 0
       },
       {
@@ -125,7 +125,7 @@
       }
     ],
     "domain": "chemicals",
-    "generated_at": "2026-12-14",
+    "generated_at": "2026-12-15",
     "l1_ref": "化学品"
   }
 }
