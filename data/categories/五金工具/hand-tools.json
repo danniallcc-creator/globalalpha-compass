@@ -35,10 +35,9 @@
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 53,
+      "interest_score": 33,
       "trend_direction": "stable",
-      "related_topics": [],
-      "source": "google_suggest_api",
+      "source": "deterministic_fallback",
       "fetched_at": "2026-12-16"
     }
   },
@@ -55,18 +54,20 @@
   "last_updated": "2026-12-16",
   "data_source": "base_generated",
   "news_sentiment": {
-    "article_count": 1,
+    "article_count": 2,
     "sentiment": {
       "overall": "neutral",
       "positive_pct": 0.0,
       "negative_pct": 0.0,
       "neutral_pct": 100.0,
-      "articles_analyzed": 1
+      "articles_analyzed": 2
     },
     "top_headlines": [
+      "Professional Hammer Market in Russia: Size, Trends and Forecast to 2035 - IndexBox",
       "Magnetic Ratchet Set Market in Brazil: Size, Trends and Forecast to 2035 - IndexBox"
     ],
     "source_urls": [
+      "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMmtOWURjelE3TG03UDR3RGJud2VERlQ4UHVYTV9hSzNRSElDQjlRdVZHbXRVc0RmVlpYTTVnV0t0VFR1cHZsRVAxOXRSMEl1Y1M3TTczZ3YzdlRZZG0tZ1JOdWZHNWJqUVhCdXlma0ZvaHdUNXdMVkljOFNTc1IwdHBFazFjeFlLX19Zb2daMW9NR2ZCV2tVVXlmX1QxZlljajFYZlFSSlgzRXdwU3dHMDljZG4?oc=5",
       "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMG1JM1BtR21kTkMzOFpSZGphWXp0RnZsWXc5NHBLNnhhRzEzV2NJV2N3ZFJaZGZqdktXRWxlc0JDaVJjTlVXVW5IOVZqOFdlNEJxeG9VemtkTHZkSEM0SFlPakhfU29DYUJlMUxyRlB3dGVGV05OZVhLTmdmQkJMVXpsMnc3ZFVxUWxTNDU4QmNIU3VXMkVYMWpwOWdvYkhHV3hsRm43MUE1TXFjRnBrd0szU2EwUQ?oc=5"
     ],
     "fetched_at": "2026-12-16"
@@ -91,54 +92,54 @@
         "platform": "YouTube",
         "trending_keywords": [
           {
-            "keyword": "pluribus",
-            "volume": "200+",
-            "growth": 120.1
-          },
-          {
-            "keyword": "jake paul",
-            "volume": "200+",
-            "growth": 111.7
-          },
-          {
-            "keyword": "fitness",
-            "volume": "1000+",
-            "growth": 26.8
-          },
-          {
-            "keyword": "nvidia jensen huang",
+            "keyword": "nvidia ceo jensen huang",
             "volume": "5000+",
-            "growth": 44.8
+            "growth": 29.8
           },
           {
-            "keyword": "cole hutson",
-            "volume": "500+",
-            "growth": 23.6
+            "keyword": "anya taylor joy",
+            "volume": "100+",
+            "growth": 3.1
           },
           {
-            "keyword": "esquire",
-            "volume": "1000+",
-            "growth": -1.1
-          },
-          {
-            "keyword": "kevin hart",
+            "keyword": "hugh jackman",
             "volume": "200+",
-            "growth": 74.8
+            "growth": 47.0
           },
           {
-            "keyword": "black panther",
+            "keyword": "nba trade rumors",
+            "volume": "500+",
+            "growth": -7.2
+          },
+          {
+            "keyword": "sa-w vs indw",
             "volume": "200+",
-            "growth": 81.1
+            "growth": 82.5
           },
           {
-            "keyword": "jarred shaw",
-            "volume": "500+",
-            "growth": 128.9
+            "keyword": "wandavision",
+            "volume": "100+",
+            "growth": 109.3
           },
           {
-            "keyword": "disney hulu hallmark streaming deal",
-            "volume": "500+",
-            "growth": 104.8
+            "keyword": "bear bachmeier",
+            "volume": "100+",
+            "growth": -0.5
+          },
+          {
+            "keyword": "plummer",
+            "volume": "200+",
+            "growth": 119.2
+          },
+          {
+            "keyword": "covid test",
+            "volume": "200+",
+            "growth": -14.8
+          },
+          {
+            "keyword": "xqc",
+            "volume": "100+",
+            "growth": 121.6
           }
         ],
         "business_opportunity": "YouTube平台\"Hand Tools\"相关搜索趋势上升，跨境电商卖家可关注该品类的选品和营销布局机会",
@@ -189,17 +190,17 @@
         "trending_keywords": [
           {
             "keyword": "#ToolTok",
-            "volume": "10B views",
+            "volume": "27B views",
             "growth": 60.1
           },
           {
             "keyword": "#DIYProjects",
-            "volume": "35B views",
+            "volume": "55B views",
             "growth": 42.5
           },
           {
             "keyword": "#WorkshopSetup",
-            "volume": "56B views",
+            "volume": "23B views",
             "growth": 80.5
           }
         ],
@@ -221,10 +222,29 @@
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOd3VqYmNVeWNvRmZJcEpYaUNWNFJlalJmaWxhVVhqaHdZR0l2VURwUmQ1M2pxa0xBelJuQUhtNjlDMW05TU1qdHNGTnNpRWw3YUptWDNVMVVJZi10SjVtc1dDNEV1THlzRVVZUnA3akN5blYtVlNKc0M1dTdzNjN3X2lxTWVRUmRONnZ4S21mRHFNU0U4NHpkd1VxZld1V0E?oc=5",
         "published": "Tue, 15 Dec 2026",
         "source": "Plastics News"
+      },
+      {
+        "title": "Cleaning Tools Market in South Korea: Size, Trends and Forecast to 2035 - IndexBox",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUFlwSy1LYjFLSXdDM1Rscms2MGNndG5HZmhqbWprTWNwVE9uNy1sUGU4bGthOThXLWZwWEdIcHNSUC1QVWc0Y19rOWEzWTVrbUpoR01wclQ0UzlBSGo5TFVKTHJBTWt5WDRmXzE3ellQYUozWHk5M3ZmTTZscGJoQ1pZZGFIRG5YX3NmNmpQT1Q5cHFydjBPU0FWUmhfYXptclA5X3VyRFBGMmM?oc=5\" target=\"_bla",
+        "country": "KR",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "direct",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUFlwSy1LYjFLSXdDM1Rscms2MGNndG5HZmhqbWprTWNwVE9uNy1sUGU4bGthOThXLWZwWEdIcHNSUC1QVWc0Y19rOWEzWTVrbUpoR01wclQ0UzlBSGo5TFVKTHJBTWt5WDRmXzE3ellQYUozWHk5M3ZmTTZscGJoQ1pZZGFIRG5YX3NmNmpQT1Q5cHFydjBPU0FWUmhfYXptclA5X3VyRFBGMmM?oc=5",
+        "published": "Fri, 11 Dec 2026",
+        "source": "IndexBox"
       }
     ],
     "country_summary": {
       "Unknown": {
+        "trend": "neutral",
+        "key_policies": [
+          "compliance"
+        ],
+        "impact": "neutral"
+      },
+      "KR": {
         "trend": "neutral",
         "key_policies": [
           "compliance"

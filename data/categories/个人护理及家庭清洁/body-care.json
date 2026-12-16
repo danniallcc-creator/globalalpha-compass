@@ -35,10 +35,9 @@
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 83,
+      "interest_score": 63,
       "trend_direction": "stable",
-      "related_topics": [],
-      "source": "google_suggest_api",
+      "source": "deterministic_fallback",
       "fetched_at": "2026-12-16"
     }
   },
@@ -93,54 +92,54 @@
         "platform": "YouTube",
         "trending_keywords": [
           {
-            "keyword": "pluribus",
-            "volume": "200+",
-            "growth": 120.1
-          },
-          {
-            "keyword": "jake paul",
-            "volume": "200+",
-            "growth": 111.7
-          },
-          {
-            "keyword": "fitness",
-            "volume": "1000+",
-            "growth": 26.8
-          },
-          {
-            "keyword": "nvidia jensen huang",
+            "keyword": "nvidia ceo jensen huang",
             "volume": "5000+",
-            "growth": 44.8
+            "growth": 29.8
           },
           {
-            "keyword": "cole hutson",
-            "volume": "500+",
-            "growth": 23.6
+            "keyword": "anya taylor joy",
+            "volume": "100+",
+            "growth": 3.1
           },
           {
-            "keyword": "esquire",
-            "volume": "1000+",
-            "growth": -1.1
-          },
-          {
-            "keyword": "kevin hart",
+            "keyword": "hugh jackman",
             "volume": "200+",
-            "growth": 74.8
+            "growth": 47.0
           },
           {
-            "keyword": "black panther",
+            "keyword": "nba trade rumors",
+            "volume": "500+",
+            "growth": -7.2
+          },
+          {
+            "keyword": "sa-w vs indw",
             "volume": "200+",
-            "growth": 81.1
+            "growth": 82.5
           },
           {
-            "keyword": "jarred shaw",
-            "volume": "500+",
-            "growth": 128.9
+            "keyword": "wandavision",
+            "volume": "100+",
+            "growth": 109.3
           },
           {
-            "keyword": "disney hulu hallmark streaming deal",
-            "volume": "500+",
-            "growth": 104.8
+            "keyword": "bear bachmeier",
+            "volume": "100+",
+            "growth": -0.5
+          },
+          {
+            "keyword": "plummer",
+            "volume": "200+",
+            "growth": 119.2
+          },
+          {
+            "keyword": "covid test",
+            "volume": "200+",
+            "growth": -14.8
+          },
+          {
+            "keyword": "xqc",
+            "volume": "100+",
+            "growth": 121.6
           }
         ],
         "business_opportunity": "YouTube平台\"Body Care\"相关搜索趋势上升，跨境电商卖家可关注该品类的选品和营销布局机会",
@@ -191,17 +190,17 @@
         "trending_keywords": [
           {
             "keyword": "#CarTok",
-            "volume": "52B views",
+            "volume": "43B views",
             "growth": 54.5
           },
           {
             "keyword": "#CarAccessories",
-            "volume": "39B views",
+            "volume": "25B views",
             "growth": 40.6
           },
           {
             "keyword": "#AutoDetail",
-            "volume": "32B views",
+            "volume": "25B views",
             "growth": 86.9
           }
         ],
@@ -237,18 +236,6 @@
         "source": "orfonline.org"
       },
       {
-        "title": "Hydroxycitronellal Market Size, Share & Forecast 2036 - Fact.MR",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ZT0piWGU5eDY2eXJYaHp5RmRjT1lFb3VlRjFGZDVHeHpYMDg4TWoyaDhPOTRjUExtYTV1VGc3c25pMW85VE5iTkdhQ0xvRUM0S0hNTEVNUVR0S0hUa0ZDQlFZOFNtUQ?oc=5\" target=\"_blank\">Hydroxycitronellal Market Size, Share & Forecast 2036</a>&nbsp;&nbsp;<font color=\"#6f6f6f",
-        "country": "Unknown",
-        "policy_type": "compliance",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ZT0piWGU5eDY2eXJYaHp5RmRjT1lFb3VlRjFGZDVHeHpYMDg4TWoyaDhPOTRjUExtYTV1VGc3c25pMW85VE5iTkdhQ0xvRUM0S0hNTEVNUVR0S0hUa0ZDQlFZOFNtUQ?oc=5",
-        "published": "Mon, 14 Dec 2026",
-        "source": "Fact.MR"
-      },
-      {
         "title": "Brazil’s Tax Reform Risks Giving Chinese Pesticides an Edge Over Local Producers - The AgriBiz",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPdVUxQ096TW52ZjZlakptbWk3ZldreU5Tb3JlUWdUcVdfdnd4QlN6YU5lU3M3NDd3WlllN2dLNE56UFdFRk1GYlVmeG9adElhcS1jTVB2dFhUMmVpTmoxNFc0SWUxaVpKVjlnUmtnY1E1QWVpWXljekJNdERPSVRRc1lkV1U0OE9BdmF0aTl4VTlHclpCUUQ0TjV1bmxRNUtZdkZFdG14azFUdGlud3UtakVEZnZQT2E1c1",
         "country": "EU",
@@ -259,6 +246,18 @@
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdVUxQ096TW52ZjZlakptbWk3ZldreU5Tb3JlUWdUcVdfdnd4QlN6YU5lU3M3NDd3WlllN2dLNE56UFdFRk1GYlVmeG9adElhcS1jTVB2dFhUMmVpTmoxNFc0SWUxaVpKVjlnUmtnY1E1QWVpWXljekJNdERPSVRRc1lkV1U0OE9BdmF0aTl4VTlHclpCUUQ0TjV1bmxRNUtZdkZFdG14azFUdGlud3UtakVEZnZQT2E1c1BUcTJR?oc=5",
         "published": "Wed, 09 Dec 2026",
         "source": "The AgriBiz"
+      },
+      {
+        "title": "Hydroxycitronellal Market Size, Share & Forecast 2036 - Fact.MR",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ZT0piWGU5eDY2eXJYaHp5RmRjT1lFb3VlRjFGZDVHeHpYMDg4TWoyaDhPOTRjUExtYTV1VGc3c25pMW85VE5iTkdhQ0xvRUM0S0hNTEVNUVR0S0hUa0ZDQlFZOFNtUQ?oc=5\" target=\"_blank\">Hydroxycitronellal Market Size, Share & Forecast 2036</a>&nbsp;&nbsp;<font color=\"#6f6f6f",
+        "country": "Unknown",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ZT0piWGU5eDY2eXJYaHp5RmRjT1lFb3VlRjFGZDVHeHpYMDg4TWoyaDhPOTRjUExtYTV1VGc3c25pMW85VE5iTkdhQ0xvRUM0S0hNTEVNUVR0S0hUa0ZDQlFZOFNtUQ?oc=5",
+        "published": "Mon, 14 Dec 2026",
+        "source": "Fact.MR"
       },
       {
         "title": "Korea, Japan Launch First High-Level Industry, Trade Dialogue - Seoul Economic Daily",
@@ -297,6 +296,18 @@
         "source": "Eye Radio"
       },
       {
+        "title": "Bhageria Industries gets GMP certificate from Swedish agency for Dexamethasone API - scanx.trade",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPYy1FSHlrb2I5SkFTMkppaFZ2QktVS2pXUmNCMUFRQndqcGJnY08zUzd0THd0MFM2NmQxYlI3Wnd6T2hNRXlGMVlnMlJ0VzVZdDlfX19hQ184OEwtSUstcDRnRHJLU3BRVUFCUVRBQndtSV83WTBGT0NNcGQ4VWdscmZqVzNGUHNTTll5N0xWeTdsSEl0YVJHaEJlTW5qT0pLRUVNZUt4UzVDZTR2VExnVHE0RHpUVU5WX2",
+        "country": "US",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYy1FSHlrb2I5SkFTMkppaFZ2QktVS2pXUmNCMUFRQndqcGJnY08zUzd0THd0MFM2NmQxYlI3Wnd6T2hNRXlGMVlnMlJ0VzVZdDlfX19hQ184OEwtSUstcDRnRHJLU3BRVUFCUVRBQndtSV83WTBGT0NNcGQ4VWdscmZqVzNGUHNTTll5N0xWeTdsSEl0YVJHaEJlTW5qT0pLRUVNZUt4UzVDZTR2VExnVHE0RHpUVU5WX2JDRmFIdUh5VzJs?oc=5",
+        "published": "Wed, 16 Dec 2026",
+        "source": "scanx.trade"
+      },
+      {
         "title": "Isoeicosane Market Size, Share & Forecast 2036 - Fact.MR",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE05QUFFS3F1ME1taTM3bnJNNWpVVnhDS3RudUdqai05ZHlFNnRPNnAycjFHTkVTTklRR1hSSmRQMjJXbHFueVBENWVvdDZMUU1ib2xsTWo5LXZ5ODN3?oc=5\" target=\"_blank\">Isoeicosane Market Size, Share & Forecast 2036</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fact.MR</font>",
         "country": "Unknown",
@@ -309,26 +320,14 @@
         "source": "Fact.MR"
       },
       {
-        "title": "1 Tetradecanol Market Size, Share & Forecast 2036 - Fact.MR",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VY01SNG1OVHBuRlhrU3A0TXJYX0hsNEFXZTFSOHZDQ3dLbGotT3NoUTZYSFZFTzYxMDFlazNJNi1ERUZZMXprbUpYZDdHZE5qaGhoaktqbmhZbUQ4UnJHcw?oc=5\" target=\"_blank\">1 Tetradecanol Market Size, Share & Forecast 2036</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fact.MR</f",
-        "country": "Unknown",
-        "policy_type": "compliance",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VY01SNG1OVHBuRlhrU3A0TXJYX0hsNEFXZTFSOHZDQ3dLbGotT3NoUTZYSFZFTzYxMDFlazNJNi1ERUZZMXprbUpYZDdHZE5qaGhoaktqbmhZbUQ4UnJHcw?oc=5",
-        "published": "Mon, 14 Dec 2026",
-        "source": "Fact.MR"
-      },
-      {
-        "title": "V-Guard Launches 5.9L Instant Water Heater From ₹4,000 - India Business Trade",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxObzlSdFgxNFM2QlRzUlhqanhyT3QxRWI5dVgxQ0pvak9TUkNJMWRmb1U3cUd4d0pLdmQ0ZUoxcUk5Q2VHRjNLbUxPajdnRjIxX1YwVEJZMFdVWFBFNkJIeGlQZERmeGhhYjBQTlFEZWR6TGZoRDg2WldkeWR2YTJVVDdGc0szUXN3bjFSMkJ6UnFUNi1Hc3pnNTFKTQ?oc=5\" target=\"_blank\">V-Guard Launches ",
+        "title": "Car Dispatches Hit November Record at 4.36 Lakh Units - India Business Trade",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxORWtNcW5nTVVYOG5iWTAtczBLZ0dfRlVIZng5aU1pMTdBNlBqbUw1T0FzOUFIa2VuMHp6ejZpR3RfRzVYX2VDRXdQUWg5dFhYQUR1LVFNZjZmYnJPNXBoVGpNYnlhTnlTS2xFUDRwTDFQRGt2VnFtNkZ0b0ZTYmdlNmJDRWxtOXY2T2FRUkVoQmQ?oc=5\" target=\"_blank\">Car Dispatches Hit November Reco",
         "country": "US",
         "policy_type": "compliance",
         "impact": "neutral",
         "impact_score": 0.3,
         "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObzlSdFgxNFM2QlRzUlhqanhyT3QxRWI5dVgxQ0pvak9TUkNJMWRmb1U3cUd4d0pLdmQ0ZUoxcUk5Q2VHRjNLbUxPajdnRjIxX1YwVEJZMFdVWFBFNkJIeGlQZERmeGhhYjBQTlFEZWR6TGZoRDg2WldkeWR2YTJVVDdGc0szUXN3bjFSMkJ6UnFUNi1Hc3pnNTFKTQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORWtNcW5nTVVYOG5iWTAtczBLZ0dfRlVIZng5aU1pMTdBNlBqbUw1T0FzOUFIa2VuMHp6ejZpR3RfRzVYX2VDRXdQUWg5dFhYQUR1LVFNZjZmYnJPNXBoVGpNYnlhTnlTS2xFUDRwTDFQRGt2VnFtNkZ0b0ZTYmdlNmJDRWxtOXY2T2FRUkVoQmQ?oc=5",
         "published": "Mon, 14 Dec 2026",
         "source": "India Business Trade"
       }
@@ -348,14 +347,14 @@
         ],
         "impact": "neutral"
       },
-      "Unknown": {
+      "EU": {
         "trend": "neutral",
         "key_policies": [
           "compliance"
         ],
         "impact": "neutral"
       },
-      "EU": {
+      "Unknown": {
         "trend": "neutral",
         "key_policies": [
           "compliance"

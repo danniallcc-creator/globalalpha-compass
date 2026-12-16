@@ -35,10 +35,9 @@
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 61,
+      "interest_score": 91,
       "trend_direction": "up",
-      "related_topics": [],
-      "source": "google_suggest_api",
+      "source": "deterministic_fallback",
       "fetched_at": "2026-12-16"
     }
   },
@@ -97,54 +96,54 @@
         "platform": "YouTube",
         "trending_keywords": [
           {
-            "keyword": "pluribus",
-            "volume": "200+",
-            "growth": 120.1
-          },
-          {
-            "keyword": "jake paul",
-            "volume": "200+",
-            "growth": 111.7
-          },
-          {
-            "keyword": "fitness",
-            "volume": "1000+",
-            "growth": 26.8
-          },
-          {
-            "keyword": "nvidia jensen huang",
+            "keyword": "nvidia ceo jensen huang",
             "volume": "5000+",
-            "growth": 44.8
+            "growth": 29.8
           },
           {
-            "keyword": "cole hutson",
-            "volume": "500+",
-            "growth": 23.6
+            "keyword": "anya taylor joy",
+            "volume": "100+",
+            "growth": 3.1
           },
           {
-            "keyword": "esquire",
-            "volume": "1000+",
-            "growth": -1.1
-          },
-          {
-            "keyword": "kevin hart",
+            "keyword": "hugh jackman",
             "volume": "200+",
-            "growth": 74.8
+            "growth": 47.0
           },
           {
-            "keyword": "black panther",
+            "keyword": "nba trade rumors",
+            "volume": "500+",
+            "growth": -7.2
+          },
+          {
+            "keyword": "sa-w vs indw",
             "volume": "200+",
-            "growth": 81.1
+            "growth": 82.5
           },
           {
-            "keyword": "jarred shaw",
-            "volume": "500+",
-            "growth": 128.9
+            "keyword": "wandavision",
+            "volume": "100+",
+            "growth": 109.3
           },
           {
-            "keyword": "disney hulu hallmark streaming deal",
-            "volume": "500+",
-            "growth": 104.8
+            "keyword": "bear bachmeier",
+            "volume": "100+",
+            "growth": -0.5
+          },
+          {
+            "keyword": "plummer",
+            "volume": "200+",
+            "growth": 119.2
+          },
+          {
+            "keyword": "covid test",
+            "volume": "200+",
+            "growth": -14.8
+          },
+          {
+            "keyword": "xqc",
+            "volume": "100+",
+            "growth": 121.6
           }
         ],
         "business_opportunity": "YouTube平台\"Power Tools\"相关搜索趋势上升，跨境电商卖家可关注该品类的选品和营销布局机会",
@@ -195,17 +194,17 @@
         "trending_keywords": [
           {
             "keyword": "#ToolTok",
-            "volume": "31B views",
+            "volume": "60B views",
             "growth": 60.1
           },
           {
             "keyword": "#DIYProjects",
-            "volume": "52B views",
+            "volume": "38B views",
             "growth": 42.5
           },
           {
             "keyword": "#WorkshopSetup",
-            "volume": "47B views",
+            "volume": "31B views",
             "growth": 80.5
           }
         ],
@@ -241,18 +240,6 @@
         "source": "Lowy Institute"
       },
       {
-        "title": "DiversifyEU: The Commission’s New Economic Security Package - Akin Gump Strauss Hauer & Feld LLP",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOMGhpbWN3c3p1NWhiQTR0SlktZ29QdS1BZ1ZPZWlJazRmOWowYlozcFRiQ1Z2eXhtQ2s0QTNDNm5XRHJZT3Q1M21BdTVGZ21IWUtmMTI3bVZzT3ItRDdYLTBFUFROaDFXMWZjZFBhclJHZmFFR1dHNVQ1UWs4UjJtd3ZUU3lXUFVkb1JBVkhsTWttYWFrbXBvWk15MWNQM3dUUUZJ?oc=5\" target=\"_blank\">Diversi",
-        "country": "US",
-        "policy_type": "compliance",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMGhpbWN3c3p1NWhiQTR0SlktZ29QdS1BZ1ZPZWlJazRmOWowYlozcFRiQ1Z2eXhtQ2s0QTNDNm5XRHJZT3Q1M21BdTVGZ21IWUtmMTI3bVZzT3ItRDdYLTBFUFROaDFXMWZjZFBhclJHZmFFR1dHNVQ1UWs4UjJtd3ZUU3lXUFVkb1JBVkhsTWttYWFrbXBvWk15MWNQM3dUUUZJ?oc=5",
-        "published": "Mon, 14 Dec 2026",
-        "source": "Akin Gump Strauss Hauer & Feld LLP"
-      },
-      {
         "title": "The United States is investigating imports of batteries, BESS, and inverters and is considering new tariffs. - Energía E",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdEY0c0hQcmI3UjJpcEhCS1N6dHhxZVgxYWJRRjhwdGRhYmluUUNhWTdLWlVuQW5XVU9xeEg3R3N6RnQtbGJrYUw4c3REejRkRHRrbDlnTk44TF8yTWVNU0FwajVDM055WGhHd3RzS1E2bEhaeWo4WjFWYlRLTE5vMkQ1V2EySUwxcEVmRUItNTY5WFRybDVtRFJEcjZMVTA0RVo5VklfaC1GQzY2QWxvTWNudThscnFVan",
         "country": "US",
@@ -263,6 +250,18 @@
         "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdEY0c0hQcmI3UjJpcEhCS1N6dHhxZVgxYWJRRjhwdGRhYmluUUNhWTdLWlVuQW5XVU9xeEg3R3N6RnQtbGJrYUw4c3REejRkRHRrbDlnTk44TF8yTWVNU0FwajVDM055WGhHd3RzS1E2bEhaeWo4WjFWYlRLTE5vMkQ1V2EySUwxcEVmRUItNTY5WFRybDVtRFJEcjZMVTA0RVo5VklfaC1GQzY2QWxvTWNudThscnFVanJpTzZxYWRBMk9yb0xIbXlhdTFKMHJlaEhnV0J3NFZXdw?oc=5",
         "published": "Tue, 15 Dec 2026",
         "source": "Energía Estratégica"
+      },
+      {
+        "title": "DiversifyEU: The Commission’s New Economic Security Package - Akin Gump Strauss Hauer & Feld LLP",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOMGhpbWN3c3p1NWhiQTR0SlktZ29QdS1BZ1ZPZWlJazRmOWowYlozcFRiQ1Z2eXhtQ2s0QTNDNm5XRHJZT3Q1M21BdTVGZ21IWUtmMTI3bVZzT3ItRDdYLTBFUFROaDFXMWZjZFBhclJHZmFFR1dHNVQ1UWs4UjJtd3ZUU3lXUFVkb1JBVkhsTWttYWFrbXBvWk15MWNQM3dUUUZJ?oc=5\" target=\"_blank\">Diversi",
+        "country": "US",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMGhpbWN3c3p1NWhiQTR0SlktZ29QdS1BZ1ZPZWlJazRmOWowYlozcFRiQ1Z2eXhtQ2s0QTNDNm5XRHJZT3Q1M21BdTVGZ21IWUtmMTI3bVZzT3ItRDdYLTBFUFROaDFXMWZjZFBhclJHZmFFR1dHNVQ1UWs4UjJtd3ZUU3lXUFVkb1JBVkhsTWttYWFrbXBvWk15MWNQM3dUUUZJ?oc=5",
+        "published": "Mon, 14 Dec 2026",
+        "source": "Akin Gump Strauss Hauer & Feld LLP"
       },
       {
         "title": "The Narrowing: Stenosis Nation - The Library of Economics and Liberty",
@@ -313,18 +312,6 @@
         "source": "Advancing American Freedom"
       },
       {
-        "title": "Federal Reserve’s Consumer Protection Bureaucracy Requires Oversight - Cato Institute",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOUUNVRWdUcUlrTTNJMjBqaWJUV2M2VTU3cDloTW54OVJFTElJMHhCUk9JVHlKeVR6TGxFX1FieE5sbHYxUDJmN2VtMVN1cXk3X2JKRXRzVWtCbG5DWGkySnF0RGRtSlBXdUZ1Z2Yxakhqenl5VHMwX2ZBSlUwWW9wU2NWbkJMZVB3VFc0dE5qZFpXOVJSZklwaWZ2ZFFDYkpUaFNlb1Fn?oc=5\" target=\"_blank\">Fed",
-        "country": "GB",
-        "policy_type": "compliance",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUUNVRWdUcUlrTTNJMjBqaWJUV2M2VTU3cDloTW54OVJFTElJMHhCUk9JVHlKeVR6TGxFX1FieE5sbHYxUDJmN2VtMVN1cXk3X2JKRXRzVWtCbG5DWGkySnF0RGRtSlBXdUZ1Z2Yxakhqenl5VHMwX2ZBSlUwWW9wU2NWbkJMZVB3VFc0dE5qZFpXOVJSZklwaWZ2ZFFDYkpUaFNlb1Fn?oc=5",
-        "published": "Wed, 09 Dec 2026",
-        "source": "Cato Institute"
-      },
-      {
         "title": "Antitrust in Reverse: Nicaragua Abolishes Its Competition Regime - Wolters Kluwer",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPX1NnczlRU20tbEdRV1BiWFBVOTByT2JodVJFNkpjZXVGa0V4Y0dQc0pBSnNaX0xsWlU5ZjNwQkRqVDdxVzFBcXhibjF0ckV4TzQ3NzcxY2FwYUZsb1dMa3UwSHJvNGctTTBCTl8tbjBBaEVUOFFZTmNla1h3VzYxcGFQZUpia25ON29RVHRfZjBuY2NQSHFJY1hmbGdhcEIzcnJWd213TzZqbzZoaVBDSUdZdVB5MHJtS2",
         "country": "US",
@@ -335,14 +322,26 @@
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX1NnczlRU20tbEdRV1BiWFBVOTByT2JodVJFNkpjZXVGa0V4Y0dQc0pBSnNaX0xsWlU5ZjNwQkRqVDdxVzFBcXhibjF0ckV4TzQ3NzcxY2FwYUZsb1dMa3UwSHJvNGctTTBCTl8tbjBBaEVUOFFZTmNla1h3VzYxcGFQZUpia25ON29RVHRfZjBuY2NQSHFJY1hmbGdhcEIzcnJWd213TzZqbzZoaVBDSUdZdVB5MHJtS2c?oc=5",
         "published": "Tue, 15 Dec 2026",
         "source": "Wolters Kluwer"
+      },
+      {
+        "title": "EU-China Relations After the 2024 European Elections: A Timeline - China Briefing",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQWHZOcGl1U24wVWpZdjNyTlFHVTdUNFFSOXBMVUI2clNsSzNMMmFUeFRtRmk4WXZjMDZXT1Y2eFBrMGh1QUU4M3p5eDh3VkxhUS1sbTIyOGE4WG9IOFBMRFpMOWI2Z3pWQUNTZWZkWmwtSEZsRUVtcUdad2RrLXduMXdHQ2trci1OQ3cxdE9Na3BBNV9rRVh0alZVdU42d0VVV0E?oc=5\" target=\"_blank\">EU-China",
+        "country": "US",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWHZOcGl1U24wVWpZdjNyTlFHVTdUNFFSOXBMVUI2clNsSzNMMmFUeFRtRmk4WXZjMDZXT1Y2eFBrMGh1QUU4M3p5eDh3VkxhUS1sbTIyOGE4WG9IOFBMRFpMOWI2Z3pWQUNTZWZkWmwtSEZsRUVtcUdad2RrLXduMXdHQ2trci1OQ3cxdE9Na3BBNV9rRVh0alZVdU42d0VVV0E?oc=5",
+        "published": "Thu, 10 Dec 2026",
+        "source": "China Briefing"
       }
     ],
     "country_summary": {
       "US": {
         "trend": "neutral",
         "key_policies": [
-          "tariff",
-          "compliance"
+          "compliance",
+          "tariff"
         ],
         "impact": "neutral"
       },
@@ -354,13 +353,6 @@
         "impact": "neutral"
       },
       "Unknown": {
-        "trend": "neutral",
-        "key_policies": [
-          "compliance"
-        ],
-        "impact": "neutral"
-      },
-      "GB": {
         "trend": "neutral",
         "key_policies": [
           "compliance"
