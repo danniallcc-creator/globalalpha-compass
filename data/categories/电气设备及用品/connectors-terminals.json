@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "连接器及终端器：海外社媒「electrical review 2026」增速 256%，搜索端「electrical b2b export」热度上行，US Amazon BSR Top-12，The Dark Side Of The Boom关注「China's AI Trade Paradox: The Boom Is...」。",
+    "trend_summary": "连接器及终端器：海外社媒「electrical market alert」增速 251%，搜索端「electrical equipment digital transformation」热度上行，US Amazon BSR Top-12，The Dark Side Of The Boom关注「China's AI Trade Paradox: The Boom Is...」。",
     "product_profile": {
       "外观": "SMT 贴片 / QFN/BGA 封装 / 模块化",
       "成分": "硅基 / 第三代半导体 SiC/GaN / 无铅焊料",
@@ -49,45 +49,45 @@
     "reasons": [
       "欧盟 RoHS 限制有害物质 → 无铅/无卤 连接器及终端器 成主流",
       "欧盟 CE 标志强制准入 → 连接器及终端器 出口需通过合规认证",
-      "海外社媒「electrical review 2026」增速 256% 领跑 → 连接器及终端器社媒种草热度爆发"
+      "海外社媒「electrical market alert」增速 251% 领跑 → 连接器及终端器社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
+        "platform": "x",
+        "kw": "electrical market alert",
+        "growth": 251.0,
+        "vol": "554K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
         "platform": "youtube",
         "kw": "electrical review 2026",
-        "growth": 256.5,
-        "vol": "566K",
+        "growth": 243.5,
+        "vol": "726K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
-        "platform": "tiktok",
-        "kw": "electrical tiktok made me buy",
-        "growth": 249.5,
-        "vol": "563K",
+        "platform": "instagram",
+        "kw": "electrical aesthetic",
+        "growth": 223.0,
+        "vol": "158K",
         "hits": 0
       },
       {
-        "dim": "海外社媒",
-        "platform": "x",
-        "kw": "electrical industry news",
-        "growth": 242.0,
-        "vol": "567K",
+        "dim": "搜索",
+        "source": "Linkedin",
+        "kw": "electrical equipment digital transformation",
+        "growth": 91,
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
-        "kw": "electrical b2b export",
-        "growth": 198.0,
-        "hits": 0
-      },
-      {
-        "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "electrical market 2026",
-        "growth": 185.5,
+        "kw": "electrical wholesale supplier",
+        "growth": 90.5,
         "hits": 0
       },
       {
@@ -124,7 +124,7 @@
       }
     ],
     "domain": "electronics_components",
-    "generated_at": "2026-12-15",
+    "generated_at": "2026-12-16",
     "l1_ref": "电气设备及用品"
   }
 }

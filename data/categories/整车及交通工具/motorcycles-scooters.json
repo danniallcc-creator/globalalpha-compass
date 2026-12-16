@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "摩托车及脚踏车：海外社媒「electric vehicle breaking」增速 248%，搜索端「electric vehicle wholesale supplier」热度上行，US Amazon BSR Top-12，Reuters关注「China's car sales fall in November as...」。",
+    "trend_summary": "摩托车及脚踏车：海外社媒「ev price trend」增速 247%，搜索端「electric vehicle market 2026」热度上行，US Amazon BSR Top-12，Bloomberg关注「How China’s Export Machine Shocked the...」。",
     "product_profile": {
       "外观": "流线型低风阻 / 贯穿式尾灯 / 极简内饰",
       "成分": "三元锂/磷酸铁锂电池 / 高强度钢铝混合车身",
@@ -48,45 +48,52 @@
     },
     "reasons": [
       "欧盟 CE 标志强制准入 → 摩托车及脚踏车 出口需通过合规认证",
-      "海外社媒「electric vehicle breaking」增速 248% 领跑 → 摩托车及脚踏车社媒种草热度爆发"
+      "海外社媒「ev price trend」增速 247% 领跑 → 摩托车及脚踏车社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "x",
-        "kw": "electric vehicle breaking",
-        "growth": 247.5,
-        "vol": "406K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "tiktok",
-        "kw": "electric vehicle must try",
-        "growth": 234.5,
-        "vol": "220K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
         "platform": "google",
-        "kw": "electric vehicle wholesale supplier",
-        "growth": 224.5,
-        "vol": "463K",
+        "kw": "ev price trend",
+        "growth": 247.0,
+        "vol": "27K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "x",
+        "kw": "electric vehicle supply chain",
+        "growth": 231.5,
+        "vol": "38K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "youtube",
+        "kw": "ev factory tour",
+        "growth": 227.0,
+        "vol": "401K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
-        "kw": "electric vehicle wholesale supplier",
-        "growth": 221.5,
+        "kw": "electric vehicle market 2026",
+        "growth": 204.5,
         "hits": 0
       },
       {
         "dim": "搜索",
-        "source": "Linkedin",
-        "kw": "vehicles ev digital transformation",
-        "growth": 88,
+        "source": "Google Trends",
+        "kw": "ev b2b export",
+        "growth": 156.0,
+        "hits": 0
+      },
+      {
+        "dim": "媒体",
+        "title": "How China’s Export Machine Shocked the World - Bloomberg",
+        "source": "Bloomberg",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLTY3X0s5cV9Ma1d0S2ZEV3I0X1RzVFVTZ0R4c3djenU3aGZpMUxCeGRiN3BFQWdrSnJLTENBZ1E0SktPSTZNck5PVFpSYkpIVjdoWVNuY1FMLVJVT29VZTFNN0k0UnNOSHZucHdCekxhdGxKQ3drMjJCcXRNcjljMlF4R0RuRzR3UkJVRU5aMHA3Vm5veVhlSnRfUTlTeXdIVmRsWnFWNUhPbUI2Q21NOE9ZUnJ4S3g2WXhXVDM4TQ?oc=5",
         "hits": 0
       },
       {
@@ -94,13 +101,6 @@
         "title": "China's car sales fall in November as home market heads for worst year in 12 - Reuters",
         "source": "Reuters",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOemtoY3RTakVEVDdkTnRocmdHb3FqN0NlVUJxZ21aOU9NTGpfc3VaS3FzNUhiSXJTbVNlajZmMnZrbzZEcGoyZ3lZRjdEUzkzaVdBMWpxZS1FekZ3RUZBU0FIQlNPTFFhYzREZzItX1U2OEJBZWdvMXFyZVUyVzFTNmdRMzN1Q1Vnd2JLYWY0NVdNbnB0T0NLUFdJdzZEV1VqVHZlVGNweTA0VjVsaW1EOWxIcw?oc=5",
-        "hits": 0
-      },
-      {
-        "dim": "媒体",
-        "title": "DW News. . What if cars on European roads could be controlled remotely from China or the US? Brussels has unveiled new proposals to reduce E",
-        "source": "Facebook",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNLXAwRnd2eS1pbVRCUFVfNEpHYXRBemFqNVRaUzJYZ0FMWWVSNVFtdUxlOVhWaG9zOTFrV2FlWjVfM19SNXNTTVRTOHFsLVY0NVh1ckk5MVgxZ2NlY3BDSFppSHdESlhhVGFiSlJ5Wnc0ZXpaM2gydnNPZTdhU1lFTTBVMC13M3VfQXg0N1pxMTFiTVhLdTJiWDBZVmp6Um9iTDdNMjh3MXdMT2toVk9abzIwRGNmVWZuUlhiV1pWcExRSmtBYmJfcjFjbVk0NndReDZXNzdWSkgxZzlpX3dSUEw1WQ?oc=5",
         "hits": 0
       },
       {
@@ -123,7 +123,7 @@
       }
     ],
     "domain": "vehicles_ev",
-    "generated_at": "2026-12-15",
+    "generated_at": "2026-12-16",
     "l1_ref": "整车及交通工具"
   }
 }

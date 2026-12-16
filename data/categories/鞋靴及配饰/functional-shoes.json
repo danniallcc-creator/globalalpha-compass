@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "功能鞋：海外社媒「shoe must have」增速 245%，搜索端「footwear b2b export」热度上行，US Amazon BSR Top-12，Jakarta Globe关注「US Leads Demand as Indonesia's Leather...」。",
+    "trend_summary": "功能鞋：海外社媒「shoe #fyp」增速 256%，搜索端「sneaker wholesale supplier」热度上行，US Amazon BSR Top-12，World Footwear关注「Brazilian footwear exports fall by...」。",
     "product_profile": {
       "外观": "Chunky 厚底 / 复古德训 / 飞织鞋面",
       "成分": "EVA 中底 / TPU 支撑片 / 再生橡胶大底 / 飞织 PET",
@@ -50,52 +50,45 @@
       "欧盟 REACH 法规限制有害化学物 → 驱动 功能鞋 供应链合规升级",
       "欧盟 CE 标志强制准入 → 功能鞋 出口需通过合规认证",
       "欧亚 EAC (CU TR) 认证 → 俄罗斯/中亚 5 国 功能鞋 通关",
-      "海外社媒「shoe must have」增速 245% 领跑 → 功能鞋社媒种草热度爆发"
+      "海外社媒「shoe #fyp」增速 256% 领跑 → 功能鞋社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "instagram",
-        "kw": "shoe must have",
-        "growth": 245.0,
-        "vol": "647K",
+        "platform": "tiktok",
+        "kw": "shoe #fyp",
+        "growth": 255.5,
+        "vol": "318K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "x",
+        "kw": "sneaker supply chain",
+        "growth": 252.5,
+        "vol": "794K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "youtube",
-        "kw": "shoe factory tour",
-        "growth": 235.0,
-        "vol": "674K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "instagram",
-        "kw": "footwear new arrival",
-        "growth": 232.5,
-        "vol": "548K",
-        "hits": 0
-      },
-      {
-        "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "footwear b2b export",
-        "growth": 217.0,
+        "kw": "footwear unboxing",
+        "growth": 249.0,
+        "vol": "644K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "sneaker wholesale supplier",
-        "growth": 152.5,
+        "growth": 202.5,
         "hits": 0
       },
       {
-        "dim": "媒体",
-        "title": "US Leads Demand as Indonesia's Leather and Footwear Exports Hit $7.22 Billion - Jakarta Globe",
-        "source": "Jakarta Globe",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR2xoYTZzUFplLXI0QVJZVURJa09qYmZwc0VMU1AtUmxNNjhXN2x4T2IyUUNpV2VEaXYxb0RzUlo3T1h1MnV3bnhTcmFwV3ZVWGM3V0xsbnBEUGxWNFByTk5sRGdpdGJmRnNNTC1ZQ0U5YmpuUTRBb09YclNUNmpteHAzUk51dFhRcEV5WXY4V3htSmhfSWdVZWI3SkJaWmtUOU5CM3V3ZGVfdU0?oc=5",
+        "dim": "搜索",
+        "source": "Google Trends",
+        "kw": "shoe market 2026",
+        "growth": 124.5,
         "hits": 0
       },
       {
@@ -103,6 +96,13 @@
         "title": "Brazilian footwear exports fall by 13.5% in the first ten months of 2026 - World Footwear",
         "source": "World Footwear",
         "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY1ljV1hlSF9VQlVOckNacDREcUlqM01SRjFPb0N3WTZYUTVoTTQ2R2E5UFZINkh2X1NBOG54dGxxaXZOY1pFRTY1NnFhblMyTlRUUzVONm91V2FhUzNHR21YeW5CZWVDQWtCcXFmMTZhZThmc3JkREVyenN4Nk05S3pHUFNaaVBkQXd4UjQ2WGt6T2FSNmRGSkZUYU9XVHlESXJlSkY3ckVXdGd0d0d4dy1GQUhqaVk?oc=5",
+        "hits": 0
+      },
+      {
+        "dim": "媒体",
+        "title": "US Leads Demand as Indonesia's Leather and Footwear Exports Hit $7.22 Billion - Jakarta Globe",
+        "source": "Jakarta Globe",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR2xoYTZzUFplLXI0QVJZVURJa09qYmZwc0VMU1AtUmxNNjhXN2x4T2IyUUNpV2VEaXYxb0RzUlo3T1h1MnV3bnhTcmFwV3ZVWGM3V0xsbnBEUGxWNFByTk5sRGdpdGJmRnNNTC1ZQ0U5YmpuUTRBb09YclNUNmpteHAzUk51dFhRcEV5WXY4V3htSmhfSWdVZWI3SkJaWmtUOU5CM3V3ZGVfdU0?oc=5",
         "hits": 0
       },
       {
@@ -125,7 +125,7 @@
       }
     ],
     "domain": "footwear",
-    "generated_at": "2026-12-15",
+    "generated_at": "2026-12-16",
     "l1_ref": "鞋靴及配饰"
   }
 }

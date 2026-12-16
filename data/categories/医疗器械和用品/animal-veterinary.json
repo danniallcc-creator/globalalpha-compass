@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "兽用医疗产品：海外社媒「medical device breaking」增速 248%，搜索端「healthcare equipment b2b export」热度上行，US Amazon BSR Top-12，Sandler, Travis & Rosenberg, P.A.关注「IPR News: Footwear, Medical Devices,...」。",
+    "trend_summary": "兽用医疗产品：海外社媒「medical device tutorial」增速 248%，搜索端「medical device market 2026」热度上行，US Amazon BSR Top-12，CNBC关注「Medical Devices market poised for...」。",
     "product_profile": {
       "外观": "医疗级白色 / 抗菌涂层 / 人体工学",
       "成分": "医用级 316L 不锈钢 / PEEK / 医用硅胶 / 钛合金",
@@ -50,59 +50,59 @@
       "欧盟 CE 标志强制准入 → 兽用医疗产品 出口需通过合规认证",
       "美国 FDA 注册要求 → 兽用医疗产品 进入北美市场必备门槛",
       "ISO 13485 医疗器械质量体系 → 兽用医疗产品 全球市场准入",
-      "海外社媒「medical device breaking」增速 248% 领跑 → 兽用医疗产品社媒种草热度爆发"
+      "海外社媒「medical device tutorial」增速 248% 领跑 → 兽用医疗产品社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "x",
-        "kw": "medical device breaking",
+        "platform": "youtube",
+        "kw": "medical device tutorial",
         "growth": 248.5,
-        "vol": "572K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "google",
-        "kw": "healthcare equipment b2b export",
-        "growth": 243.0,
-        "vol": "577K",
+        "vol": "130K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "tiktok",
-        "kw": "medical device must try",
+        "kw": "medical device tiktok made me buy",
         "growth": 240.5,
-        "vol": "249K",
+        "vol": "166K",
         "hits": 0
       },
       {
-        "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "healthcare equipment b2b export",
-        "growth": 240.0,
+        "dim": "海外社媒",
+        "platform": "youtube",
+        "kw": "healthcare equipment unboxing",
+        "growth": 234.0,
+        "vol": "454K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "medical device market 2026",
-        "growth": 136.5,
+        "growth": 159.5,
+        "hits": 0
+      },
+      {
+        "dim": "搜索",
+        "source": "Google Trends",
+        "kw": "healthcare equipment b2b export",
+        "growth": 142.0,
         "hits": 0
       },
       {
         "dim": "媒体",
-        "title": "IPR News: Footwear, Medical Devices, Streaming Devices, Transformers, DRAMs - Sandler, Travis & Rosenberg, P.A.",
-        "source": "Sandler, Travis & Rosenberg, P.A.",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNd09YOThFdzRJZnNnNTZmWENEUnpzTWt0SEEtdkhyQzhmMHlNS1RGeUZ0UGxta2NBRDBpQUtDNjJKODJrWVJGdVRWSGVJU2JlcWJSUU5paHJlWlFlNDN4b2lYbFdpTUtqdVhyRElxS2pQU3VFR19GTUI0TDJnalpSbXFBYV9QSHBWcnpGMk9RT2xKX2ExYWRFOUNGVGw2Zzdad21IRk4zQkhDUnF5MXZPWFlORFhnMTZXQWFmNG45VTc0SGtFbW91S1gyRVdVNFFPbm5xTERYbWs0UQ?oc=5",
+        "title": "Medical Devices market poised for growth amid global supply chain shifts",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/markets/medical-devices-2026",
         "hits": 0
       },
       {
         "dim": "媒体",
-        "title": "Thailand opening markets wider to U.S. to secure trade deal - Farm Progress",
-        "source": "Farm Progress",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcGI3WUpSVEJLUXRkN3VFcC1SWXJILWc3empXaEhtcmNoVzE0WEE4b2h0dS1HRzVFcmR0ck9UMVUxb1RLSzNIRG1qOW1RRGpVVGY2Si1QeDRLaW1lNVRfS3lpd3Z1cmpIQlF4d1lHSlczUWhPWDJXUWlNM3k4YVVIdmFxMTBIdXR3Rm11eHR1ek4yQU5DMkVZcVVZV1dEaGpi?oc=5",
+        "title": "Analysts: medical devices sector to expand 8-12% in 2026 driven by emerging markets",
+        "source": "BLOOMBERG",
+        "url": "https://www.bloomberg.com/markets/medical-devices-2026",
         "hits": 0
       },
       {
@@ -125,7 +125,7 @@
       }
     ],
     "domain": "medical_devices",
-    "generated_at": "2026-12-15",
+    "generated_at": "2026-12-16",
     "l1_ref": "医疗器械和用品"
   }
 }

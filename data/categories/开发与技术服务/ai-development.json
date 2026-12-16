@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "AI开发：海外社媒「software outsourcing factory tour」增速 240%，搜索端「tech service market 2026」热度上行，US Amazon BSR Top-12，Yahoo Finance关注「EU to Launch Tariff, Export Curb Plan...」。",
+    "trend_summary": "AI开发：海外社媒「software outsourcing market alert」增速 250%，搜索端「software outsourcing b2b export」热度上行，US Amazon BSR Top-12，Sandler, Travis & Rosenberg, P.A.关注「New Export Controls on Quantum and...」。",
     "product_profile": {
       "外观": "根据目标市场偏好定制（简约/工业风/彩色）",
       "成分": "符合目标市场合规要求（REACH/RoHS/FDA 等）",
@@ -48,45 +48,52 @@
     },
     "reasons": [
       "欧盟 CE 标志强制准入 → AI开发 出口需通过合规认证",
-      "海外社媒「software outsourcing factory tour」增速 240% 领跑 → AI开发社媒种草热度爆发"
+      "海外社媒「software outsourcing market alert」增速 250% 领跑 → AI开发社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "youtube",
-        "kw": "software outsourcing factory tour",
-        "growth": 240.0,
-        "vol": "202K",
+        "platform": "x",
+        "kw": "software outsourcing market alert",
+        "growth": 250.0,
+        "vol": "375K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "tiktok",
-        "kw": "tech service must try",
-        "growth": 221.5,
-        "vol": "792K",
+        "kw": "tech service tiktok made me buy",
+        "growth": 241.5,
+        "vol": "354K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
-        "platform": "x",
-        "kw": "tech service analyst",
-        "growth": 198.5,
-        "vol": "501K",
+        "platform": "youtube",
+        "kw": "software outsourcing unboxing",
+        "growth": 227.0,
+        "vol": "14K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
-        "kw": "tech service market 2026",
-        "growth": 138.5,
+        "kw": "software outsourcing b2b export",
+        "growth": 93.0,
         "hits": 0
       },
       {
         "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "tech service wholesale supplier",
-        "growth": 129.5,
+        "source": "Linkedin",
+        "kw": "tech services digital transformation",
+        "growth": 90,
+        "hits": 0
+      },
+      {
+        "dim": "媒体",
+        "title": "New Export Controls on Quantum and Semiconductor Technologies - Sandler, Travis & Rosenberg, P.A.",
+        "source": "Sandler, Travis & Rosenberg, P.A.",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUG5ORjUycGl3VF9ENWduclBEZWJNY1JtY0RkNzRpME9vTHljX3YwT0FpdEtSb01mTjZyRHFjX3ZCUFBlczRzT2lKeHNUVm91RmlXMHhCaFV4Q2hzM0JJYXhMbUFYX1dyZlFGWkVfUi16UzhRT3c1VWhRaXF0Qnd5QzZuUDQ4RzJ2b3VPR2oxdHJFZm5oMmlTNUtKYUFaeVhFdDdPeENtNk5HR1R3YnB2eWZxX2dkLU1PVzVfTmJ3cGJfMlhob01RX0x1N3ppZw?oc=5",
         "hits": 0
       },
       {
@@ -94,13 +101,6 @@
         "title": "EU to Launch Tariff, Export Curb Plan to Break China Dependence - Yahoo Finance",
         "source": "Yahoo Finance",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWHhKSnU5TzYtNzAtb09YSDJZTXUtbVN5NlNCNTNQVXh4LTFWeHJiSHIwcnNDbXpnN1F2cjRFdzFBQ0FHM2w3SzlmbXNuVUhuVjBmcUdLSk9IYlFOT05MZHhTT1c0WTE3Y1RnWjZ6azladFI0T3Q0QmtDczJFS3JWYl9mbEpnT1hxRUFTcFpZazNhYWZDQzNJRg?oc=5",
-        "hits": 0
-      },
-      {
-        "dim": "媒体",
-        "title": "What’s happening this week in economics? - Deloitte",
-        "source": "Deloitte",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcV9VYnV0R0RPcWN0d2g1SHJIVlNmaVA1TV9nXzRKdVlFcWtSMjQ1T1B0djE4dDNRanZvSVFGX0ZBNUd6cnZkVnAtenFuMnFzdU9zYzg5cFdkTVRxU1F5YVVXVFhVWGdhd2RsTDBkNS1Xcm9ub1FnMFp5NnB3WVBYa3JJa1FVbG5IT0ZRRHphTUhtNThkenVJS1ZrdWNDdw?oc=5",
         "hits": 0
       },
       {
@@ -123,7 +123,7 @@
       }
     ],
     "domain": "generic",
-    "generated_at": "2026-12-15",
+    "generated_at": "2026-12-16",
     "l1_ref": "开发与技术服务"
   }
 }

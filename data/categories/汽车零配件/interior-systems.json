@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "内饰配件系统：海外社媒「auto parts market 2026」增速 248%，搜索端「auto parts market 2026」热度上行，US Amazon BSR Top-12，Reuters关注「India says US trade deal will benefit...」。",
+    "trend_summary": "内饰配件系统：海外社媒「auto parts industry news」增速 252%，搜索端「auto parts b2b export」热度上行，US Amazon BSR Top-12，Mexico Business News关注「Mexico-US Exports Rise 22.6% Despite...」。",
     "product_profile": {
       "外观": "根据目标市场偏好定制（简约/工业风/彩色）",
       "成分": "符合目标市场合规要求（REACH/RoHS/FDA 等）",
@@ -48,52 +48,52 @@
     },
     "reasons": [
       "欧盟 CE 标志强制准入 → 内饰配件系统 出口需通过合规认证",
-      "海外社媒「auto parts market 2026」增速 248% 领跑 → 内饰配件系统社媒种草热度爆发"
+      "海外社媒「auto parts industry news」增速 252% 领跑 → 内饰配件系统社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
+        "platform": "x",
+        "kw": "auto parts industry news",
+        "growth": 252.0,
+        "vol": "72K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "x",
+        "kw": "auto parts market alert",
+        "growth": 245.0,
+        "vol": "315K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
         "platform": "google",
-        "kw": "auto parts market 2026",
-        "growth": 248.5,
-        "vol": "372K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "tiktok",
-        "kw": "auto parts trending now",
-        "growth": 247.0,
-        "vol": "636K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "instagram",
-        "kw": "auto parts viral",
-        "growth": 246.5,
-        "vol": "129K",
+        "kw": "auto parts b2b export",
+        "growth": 232.0,
+        "vol": "126K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
-        "kw": "auto parts market 2026",
-        "growth": 245.5,
+        "kw": "auto parts b2b export",
+        "growth": 229.0,
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "auto parts wholesale supplier",
-        "growth": 127.5,
+        "growth": 216.5,
         "hits": 0
       },
       {
         "dim": "媒体",
-        "title": "India says US trade deal will benefit textiles, drugs, farm exports - Reuters",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYTdaaUxLZ2tGbTh0VWotb0lweEpJSEFiSFpsZlNZT3FVNmFpSmZlbkJuNUR1WjZtUzgwemYtd3JydmxBYTZ1aWJ5SlJHa3JnQWRGLTBXa09tQ3FzUVU0YzZFaTRXVTFyRnR6TTdJNmpMaE03Q0tPdC1fTkEtd0F1dWdaMnMzR2ZBS0t4TC1xWmItdE12b0ZORGRwMjZtNFZLX2g5cTZ5WG9oT0VOTUc1NnlDcw?oc=5",
+        "title": "Mexico-US Exports Rise 22.6% Despite Higher US Tariffs - Mexico Business News",
+        "source": "Mexico Business News",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUmM4dFI5ckhmYjAwZW9yOXA2YU9jZ0JFbGtoWDg5Y19mN1hYeVVKVk91NUR2N21JaFl0OGlHRXJLaWpnTHM4UW1ucEdWWEZva256ZVhyTGV0Skc1eEdmUDhSWVpQcDliQkctaWgzNHVpQzVQc0RoZkdFZU8zR1ZHeURZVDQwM3NKSEhiVDNuZ2NMNkN3TVRaWm15Wlhrb040SFdmN2lsbGRZZw?oc=5",
         "hits": 0
       },
       {
@@ -123,7 +123,7 @@
       }
     ],
     "domain": "generic",
-    "generated_at": "2026-12-15",
+    "generated_at": "2026-12-16",
     "l1_ref": "汽车零配件"
   }
 }
