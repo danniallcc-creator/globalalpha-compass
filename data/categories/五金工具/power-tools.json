@@ -35,9 +35,10 @@
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 91,
+      "interest_score": 61,
       "trend_direction": "up",
-      "source": "deterministic_fallback",
+      "related_topics": [],
+      "source": "google_suggest_api",
       "fetched_at": "2026-12-16"
     }
   },
@@ -56,23 +57,23 @@
   "news_sentiment": {
     "article_count": 5,
     "sentiment": {
-      "overall": "positive",
-      "positive_pct": 60.0,
+      "overall": "neutral",
+      "positive_pct": 40.0,
       "negative_pct": 0.0,
-      "neutral_pct": 40.0,
+      "neutral_pct": 60.0,
       "articles_analyzed": 5
     },
     "top_headlines": [
+      "Wholesale Electricity and Natural Gas Markets data - U.S. Energy Information Administration (EIA) (.",
       "US trade gap in goods balloons to nearly $150B as demand for AI equipment booms - New York Post",
       "Home Depot Valuation Looks Expensive: Opportunity or Warning Sign? - TradingView",
       "Japan seeks comment by Dec 24 on how carbon costs enter baseload power price caps - Tokyo Brief",
-      "Heavy Duty Reciprocating Saw Market To 2035: Construction Demand Supports Growth - News and Statisti",
-      "Brushless Angle Grinder Market Forecast to 2035: Cordless Platform Adoption and DIY Premiumization D"
+      "Heavy Duty Reciprocating Saw Market To 2035: Construction Demand Supports Growth - News and Statisti"
     ],
     "source_urls": [
+      "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zS1FuMU5pRDNyRFJ0T3RUOWNlaTM4ZC1nbDdYVlVVMzFERWpzRHpTZWlWNEgzazRvTWNVRnpUd0lvS19TVkcxcW10c1lpajY5aUNyQg?oc=5",
       "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeHFPUm1xbDNtUUVqX01OcnBHMnozTC15SVc3dmxrNXQ5R0hORXN1QU1PVnBhSlZKaTNRSHFVQjVUaEhSYzVEYVY1RE1XTzNxZDMtU0VTSU9lZWJXbkFPdHk0OEVrNjlnaEpEYTc3MVV6bTJYVG5GdE42LWNvMFVCOTNUUG9UYmp0eUs5NHNiT0ZHTmRnRG5mcnJ4N1ZmZ3o2ZTdZTGtMYUJKVzRvdjgwMjgtZUpMR2E1TWc?oc=5",
-      "https://news.google.com/rss/articles/CBMivAFBVV95cUxORmlfNG42eXpBd0RNd256aWFlUl9HMm5tM0QxUEpXT3BDbjY2UmU1WHRrOE5yQjRYQVd6TlJTOWlLM1BfcGY1Z1VtZVRyTktUWG5YSnZRMm5OQlcxTmIzWUo5QmRETkd2M185UGh6UFg4eE9DYlRsNldnNVRESkhZVHJnc0xSTGY3YnRTQWtXNGw4Y2Fyd2dnWUlOSkFnMWJXTUtiVWVweE9xY0JlNmwwTS1JSEwwTFZUWVlBUA?oc=5",
-      "https://news.google.com/rss/articles/CBMijAFBVV95cUxQd2k4aGxKQTBuQTFkWXhmVmY5VmRsbEU3QnJfa1g0SFY5UEQ2MFl3V0hRck4zaFJhUktXQngyVndZN0ItYlFIMDFGSk9fd3NGellHSVZWNHVxZWdmUGdvcW9tcDJiZFRwSHZBVTd0em5YSU01TEZCLXVuMDltRmUyQkV1dUJzcV9jSnpoaQ?oc=5"
+      "https://news.google.com/rss/articles/CBMivAFBVV95cUxORmlfNG42eXpBd0RNd256aWFlUl9HMm5tM0QxUEpXT3BDbjY2UmU1WHRrOE5yQjRYQVd6TlJTOWlLM1BfcGY1Z1VtZVRyTktUWG5YSnZRMm5OQlcxTmIzWUo5QmRETkd2M185UGh6UFg4eE9DYlRsNldnNVRESkhZVHJnc0xSTGY3YnRTQWtXNGw4Y2Fyd2dnWUlOSkFnMWJXTUtiVWVweE9xY0JlNmwwTS1JSEwwTFZUWVlBUA?oc=5"
     ],
     "fetched_at": "2026-12-16"
   },
@@ -96,54 +97,54 @@
         "platform": "YouTube",
         "trending_keywords": [
           {
-            "keyword": "school closings",
-            "volume": "5000+",
-            "growth": 58.3
+            "keyword": "nba expansion",
+            "volume": "1000+",
+            "growth": 114.1
           },
           {
-            "keyword": "bailapudi yeswanth",
-            "volume": "200+",
-            "growth": 115.2
-          },
-          {
-            "keyword": "ub football",
-            "volume": "5000+",
-            "growth": -12.5
-          },
-          {
-            "keyword": "vendula valdmannova",
-            "volume": "200+",
-            "growth": 126.8
-          },
-          {
-            "keyword": "wa",
-            "volume": "2000+",
-            "growth": 2.3
-          },
-          {
-            "keyword": "delays and closings",
-            "volume": "500+",
-            "growth": 123.8
-          },
-          {
-            "keyword": "housing market",
+            "keyword": "jensen huang nvidia stock",
             "volume": "10000+",
-            "growth": 52.1
+            "growth": 30.1
           },
           {
-            "keyword": "the walking dead: dead city",
-            "volume": "200+",
-            "growth": 33.8
+            "keyword": "ben sauls",
+            "volume": "2000+",
+            "growth": 0.9
           },
           {
-            "keyword": "wkyt",
-            "volume": "200+",
-            "growth": 70.1
+            "keyword": "sex pistols",
+            "volume": "500+",
+            "growth": 25.3
           },
           {
-            "keyword": "react",
+            "keyword": "palmer luckey",
             "volume": "200+",
-            "growth": 11.8
+            "growth": 46.0
+          },
+          {
+            "keyword": "valencia fc",
+            "volume": "200+",
+            "growth": 59.5
+          },
+          {
+            "keyword": "kaia gerber",
+            "volume": "1000+",
+            "growth": 14.4
+          },
+          {
+            "keyword": "justin reid",
+            "volume": "500+",
+            "growth": 107.8
+          },
+          {
+            "keyword": "lenore lindsey",
+            "volume": "200+",
+            "growth": -12.1
+          },
+          {
+            "keyword": "sporting vs atletico cp",
+            "volume": "1000+",
+            "growth": 13.8
           }
         ],
         "business_opportunity": "YouTube平台\"Power Tools\"相关搜索趋势上升，跨境电商卖家可关注该品类的选品和营销布局机会",
@@ -194,17 +195,17 @@
         "trending_keywords": [
           {
             "keyword": "#ToolTok",
-            "volume": "44B views",
+            "volume": "54B views",
             "growth": 60.1
           },
           {
             "keyword": "#DIYProjects",
-            "volume": "19B views",
+            "volume": "26B views",
             "growth": 42.5
           },
           {
             "keyword": "#WorkshopSetup",
-            "volume": "7B views",
+            "volume": "34B views",
             "growth": 80.5
           }
         ],
@@ -215,18 +216,6 @@
   },
   "policy_updates": {
     "articles": [
-      {
-        "title": "HTSUS Changes for 2028 Advance - Sandler, Travis & Rosenberg, P.A.",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOcnVJWUhBZkVvV2dZTVotUkRERUNidVJsTklSelNMaWRxbWZkR3lIRjFXUVMyMDZVTzRiUHNVbXkxV2F3RGJrVmFKZWVDX0M5c29sdlE0SDdiVG9RRDlrTjNfMS1Gc1dCR0k1eC1rQWM0SzJYV3d2TzZHTWM5SHcxYUVreXlIRlFubDVlMUNPTnlRUVM4SWZnbW0xbUJ0eHpha2c3MA?oc=5\" target=\"_blank\">HTSUS",
-        "country": "US",
-        "policy_type": "compliance",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcnVJWUhBZkVvV2dZTVotUkRERUNidVJsTklSelNMaWRxbWZkR3lIRjFXUVMyMDZVTzRiUHNVbXkxV2F3RGJrVmFKZWVDX0M5c29sdlE0SDdiVG9RRDlrTjNfMS1Gc1dCR0k1eC1rQWM0SzJYV3d2TzZHTWM5SHcxYUVreXlIRlFubDVlMUNPTnlRUVM4SWZnbW0xbUJ0eHpha2c3MA?oc=5",
-        "published": "Wed, 09 Dec 2026",
-        "source": "Sandler, Travis & Rosenberg, P.A."
-      },
       {
         "title": "China’s WTO quarter-century: the exception has become the rule - Lowy Institute",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUmMtOHY0QUVTSHh1S2RfbXMwV2tYUEt6N0FnaFlOR2pPM0tKOG9RaTluQWNEdkk5MjdmTjZsb09IbTN1MmJDUXZpWEhTY0tjcm1lTWpmVFFVRF90U2xCOHBMRDBOUzRXQzF4Sy1ablA3VVJoV0RaVDB0UjlLbzd1NVA4NkpLZDNaMGIwNjNIUXIxWTV1WDJ4MThkS0kzVjFVa0dWSS1TNHVHeVU?oc=5\" target=\"_bla",
@@ -276,18 +265,6 @@
         "source": "The Library of Economics and Liberty"
       },
       {
-        "title": "Don’t overlook the role of religion in great-power competition - Atlantic Council",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUjQ2NGhDRXZPTk1uVEN4QW9zYzJGbnE4UTNCU09DckFKYXM2eGh6MXhwdWN6N25ZRG1iVWtnYUpIUDFxMlBGVUx0RWhRX2tUQmMtMXBtWUlaV2d1UklzZGV3ZmxzSlJBYWVmcldyVU1taU1qcUhoQmRaeGotY1RrUnRBV2pfUTE0MDh3SWVUWjVUMWxJMUNUS3BvNTk1VTMzakQtaUdPTjU?oc=5\" target=\"_blank\">",
-        "country": "US",
-        "policy_type": "compliance",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "direct",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUjQ2NGhDRXZPTk1uVEN4QW9zYzJGbnE4UTNCU09DckFKYXM2eGh6MXhwdWN6N25ZRG1iVWtnYUpIUDFxMlBGVUx0RWhRX2tUQmMtMXBtWUlaV2d1UklzZGV3ZmxzSlJBYWVmcldyVU1taU1qcUhoQmRaeGotY1RrUnRBV2pfUTE0MDh3SWVUWjVUMWxJMUNUS3BvNTk1VTMzakQtaUdPTjU?oc=5",
-        "published": "Thu, 10 Dec 2026",
-        "source": "Atlantic Council"
-      },
-      {
         "title": "Customs brokers ask court to pause US crackdown on foreign importers - FreightWaves",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOZkVBN2Q2WmNwLWhKWnBQU3hNdEpZZFk4QmFrWWhXOFZrVGo3MTZmMXBJclBoSVVERzVaUXpzUXZiWUNiVnpSWGhfa3dBdERSTXNYY0RXcHRfRHF4UjctMDNlRFJhOHpwS0E4cHUxYnFkZjBUUFhIWXBXQ1F5R0xXUWRhOFlTNlIyVXducGI0YzFERjRPV2Z3ZG0xVThoM2xsTmEzWA?oc=5\" target=\"_blank\">Custo",
         "country": "US",
@@ -298,18 +275,6 @@
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZkVBN2Q2WmNwLWhKWnBQU3hNdEpZZFk4QmFrWWhXOFZrVGo3MTZmMXBJclBoSVVERzVaUXpzUXZiWUNiVnpSWGhfa3dBdERSTXNYY0RXcHRfRHF4UjctMDNlRFJhOHpwS0E4cHUxYnFkZjBUUFhIWXBXQ1F5R0xXUWRhOFlTNlIyVXducGI0YzFERjRPV2Z3ZG0xVThoM2xsTmEzWA?oc=5",
         "published": "Mon, 14 Dec 2026",
         "source": "FreightWaves"
-      },
-      {
-        "title": "Power and Allies: Keeping America Ahead in the AI Race with China - Advancing American Freedom",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxORWdnamZQdlUxNkxiRDFaM0pSSWRaYTlRLXF3SXpLWGRiUEFKZlpnR2N0RjNSSDdlNF9vRVpwNUxxTnNObU5Ea3lMMzFiYndIRWo1RDd1LTdwOHEtcnVVOXhjOEoxUGtSOWlhbkhXTHhKNUJjY2RSdDRyVWhDZ1MxUFJvdm81T1hGekctV1JaOGtqdXhvZFJ4TDB4NFpTUnVVbmQwUGl5VFVkUUE?oc=5\" target=\"_bla",
-        "country": "US",
-        "policy_type": "compliance",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "direct",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORWdnamZQdlUxNkxiRDFaM0pSSWRaYTlRLXF3SXpLWGRiUEFKZlpnR2N0RjNSSDdlNF9vRVpwNUxxTnNObU5Ea3lMMzFiYndIRWo1RDd1LTdwOHEtcnVVOXhjOEoxUGtSOWlhbkhXTHhKNUJjY2RSdDRyVWhDZ1MxUFJvdm81T1hGekctV1JaOGtqdXhvZFJ4TDB4NFpTUnVVbmQwUGl5VFVkUUE?oc=5",
-        "published": "Fri, 11 Dec 2026",
-        "source": "Advancing American Freedom"
       },
       {
         "title": "Antitrust in Reverse: Nicaragua Abolishes Its Competition Regime - Wolters Kluwer",
@@ -324,6 +289,18 @@
         "source": "Wolters Kluwer"
       },
       {
+        "title": "Power and Allies: Keeping America Ahead in the AI Race with China - Advancing American Freedom",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxORWdnamZQdlUxNkxiRDFaM0pSSWRaYTlRLXF3SXpLWGRiUEFKZlpnR2N0RjNSSDdlNF9vRVpwNUxxTnNObU5Ea3lMMzFiYndIRWo1RDd1LTdwOHEtcnVVOXhjOEoxUGtSOWlhbkhXTHhKNUJjY2RSdDRyVWhDZ1MxUFJvdm81T1hGekctV1JaOGtqdXhvZFJ4TDB4NFpTUnVVbmQwUGl5VFVkUUE?oc=5\" target=\"_bla",
+        "country": "US",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "direct",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORWdnamZQdlUxNkxiRDFaM0pSSWRaYTlRLXF3SXpLWGRiUEFKZlpnR2N0RjNSSDdlNF9vRVpwNUxxTnNObU5Ea3lMMzFiYndIRWo1RDd1LTdwOHEtcnVVOXhjOEoxUGtSOWlhbkhXTHhKNUJjY2RSdDRyVWhDZ1MxUFJvdm81T1hGekctV1JaOGtqdXhvZFJ4TDB4NFpTUnVVbmQwUGl5VFVkUUE?oc=5",
+        "published": "Fri, 11 Dec 2026",
+        "source": "Advancing American Freedom"
+      },
+      {
         "title": "EU-China Relations After the 2024 European Elections: A Timeline - China Briefing",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQWHZOcGl1U24wVWpZdjNyTlFHVTdUNFFSOXBMVUI2clNsSzNMMmFUeFRtRmk4WXZjMDZXT1Y2eFBrMGh1QUU4M3p5eDh3VkxhUS1sbTIyOGE4WG9IOFBMRFpMOWI2Z3pWQUNTZWZkWmwtSEZsRUVtcUdad2RrLXduMXdHQ2trci1OQ3cxdE9Na3BBNV9rRVh0alZVdU42d0VVV0E?oc=5\" target=\"_blank\">EU-China",
         "country": "US",
@@ -334,9 +311,40 @@
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWHZOcGl1U24wVWpZdjNyTlFHVTdUNFFSOXBMVUI2clNsSzNMMmFUeFRtRmk4WXZjMDZXT1Y2eFBrMGh1QUU4M3p5eDh3VkxhUS1sbTIyOGE4WG9IOFBMRFpMOWI2Z3pWQUNTZWZkWmwtSEZsRUVtcUdad2RrLXduMXdHQ2trci1OQ3cxdE9Na3BBNV9rRVh0alZVdU42d0VVV0E?oc=5",
         "published": "Thu, 10 Dec 2026",
         "source": "China Briefing"
+      },
+      {
+        "title": "Democrats Will Soon Reclaim Control of Congress, While President Donald Trump Holds Veto Power. History Says This Is How",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAJBVV95cUxOUVMwS1VPTmdaLXpZQ1RFbjJ1ZHVERkM1eHVOVjVlMnNRUVZ6U3g3N3Z1bGYxa2FFTGNmd0tIeFBhMzlMWWtmWEJqYXFLN1ZnX3MxRGdVRmJnOGhmUHcwajBWdVl6WFZVRW13aGMwNi0zQnNrUWk2NVZyZDU0VVVoVERETER5VTNOa0g0dXJuak9IRlBiN2VMUTdqODNSUUVlYmpIaXMzMUNReVRPYkxyVUgtb1B4MVF3NG",
+        "country": "US",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "direct",
+        "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOUVMwS1VPTmdaLXpZQ1RFbjJ1ZHVERkM1eHVOVjVlMnNRUVZ6U3g3N3Z1bGYxa2FFTGNmd0tIeFBhMzlMWWtmWEJqYXFLN1ZnX3MxRGdVRmJnOGhmUHcwajBWdVl6WFZVRW13aGMwNi0zQnNrUWk2NVZyZDU0VVVoVERETER5VTNOa0g0dXJuak9IRlBiN2VMUTdqODNSUUVlYmpIaXMzMUNReVRPYkxyVUgtb1B4MVF3NGJjMld0em9nM2xoM1Y4RGJlbEFhcXp4WmpoYVVRYTM2SURUZ0tmdDY1MXkyS25xVXJjNjhUenVJdDlVSEc3ekNCb1hFRjdUSjFxQnZVWFFWMGJtazdLc0h2V0dQTm5McXRCTWtuTmhsczluSC1HVEdCN3B1RUJO?oc=5",
+        "published": "Tue, 15 Dec 2026",
+        "source": "The Motley Fool"
+      },
+      {
+        "title": "Military mobility: Council and Parliament strike a deal on fast-tracking the movement of troops and equipment across Eur",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgJBVV95cUxORG5zS3JyN2JHNWd6WW45bENyakdkLTZHTVU0VnVGYnREZDBnaXpldGhNLWFIT1R2M3JZaTd2X3Q2QUV4V200ZmZPdkRwZFBLQ1pKWExvckFvOHprc2sxSjgtZ2pHa3JDU2RFYkNSbi1McGczaXVEYkVYdlljZ0E1Q3VIZTN4STA1Y2U3TE1wZjFQLVB2eDUwSWlTNzRCV0N0MnRhcDVjWkNOOFhudTZxZURKRFNxdkZtel",
+        "country": "EU",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxORG5zS3JyN2JHNWd6WW45bENyakdkLTZHTVU0VnVGYnREZDBnaXpldGhNLWFIT1R2M3JZaTd2X3Q2QUV4V200ZmZPdkRwZFBLQ1pKWExvckFvOHprc2sxSjgtZ2pHa3JDU2RFYkNSbi1McGczaXVEYkVYdlljZ0E1Q3VIZTN4STA1Y2U3TE1wZjFQLVB2eDUwSWlTNzRCV0N0MnRhcDVjWkNOOFhudTZxZURKRFNxdkZtellXOTdrV25OMjdRZmdzZk1VQm9zajU5Vy1odHhoZFJlc0ZxV2hQb18tWU9MVllVOFJZRHhaZjJObzNmYmFBZ2ZKNjdSd29rS05qSGk3SlB2VmVkcnQ4SVBZZElwMU8yYlE?oc=5",
+        "published": "Thu, 10 Dec 2026",
+        "source": "Council, European Union"
       }
     ],
     "country_summary": {
+      "CN": {
+        "trend": "neutral",
+        "key_policies": [
+          "compliance"
+        ],
+        "impact": "neutral"
+      },
       "US": {
         "trend": "neutral",
         "key_policies": [
@@ -345,14 +353,14 @@
         ],
         "impact": "neutral"
       },
-      "CN": {
+      "Unknown": {
         "trend": "neutral",
         "key_policies": [
           "compliance"
         ],
         "impact": "neutral"
       },
-      "Unknown": {
+      "EU": {
         "trend": "neutral",
         "key_policies": [
           "compliance"
