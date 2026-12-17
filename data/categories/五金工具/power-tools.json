@@ -35,9 +35,10 @@
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 75,
+      "interest_score": 95,
       "trend_direction": "stable",
-      "source": "deterministic_fallback",
+      "related_topics": [],
+      "source": "google_suggest_api",
       "fetched_at": "2026-12-17"
     }
   },
@@ -57,9 +58,9 @@
     "article_count": 5,
     "sentiment": {
       "overall": "neutral",
-      "positive_pct": 40.0,
+      "positive_pct": 20.0,
       "negative_pct": 0.0,
-      "neutral_pct": 60.0,
+      "neutral_pct": 80.0,
       "articles_analyzed": 5
     },
     "top_headlines": [
@@ -67,7 +68,7 @@
       "US trade gap in goods balloons to nearly $150B as demand for AI equipment booms - New York Post",
       "Home Depot Valuation Looks Expensive: Opportunity or Warning Sign? - TradingView",
       "Japan seeks comment by Dec 24 on how carbon costs enter baseload power price caps - Tokyo Brief",
-      "Heavy Duty Reciprocating Saw Market To 2035: Construction Demand Supports Growth - News and Statisti"
+      "Cordless Power Tools Market in South Korea: Size, Trends and Forecast to 2035 - IndexBox"
     ],
     "source_urls": [
       "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zS1FuMU5pRDNyRFJ0T3RUOWNlaTM4ZC1nbDdYVlVVMzFERWpzRHpTZWlWNEgzazRvTWNVRnpUd0lvS19TVkcxcW10c1lpajY5aUNyQg?oc=5",
@@ -96,54 +97,54 @@
         "platform": "YouTube",
         "trending_keywords": [
           {
-            "keyword": "new braunfels high school",
-            "volume": "200+",
-            "growth": 113.9
-          },
-          {
-            "keyword": "wsl",
+            "keyword": "benfica vs tondela",
             "volume": "500+",
-            "growth": 20.1
+            "growth": 93.7
           },
           {
-            "keyword": "connected vehicle security act 2026",
-            "volume": "500+",
-            "growth": 38.1
-          },
-          {
-            "keyword": "buffalo bills dell pettus signing",
-            "volume": "200+",
-            "growth": 38.4
-          },
-          {
-            "keyword": "bears playoff tickets",
-            "volume": "200+",
-            "growth": 35.8
-          },
-          {
-            "keyword": "camila morrone",
-            "volume": "200+",
-            "growth": -6.5
-          },
-          {
-            "keyword": "senator cramer",
-            "volume": "200+",
-            "growth": -4.4
-          },
-          {
-            "keyword": "senator moreno",
+            "keyword": "anthropic conjectures",
             "volume": "1000+",
-            "growth": 122.5
+            "growth": 100.5
           },
           {
-            "keyword": "south park",
-            "volume": "1000+",
-            "growth": 36.7
-          },
-          {
-            "keyword": "blunt rochester",
+            "keyword": "ajax",
             "volume": "500+",
-            "growth": 129.4
+            "growth": 92.7
+          },
+          {
+            "keyword": "meghan harry skip king charles",
+            "volume": "500+",
+            "growth": 1.9
+          },
+          {
+            "keyword": "fort lauderdale airport",
+            "volume": "200+",
+            "growth": 27.5
+          },
+          {
+            "keyword": "fraudulent security clearances scheme charges",
+            "volume": "1000+",
+            "growth": 28.6
+          },
+          {
+            "keyword": "jordan porter",
+            "volume": "500+",
+            "growth": 117.2
+          },
+          {
+            "keyword": "europa conference league",
+            "volume": "500+",
+            "growth": 40.5
+          },
+          {
+            "keyword": "vox machina fifth season preview",
+            "volume": "500+",
+            "growth": 18.0
+          },
+          {
+            "keyword": "khloé kardashian",
+            "volume": "1000+",
+            "growth": -15.9
           }
         ],
         "business_opportunity": "YouTube平台\"Power Tools\"相关搜索趋势上升，跨境电商卖家可关注该品类的选品和营销布局机会",
@@ -194,17 +195,17 @@
         "trending_keywords": [
           {
             "keyword": "#ToolTok",
-            "volume": "36B views",
+            "volume": "9B views",
             "growth": 88.3
           },
           {
             "keyword": "#DIYProjects",
-            "volume": "53B views",
+            "volume": "32B views",
             "growth": 55.2
           },
           {
             "keyword": "#WorkshopSetup",
-            "volume": "38B views",
+            "volume": "11B views",
             "growth": 23.8
           }
         ],

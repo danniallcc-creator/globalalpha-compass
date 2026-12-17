@@ -56,28 +56,40 @@
   "news_sentiment": {
     "article_count": 5,
     "sentiment": {
-      "overall": "neutral",
-      "positive_pct": 40.0,
+      "overall": "positive",
+      "positive_pct": 60.0,
       "negative_pct": 0.0,
-      "neutral_pct": 60.0,
+      "neutral_pct": 40.0,
       "articles_analyzed": 5
     },
     "top_headlines": [
       "Fresh Nopal Prices 2026: Weekly Export Prices - Tridge",
       "Fresh Crab Price: 13.90–62.21 USD/kg (Dec 2026) - Tridge",
+      "Fresh Arugula Price: 3.33–10.50 USD/kg (Dec 2026) - Tridge",
       "Fresh Oyster Price: 2.39–23.68 USD/kg (Dec 2026) - Tridge",
-      "Frozen Sea Bass Price: 3.48 USD/kg (Dec 2026) - Tridge",
-      "Fresh Clam Price: 3.12–5.08 USD/kg (Dec 2026) - Tridge"
+      "Frozen Whole Turkey Suppliers, Trade & Prices — Market Overview 2026 - Tridge"
     ],
     "source_urls": [
       "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Eb25MNDM3aFEtQ1p0YlJqeXRzR3N2QktmV3BoQlROMklnVk9iUzZyU2d2NVpFRFMxak10R1M1dm5PRmRUa3luX0o1U0g4QmNyNUxheWEzeUZfZzV0ZUxN?oc=5",
       "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpUDU5RDZrUUpnbkNyVzhHbEtSQzluRXJXRExDd3UtNGxDWFVRTnZlNThaLWNsaUtCdVI0RExILW9YdmM0ZWdjanJYNU9nS0V3TGYxWlhWSkc1VDF5ZVE?oc=5",
-      "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqS3B0Z1U3Rk1jZk1jekpBYUpHeDBRejc5M3NTSlY0aURrY2tKbXlGZlhuR0lKSm9KNUg1eFNlYTJsS1JfXzNnc2ZzcVlJVjZIaFhiTlFFM2Y4Zy1EZS15SA?oc=5"
+      "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZWE5ZYWVqeEhJeTdoSjBQVW44U3JXN0lUc3lIVDB5TWlhVFlYVVF2QkJpMkRTd1FrblZNdFNkWkhkaGgxc2U3Wnh3bWlqYktjTzdycHlubW9kdjBxWFhNcnBR?oc=5"
     ],
     "fetched_at": "2026-12-17"
   },
   "policy_updates": {
     "articles": [
+      {
+        "title": "Import Restrictions on Polyester Fiber Having Mixed Results, ITC Finds - Sandler, Travis & Rosenberg, P.A.",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVlNvc05fZGI2aVljbWI1emxSZDFSRm1EM0V3VnhzX0JoWkVQTmlhZlYwdndJTkhKZk1UbUd4dURmb2RlWVpPdHFPV1VFbVU2Yi1jUFFIM2ZvM1QwcFZWWDVFRGFndDJ4QkliSmtCN0loQmw2Y0dwZEM5aTdCeDVZMnhUSW9QU3o2RWhrSnVidHRIQ3dPd2V6bEE0VnRkRXdKeWxUZWM3clZCUXd1YWVmTGRQY2JFRUF6dD",
+        "country": "US",
+        "policy_type": "compliance",
+        "impact": "negative",
+        "impact_score": 0.2,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVlNvc05fZGI2aVljbWI1emxSZDFSRm1EM0V3VnhzX0JoWkVQTmlhZlYwdndJTkhKZk1UbUd4dURmb2RlWVpPdHFPV1VFbVU2Yi1jUFFIM2ZvM1QwcFZWWDVFRGFndDJ4QkliSmtCN0loQmw2Y0dwZEM5aTdCeDVZMnhUSW9QU3o2RWhrSnVidHRIQ3dPd2V6bEE0VnRkRXdKeWxUZWM3clZCUXd1YWVmTGRQY2JFRUF6dDZtOHRWR3ppWnphNjMta3Y5OTFEeENmM2JrbFE3TlU?oc=5",
+        "published": "Thu, 17 Dec 2026",
+        "source": "Sandler, Travis & Rosenberg, P.A."
+      },
       {
         "title": "G20 Condemns Food Weaponization: What It Means for Global Trade - Diplomacy and Law",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE5KMXl4VVhWbG5Xd19obDdCVWxKSG9WcF9vRjUzR1FJbk1aaWZDVVJkVXl4UU95ZDA5bGJCWHdlSjIxUTk5UENBUm1UVEpack8zdDFkTWhNTm5aRGl6UHR4QWE1ZTBsWEpJRzhBdWVPX0FpOWJON3VJ?oc=5\" target=\"_blank\">G20 Condemns Food Weaponization: What It Means for Global Trade</a>",
@@ -185,21 +197,17 @@
         "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxON0l3VzlkMzVKUzZFaVkzek5OMjIxeUZ4RTIzRUM4TnpvNkJyd242b1lKYVpsTzVldUM0dTZMQlZOVzlaaTNKSFpTRDdpRFVWZ1hnX0x6MEFTWnNlMzJ2dnBaaG41Zks2WnhNSHIyMEFOQWcwMUcxaXBwM1ZZcGtfS05kMWE5WTd3SXVxQlZ6WEhVUTJqVDJaMmUzcTQtSTlBUEFjOWlILVJ4NWZlZUZrRU1RNnJOdGhxX2NyT25qMEJjTFc2cE9uWVRKc2E1V3ZCQkpQTTlZVEF4U3dZVFBNOUJ6T1d3dXNuUHdVZzUxSGtaQ3VmcG5JaElyV0xUMmxfVFNlWVh5UnFkOUVUVmRZRkZreEZaLU5zREFIWUJNVFNGSnRtU2cxcTZ0SUpSbG41aGNodURNaXg5ZDDSAbsCQVVfeXFMTjdJd1c5ZDM1SlM2RWlZM3pOTjIyMXlGeEUyM0VDOE56bzZCcnduNm9ZSmFabE81ZXVDNHU2TEJWTlc5WmkzSkhaU0Q3aURVVmdYZ19MejBBU1pzZTMydnZwWmhuNWZLNlp4TUhyMjBBTkFnMDFHMWlwcDNWWXBrX0tOZDFhOVk3d0l1cUJWelhIVVEyalQyWjJlM3E0LUk5QVBBYzlpSC1SeDVmZWVGa0VNUTZyTnRocV9jck9uajBCY0xXNnBPbllUSnNhNVd2QkJKUE05WVRBeFN3WVRQTTlCek9Xd3VzblB3VWc1MUhrWkN1ZnBuSWhJcldMVDJsX1RTZVlYeVJxZDlFVFZkWUZGa3hGWi1Oc0RBSFlCTVRTRkp0bVNnMXE2dElKUmxuNWhjaHVETWl4OWQw?oc=5",
         "published": "Wed, 16 Dec 2026",
         "source": "The Economic Times"
-      },
-      {
-        "title": "India–U.S. Trade Deal Announced, but Key Tariff and Market Access Details Remain Unclear - India Business Trade",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOWEVrWHNlWHYwc00yZmtxal9Va3hvTTdDV1RPZW1OUmg2LVhmcmVGSTNteW1ZWGIxdDVfQlVZVnJQekJKSU5JTHN4TDlpdjkxZDQyUzd6VGd5NF9SWmo2ZndEenJpR1AwWWdWU092cTY2Uk5ET0JmYWM2aDV3UHNQTWZ2NVZfUkc2YTlUS3JoYW81bzI0WlRjQVF6RVVpUmVPT05WTHlkWHdaVm1wenlyVVNidWtLSjE4UU",
-        "country": "US",
-        "policy_type": "tariff",
-        "impact": "positive",
-        "impact_score": 0.2,
-        "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWEVrWHNlWHYwc00yZmtxal9Va3hvTTdDV1RPZW1OUmg2LVhmcmVGSTNteW1ZWGIxdDVfQlVZVnJQekJKSU5JTHN4TDlpdjkxZDQyUzd6VGd5NF9SWmo2ZndEenJpR1AwWWdWU092cTY2Uk5ET0JmYWM2aDV3UHNQTWZ2NVZfUkc2YTlUS3JoYW81bzI0WlRjQVF6RVVpUmVPT05WTHlkWHdaVm1wenlyVVNidWtLSjE4UUdXbw?oc=5",
-        "published": "Tue, 15 Dec 2026",
-        "source": "India Business Trade"
       }
     ],
     "country_summary": {
+      "US": {
+        "trend": "tightening",
+        "key_policies": [
+          "compliance",
+          "tariff"
+        ],
+        "impact": "negative"
+      },
       "Unknown": {
         "trend": "neutral",
         "key_policies": [
@@ -213,14 +221,6 @@
           "compliance"
         ],
         "impact": "neutral"
-      },
-      "US": {
-        "trend": "opening",
-        "key_policies": [
-          "compliance",
-          "tariff"
-        ],
-        "impact": "positive"
       }
     }
   },
