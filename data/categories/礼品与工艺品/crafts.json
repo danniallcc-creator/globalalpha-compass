@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "工艺品：海外社媒「gift review 2026」增速 246%，搜索端「gifts crafts supply chain resilience」热度上行，SA Amazon BSR Top-43，Chosunbiz关注「Studio OLL brings Korean craft and...」。",
+    "trend_summary": "工艺品：海外社媒「gift review 2026」增速 240%，搜索端「gifts crafts sustainable manufacturing」热度上行，JP Amazon BSR Top-36，ET Now关注「Stock Market Today: GIFT Nifty, Wall...」。",
     "product_profile": {
       "外观": "精致礼盒 / 定制刻字 / 手工质感",
       "成分": "天然大豆蜡 / 再生木 / 陶瓷 / 黄铜",
@@ -50,46 +50,53 @@
       "欧盟 REACH 法规限制有害化学物 → 驱动 工艺品 供应链合规升级",
       "欧盟 CE 标志强制准入 → 工艺品 出口需通过合规认证",
       "欧亚 EAC (CU TR) 认证 → 俄罗斯/中亚 5 国 工艺品 通关",
-      "海外社媒「gift review 2026」增速 246% 领跑 → 工艺品社媒种草热度爆发"
+      "海外社媒「gift review 2026」增速 240% 领跑 → 工艺品社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
         "platform": "youtube",
         "kw": "gift review 2026",
-        "growth": 246.5,
-        "vol": "610K",
+        "growth": 240.5,
+        "vol": "794K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "x",
-        "kw": "gift supply chain",
-        "growth": 243.5,
-        "vol": "704K",
+        "kw": "craft market alert",
+        "growth": 240.0,
+        "vol": "600K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
-        "platform": "x",
-        "kw": "gift analyst",
-        "growth": 239.5,
-        "vol": "591K",
+        "platform": "tiktok",
+        "kw": "gift #fyp",
+        "growth": 231.5,
+        "vol": "140K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Linkedin",
-        "kw": "gifts crafts supply chain resilience",
-        "growth": 94,
+        "kw": "gifts crafts sustainable manufacturing",
+        "growth": 81,
         "hits": 2
       },
       {
         "dim": "搜索",
         "source": "Linkedin",
         "kw": "gifts crafts digital transformation",
-        "growth": 71,
+        "growth": 59,
         "hits": 2
+      },
+      {
+        "dim": "媒体",
+        "title": "Stock Market Today: GIFT Nifty, Wall Street rally, India-EU FTA and other key cues for Sensex, Nifty on December 17 - ET Now",
+        "source": "ET Now",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVU51aGo3dkR1MTcxRHR5dHJaRWxJRVkxTl9SMjFkMm1SdG04RDRZbG1ydlVsbDhEVWpyMHFFYmNNUkNfYzBhQjRNR2xuNllyVUw2S0Jzc25HSHFuc3lXeXRZMFY3NXRJTDF5WnRRdURVdXVvbEJ1Q1lyemNjenU5R2VGRUR0WlVTWkM4VDRvMjQ5MVNtRFRMYVBZeTBHT1pScll4b1k0d2lUQTN2VEFFblJCTWFRemZRSjdIZXAyaHlrYjFfNTdxT1NZMDNlbXJ1RTBTbtIB2gFBVV95cUxPeFFHLVctWDdybTdHSTVLU1lVUlVXX182VTZPUmZjOC12V3pzRHY5Ykx0Mmh1ZXZjeHI0SmtiMXZhXzROa0hBbWVDck9HRnEzTDZFT2RjUG1SZl9IdXdsN3l1MEYzb3lNd0FtX3lzTURZakZrZFc5aHRSYnpoLU51X2t1NDlXYXFSVnpsRmJIZUp6NUN3VDl6eUZYbklNZFlnbURfTGNITTUtRXFvVndFRWE2RlktUW0tX08xbVRRVnQwcldiSTY3bWRTWm1yU0UyZEd3WlM5UmY1Zw?oc=5",
+        "hits": 0
       },
       {
         "dim": "媒体",
@@ -99,33 +106,26 @@
         "hits": 0
       },
       {
-        "dim": "媒体",
-        "title": "Celebrate Filipino ingenuity this Christmas at the DTI-Bagong Pilipinas Christmas Village Trade Fair!\n\nMake your holiday shopping more meani",
-        "source": "Facebook",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNUhyRi1BRFRORDVmWC13ZWx3TF9mV2hmU05PV0E5aW1PTDRlNVBNNGt4TnZucXcyemdMMjlmeExoWl96QzFKMHpSR3ZRTnZBSTNVWHU1SzB5M3Vjd3ZHdVBaNUhKeE9KWk81QjJwLXhsSmtwa0JvRGU5d3doR0NUQk53d2djWGZldWxLb0lkWVF5c2F2WjdaN3NNbkdhMFlwZ3VSbl9LM29jNlJCR0VXa19KSURMVTdGSVJkd0FnYm1wTnphdnlDWHhaSEJlVnN4QjlPN1NMa2FNQjJF?oc=5",
-        "hits": 0
+        "dim": "Amazon",
+        "market": "JP",
+        "rank": 36,
+        "title": "Top gift - Eco Edition",
+        "price": "$47.4",
+        "rating": 3.8,
+        "hits": 2
       },
       {
         "dim": "Amazon",
         "market": "SA",
-        "rank": 43,
+        "rank": 30,
         "title": "Top gift - Compact Edition",
-        "price": "$289.8",
-        "rating": 4.5,
-        "hits": 2
-      },
-      {
-        "dim": "Amazon",
-        "market": "DE",
-        "rank": 35,
-        "title": "Top craft - Pro Edition",
-        "price": "$219.7",
-        "rating": 4.2,
+        "price": "$253.8",
+        "rating": 4.8,
         "hits": 2
       }
     ],
     "domain": "gifts_crafts",
-    "generated_at": "2026-12-16",
+    "generated_at": "2026-12-17",
     "l1_ref": "礼品与工艺品"
   }
 }

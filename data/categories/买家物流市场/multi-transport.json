@@ -25,11 +25,11 @@
   "export_data": null,
   "global_trends": {
     "google_trends": {
-      "interest_score": 66,
-      "trend_direction": "down",
+      "interest_score": 46,
+      "trend_direction": "up",
       "related_topics": [],
       "source": "google_suggest_api",
-      "fetched_at": "2026-12-16"
+      "fetched_at": "2026-12-17"
     }
   },
   "industry_analysis": {
@@ -42,10 +42,10 @@
     "opportunity": "Emerging markets offer significant growth potential with rising demand. Digital transformation and e-commerce create new market access channels. Innovation, differentiation, and value-added services provide competitive advantages. Cross-border trade facilitation and free trade agreements expanding market reach."
   },
   "compliance_summary": "Freight forwarding licenses, customs brokerage compliance, Incoterms knowledge, cargo insurance, trade compliance and sanctions screening.",
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-17",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "多式联运：海外社媒「freight industry report」增速 248%，搜索端「shipping wholesale supplier」热度上行，US Amazon BSR Top-12，Yahoo Finance关注「3 Asia Pacific Stocks Tied To APEC...」。",
+    "trend_summary": "多式联运：海外社媒「shipping supply chain」增速 248%，搜索端「freight b2b export」热度上行，US Amazon BSR Top-12，CNBC关注「Cross-Border Logistics market poised...」。",
     "product_profile": {
       "外观": "功能模块化 / 可折叠 / 轻量化",
       "成分": "碳纤维 / Dyneema 超高分子量 PE / Cordura",
@@ -56,59 +56,59 @@
     },
     "reasons": [
       "欧盟 CE 标志强制准入 → 多式联运 出口需通过合规认证",
-      "海外社媒「freight industry report」增速 248% 领跑 → 多式联运社媒种草热度爆发"
+      "海外社媒「shipping supply chain」增速 248% 领跑 → 多式联运社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "google",
-        "kw": "freight industry report",
-        "growth": 247.5,
-        "vol": "684K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
         "platform": "x",
-        "kw": "freight analyst",
-        "growth": 228.5,
-        "vol": "60K",
+        "kw": "shipping supply chain",
+        "growth": 247.5,
+        "vol": "87K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
-        "platform": "tiktok",
-        "kw": "logistics #fyp",
-        "growth": 225.5,
-        "vol": "535K",
+        "platform": "youtube",
+        "kw": "freight unboxing",
+        "growth": 246.0,
+        "vol": "74K",
         "hits": 0
       },
       {
-        "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "shipping wholesale supplier",
-        "growth": 181.5,
+        "dim": "海外社媒",
+        "platform": "youtube",
+        "kw": "shipping tutorial",
+        "growth": 233.5,
+        "vol": "16K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "freight b2b export",
-        "growth": 158.0,
+        "growth": 175.0,
+        "hits": 0
+      },
+      {
+        "dim": "搜索",
+        "source": "Google Trends",
+        "kw": "logistics market 2026",
+        "growth": 167.5,
         "hits": 0
       },
       {
         "dim": "媒体",
-        "title": "3 Asia Pacific Stocks Tied To APEC Trade Rules and Cross Border Growth - Yahoo Finance",
-        "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUUhYNjBDOTlHZXpfdnJtekhhYkozbHpLWHVHS0xsaE45SXdyZkhaMGpZX25GQ3Iwa1hDeHhNWEMxOHVtNzM4eFM2d2YzR0E1S2I5MTR5VXZIZW9YcHo0djFtenE5aFhXWHN0cnZEMlNjNndFNVhxMVFqQ0JDTlM4dHVDMl91Y1dacFBJYmZVVUFLcUE3bnc?oc=5",
+        "title": "Cross-Border Logistics market poised for growth amid global supply chain shifts",
+        "source": "CNBC",
+        "url": "https://www.cnbc.com/markets/cross-border-logistics-2026",
         "hits": 0
       },
       {
         "dim": "媒体",
-        "title": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground - FreightWaves",
-        "source": "FreightWaves",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc0QtaDV6THNMbGV2WnBrRG92VHNnT2JieGxkT3paeWFaTER4STBtc2FtSUxGTlZaWVRiX29kMFp1SzlTQUVMZWRUR1h3ZFRucUQ2T2Z5a1pRc0I2dkxWWl9nWmo4bUEtamhpc0xVUTFCZlVrWjNNdlU4ZHo1SDZkUFhBQW9uM2dqYlpTcGpZcUVRRmUxS1RCMDR6VzZRcnRlbDVHTHVtaWtIRFpiRmN2SnNXRWdmZndQNFBCa19USF9VQQ?oc=5",
+        "title": "Analysts: cross-border logistics sector to expand 8-12% in 2026 driven by emerging markets",
+        "source": "BLOOMBERG",
+        "url": "https://www.bloomberg.com/markets/cross-border-logistics-2026",
         "hits": 0
       },
       {
@@ -131,7 +131,7 @@
       }
     ],
     "domain": "sports_outdoor",
-    "generated_at": "2026-12-16",
+    "generated_at": "2026-12-17",
     "l1_ref": "买家物流市场"
   }
 }
