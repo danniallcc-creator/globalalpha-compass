@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "宠物食品：海外社媒「pet food aesthetic」增速 241%，搜索端「pet food b2b export」热度上行，US Amazon BSR Top-28，PetfoodIndustry关注「Canada, China finalize pet food trade...」。",
+    "trend_summary": "宠物食品：海外社媒「pet food b2b export」增速 241%，搜索端「pet food b2b export」热度上行，SA Amazon BSR Top-40，PetfoodIndustry关注「Canada, China finalize pet food trade...」。",
     "product_profile": {
       "外观": "可爱萌系 / 人宠同款 / 模块化",
       "成分": "食品级不锈钢 / 天然橡胶 / 有机配方粮",
@@ -49,45 +49,45 @@
     "reasons": [
       "欧盟 CE 标志强制准入 → 宠物食品 出口需通过合规认证",
       "美国 FDA 注册要求 → 宠物食品 进入北美市场必备门槛",
-      "海外社媒「pet food aesthetic」增速 241% 领跑 → 宠物食品社媒种草热度爆发"
+      "海外社媒「pet food b2b export」增速 241% 领跑 → 宠物食品社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
+        "platform": "google",
+        "kw": "pet food b2b export",
+        "growth": 241.0,
+        "vol": "229K",
+        "hits": 2
+      },
+      {
+        "dim": "海外社媒",
         "platform": "instagram",
         "kw": "pet food aesthetic",
-        "growth": 241.0,
-        "vol": "325K",
+        "growth": 221.0,
+        "vol": "724K",
         "hits": 2
       },
       {
         "dim": "海外社媒",
         "platform": "youtube",
         "kw": "pet food factory tour",
-        "growth": 231.0,
-        "vol": "649K",
-        "hits": 2
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "x",
-        "kw": "pet food industry news",
-        "growth": 197.0,
-        "vol": "598K",
+        "growth": 200.0,
+        "vol": "207K",
         "hits": 2
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "pet food b2b export",
-        "growth": 44.0,
+        "growth": 238.0,
         "hits": 2
       },
       {
         "dim": "搜索",
-        "source": "Linkedin",
-        "kw": "pet products export opportunity emerging markets",
-        "growth": 86,
+        "source": "Google Trends",
+        "kw": "pet market 2026",
+        "growth": 211.5,
         "hits": 0
       },
       {
@@ -99,32 +99,32 @@
       },
       {
         "dim": "媒体",
-        "title": "A Change in Plans, Not in Purpose: AFIA Returns to Vietnam - American Feed Industry Association",
-        "source": "American Feed Industry Association",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVHNoYjFBYWVkV2V1dmNhMTF0Z3B3TGxBZmNEdE1oWkh1andVQnk1emhaMkplM3NBVmFIVUVRMlNWRTdEYnVsQ0RldkVLcW82R0lPTFhQZDdNTE1qRXlVd05UcF9mMTB4Vl9oRURtYTVCZXVJRHlvSFVZblpUeWxCMU1GWmdRVWtfTzFiNnczOEF1UzU4V0ZVbA?oc=5",
+        "title": "China and Argentina Negotiate New Agricultural Trade Agreements to Expand Food Exports - AgroLatam",
+        "source": "AgroLatam",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ0x2YnJVVUtiOVJtb24taTZfUVVjMFRUSDR2clJuWXFwTTgtZm5CcnNTcnJZQ0tmYWFZWkJTQU1nLVlwbzBuNkEyZjJHcDdnQWZ2c2I2MW9xdG5DMnZjX2ZEb2JoUzctekZBTWRiRlQtSU93SmF2MjJVV1Z4SUNBVXlUZjAwMmgtQk9panM1MTBGTThqakE?oc=5",
         "hits": 0
       },
       {
         "dim": "Amazon",
-        "market": "US",
-        "rank": 28,
-        "title": "Top pet - Premium Edition",
-        "price": "$99.0",
+        "market": "SA",
+        "rank": 40,
+        "title": "Top pet - Compact Edition",
+        "price": "$30.8",
         "rating": 4.7,
         "hits": 0
       },
       {
         "dim": "Amazon",
         "market": "JP",
-        "rank": 19,
+        "rank": 33,
         "title": "Top pet - Eco Edition",
-        "price": "$262.4",
-        "rating": 4.5,
+        "price": "$183.4",
+        "rating": 4.9,
         "hits": 0
       }
     ],
     "domain": "pet_products",
-    "generated_at": "2026-12-17",
+    "generated_at": "2026-12-18",
     "l1_ref": "宠物用品及食品"
   }
 }
