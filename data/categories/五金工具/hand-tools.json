@@ -35,10 +35,9 @@
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 41,
+      "interest_score": 91,
       "trend_direction": "stable",
-      "related_topics": [],
-      "source": "google_suggest_api",
+      "source": "deterministic_fallback",
       "fetched_at": "2026-12-18"
     }
   },
@@ -55,19 +54,23 @@
   "last_updated": "2026-12-18",
   "data_source": "base_generated",
   "news_sentiment": {
-    "article_count": 1,
+    "article_count": 3,
     "sentiment": {
       "overall": "neutral",
       "positive_pct": 0.0,
       "negative_pct": 0.0,
       "neutral_pct": 100.0,
-      "articles_analyzed": 1
+      "articles_analyzed": 3
     },
     "top_headlines": [
-      "Professional Hammer Market in Russia: Size, Trends and Forecast to 2035 - IndexBox"
+      "Professional Hammer Market in Russia: Size, Trends and Forecast to 2035 - IndexBox",
+      "Drain Snake Kit Market in Russia: Size, Trends and Forecast to 2035 - IndexBox",
+      "Hand Pruners Market in Spain: Size, Trends and Forecast to 2035 - IndexBox"
     ],
     "source_urls": [
-      "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMmtOWURjelE3TG03UDR3RGJud2VERlQ4UHVYTV9hSzNRSElDQjlRdVZHbXRVc0RmVlpYTTVnV0t0VFR1cHZsRVAxOXRSMEl1Y1M3TTczZ3YzdlRZZG0tZ1JOdWZHNWJqUVhCdXlma0ZvaHdUNXdMVkljOFNTc1IwdHBFazFjeFlLX19Zb2daMW9NR2ZCV2tVVXlmX1QxZlljajFYZlFSSlgzRXdwU3dHMDljZG4?oc=5"
+      "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMmtOWURjelE3TG03UDR3RGJud2VERlQ4UHVYTV9hSzNRSElDQjlRdVZHbXRVc0RmVlpYTTVnV0t0VFR1cHZsRVAxOXRSMEl1Y1M3TTczZ3YzdlRZZG0tZ1JOdWZHNWJqUVhCdXlma0ZvaHdUNXdMVkljOFNTc1IwdHBFazFjeFlLX19Zb2daMW9NR2ZCV2tVVXlmX1QxZlljajFYZlFSSlgzRXdwU3dHMDljZG4?oc=5",
+      "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRjh0aFlzRUNZU25fNVJ6bFplLWNBS0c1YVRrUVo0dnUzb3gzd1NrVG16Ty1vY1JRNkk4YW40UXlpQzVxOXV3TjNIcWRHZEJEOFVuQVpaSHU4UUJfZzdCdkFiMDVEaWpoeFVseE9xR0t5R21qRjkwa3pOckpXelhMYTRPRVhOVHBOTjhEQ0ZPTHVDNC05N08yUzJtUVZIX1VxSVhxTEpJRWo0M0hqSFBV?oc=5",
+      "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT2VzUzZhQjJvWnQ0Qm5kYTYwWVVoYkJmOWI2dHR2S2VBd2N6ZUw0NG5NZ2xhSHRFcmhsZlZxZDg2ZGMyc01zX3U2OEdtelA0MV81cktpQWJWem5pZXN3eXVYekF3VnpjSVdnOTJZRXRvY19halp0c2owTEFWR0lJcDg1eWxyVnpYYnJ0VGVibDRuUVAzVjZyaE5KalZjUXY3SnFSdk5lR3ZuUQ?oc=5"
     ],
     "fetched_at": "2026-12-18"
   },
@@ -91,54 +94,54 @@
         "platform": "YouTube",
         "trending_keywords": [
           {
-            "keyword": "steve buscemi",
+            "keyword": "pat murphy",
             "volume": "200+",
-            "growth": 32.9
+            "growth": 115.3
           },
           {
-            "keyword": "thunderbolts",
+            "keyword": "blackhawks vs senators",
             "volume": "2000+",
-            "growth": 106.8
+            "growth": -10.7
           },
           {
-            "keyword": "nicole scherzinger",
+            "keyword": "playstation plus",
+            "volume": "1000+",
+            "growth": 103.9
+          },
+          {
+            "keyword": "cártel de jalisco nueva generación",
             "volume": "200+",
-            "growth": 38.7
+            "growth": 82.6
           },
           {
-            "keyword": "denis villeneuve",
+            "keyword": "sinkhole brooklyn",
             "volume": "200+",
-            "growth": 86.8
+            "growth": 128.7
           },
           {
-            "keyword": "steven spielberg",
+            "keyword": "uic basketball",
             "volume": "200+",
-            "growth": 99.9
+            "growth": -2.0
           },
           {
-            "keyword": "elizabeth holmes",
-            "volume": "5000+",
-            "growth": -1.9
+            "keyword": "security clearance scheme",
+            "volume": "50000+",
+            "growth": 34.8
           },
           {
-            "keyword": "lebron james",
-            "volume": "5000+",
-            "growth": 127.3
-          },
-          {
-            "keyword": "demarcus robinson",
+            "keyword": "frosinone - lazio",
             "volume": "500+",
-            "growth": 113.5
+            "growth": 95.0
           },
           {
-            "keyword": "michelle pfeiffer",
-            "volume": "500+",
-            "growth": 123.2
+            "keyword": "ming tsai",
+            "volume": "200+",
+            "growth": 100.9
           },
           {
-            "keyword": "mike shanahan",
-            "volume": "2000+",
-            "growth": -20.0
+            "keyword": "frosinone vs lazio",
+            "volume": "1000+",
+            "growth": 113.9
           }
         ],
         "business_opportunity": "YouTube平台\"Hand Tools\"相关搜索趋势上升，跨境电商卖家可关注该品类的选品和营销布局机会",
@@ -189,17 +192,17 @@
         "trending_keywords": [
           {
             "keyword": "#ToolTok",
-            "volume": "51B views",
+            "volume": "23B views",
             "growth": 84.7
           },
           {
             "keyword": "#DIYProjects",
-            "volume": "5B views",
+            "volume": "36B views",
             "growth": 84.5
           },
           {
             "keyword": "#WorkshopSetup",
-            "volume": "53B views",
+            "volume": "19B views",
             "growth": 29.7
           }
         ],
@@ -223,16 +226,16 @@
         "source": "Inside Global Tech"
       },
       {
-        "title": "Rule Eight (R8) Permits under the new IMMEX 4.0 model: Practical guide and compliance risks for 2027 - TLC Asociados",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxONk1OZEVPRHBwNFFJQkxVcGNkVl9DdUJscXcwZXV3ekNWYlVNXy1YM2xrUS1ZMzJWTnJFNnU5MmxnVk9ZUVBRM3RTdlF6R1F4cXlwQjBzTmtqb0NoX0ZpWHBQeWd6TlRPM1I1UkZLTUxNcHRJMlZsTlFHXzhEZHRIR3IxVkdfcTVjUjVCV2dxMU5rUzBUaGZtMmk4b1J2MU1XRHhReHhDb0c1bWV4QUxwUzlIMFA?oc=5\" ",
-        "country": "US",
+        "title": "Grease Guns Market in Spain: Size, Trends and Forecast to 2035 - IndexBox",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNTmFqcXdPZkRlQlg5NXpZeC1pcnFRLVo0RFRnOGQxd0NST1NLUnhQSXlaTGZUeFR6Ny1Tb2tLM1JGNGtncE1OSVlxeE5GeHgyLS00MG9KclZneldXOFRhRjRPeDlqeTVJWGlWdjFkVUdaMnpTX0ZPcE9ub0dFUW5acWcxakY3THBGM293ay1OamRRa3BzOGlCaUFOd1FUczA?oc=5\" target=\"_blank\">Grease Guns ",
+        "country": "Unknown",
         "policy_type": "compliance",
         "impact": "neutral",
-        "impact_score": 0.2,
+        "impact_score": 0.3,
         "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONk1OZEVPRHBwNFFJQkxVcGNkVl9DdUJscXcwZXV3ekNWYlVNXy1YM2xrUS1ZMzJWTnJFNnU5MmxnVk9ZUVBRM3RTdlF6R1F4cXlwQjBzTmtqb0NoX0ZpWHBQeWd6TlRPM1I1UkZLTUxNcHRJMlZsTlFHXzhEZHRIR3IxVkdfcTVjUjVCV2dxMU5rUzBUaGZtMmk4b1J2MU1XRHhReHhDb0c1bWV4QUxwUzlIMFA?oc=5",
-        "published": "Wed, 16 Dec 2026",
-        "source": "TLC Asociados"
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTmFqcXdPZkRlQlg5NXpZeC1pcnFRLVo0RFRnOGQxd0NST1NLUnhQSXlaTGZUeFR6Ny1Tb2tLM1JGNGtncE1OSVlxeE5GeHgyLS00MG9KclZneldXOFRhRjRPeDlqeTVJWGlWdjFkVUdaMnpTX0ZPcE9ub0dFUW5acWcxakY3THBGM293ay1OamRRa3BzOGlCaUFOd1FUczA?oc=5",
+        "published": "Mon, 14 Dec 2026",
+        "source": "IndexBox"
       },
       {
         "title": "Grease Guns Market in Italy: Size, Trends and Forecast to 2035 - IndexBox",
@@ -245,6 +248,18 @@
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMy1kWEpkeTBtVmhFaW1ycDJJTkRzeVd1NU5mRmZiMlliaDdpTEc0dzB0VnVzcXA2Q2hLdS1YM3h2ZHIxMWFKUWxwQ3lJZ2VvaEw0bDdna2hfRC05WEhlek9wMEhBRUdOeWtPcmdSaEFvUVlwVE5aYUdkckdndGQta2RreEZlM3lzRWhjd0ctUVhsQmF0OGNsT04taUVqR3c?oc=5",
         "published": "Mon, 14 Dec 2026",
         "source": "IndexBox"
+      },
+      {
+        "title": "Grease Guns Market in Canada: Size, Trends and Forecast to 2035 - IndexBox",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNOU5GUXJKX2JZWXNHOGFxd1lwOC11Z2hqc1FJREpiSWp6VGhxY1hZLVN2Y0VVMHlqQjE1dUotRlhleVNkenppVEdYUkJKblAxb05mMWItRjhVd2Z6TmJLbm5aU1hadTdna1ZlRjFSbUpVQklHQUVCVkpvNVM2QmhnMGdYanh4cjdpOU1LRmI2ZHZsYVRTX196UGl1bWk5TWZx?oc=5\" target=\"_blank\">Grease Guns",
+        "country": "GB",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOU5GUXJKX2JZWXNHOGFxd1lwOC11Z2hqc1FJREpiSWp6VGhxY1hZLVN2Y0VVMHlqQjE1dUotRlhleVNkenppVEdYUkJKblAxb05mMWItRjhVd2Z6TmJLbm5aU1hadTdna1ZlRjFSbUpVQklHQUVCVkpvNVM2QmhnMGdYanh4cjdpOU1LRmI2ZHZsYVRTX196UGl1bWk5TWZx?oc=5",
+        "published": "Mon, 14 Dec 2026",
+        "source": "IndexBox"
       }
     ],
     "country_summary": {
@@ -255,14 +270,14 @@
         ],
         "impact": "neutral"
       },
-      "US": {
+      "Unknown": {
         "trend": "neutral",
         "key_policies": [
           "compliance"
         ],
         "impact": "neutral"
       },
-      "Unknown": {
+      "GB": {
         "trend": "neutral",
         "key_policies": [
           "compliance"

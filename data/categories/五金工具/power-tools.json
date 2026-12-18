@@ -37,8 +37,7 @@
     "google_trends": {
       "interest_score": 52,
       "trend_direction": "up",
-      "related_topics": [],
-      "source": "google_suggest_api",
+      "source": "deterministic_fallback",
       "fetched_at": "2026-12-18"
     }
   },
@@ -67,8 +66,8 @@
       "US trade gap in goods balloons to nearly $150B as demand for AI equipment booms - New York Post",
       "Home Depot Valuation Looks Expensive: Opportunity or Warning Sign? - TradingView",
       "Japan seeks comment by Dec 24 on how carbon costs enter baseload power price caps - Tokyo Brief",
-      "Heavy Duty Reciprocating Saw Market To 2035: Construction Demand Supports Growth - News and Statisti",
-      "Cordless Power Tools Market in South Korea: Size, Trends and Forecast to 2035 - IndexBox"
+      "Cordless Power Tools Market in South Korea: Size, Trends and Forecast to 2035 - IndexBox",
+      "Brushless Angle Grinder Market Forecast to 2035: Cordless Platform Adoption and DIY Premiumization D"
     ],
     "source_urls": [
       "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeHFPUm1xbDNtUUVqX01OcnBHMnozTC15SVc3dmxrNXQ5R0hORXN1QU1PVnBhSlZKaTNRSHFVQjVUaEhSYzVEYVY1RE1XTzNxZDMtU0VTSU9lZWJXbkFPdHk0OEVrNjlnaEpEYTc3MVV6bTJYVG5GdE42LWNvMFVCOTNUUG9UYmp0eUs5NHNiT0ZHTmRnRG5mcnJ4N1ZmZ3o2ZTdZTGtMYUJKVzRvdjgwMjgtZUpMR2E1TWc?oc=5",
@@ -97,54 +96,54 @@
         "platform": "YouTube",
         "trending_keywords": [
           {
-            "keyword": "steve buscemi",
+            "keyword": "pat murphy",
             "volume": "200+",
-            "growth": 32.9
+            "growth": 115.3
           },
           {
-            "keyword": "thunderbolts",
+            "keyword": "blackhawks vs senators",
             "volume": "2000+",
-            "growth": 106.8
+            "growth": -10.7
           },
           {
-            "keyword": "nicole scherzinger",
+            "keyword": "playstation plus",
+            "volume": "1000+",
+            "growth": 103.9
+          },
+          {
+            "keyword": "cártel de jalisco nueva generación",
             "volume": "200+",
-            "growth": 38.7
+            "growth": 82.6
           },
           {
-            "keyword": "denis villeneuve",
+            "keyword": "sinkhole brooklyn",
             "volume": "200+",
-            "growth": 86.8
+            "growth": 128.7
           },
           {
-            "keyword": "steven spielberg",
+            "keyword": "uic basketball",
             "volume": "200+",
-            "growth": 99.9
+            "growth": -2.0
           },
           {
-            "keyword": "elizabeth holmes",
-            "volume": "5000+",
-            "growth": -1.9
+            "keyword": "security clearance scheme",
+            "volume": "50000+",
+            "growth": 34.8
           },
           {
-            "keyword": "lebron james",
-            "volume": "5000+",
-            "growth": 127.3
-          },
-          {
-            "keyword": "demarcus robinson",
+            "keyword": "frosinone - lazio",
             "volume": "500+",
-            "growth": 113.5
+            "growth": 95.0
           },
           {
-            "keyword": "michelle pfeiffer",
-            "volume": "500+",
-            "growth": 123.2
+            "keyword": "ming tsai",
+            "volume": "200+",
+            "growth": 100.9
           },
           {
-            "keyword": "mike shanahan",
-            "volume": "2000+",
-            "growth": -20.0
+            "keyword": "frosinone vs lazio",
+            "volume": "1000+",
+            "growth": 113.9
           }
         ],
         "business_opportunity": "YouTube平台\"Power Tools\"相关搜索趋势上升，跨境电商卖家可关注该品类的选品和营销布局机会",
@@ -195,17 +194,17 @@
         "trending_keywords": [
           {
             "keyword": "#ToolTok",
-            "volume": "11B views",
+            "volume": "50B views",
             "growth": 84.7
           },
           {
             "keyword": "#DIYProjects",
-            "volume": "33B views",
+            "volume": "8B views",
             "growth": 84.5
           },
           {
             "keyword": "#WorkshopSetup",
-            "volume": "10B views",
+            "volume": "33B views",
             "growth": 29.7
           }
         ],
@@ -216,6 +215,42 @@
   },
   "policy_updates": {
     "articles": [
+      {
+        "title": "China’s WTO quarter-century: the exception has become the rule - Lowy Institute",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUmMtOHY0QUVTSHh1S2RfbXMwV2tYUEt6N0FnaFlOR2pPM0tKOG9RaTluQWNEdkk5MjdmTjZsb09IbTN1MmJDUXZpWEhTY0tjcm1lTWpmVFFVRF90U2xCOHBMRDBOUzRXQzF4Sy1ablA3VVJoV0RaVDB0UjlLbzd1NVA4NkpLZDNaMGIwNjNIUXIxWTV1WDJ4MThkS0kzVjFVa0dWSS1TNHVHeVU?oc=5\" target=\"_bla",
+        "country": "CN",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUmMtOHY0QUVTSHh1S2RfbXMwV2tYUEt6N0FnaFlOR2pPM0tKOG9RaTluQWNEdkk5MjdmTjZsb09IbTN1MmJDUXZpWEhTY0tjcm1lTWpmVFFVRF90U2xCOHBMRDBOUzRXQzF4Sy1ablA3VVJoV0RaVDB0UjlLbzd1NVA4NkpLZDNaMGIwNjNIUXIxWTV1WDJ4MThkS0kzVjFVa0dWSS1TNHVHeVU?oc=5",
+        "published": "Tue, 15 Dec 2026",
+        "source": "Lowy Institute"
+      },
+      {
+        "title": "DiversifyEU: what it means for trade and investment - Ashurst Perkins Coie",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOVU9jUE0xNU5CX3JRV0kyUDhud3dEUXhIY1dWRnd3QW9fZmFzd0prdHdvY2VuQWVjZTR0MkprdnZ6VG5jUFBtNllHNll3dWZVODZlc1c5YmhsR1RPQVJnZXMtdVljVzlsSThQLTlFTWc2WlJ0eHA1Q1dwVmhEMDZtZmNISkZqM1NheVZKeXg5OFpCMkZ5MHFXQktxOVhBTFU?oc=5\" target=\"_blank\">DiversifyEU:",
+        "country": "EU",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVU9jUE0xNU5CX3JRV0kyUDhud3dEUXhIY1dWRnd3QW9fZmFzd0prdHdvY2VuQWVjZTR0MkprdnZ6VG5jUFBtNllHNll3dWZVODZlc1c5YmhsR1RPQVJnZXMtdVljVzlsSThQLTlFTWc2WlJ0eHA1Q1dwVmhEMDZtZmNISkZqM1NheVZKeXg5OFpCMkZ5MHFXQktxOVhBTFU?oc=5",
+        "published": "Thu, 17 Dec 2026",
+        "source": "Ashurst Perkins Coie"
+      },
+      {
+        "title": "Europe’s Automotive Industry Between Chinese Competition and EU Industrial Policy - Intereconomics | Review of European ",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxOLTRaMEphTjVEbGdyV1E2QnA3cFZuTE9oVUFvOTZJU1h2WnRIUEpzUHoycWQwc09hTndpQ0J4RS1oYkRjR0NtcHRIcmRpMEphNkVkVjFadEZGUjdJeVdKc1RKekpmMlNnU2NMZjVLRXJNZkpaelMxamtmWFZGYkozNHVWd25XUFVwblhhWUs1WGxuVU84dWtXd09tMEJfV25kZVNteWdiLUV4cTlBNklvLVpzUURzdjJfY2",
+        "country": "US",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOLTRaMEphTjVEbGdyV1E2QnA3cFZuTE9oVUFvOTZJU1h2WnRIUEpzUHoycWQwc09hTndpQ0J4RS1oYkRjR0NtcHRIcmRpMEphNkVkVjFadEZGUjdJeVdKc1RKekpmMlNnU2NMZjVLRXJNZkpaelMxamtmWFZGYkozNHVWd25XUFVwblhhWUs1WGxuVU84dWtXd09tMEJfV25kZVNteWdiLUV4cTlBNklvLVpzUURzdjJfY2EwamN3Zm9VZ3RHVW4tSVJOUTB0VnlIY2pqekppb2lwLUltdHM3YmcxemxDRFE?oc=5",
+        "published": "Fri, 18 Dec 2026",
+        "source": "Intereconomics | Review of European Economic Policy"
+      },
       {
         "title": "Stocks Under the Trump Administration: What Drove Markets in 2026? - U.S. Bank",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPcUowVHR1VXAzd0Zfamw1MkVSejFsRGo1bkdGdHhjNVBZVFdwU3VpcE5neGJOeWl6RmdQVkFsYlcxNEVTRGg3WHNYSGR1d1BpTjV4T2NqdWdER3ZtQ0RVbU40WTcyRXRaTEM5bFZteVlYNE5EYkM1M1BaR0lYTGlUeFlTeDhVMzRaWFFqZEZhcGc3RFJoZy1qZy1mTGViQQ?oc=5\" target=\"_blank\">Stocks Under ",
@@ -253,6 +288,18 @@
         "source": "Energía Estratégica"
       },
       {
+        "title": "Megaprojects in US Stymied by Power Gridlock - Global Finance Magazine",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNMWt3QmVGZm5DYnZ1Qm1fSzJmaUJWNXdJSjV3cGxaaVFVeC1rbVF1cU13bTh3OU55bTc1Q2ZldDdSODJJUEtFTGJ6X3dLX1lrMmV3Y1FnVHlXalpjS082dS1CRVN4ZDZOb1NxSXpNLVRaUTNZSjZ1SENxQ1dnYl95T0VmNmxFTlBXaTZXNl9UN0lmYXp4NkE?oc=5\" target=\"_blank\">Megaprojects in US Stymi",
+        "country": "US",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "direct",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMWt3QmVGZm5DYnZ1Qm1fSzJmaUJWNXdJSjV3cGxaaVFVeC1rbVF1cU13bTh3OU55bTc1Q2ZldDdSODJJUEtFTGJ6X3dLX1lrMmV3Y1FnVHlXalpjS082dS1CRVN4ZDZOb1NxSXpNLVRaUTNZSjZ1SENxQ1dnYl95T0VmNmxFTlBXaTZXNl9UN0lmYXp4NkE?oc=5",
+        "published": "Fri, 18 Dec 2026",
+        "source": "Global Finance Magazine"
+      },
+      {
         "title": "China Announces New Export Controls on Certain Legged Robots, Components, Software, and Technology - Inside Global Tech",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQUtaWVAxZnZGVDNsVGFfSG5sNDZtcjN2T0dDOEdNdk9VWUVOMkJHQTY4Y0NpcG9EV0xZNDVVR2didWpoODV4eFVQRm5NWDJPTWZVNl9nTl9WcFp2NTR5QTk0bVRlZkNaLV93a3pBNXkzYW5FMUVBU3JMVW53ZTUxRnZmX2EtS3k0QTUzTVF3UjdWUUlkUWJ3SV9qWDhVcjU5aDF6bmNRcHBwYXluTXBZbUV5REh2dlNwYm",
         "country": "CN",
@@ -263,42 +310,6 @@
         "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQUtaWVAxZnZGVDNsVGFfSG5sNDZtcjN2T0dDOEdNdk9VWUVOMkJHQTY4Y0NpcG9EV0xZNDVVR2didWpoODV4eFVQRm5NWDJPTWZVNl9nTl9WcFp2NTR5QTk0bVRlZkNaLV93a3pBNXkzYW5FMUVBU3JMVW53ZTUxRnZmX2EtS3k0QTUzTVF3UjdWUUlkUWJ3SV9qWDhVcjU5aDF6bmNRcHBwYXluTXBZbUV5REh2dlNwYmNDaXVzckJZbDZpaDdydE95UWZfbVUxZzRxclhHZw?oc=5",
         "published": "Wed, 16 Dec 2026",
         "source": "Inside Global Tech"
-      },
-      {
-        "title": "Bets on Trump tariff U-turn slash cost of aluminum for US buyers - Mining.com",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNbUhrQ0Y5ZkZPUTE5alY5bmtleDBrcTVDbVhaTVY2cUhaNGtTODlhT1FiY2dhRmQ5SjdBMFVpU0p6NVRTWVJhak94aFNGcUJzNVJ5d0I4SE5LcHV1TFZfcWRfbV9pWDhDUTAxVTdoTFJCYV9JODlhN09KSHBJcW1KenB6Z2kybFhIcEVDd2NULTJ1UHQ0enFJ?oc=5\" target=\"_blank\">Bets on Trump tariff U-",
-        "country": "US",
-        "policy_type": "tariff",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbUhrQ0Y5ZkZPUTE5alY5bmtleDBrcTVDbVhaTVY2cUhaNGtTODlhT1FiY2dhRmQ5SjdBMFVpU0p6NVRTWVJhak94aFNGcUJzNVJ5d0I4SE5LcHV1TFZfcWRfbV9pWDhDUTAxVTdoTFJCYV9JODlhN09KSHBJcW1KenB6Z2kybFhIcEVDd2NULTJ1UHQ0enFJ?oc=5",
-        "published": "Fri, 11 Dec 2026",
-        "source": "Mining.com"
-      },
-      {
-        "title": "The Narrowing: Stenosis Nation - The Library of Economics and Liberty",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE9JZ180Mm9oRzNBSG1HUmtVYkg4aTdkYjdDSENsVVU1UV9sWmFGalJuNEdXbFA0Q3pCNUt6Vm9xaTFUNDI5M3F0LVJlWm9fWW1iVWotbnowTDBXX05nWHM4aFkydlJKT0pCZU5Nd19n?oc=5\" target=\"_blank\">The Narrowing: Stenosis Nation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Library",
-        "country": "Unknown",
-        "policy_type": "compliance",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JZ180Mm9oRzNBSG1HUmtVYkg4aTdkYjdDSENsVVU1UV9sWmFGalJuNEdXbFA0Q3pCNUt6Vm9xaTFUNDI5M3F0LVJlWm9fWW1iVWotbnowTDBXX05nWHM4aFkydlJKT0pCZU5Nd19n?oc=5",
-        "published": "Fri, 11 Dec 2026",
-        "source": "The Library of Economics and Liberty"
-      },
-      {
-        "title": "Power and Allies: Keeping America Ahead in the AI Race with China - Advancing American Freedom",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxORWdnamZQdlUxNkxiRDFaM0pSSWRaYTlRLXF3SXpLWGRiUEFKZlpnR2N0RjNSSDdlNF9vRVpwNUxxTnNObU5Ea3lMMzFiYndIRWo1RDd1LTdwOHEtcnVVOXhjOEoxUGtSOWlhbkhXTHhKNUJjY2RSdDRyVWhDZ1MxUFJvdm81T1hGekctV1JaOGtqdXhvZFJ4TDB4NFpTUnVVbmQwUGl5VFVkUUE?oc=5\" target=\"_bla",
-        "country": "US",
-        "policy_type": "compliance",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "direct",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORWdnamZQdlUxNkxiRDFaM0pSSWRaYTlRLXF3SXpLWGRiUEFKZlpnR2N0RjNSSDdlNF9vRVpwNUxxTnNObU5Ea3lMMzFiYndIRWo1RDd1LTdwOHEtcnVVOXhjOEoxUGtSOWlhbkhXTHhKNUJjY2RSdDRyVWhDZ1MxUFJvdm81T1hGekctV1JaOGtqdXhvZFJ4TDB4NFpTUnVVbmQwUGl5VFVkUUE?oc=5",
-        "published": "Fri, 11 Dec 2026",
-        "source": "Advancing American Freedom"
       },
       {
         "title": "ANALYSIS – The 2026 US Midterms: Washington, Europe, and the world facing the reshaping of power relations - lediplomate",
@@ -323,29 +334,9 @@
         "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOUVMwS1VPTmdaLXpZQ1RFbjJ1ZHVERkM1eHVOVjVlMnNRUVZ6U3g3N3Z1bGYxa2FFTGNmd0tIeFBhMzlMWWtmWEJqYXFLN1ZnX3MxRGdVRmJnOGhmUHcwajBWdVl6WFZVRW13aGMwNi0zQnNrUWk2NVZyZDU0VVVoVERETER5VTNOa0g0dXJuak9IRlBiN2VMUTdqODNSUUVlYmpIaXMzMUNReVRPYkxyVUgtb1B4MVF3NGJjMld0em9nM2xoM1Y4RGJlbEFhcXp4WmpoYVVRYTM2SURUZ0tmdDY1MXkyS25xVXJjNjhUenVJdDlVSEc3ekNCb1hFRjdUSjFxQnZVWFFWMGJtazdLc0h2V0dQTm5McXRCTWtuTmhsczluSC1HVEdCN3B1RUJO?oc=5",
         "published": "Tue, 15 Dec 2026",
         "source": "The Motley Fool"
-      },
-      {
-        "title": "The Best Utilities Stocks to Buy for 2027 - Morningstar",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE16YTBNdXhpMzRCa243djdPX2FYczJQY2h0Y0FUdXpNRjJ5U09YR3hNSHl0d1JudkVTbUNObVZRcDdKVnM0dWEwNEpRODJFOWpSak5NclRLRG0xTFRSSFZkMllmcHFOYncwcXJ4Qg?oc=5\" target=\"_blank\">The Best Utilities Stocks to Buy for 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mo",
-        "country": "Unknown",
-        "policy_type": "compliance",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16YTBNdXhpMzRCa243djdPX2FYczJQY2h0Y0FUdXpNRjJ5U09YR3hNSHl0d1JudkVTbUNObVZRcDdKVnM0dWEwNEpRODJFOWpSak5NclRLRG0xTFRSSFZkMllmcHFOYncwcXJ4Qg?oc=5",
-        "published": "Mon, 14 Dec 2026",
-        "source": "Morningstar"
       }
     ],
     "country_summary": {
-      "US": {
-        "trend": "neutral",
-        "key_policies": [
-          "tariff",
-          "compliance"
-        ],
-        "impact": "neutral"
-      },
       "CN": {
         "trend": "neutral",
         "key_policies": [
@@ -353,10 +344,18 @@
         ],
         "impact": "neutral"
       },
-      "Unknown": {
+      "EU": {
         "trend": "neutral",
         "key_policies": [
           "compliance"
+        ],
+        "impact": "neutral"
+      },
+      "US": {
+        "trend": "neutral",
+        "key_policies": [
+          "compliance",
+          "tariff"
         ],
         "impact": "neutral"
       }

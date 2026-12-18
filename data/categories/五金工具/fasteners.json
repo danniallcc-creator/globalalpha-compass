@@ -55,19 +55,18 @@
   "last_updated": "2026-12-18",
   "data_source": "base_generated",
   "news_sentiment": {
-    "article_count": 4,
+    "article_count": 3,
     "sentiment": {
       "overall": "neutral",
-      "positive_pct": 50.0,
+      "positive_pct": 33.3,
       "negative_pct": 0.0,
-      "neutral_pct": 50.0,
-      "articles_analyzed": 4
+      "neutral_pct": 66.7,
+      "articles_analyzed": 3
     },
     "top_headlines": [
       "A regulatory wave unlike anything before - Fastener + Fixing Magazine",
       "Taiwan fasteners in the evolving global supply chain - Fastener + Fixing Magazine",
-      "India: The emerging fastener hub - Fastener + Fixing Magazine",
-      "Asia 2026: Market analysis - Fastener + Fixing Magazine"
+      "India: The emerging fastener hub - Fastener + Fixing Magazine"
     ],
     "source_urls": [
       "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVnROeDBSS3lGRDgtUVBmNXFsajlWQkJ0Sk5HTnpTS1BabzlMaFJOcm9UZDBSNG1DbkV3TklfaDNUQnBQak41Ny03QnpVelQ2c1VUY012bWJVSURSVHlGYkZLcllRMzFuM0JCM0VHRGZfMG9XRjhCMy01MmgzVnc4S29kM2lpdw?oc=5",
@@ -136,18 +135,6 @@
   "policy_updates": {
     "articles": [
       {
-        "title": "Global Trade, Tariffs, and Cross-Border Agility - SupplyChainBrain",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ0tud25ZOENRTkpKVkdOU3ZwcHJxYXZIY0FhX29HWUJSaHItVEloRjNRUnNrTDRmQUg0UHRaWHRGZjBnZTd4SkZCeHFLbHpfcnQxUS0tckNaaTQ2cDZ2UzBkUDJGbGNDWnV4aGUwYXM0OTBfSnM2N0k0TUFxa211SElmemp2akdtYWFrcjIwRzhZaWR1MzhIRnhvWWlMbEdtVnVkTGM0Y09wb2Fua1V1eFN2bkJzUVVhRH",
-        "country": "US",
-        "policy_type": "tariff",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ0tud25ZOENRTkpKVkdOU3ZwcHJxYXZIY0FhX29HWUJSaHItVEloRjNRUnNrTDRmQUg0UHRaWHRGZjBnZTd4SkZCeHFLbHpfcnQxUS0tckNaaTQ2cDZ2UzBkUDJGbGNDWnV4aGUwYXM0OTBfSnM2N0k0TUFxa211SElmemp2akdtYWFrcjIwRzhZaWR1MzhIRnhvWWlMbEdtVnVkTGM0Y09wb2Fua1V1eFN2bkJzUVVhRHh0Rlo5MmI?oc=5",
-        "published": "Tue, 15 Dec 2026",
-        "source": "SupplyChainBrain"
-      },
-      {
         "title": "Tariff Chaos Isn't Over, But Smart Importers Are Learning How to Adjust - SupplyChainBrain",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxOWUo3d2VBMGVPNTZ1cU41MXpXTTJ2bzJnaTVrWld4anU2M24tbE9UY2lKdUpFT2tHSlVob3lMUzQ1aXZlQXBFMVk2eEp5VXdDNlVTX2Uyclhacm5tTWxVZ1lZcXNaVDhTVk9wclktNWd0cW85N3RMVWRQNEgzcUpZM1pVZXhmR2U0d2liMEJxQ19pQ0hZR045MFpxNlIxUzVtT2gwNlRJeWhNcUlrb1QxSHpTQkpLcFQybU",
         "country": "US",
@@ -160,24 +147,23 @@
         "source": "SupplyChainBrain"
       },
       {
-        "title": "Fireproof Aerospace Fastener Coatings Market in Australia: Size, Trends and Forecast to 2035 - IndexBox",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxOb2NrNjhiMVdseUs3aXZDUjVvanE2MnJtVDNtVTRHOFRlVVVnOHU0YXZVNGt3UmNqU2xXbWlRalhuZFF2cXlIUkJwY3NLY3ZVTVBraHR3SEtPY09OMHpsTUVOWWk2ZTMzMHV4Y2FhaWdBRWFtWTN0aGt0Uk9odUh4WG9lazZzcU5aQm04dHJCNDNGZWo2VnV2MlFhVklzVWVCWmtRM09KWjd5WFdBMjFsVGtVQ01HcVlLY3",
+        "title": "Global Trade, Tariffs, and Cross-Border Agility - SupplyChainBrain",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ0tud25ZOENRTkpKVkdOU3ZwcHJxYXZIY0FhX29HWUJSaHItVEloRjNRUnNrTDRmQUg0UHRaWHRGZjBnZTd4SkZCeHFLbHpfcnQxUS0tckNaaTQ2cDZ2UzBkUDJGbGNDWnV4aGUwYXM0OTBfSnM2N0k0TUFxa211SElmemp2akdtYWFrcjIwRzhZaWR1MzhIRnhvWWlMbEdtVnVkTGM0Y09wb2Fua1V1eFN2bkJzUVVhRH",
         "country": "US",
-        "policy_type": "compliance",
+        "policy_type": "tariff",
         "impact": "neutral",
         "impact_score": 0.3,
         "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb2NrNjhiMVdseUs3aXZDUjVvanE2MnJtVDNtVTRHOFRlVVVnOHU0YXZVNGt3UmNqU2xXbWlRalhuZFF2cXlIUkJwY3NLY3ZVTVBraHR3SEtPY09OMHpsTUVOWWk2ZTMzMHV4Y2FhaWdBRWFtWTN0aGt0Uk9odUh4WG9lazZzcU5aQm04dHJCNDNGZWo2VnV2MlFhVklzVWVCWmtRM09KWjd5WFdBMjFsVGtVQ01HcVlLY3lIRjFiT3FBVW9fU3RZ?oc=5",
-        "published": "Sat, 12 Dec 2026",
-        "source": "IndexBox"
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ0tud25ZOENRTkpKVkdOU3ZwcHJxYXZIY0FhX29HWUJSaHItVEloRjNRUnNrTDRmQUg0UHRaWHRGZjBnZTd4SkZCeHFLbHpfcnQxUS0tckNaaTQ2cDZ2UzBkUDJGbGNDWnV4aGUwYXM0OTBfSnM2N0k0TUFxa211SElmemp2akdtYWFrcjIwRzhZaWR1MzhIRnhvWWlMbEdtVnVkTGM0Y09wb2Fua1V1eFN2bkJzUVVhRHh0Rlo5MmI?oc=5",
+        "published": "Thu, 17 Dec 2026",
+        "source": "SupplyChainBrain"
       }
     ],
     "country_summary": {
       "US": {
         "trend": "neutral",
         "key_policies": [
-          "tariff",
-          "compliance"
+          "tariff"
         ],
         "impact": "neutral"
       }

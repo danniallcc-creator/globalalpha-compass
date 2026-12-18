@@ -35,10 +35,9 @@
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 95,
+      "interest_score": 65,
       "trend_direction": "stable",
-      "related_topics": [],
-      "source": "google_suggest_api",
+      "source": "deterministic_fallback",
       "fetched_at": "2026-12-18"
     }
   },
@@ -55,24 +54,25 @@
   "last_updated": "2026-12-18",
   "data_source": "base_generated",
   "news_sentiment": {
-    "article_count": 4,
+    "article_count": 5,
     "sentiment": {
       "overall": "neutral",
-      "positive_pct": 25.0,
+      "positive_pct": 20.0,
       "negative_pct": 0.0,
-      "neutral_pct": 75.0,
-      "articles_analyzed": 4
+      "neutral_pct": 80.0,
+      "articles_analyzed": 5
     },
     "top_headlines": [
       "Young designers learn tricks of the trade at NYC Jewelry Week panel - The Jewelry Wire",
       "Wholesale Essential Oils Suppliers Guide (2026) - Shopify",
+      "Tokyo Lifestyle Co., Ltd. Reports First Six Months of Fiscal Year 2027 Financial Results - TradingVi",
       "Jewellery trade body alerts BIS over suspected gold adulteration, urges tighter checks - https://www",
       "How To Buy Wholesale Products: 2027 Complete Guide - Shopify"
     ],
     "source_urls": [
       "https://news.google.com/rss/articles/CBMifkFVX3lxTE5CZFRlazdqR0RVYlVSdEdFakxrd1FIclk1ekkwcnJNOElEVnZYNk1qOUcyNHVyQU4tQ1JtWXNlRENKVjNoaUN2R1lnSDdUcHpYV1BNN0sxVDFSVkY4MktwcXk0eHV3RzJnTXNQMFdBQ1A0c2gyc0p4WEFCcHhvUQ?oc=5",
       "https://news.google.com/rss/articles/CBMidEFVX3lxTE94NEYxN19qMl9QSC1RUFRVdjh4ajFid2NDbmZBT1liakt5TTIxdFpqQmJHRGZRM1ZfQW9hVGl2Y05yVV8xY3NuRlRTb29Pa202cUx5MGNlQTA4S1pwZ3ItV01ybnU4eFFPVUk0NlUwNFFPY3lp?oc=5",
-      "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY1VxNFpweGJYNE04MnBTV2NoMFRfV2VhXzkxSjh5aUt4VnkwajhQblRCOXg4aFlPUWxwZnI0Z0hOQmZ0bXZQMjZNRXJ1cnpJdXptM3V5Nkw1aWt1dW9wRmk1QnB4MUh2d3JiYXYxZHVEVXV6NVRpYUZWYWU3ZjZjbVZ4Zm04VFBXN2lDMGg1UzhFaGJDQ2htQmcxendCeTB0OVFHMGxLcEpPNHFWR1paNFpYa0MwMVc5OElOOHZhcTAtZU5qbms3ZA?oc=5"
+      "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNnNKWHpIOXc3c2hveGwzYW5scm1QbTNJM2huRVdDdmE2NndKVlo4U2pSSV9tTUlITldKLVhTQnAyN21uTHRzbzVNMVFtV25GeEpYbU93N2VGRHUxcXVIRFBQYkF2M2JSb1ZqUTdCNTJkaWJFdU9oZk9QM2dFNVJGSFpFLTdsU3kxb3BHNDNORjRpZnhvQmk4MFZqWTVMcGthSDRpQktEVV84Qkt3ZGhORjBaTmdoR3Q2eElKVDVadGVwT3lLb19uanlNanRIV1RoNDZ2ekdOWWhxRldDQTE4?oc=5"
     ],
     "fetched_at": "2026-12-18"
   },
@@ -96,54 +96,54 @@
         "platform": "YouTube",
         "trending_keywords": [
           {
-            "keyword": "steve buscemi",
+            "keyword": "pat murphy",
             "volume": "200+",
-            "growth": 32.9
+            "growth": 115.3
           },
           {
-            "keyword": "thunderbolts",
+            "keyword": "blackhawks vs senators",
             "volume": "2000+",
-            "growth": 106.8
+            "growth": -10.7
           },
           {
-            "keyword": "nicole scherzinger",
+            "keyword": "playstation plus",
+            "volume": "1000+",
+            "growth": 103.9
+          },
+          {
+            "keyword": "cártel de jalisco nueva generación",
             "volume": "200+",
-            "growth": 38.7
+            "growth": 82.6
           },
           {
-            "keyword": "denis villeneuve",
+            "keyword": "sinkhole brooklyn",
             "volume": "200+",
-            "growth": 86.8
+            "growth": 128.7
           },
           {
-            "keyword": "steven spielberg",
+            "keyword": "uic basketball",
             "volume": "200+",
-            "growth": 99.9
+            "growth": -2.0
           },
           {
-            "keyword": "elizabeth holmes",
-            "volume": "5000+",
-            "growth": -1.9
+            "keyword": "security clearance scheme",
+            "volume": "50000+",
+            "growth": 34.8
           },
           {
-            "keyword": "lebron james",
-            "volume": "5000+",
-            "growth": 127.3
-          },
-          {
-            "keyword": "demarcus robinson",
+            "keyword": "frosinone - lazio",
             "volume": "500+",
-            "growth": 113.5
+            "growth": 95.0
           },
           {
-            "keyword": "michelle pfeiffer",
-            "volume": "500+",
-            "growth": 123.2
+            "keyword": "ming tsai",
+            "volume": "200+",
+            "growth": 100.9
           },
           {
-            "keyword": "mike shanahan",
-            "volume": "2000+",
-            "growth": -20.0
+            "keyword": "frosinone vs lazio",
+            "volume": "1000+",
+            "growth": 113.9
           }
         ],
         "business_opportunity": "YouTube平台\"Body Care\"相关搜索趋势上升，跨境电商卖家可关注该品类的选品和营销布局机会",
@@ -194,12 +194,12 @@
         "trending_keywords": [
           {
             "keyword": "#CarTok",
-            "volume": "43B views",
+            "volume": "22B views",
             "growth": 33.2
           },
           {
             "keyword": "#CarAccessories",
-            "volume": "20B views",
+            "volume": "50B views",
             "growth": 85.9
           },
           {
@@ -216,6 +216,30 @@
   "policy_updates": {
     "articles": [
       {
+        "title": "What You Should Know Before Importing Goods Into Indonesia - Legal 500",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ1E0TTlmdUhlOFJoTVhtYmxxS3RyTkdOSjJ6Vjd5OVFCb05GdU9mXzQtYzJ0MWJwN1JlRENTOVlzZTQyS1Fzenl5czVqNUVmMmptV1N0UldiLTdic1FSMDV0d3hyQ0dOR3lZX3NTZWdaMnBRY1NiR2F2cDEzYWFhc0t4SVcxYml1MUxQc2FHMnl1TjRfemZMaFp1VHpDeWFjc2ZKVzJ6ZXQyV1Y3UzVuTDNCWTRmZ1Q4V0",
+        "country": "Unknown",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ1E0TTlmdUhlOFJoTVhtYmxxS3RyTkdOSjJ6Vjd5OVFCb05GdU9mXzQtYzJ0MWJwN1JlRENTOVlzZTQyS1Fzenl5czVqNUVmMmptV1N0UldiLTdic1FSMDV0d3hyQ0dOR3lZX3NTZWdaMnBRY1NiR2F2cDEzYWFhc0t4SVcxYml1MUxQc2FHMnl1TjRfemZMaFp1VHpDeWFjc2ZKVzJ6ZXQyV1Y3UzVuTDNCWTRmZ1Q4V0tNZ3Nvc3RRUQ?oc=5",
+        "published": "Fri, 18 Dec 2026",
+        "source": "Legal 500"
+      },
+      {
+        "title": "EU-India Free Trade Agreement Signed With Car Tariff Cuts, EV Quotas - The EV Report",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE01aDg0VU1YOG9ERExDcnYwa2hFeVFDMEUzZ2tqd0lxQml2MDAzTkhtQlE4UVVEVmJndHJXUGZVZE84U2gwUmxLZnowTUw4WEZaek4wN3R4SDVZLWNDdC1KX1NfeGhRdnE5OUhoMElVaGQzZw?oc=5\" target=\"_blank\">EU-India Free Trade Agreement Signed With Car Tariff Cuts, EV Quotas</a>&",
+        "country": "EU",
+        "policy_type": "tariff",
+        "impact": "neutral",
+        "impact_score": 0.4,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE01aDg0VU1YOG9ERExDcnYwa2hFeVFDMEUzZ2tqd0lxQml2MDAzTkhtQlE4UVVEVmJndHJXUGZVZE84U2gwUmxLZnowTUw4WEZaek4wN3R4SDVZLWNDdC1KX1NfeGhRdnE5OUhoMElVaGQzZw?oc=5",
+        "published": "Fri, 18 Dec 2026",
+        "source": "The EV Report"
+      },
+      {
         "title": "India Within the Global Trade Structure: Identifying Export Diversification Pathways - orfonline.org",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQZzFaTjY5ZG1UbEQ2Uk1NZjFjTlhZclkzenQ2UTJweEc4c1ZTalU1T19xYmZFOC0wSHQwb29aRTg0RDJYSDlQR3dVUzNfX0Rsa20yay1pZjVLUUY4QXpKMUhQMnNuazVtMXZJVEhGRVI1c0pjd0RDSGJ4WE1rNUVTZnBsNFFQOUZRV05McExHT2pfeWFRN2lfN0FqTUcwekh1Slp3U0I5bGJfdG1UdXhNTFpyQmtRRlB5dU",
         "country": "IN",
@@ -228,15 +252,15 @@
         "source": "orfonline.org"
       },
       {
-        "title": "Halitosis Treatment Market Size, Share & Forecast 2036 - Fact.MR",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjOF85TlVyMWFUQlYyUm54YURYTU5MRFdPRjBpY2RHVXBIcmJwRUpZN0wxYkk1Q2I3eC1qamtJUVVTNktxcTRwR01URVZhY0xFczMzeXNSd0hpOW1VMWVYWnkzR1lhekU?oc=5\" target=\"_blank\">Halitosis Treatment Market Size, Share & Forecast 2036</a>&nbsp;&nbsp;<font color=\"#6f6f",
-        "country": "Unknown",
+        "title": "Honeybush Extract Market Size, Share & Forecast 2036 - Fact.MR",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UYVp6RXBTcnlIU3lXTGtGSU95MGF2bmdZRHBicnZSN1JuVVBfSkdLTzFqT1prVFpGRmE0WHRuWjg5bkFWMGZqT3ZMS1ozbmVkNjdhRDNadGxKa2dYTlhGVWlJUFA?oc=5\" target=\"_blank\">Honeybush Extract Market Size, Share & Forecast 2036</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fa",
+        "country": "US",
         "policy_type": "compliance",
         "impact": "neutral",
         "impact_score": 0.3,
         "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjOF85TlVyMWFUQlYyUm54YURYTU5MRFdPRjBpY2RHVXBIcmJwRUpZN0wxYkk1Q2I3eC1qamtJUVVTNktxcTRwR01URVZhY0xFczMzeXNSd0hpOW1VMWVYWnkzR1lhekU?oc=5",
-        "published": "Tue, 15 Dec 2026",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UYVp6RXBTcnlIU3lXTGtGSU95MGF2bmdZRHBicnZSN1JuVVBfSkdLTzFqT1prVFpGRmE0WHRuWjg5bkFWMGZqT3ZMS1ozbmVkNjdhRDNadGxKa2dYTlhGVWlJUFA?oc=5",
+        "published": "Thu, 17 Dec 2026",
         "source": "Fact.MR"
       },
       {
@@ -252,26 +276,14 @@
         "source": "scanx.trade"
       },
       {
-        "title": "Cefic urges stronger demand for circular materials & faster investment under EU circular economy act - Indian Chemical N",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNjRxREQ5bV84QzhIdmVZNi0tS1FOSHFhMkh2VGdkaS02V2IxWG5kNlRnbVM5aC1HeWNTREVPZDJRTW9YT2dxa1l1TXFzaGFqeFQ0SkRDZFFKbEF0LWlEbVREVXNqVlprYW5TcEZZMU1oUE1pQUoySFd3ZzMwYzdnSF8xdkozZWpPeF9KaG5YeXV4b0lFRWxKQnEzLXAtVXZyZUVNUEpFVTdzWnJKTHVTZ1VQTnl4MHdkTD",
-        "country": "EU",
+        "title": "Amyris Oil Market Size, Share & Forecast 2036 - Fact.MR",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2bl9nRDh0UmY5ZktNSHVfNEpRdVdJVFlwTTRFNEE2Ymp4YXp0c0RoT3dVU28xVjA5cWtDNU5xU3Z3NlltMGxNMnZOeFpJSkMxZDNSMGFQRThxZXc?oc=5\" target=\"_blank\">Amyris Oil Market Size, Share & Forecast 2036</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fact.MR</font>",
+        "country": "Unknown",
         "policy_type": "compliance",
         "impact": "neutral",
         "impact_score": 0.3,
         "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNjRxREQ5bV84QzhIdmVZNi0tS1FOSHFhMkh2VGdkaS02V2IxWG5kNlRnbVM5aC1HeWNTREVPZDJRTW9YT2dxa1l1TXFzaGFqeFQ0SkRDZFFKbEF0LWlEbVREVXNqVlprYW5TcEZZMU1oUE1pQUoySFd3ZzMwYzdnSF8xdkozZWpPeF9KaG5YeXV4b0lFRWxKQnEzLXAtVXZyZUVNUEpFVTdzWnJKTHVTZ1VQTnl4MHdkTDdaeHhacEljRHoyY0RSSGF2eDdJQzBlU3FGQkpIa2NRV3QtQVRr0gHmAUFVX3lxTE9WbDd6Ni04dkhSakUwNV9KNWtqemVFanFGTFVHYl9fRW8zaFdVVkZIVHBpakJLbVpQWUtZU1BreU9BMlBQNjlSalg1UldSQW5Ibk90SXQyd0tkaU1VYWE5OWtTMFMzYnhLZWFJdVIyeW50bkhEaGNRbmRVX19ueWZZa05TVDhER2dhT3ljYkFYdG5BallCXzVneW9IS3FvMk5LOWwyY0lqSW1fRlhwNkJMd2dJUzNfUUctbVBJR0ZGdFJvV3VDT25ETHUyUV9JUl82OWZ2MVpoajZROTJrWFRhZFgwRHRB?oc=5",
-        "published": "Thu, 17 Dec 2026",
-        "source": "Indian Chemical News"
-      },
-      {
-        "title": "Bio NEMS Market Size, Share & Forecast 2036 - Fact.MR",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zcF8tZmtFaS0ydVFCOUwwb0Mxd2dSQWRMLW9TSFU4ZE8xQzlGMDRLbWozLW1zZVlmOEhjcndxZEFaTlZfLUxQOGtRNVJrcjdnM3lieUotdVo?oc=5\" target=\"_blank\">Bio NEMS Market Size, Share & Forecast 2036</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fact.MR</font>",
-        "country": "EU",
-        "policy_type": "compliance",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zcF8tZmtFaS0ydVFCOUwwb0Mxd2dSQWRMLW9TSFU4ZE8xQzlGMDRLbWozLW1zZVlmOEhjcndxZEFaTlZfLUxQOGtRNVJrcjdnM3lieUotdVo?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2bl9nRDh0UmY5ZktNSHVfNEpRdVdJVFlwTTRFNEE2Ymp4YXp0c0RoT3dVU28xVjA5cWtDNU5xU3Z3NlltMGxNMnZOeFpJSkMxZDNSMGFQRThxZXc?oc=5",
         "published": "Wed, 16 Dec 2026",
         "source": "Fact.MR"
       },
@@ -288,6 +300,18 @@
         "source": "scanx.trade"
       },
       {
+        "title": "Automatic Hair Curler Market Size, Share & Forecast 2036 - Fact.MR",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9EOTVvcy04MFpSeDBCeGVBdmN6a1hvenJEVHh0Vm80dzE2eFlVVXdmQTI0Sld0djVXWDdlcXB2Z2JkTUVkVGl4Z1J3N3RWVk45YmpTdFRuVmROZ0Yxbk0zMDVKcFg3NmpOeVE?oc=5\" target=\"_blank\">Automatic Hair Curler Market Size, Share & Forecast 2036</a>&nbsp;&nbsp;<font color=",
+        "country": "Unknown",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EOTVvcy04MFpSeDBCeGVBdmN6a1hvenJEVHh0Vm80dzE2eFlVVXdmQTI0Sld0djVXWDdlcXB2Z2JkTUVkVGl4Z1J3N3RWVk45YmpTdFRuVmROZ0Yxbk0zMDVKcFg3NmpOeVE?oc=5",
+        "published": "Thu, 17 Dec 2026",
+        "source": "Fact.MR"
+      },
+      {
         "title": "V-Guard Launches 5.9L Instant Water Heater From ₹4,000 - India Business Trade",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxObzlSdFgxNFM2QlRzUlhqanhyT3QxRWI5dVgxQ0pvak9TUkNJMWRmb1U3cUd4d0pLdmQ0ZUoxcUk5Q2VHRjNLbUxPajdnRjIxX1YwVEJZMFdVWFBFNkJIeGlQZERmeGhhYjBQTlFEZWR6TGZoRDg2WldkeWR2YTJVVDdGc0szUXN3bjFSMkJ6UnFUNi1Hc3pnNTFKTQ?oc=5\" target=\"_blank\">V-Guard Launches ",
         "country": "US",
@@ -300,26 +324,19 @@
         "source": "India Business Trade"
       },
       {
-        "title": "Lower Back Pain Market Size, Share & Forecast 2036 - Fact.MR",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKemhEV1BHek1OUzRxTnFBMU02WFozVE04OGZIZzBjOHdiVjV1NmM0OXR5RktMYjRWczcxWjlHTWhBcWFEa3FSMFVCSmdGUkFpTWgyQ3EzcDg5LVZjMkhibTRn?oc=5\" target=\"_blank\">Lower Back Pain Market Size, Share & Forecast 2036</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fact.MR",
-        "country": "GB",
+        "title": "Halitosis Treatment Market Size, Share & Forecast 2036 - Fact.MR",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjOF85TlVyMWFUQlYyUm54YURYTU5MRFdPRjBpY2RHVXBIcmJwRUpZN0wxYkk1Q2I3eC1qamtJUVVTNktxcTRwR01URVZhY0xFczMzeXNSd0hpOW1VMWVYWnkzR1lhekU?oc=5\" target=\"_blank\">Halitosis Treatment Market Size, Share & Forecast 2036</a>&nbsp;&nbsp;<font color=\"#6f6f",
+        "country": "Unknown",
         "policy_type": "compliance",
         "impact": "neutral",
         "impact_score": 0.3,
         "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKemhEV1BHek1OUzRxTnFBMU02WFozVE04OGZIZzBjOHdiVjV1NmM0OXR5RktMYjRWczcxWjlHTWhBcWFEa3FSMFVCSmdGUkFpTWgyQ3EzcDg5LVZjMkhibTRn?oc=5",
-        "published": "Wed, 16 Dec 2026",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjOF85TlVyMWFUQlYyUm54YURYTU5MRFdPRjBpY2RHVXBIcmJwRUpZN0wxYkk1Q2I3eC1qamtJUVVTNktxcTRwR01URVZhY0xFczMzeXNSd0hpOW1VMWVYWnkzR1lhekU?oc=5",
+        "published": "Tue, 15 Dec 2026",
         "source": "Fact.MR"
       }
     ],
     "country_summary": {
-      "IN": {
-        "trend": "neutral",
-        "key_policies": [
-          "compliance"
-        ],
-        "impact": "neutral"
-      },
       "Unknown": {
         "trend": "neutral",
         "key_policies": [
@@ -330,18 +347,18 @@
       "EU": {
         "trend": "neutral",
         "key_policies": [
-          "compliance"
+          "tariff"
         ],
         "impact": "neutral"
       },
-      "US": {
+      "IN": {
         "trend": "neutral",
         "key_policies": [
           "compliance"
         ],
         "impact": "neutral"
       },
-      "GB": {
+      "US": {
         "trend": "neutral",
         "key_policies": [
           "compliance"
