@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "男鞋：海外社媒「shoe industry news」增速 239%，搜索端「shoe market 2026」热度上行，US Amazon BSR Top-12，CNBC关注「Footwear Shoes market poised for growth...」。",
+    "trend_summary": "男鞋：海外社媒「footwear market alert」增速 246%，搜索端「footwear shoes supply chain resilience」热度上行，US Amazon BSR Top-12，World Footwear关注「Brazilian footwear exports fall by...」。",
     "product_profile": {
       "外观": "Chunky 厚底 / 复古德训 / 飞织鞋面",
       "成分": "EVA 中底 / TPU 支撑片 / 再生橡胶大底 / 飞织 PET",
@@ -50,59 +50,59 @@
       "欧盟 REACH 法规限制有害化学物 → 驱动 男鞋 供应链合规升级",
       "欧盟 CE 标志强制准入 → 男鞋 出口需通过合规认证",
       "欧亚 EAC (CU TR) 认证 → 俄罗斯/中亚 5 国 男鞋 通关",
-      "海外社媒「shoe industry news」增速 239% 领跑 → 男鞋社媒种草热度爆发"
+      "海外社媒「footwear market alert」增速 246% 领跑 → 男鞋社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
         "platform": "x",
-        "kw": "shoe industry news",
-        "growth": 239.0,
-        "vol": "103K",
+        "kw": "footwear market alert",
+        "growth": 246.0,
+        "vol": "139K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "tiktok",
-        "kw": "footwear must try",
+        "kw": "sneaker tiktok made me buy",
+        "growth": 241.5,
+        "vol": "143K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "google",
+        "kw": "footwear industry report",
         "growth": 236.5,
-        "vol": "637K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "tiktok",
-        "kw": "shoe trending now",
-        "growth": 228.0,
-        "vol": "113K",
+        "vol": "535K",
         "hits": 0
       },
       {
         "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "shoe market 2026",
-        "growth": 205.5,
+        "source": "Linkedin",
+        "kw": "footwear shoes supply chain resilience",
+        "growth": 79,
         "hits": 0
       },
       {
         "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "footwear b2b export",
-        "growth": 115.0,
+        "source": "Linkedin",
+        "kw": "footwear shoes market trend 2026",
+        "growth": 71,
         "hits": 0
       },
       {
         "dim": "媒体",
-        "title": "Footwear Shoes market poised for growth amid global supply chain shifts",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/markets/footwear-shoes-2026",
+        "title": "Brazilian footwear exports fall by 13.5% in the first ten months of 2026 - World Footwear",
+        "source": "World Footwear",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY1ljV1hlSF9VQlVOckNacDREcUlqM01SRjFPb0N3WTZYUTVoTTQ2R2E5UFZINkh2X1NBOG54dGxxaXZOY1pFRTY1NnFhblMyTlRUUzVONm91V2FhUzNHR21YeW5CZWVDQWtCcXFmMTZhZThmc3JkREVyenN4Nk05S3pHUFNaaVBkQXd4UjQ2WGt6T2FSNmRGSkZUYU9XVHlESXJlSkY3ckVXdGd0d0d4dy1GQUhqaVk?oc=5",
         "hits": 0
       },
       {
         "dim": "媒体",
-        "title": "Analysts: footwear shoes sector to expand 8-12% in 2026 driven by emerging markets",
-        "source": "BLOOMBERG",
-        "url": "https://www.bloomberg.com/markets/footwear-shoes-2026",
+        "title": "Rubber Footwear (HS: 6402) Product Trade, Exporters and Importers | The Observatory of Economic Complexity - The Observatory of Economic Com",
+        "source": "The Observatory of Economic Complexity",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NLWg0cmlFU0ZRbFhsdFMtYkJYSDlLTTBGWGE1OHNXWF83RkFaYTBodDNrOHJYTUhJc2hMU2hkTjRsa2N2X3NNTTJYem5OdGpQaXF1MmNLLTlFbGM?oc=5",
         "hits": 0
       },
       {
@@ -125,7 +125,7 @@
       }
     ],
     "domain": "footwear",
-    "generated_at": "2026-12-18",
+    "generated_at": "2026-12-19",
     "l1_ref": "鞋靴及配饰"
   }
 }

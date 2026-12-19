@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "电池：海外社媒「battery industry news」增速 250%，搜索端「photovoltaic b2b export」热度上行，US Amazon BSR Top-12，Nasdaq关注「Green ETFs to Watch as China Continues...」。",
+    "trend_summary": "电池：海外社媒「battery price trend」增速 236%，搜索端「photovoltaic b2b export」热度上行，US Amazon BSR Top-12，Brookings关注「US-Canada energy flows - Brookings」。",
     "product_profile": {
       "外观": "极简白电化 / 可堆叠模块化 / IP65 户外防护外壳",
       "成分": "LiFePO4 磷酸铁锂电芯 / 单晶硅 PERC/TOPCon/HJT 电池片",
@@ -48,45 +48,52 @@
     },
     "reasons": [
       "欧盟 CE 标志强制准入 → 电池 出口需通过合规认证",
-      "海外社媒「battery industry news」增速 250% 领跑 → 电池社媒种草热度爆发"
+      "海外社媒「battery price trend」增速 236% 领跑 → 电池社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "x",
-        "kw": "battery industry news",
-        "growth": 250.0,
-        "vol": "703K",
+        "platform": "google",
+        "kw": "battery price trend",
+        "growth": 236.0,
+        "vol": "47K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "google",
+        "kw": "photovoltaic b2b export",
+        "growth": 235.0,
+        "vol": "625K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "x",
-        "kw": "solar breaking",
-        "growth": 219.5,
-        "vol": "611K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "instagram",
-        "kw": "energy storage viral",
-        "growth": 217.5,
-        "vol": "212K",
+        "kw": "photovoltaic market alert",
+        "growth": 226.0,
+        "vol": "794K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "photovoltaic b2b export",
-        "growth": 179.0,
+        "growth": 232.0,
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "energy storage wholesale supplier",
-        "growth": 158.5,
+        "growth": 153.5,
+        "hits": 0
+      },
+      {
+        "dim": "媒体",
+        "title": "US-Canada energy flows - Brookings",
+        "source": "Brookings",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VZ1dTLVBJV3VyU1M2YWtaeF9fM0R6Tm56ZkJrQ3laUy1ac0xmaXVqcTkwY2c3QkY2RXVkU0V2aUV1WWp5ZVZIMmExOEl0eE5CR29jbTh3WWZoMEZBZGM0WEJVNTRVY1BsNWc?oc=5",
         "hits": 0
       },
       {
@@ -94,13 +101,6 @@
         "title": "Green ETFs to Watch as China Continues to Dominate Renewable Exports - Nasdaq",
         "source": "Nasdaq",
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdHc1NVN6alQ3STByeWxiVE05aTIxWlNkMXNtZmpaR1kzY1Z5N3Zva21DakRlamF1c0JwY2FfazVUUVh6aEFINmRLMTFBNjlWRG5kVE1LVWliSk5JRlBCRFpxVXpEX0R3el9yU1BwUjFLaUY1TDdVaHF2UUlvOThhSnItSmpKeXVNYUVKckh0SmFaamk4OFE?oc=5",
-        "hits": 0
-      },
-      {
-        "dim": "媒体",
-        "title": "Executive summary - Energy Technology Supply Chains in Southeast Asia - IEA - International Energy Agency",
-        "source": "IEA - International Energy Agency",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ1d2eTE1X0prTURSTERVV1FDVG9lN3BLcmZPT0k3UFF2V0RyR0psdER0SFc2U1dGU1FxS2xNY1VvRXJvcjA0U3J5cmdVTDBNNTZ6NlZsLTcwUEp6LWNVejdiWjVScks5LVh0NFNHTDFuWG1RZE9tVTJYLThnU1M5SkZacHJqNEFVeHo1ZXhFS3BJMHdDQWQ1eEFXWQ?oc=5",
         "hits": 0
       },
       {
@@ -123,7 +123,7 @@
       }
     ],
     "domain": "renewable_energy",
-    "generated_at": "2026-12-18",
+    "generated_at": "2026-12-19",
     "l1_ref": "可再生能源"
   }
 }

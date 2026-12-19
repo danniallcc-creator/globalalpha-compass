@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "宠物食品：海外社媒「pet food b2b export」增速 241%，搜索端「pet food b2b export」热度上行，SA Amazon BSR Top-40，Nation Thailand关注「Japan’s demand for human-grade pet food...」。",
+    "trend_summary": "宠物食品：海外社媒「pet food price trend」增速 217%，搜索端「pet food b2b export」热度上行，SA Amazon BSR Top-49，PetfoodIndustry关注「Farm bill clears Congress with pet food...」。",
     "product_profile": {
       "外观": "可爱萌系 / 人宠同款 / 模块化",
       "成分": "食品级不锈钢 / 天然橡胶 / 有机配方粮",
@@ -49,46 +49,53 @@
     "reasons": [
       "欧盟 CE 标志强制准入 → 宠物食品 出口需通过合规认证",
       "美国 FDA 注册要求 → 宠物食品 进入北美市场必备门槛",
-      "海外社媒「pet food b2b export」增速 241% 领跑 → 宠物食品社媒种草热度爆发"
+      "海外社媒「pet food price trend」增速 217% 领跑 → 宠物食品社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
         "platform": "google",
-        "kw": "pet food b2b export",
-        "growth": 241.0,
-        "vol": "229K",
+        "kw": "pet food price trend",
+        "growth": 217.0,
+        "vol": "75K",
         "hits": 2
       },
       {
         "dim": "海外社媒",
-        "platform": "instagram",
-        "kw": "pet food aesthetic",
-        "growth": 221.0,
-        "vol": "724K",
+        "platform": "tiktok",
+        "kw": "pet food viral hack",
+        "growth": 198.0,
+        "vol": "797K",
         "hits": 2
       },
       {
         "dim": "海外社媒",
         "platform": "youtube",
         "kw": "pet food factory tour",
-        "growth": 200.0,
-        "vol": "207K",
+        "growth": 178.0,
+        "vol": "593K",
         "hits": 2
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "pet food b2b export",
-        "growth": 238.0,
+        "growth": 166.0,
         "hits": 2
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
-        "kw": "pet market 2026",
-        "growth": 211.5,
+        "kw": "pet wholesale supplier",
+        "growth": 208.5,
         "hits": 0
+      },
+      {
+        "dim": "媒体",
+        "title": "Farm bill clears Congress with pet food provisions - PetfoodIndustry",
+        "source": "PetfoodIndustry",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPS0htQzF4bjBiRXR4TnZlb0pWNmR2N1VUSGZJM1VDNjZuN2tnekF0c0EtYnpBeXZZY1g4ZFV1MmRtOUF4amZhaHJ6NHZyQjNCbDFOQ1Rua2VWSG1QSGF5TmdJR0xFTWVNRk5LNTQtUWFRaGZXd1lJMkNFeFdtX2xRS1h3WDR6aUc1YjEtbDhab3RTMTg2TjlKRGZuRVdSMnRQaHYxUC1YTmVqS0VkU21OUVVCc0YwalF2TkJ6cENqVExITWpnT0E?oc=5",
+        "hits": 2
       },
       {
         "dim": "媒体",
@@ -98,33 +105,26 @@
         "hits": 2
       },
       {
-        "dim": "媒体",
-        "title": "Pet Fair Asia - USDA Foreign Agricultural Service (.gov)",
-        "source": "USDA Foreign Agricultural Service (.gov)",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UeGpfUEU3NU1vWThZSDNfS3E5WUxfaGZreGpWTXQ5bjc5cDNETEY3d1N4emVXaGFzYnU5bHFhUGdaeDV1Z214ZzNibFZMcVFKYWlKT0Y0cE9vbTU4UHhaeWJFdDgzSzlw?oc=5",
-        "hits": 0
-      },
-      {
         "dim": "Amazon",
         "market": "SA",
-        "rank": 40,
+        "rank": 49,
         "title": "Top pet - Compact Edition",
-        "price": "$30.8",
-        "rating": 4.7,
+        "price": "$272.8",
+        "rating": 4.8,
         "hits": 0
       },
       {
         "dim": "Amazon",
-        "market": "JP",
-        "rank": 33,
-        "title": "Top pet - Eco Edition",
-        "price": "$183.4",
-        "rating": 4.9,
+        "market": "US",
+        "rank": 46,
+        "title": "Top pet - Premium Edition",
+        "price": "$176.0",
+        "rating": 3.9,
         "hits": 0
       }
     ],
     "domain": "pet_products",
-    "generated_at": "2026-12-18",
+    "generated_at": "2026-12-19",
     "l1_ref": "宠物用品及食品"
   }
 }

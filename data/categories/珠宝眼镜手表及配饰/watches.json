@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "手表：海外社媒「watch unboxing」增速 252%，搜索端「jewelry watches market trend 2026」热度上行，DE Amazon BSR Top-43，nationaljeweler.com关注「US, India Trade Agreement Paves Way for...」。",
+    "trend_summary": "手表：海外社媒「jewelry breaking」增速 252%，搜索端「jewelry watches supply chain resilience」热度上行，JP Amazon BSR Top-49，nationaljeweler.com关注「US, India Trade Agreement Paves Way for...」。",
     "product_profile": {
       "外观": "极简几何 / 层叠叠戴 / 复古 Vintage",
       "成分": "钛钢 316L / 925 银 / 培育钻石（Lab-Grown）/ 再生金",
@@ -48,45 +48,45 @@
     },
     "reasons": [
       "欧盟 CE 标志强制准入 → 手表 出口需通过合规认证",
-      "海外社媒「watch unboxing」增速 252% 领跑 → 手表社媒种草热度爆发"
+      "海外社媒「jewelry breaking」增速 252% 领跑 → 手表社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
+        "platform": "x",
+        "kw": "jewelry breaking",
+        "growth": 252.5,
+        "vol": "778K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "instagram",
+        "kw": "jewelry viral",
+        "growth": 236.5,
+        "vol": "587K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
         "platform": "youtube",
-        "kw": "watch unboxing",
-        "growth": 252.0,
-        "vol": "657K",
+        "kw": "jewelry review 2026",
+        "growth": 209.5,
+        "vol": "449K",
         "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "x",
-        "kw": "watch market alert",
-        "growth": 227.0,
-        "vol": "664K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "x",
-        "kw": "jewelry analyst",
-        "growth": 224.5,
-        "vol": "501K",
-        "hits": 0
-      },
-      {
-        "dim": "搜索",
-        "source": "Linkedin",
-        "kw": "jewelry watches market trend 2026",
-        "growth": 82,
-        "hits": 2
       },
       {
         "dim": "搜索",
         "source": "Linkedin",
         "kw": "jewelry watches supply chain resilience",
-        "growth": 74,
+        "growth": 70,
+        "hits": 2
+      },
+      {
+        "dim": "搜索",
+        "source": "Linkedin",
+        "kw": "jewelry watches sustainable manufacturing",
+        "growth": 66,
         "hits": 2
       },
       {
@@ -105,25 +105,25 @@
       },
       {
         "dim": "Amazon",
-        "market": "DE",
-        "rank": 43,
-        "title": "Top watch - Pro Edition",
-        "price": "$275.7",
-        "rating": 3.9,
+        "market": "JP",
+        "rank": 49,
+        "title": "Top jewelry - Eco Edition",
+        "price": "$248.4",
+        "rating": 3.8,
         "hits": 2
       },
       {
         "dim": "Amazon",
-        "market": "US",
-        "rank": 43,
-        "title": "Top watch - Heavy-Duty Edition",
-        "price": "$91.5",
-        "rating": 3.8,
+        "market": "SA",
+        "rank": 49,
+        "title": "Top jewelry - Compact Edition",
+        "price": "$158.8",
+        "rating": 4.9,
         "hits": 2
       }
     ],
     "domain": "jewelry_watches",
-    "generated_at": "2026-12-18",
+    "generated_at": "2026-12-19",
     "l1_ref": "珠宝眼镜手表及配饰"
   }
 }

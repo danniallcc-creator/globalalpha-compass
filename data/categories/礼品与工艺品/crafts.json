@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "工艺品：海外社媒「craft trending now」增速 235%，搜索端「gifts crafts sustainable manufacturing」热度上行，DE Amazon BSR Top-48，Oneindia关注「From Local Craft to Global Shelves: How...」。",
+    "trend_summary": "工艺品：海外社媒「craft must have」增速 248%，搜索端「gifts crafts supply chain resilience」热度上行，US Amazon BSR Top-39，Oneindia关注「From Local Craft to Global Shelves: How...」。",
     "product_profile": {
       "外观": "精致礼盒 / 定制刻字 / 手工质感",
       "成分": "天然大豆蜡 / 再生木 / 陶瓷 / 黄铜",
@@ -50,45 +50,45 @@
       "欧盟 REACH 法规限制有害化学物 → 驱动 工艺品 供应链合规升级",
       "欧盟 CE 标志强制准入 → 工艺品 出口需通过合规认证",
       "欧亚 EAC (CU TR) 认证 → 俄罗斯/中亚 5 国 工艺品 通关",
-      "海外社媒「craft trending now」增速 235% 领跑 → 工艺品社媒种草热度爆发"
+      "海外社媒「craft must have」增速 248% 领跑 → 工艺品社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "tiktok",
-        "kw": "craft trending now",
-        "growth": 235.0,
-        "vol": "607K",
+        "platform": "instagram",
+        "kw": "craft must have",
+        "growth": 248.0,
+        "vol": "107K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "google",
+        "kw": "gift industry report",
+        "growth": 242.5,
+        "vol": "697K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "youtube",
-        "kw": "gift tutorial",
-        "growth": 213.5,
-        "vol": "690K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "x",
-        "kw": "craft industry news",
-        "growth": 209.0,
-        "vol": "167K",
+        "kw": "gift review 2026",
+        "growth": 237.5,
+        "vol": "223K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Linkedin",
-        "kw": "gifts crafts sustainable manufacturing",
-        "growth": 86,
+        "kw": "gifts crafts supply chain resilience",
+        "growth": 93,
         "hits": 2
       },
       {
         "dim": "搜索",
         "source": "Linkedin",
         "kw": "gifts crafts market trend 2026",
-        "growth": 48,
+        "growth": 82,
         "hits": 2
       },
       {
@@ -107,25 +107,25 @@
       },
       {
         "dim": "Amazon",
-        "market": "DE",
-        "rank": 48,
-        "title": "Top craft - Pro Edition",
-        "price": "$131.7",
-        "rating": 4.3,
+        "market": "US",
+        "rank": 39,
+        "title": "Top craft - Heavy-Duty Edition",
+        "price": "$90.5",
+        "rating": 4.1,
         "hits": 2
       },
       {
         "dim": "Amazon",
         "market": "JP",
-        "rank": 47,
+        "rank": 36,
         "title": "Top gift - Eco Edition",
-        "price": "$41.4",
-        "rating": 4.0,
+        "price": "$260.4",
+        "rating": 4.5,
         "hits": 2
       }
     ],
     "domain": "gifts_crafts",
-    "generated_at": "2026-12-18",
+    "generated_at": "2026-12-19",
     "l1_ref": "礼品与工艺品"
   }
 }
