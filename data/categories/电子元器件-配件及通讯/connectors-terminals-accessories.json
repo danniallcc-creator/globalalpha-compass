@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "连接器及配件：海外社媒「5g market 2026」增速 232%，搜索端「5g market 2026」热度上行，US Amazon BSR Top-12，The Dark Side Of The Boom关注「China's AI Trade Paradox: The Boom Is...」。",
+    "trend_summary": "连接器及配件：海外社媒「5g must try」增速 232%，搜索端「electronic component b2b export」热度上行，US Amazon BSR Top-12，Reuters关注「Reactions to India-US trade deal -...」。",
     "product_profile": {
       "外观": "SMT 贴片 / QFN/BGA 封装 / 模块化",
       "成分": "硅基 / 第三代半导体 SiC/GaN / 无铅焊料",
@@ -50,52 +50,45 @@
       "欧盟 REACH 法规限制有害化学物 → 驱动 连接器及配件 供应链合规升级",
       "欧盟 RoHS 限制有害物质 → 无铅/无卤 连接器及配件 成主流",
       "欧盟 CE 标志强制准入 → 连接器及配件 出口需通过合规认证",
-      "海外社媒「5g market 2026」增速 232% 领跑 → 连接器及配件社媒种草热度爆发"
+      "海外社媒「5g must try」增速 232% 领跑 → 连接器及配件社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "google",
-        "kw": "5g market 2026",
-        "growth": 231.5,
-        "vol": "380K",
+        "platform": "tiktok",
+        "kw": "5g must try",
+        "growth": 232.5,
+        "vol": "241K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "tiktok",
-        "kw": "5g must try",
-        "growth": 226.5,
-        "vol": "234K",
+        "kw": "electronic component viral hack",
+        "growth": 229.0,
+        "vol": "390K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
-        "platform": "instagram",
-        "kw": "5g #trending",
-        "growth": 221.5,
-        "vol": "619K",
+        "platform": "google",
+        "kw": "semiconductor price trend",
+        "growth": 224.0,
+        "vol": "649K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
-        "kw": "5g market 2026",
-        "growth": 228.5,
+        "kw": "electronic component b2b export",
+        "growth": 134.0,
         "hits": 0
       },
       {
         "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "chip wholesale supplier",
-        "growth": 68.5,
-        "hits": 0
-      },
-      {
-        "dim": "媒体",
-        "title": "China's AI Trade Paradox: The Boom Is Bigger Than Its Contribution to the Yuan - The Dark Side Of The Boom",
-        "source": "The Dark Side Of The Boom",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTE11ZTVjRkxhQnNTZjZ3ZzdHSGJRRVZUWndnYUlhaUNicjNMVHhwOEZPemRIZEdBRXFVZkZtQ1BNVkl2N2hCYjY4WG9HbzBONmRKSWZwd2w2cmRwaXU3SEtSTjhKVkJfS3pMMVRNTzBCMU85OUV1WVFtc0ZsY1VIRl9B?oc=5",
+        "source": "Linkedin",
+        "kw": "electronic components supply chain resilience",
+        "growth": 93,
         "hits": 0
       },
       {
@@ -103,6 +96,13 @@
         "title": "Reactions to India-US trade deal - Reuters",
         "source": "Reuters",
         "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeFFoWVdmYXZINkl2N1VMQW00dEpNVjVvR043ME1FenBfZjZULU44V3JDdjY1S28zdjVobExlb0NTaEYyOU9zak84bGJUQ2RlUG82c3VscnpXekY3emkxY2dnbG1BM243aU9XMG1WQk9vSVRaR0FJdktxaDNNZU8zQkg2Yw?oc=5",
+        "hits": 0
+      },
+      {
+        "dim": "媒体",
+        "title": "India and EU Sign Trade Deal Covering 25% of Global GDP: 5 outlets compared - NewsCord",
+        "source": "NewsCord",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWURuZFhNUGtzSGs1OHY2T0VpTUpZY3YteVZUMThXWGg5ZDN5VzlZSzRlSV9rSXFrbGhPVXRnVU5nbVUwRTFkWWhfVTh2R2F3azVPampGQXdweW15T1lOYWFPQXdBYnF3bFNYUVpRUmlwblV3dEhsdlRGUFVzMngwWDRQakRRWWdhR0ZBUWl0Zl9ZdGVRWWIzQWpJRWFQbnFxSUhRYnRfYWFtcFo5OVZ0THNsd1JCekgwaTRiblJDaC1sS0JPUmJn?oc=5",
         "hits": 0
       },
       {
@@ -125,7 +125,7 @@
       }
     ],
     "domain": "electronics_components",
-    "generated_at": "2026-12-19",
+    "generated_at": "2026-12-20",
     "l1_ref": "电子元器件、配件及通讯"
   }
 }

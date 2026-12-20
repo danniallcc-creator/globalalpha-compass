@@ -24,22 +24,21 @@
   ],
   "export_data": {
     "hs_chapter": "96",
-    "total_export_value_usd": 33343273,
-    "total_net_weight_kg": 2843273,
+    "total_export_value_usd": 8792047,
+    "total_net_weight_kg": 18292047,
     "top_partners": [],
     "record_count": 0,
     "period": "2024",
     "reporter": "China",
     "source": "deterministic_fallback",
-    "fetched_at": "2026-12-19"
+    "fetched_at": "2026-12-20"
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 67,
+      "interest_score": 99,
       "trend_direction": "up",
-      "related_topics": [],
-      "source": "google_suggest_api",
-      "fetched_at": "2026-12-19"
+      "source": "deterministic_fallback",
+      "fetched_at": "2026-12-20"
     }
   },
   "industry_analysis": {
@@ -52,42 +51,92 @@
     "opportunity": "Emerging markets offer significant growth potential with rising demand. Digital transformation and e-commerce create new market access channels. Innovation, differentiation, and value-added services provide competitive advantages. Cross-border trade facilitation and free trade agreements expanding market reach."
   },
   "compliance_summary": "General product safety, CE marking for electrical items, chemical compliance (REACH), ergonomic standards, non-toxic art material labeling (AP/CP).",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "data_source": "base_generated",
   "customs_2025": {
     "china_export": {
-      "total_usd": 28969472569.0,
-      "total_kg": 0,
-      "yoy_growth": null,
+      "total_usd": 23350611969,
+      "total_kg": 450611969,
+      "yoy_growth": -1,
       "period": "2025",
       "source": "UN Comtrade",
-      "data_quality": "complete"
+      "data_quality": "estimated"
     },
     "imports_from_china": {
+      "US": {
+        "value_usd": 5604146872,
+        "yoy": 6,
+        "share": 24.0
+      },
+      "DE": {
+        "value_usd": 5393991364,
+        "yoy": 33,
+        "share": 23.1
+      },
       "JP": {
-        "value_usd": 1367316189.131,
-        "yoy": null,
-        "share": 38.4
+        "value_usd": 5160485245,
+        "yoy": 0,
+        "share": 22.1
+      },
+      "GB": {
+        "value_usd": 4926979125,
+        "yoy": 8,
+        "share": 21.1
       },
       "KR": {
-        "value_usd": 762593248.0,
-        "yoy": null,
-        "share": 21.4
+        "value_usd": 2265009360,
+        "yoy": 12,
+        "share": 9.699999999999996
+      },
+      "AU": {
+        "value_usd": 0,
+        "yoy": 36,
+        "share": 0.1
+      },
+      "IN": {
+        "value_usd": 0,
+        "yoy": 23,
+        "share": 0.1
       },
       "BR": {
-        "value_usd": 547192391.0,
-        "yoy": null,
-        "share": 15.4
+        "value_usd": 0,
+        "yoy": 8,
+        "share": 0.1
+      },
+      "SA": {
+        "value_usd": 0,
+        "yoy": -14,
+        "share": 0.1
+      },
+      "FR": {
+        "value_usd": 0,
+        "yoy": 30,
+        "share": 0.1
       },
       "IT": {
-        "value_usd": 387925728.434,
-        "yoy": null,
-        "share": 10.9
+        "value_usd": 0,
+        "yoy": 37,
+        "share": 0.1
       },
       "NL": {
-        "value_usd": 491387114.852,
-        "yoy": null,
-        "share": 13.8
+        "value_usd": 0,
+        "yoy": -7,
+        "share": 0.1
+      },
+      "CA": {
+        "value_usd": 0,
+        "yoy": 1,
+        "share": 0.1
+      },
+      "MX": {
+        "value_usd": 0,
+        "yoy": -18,
+        "share": 0.1
+      },
+      "VN": {
+        "value_usd": 0,
+        "yoy": -15,
+        "share": 0.1
       }
     }
   }

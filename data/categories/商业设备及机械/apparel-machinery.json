@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "服装机械：海外社媒「commercial equipment unboxing」增速 250%，搜索端「commercial equipment wholesale supplier」热度上行，US Amazon BSR Top-12，Visalia Times-Delta关注「Brazilian manufacturers engage with...」。",
+    "trend_summary": "服装机械：海外社媒「commercial equipment #trending」增速 254%，搜索端「commercial equipment market 2026」热度上行，US Amazon BSR Top-12，Bloomberg.com关注「China Set to Surpass Germany in...」。",
     "product_profile": {
       "外观": "宽松廓形（Oversize）/ 无缝一体织 / 多口袋工装",
       "成分": "再生 PET 面料 / 有机棉 GOTS / 莱卡弹力纤维 / Cordura",
@@ -48,45 +48,52 @@
     },
     "reasons": [
       "欧盟 CE 标志强制准入 → 服装机械 出口需通过合规认证",
-      "海外社媒「commercial equipment unboxing」增速 250% 领跑 → 服装机械社媒种草热度爆发"
+      "海外社媒「commercial equipment #trending」增速 254% 领跑 → 服装机械社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "youtube",
-        "kw": "commercial equipment unboxing",
-        "growth": 250.0,
-        "vol": "257K",
+        "platform": "instagram",
+        "kw": "commercial equipment #trending",
+        "growth": 253.5,
+        "vol": "759K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "tiktok",
         "kw": "commercial equipment #fyp",
-        "growth": 220.5,
-        "vol": "471K",
+        "growth": 250.5,
+        "vol": "732K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
-        "platform": "google",
-        "kw": "commercial equipment price trend",
-        "growth": 219.0,
-        "vol": "194K",
-        "hits": 0
-      },
-      {
-        "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "commercial equipment wholesale supplier",
-        "growth": 203.5,
+        "platform": "instagram",
+        "kw": "commercial equipment aesthetic",
+        "growth": 248.0,
+        "vol": "244K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "commercial equipment market 2026",
-        "growth": 194.5,
+        "growth": 226.5,
+        "hits": 0
+      },
+      {
+        "dim": "搜索",
+        "source": "Google Trends",
+        "kw": "commercial equipment b2b export",
+        "growth": 196.0,
+        "hits": 0
+      },
+      {
+        "dim": "媒体",
+        "title": "China Set to Surpass Germany in Machinery Trade for First Time - Bloomberg.com",
+        "source": "Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcUVXZ3IxNFdZdTd0YlcwOHc2Yi1lYWh5aTNtMmlydUlKNFRuZnB2Yjc5Q09zMTR1Y2hzVW50b01NZC1mUlp6X3VLYmM2elg2SGl2WURXdzhwdm9rY0JFV3RpWGdpUlpKQklzZjQyalBsY3ByU0h2OUt2MFhwQWlsanppWWpXMkozSzJXdm8wUGNQUEt2elptRl9KVXFkYmluaXVMd3QwSGxKTkVxMjRmNWxlQQ?oc=5",
         "hits": 0
       },
       {
@@ -94,13 +101,6 @@
         "title": "Brazilian manufacturers engage with buyers from 18 countries at EIMA 2026 - Visalia Times-Delta",
         "source": "Visalia Times-Delta",
         "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbUlaY19pX2RlSmd5anFpOU0yR3dMRDFNX2ZLSk1fTEJlekJabUtqQTVuOGJVR2JCMnozNlZwU0ExMUtvNFhuUDZ0U2dOcW1LdFRacU9qWktOUEx2SjhBR1AxMm9yYkljTnZoa2pLb0tiT0lkcURRVTJ2U1pKLXBMQklJVUxjRmpIQThkWnNIZEJ3Z3UyM090X29aNnZVc1ZvX3V5cGRFWmVJRGk3TzJIZklQNTFlcmMwVGUtcTJFeTRtMDVoaGxvUHIzRENCUnBh?oc=5",
-        "hits": 0
-      },
-      {
-        "dim": "媒体",
-        "title": "The Senate’s grueling Lutnick hearing missed a crucial truth about the AI market - CNN",
-        "source": "CNN",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01NnZsTnZpaGkzdF92WnJlRngwMEw3MG9tM3NvbUEyb3FvS3RqV3RmdzVPOVFZcHRYZ29pUVBBRG9USDBmOUZkb3VaVGpia3Z4dXhnMG15RzQzZHpNMmJGc2xoNldBa2NQTGhYX2FYcmQ4R1ZGTFNVcXlzMA?oc=5",
         "hits": 0
       },
       {
@@ -123,7 +123,7 @@
       }
     ],
     "domain": "apparel_fashion",
-    "generated_at": "2026-12-19",
+    "generated_at": "2026-12-20",
     "l1_ref": "商业设备及机械"
   }
 }
