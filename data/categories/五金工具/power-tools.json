@@ -35,9 +35,10 @@
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 75,
+      "interest_score": 65,
       "trend_direction": "stable",
-      "source": "deterministic_fallback",
+      "related_topics": [],
+      "source": "google_suggest_api",
       "fetched_at": "2026-12-20"
     }
   },
@@ -64,15 +65,15 @@
     },
     "top_headlines": [
       "US trade gap in goods balloons to nearly $150B as demand for AI equipment booms - New York Post",
+      "Brady Technologies - Energy Trading Software - yespress.io",
       "Home Depot Valuation Looks Expensive: Opportunity or Warning Sign? - TradingView",
       "Cordless Power Tools Market in South Korea: Size, Trends and Forecast to 2035 - IndexBox",
-      "Sixth Street leads €75M Series C in energy trading marketplace enmacc - MLQ.ai",
-      "Hammer Drills Market in Brazil: Size, Trends and Forecast to 2035 - IndexBox"
+      "Sixth Street leads €75M Series C in energy trading marketplace enmacc - MLQ.ai"
     ],
     "source_urls": [
       "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeHFPUm1xbDNtUUVqX01OcnBHMnozTC15SVc3dmxrNXQ5R0hORXN1QU1PVnBhSlZKaTNRSHFVQjVUaEhSYzVEYVY1RE1XTzNxZDMtU0VTSU9lZWJXbkFPdHk0OEVrNjlnaEpEYTc3MVV6bTJYVG5GdE42LWNvMFVCOTNUUG9UYmp0eUs5NHNiT0ZHTmRnRG5mcnJ4N1ZmZ3o2ZTdZTGtMYUJKVzRvdjgwMjgtZUpMR2E1TWc?oc=5",
-      "https://news.google.com/rss/articles/CBMivAFBVV95cUxORmlfNG42eXpBd0RNd256aWFlUl9HMm5tM0QxUEpXT3BDbjY2UmU1WHRrOE5yQjRYQVd6TlJTOWlLM1BfcGY1Z1VtZVRyTktUWG5YSnZRMm5OQlcxTmIzWUo5QmRETkd2M185UGh6UFg4eE9DYlRsNldnNVRESkhZVHJnc0xSTGY3YnRTQWtXNGw4Y2Fyd2dnWUlOSkFnMWJXTUtiVWVweE9xY0JlNmwwTS1JSEwwTFZUWVlBUA?oc=5",
-      "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY1lMWkxRUHVsNHpNYUl5Yy1LVW9mX1UtWU1MelhUdUI4R1FVUFlqUmpzSEMxQWZGQ0hsMUZoc0tSbWE1NTRKNjFLMnluRDJCV0twdVJYdFNldENIT0hxbUNyd0diemQyR0hsR0taNmtLay1pcUJQVTVjMGtUaVA3ME9ucmVXLXZodFhKakd4VllZSF9jbGdQcUJWajAtR2drYWZtOThIWEl5NkxyRGJLVUVhaw?oc=5"
+      "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WY0VfNDRXbTBwZTZPOVNON2NqMmx3bzVJTzRGZHVqbUxpQ1k3MmpDWG5wTkRfOFRqemhvWDBvMzhXcGxzS3dzNkVPWEhfS1U?oc=5",
+      "https://news.google.com/rss/articles/CBMivAFBVV95cUxORmlfNG42eXpBd0RNd256aWFlUl9HMm5tM0QxUEpXT3BDbjY2UmU1WHRrOE5yQjRYQVd6TlJTOWlLM1BfcGY1Z1VtZVRyTktUWG5YSnZRMm5OQlcxTmIzWUo5QmRETkd2M185UGh6UFg4eE9DYlRsNldnNVRESkhZVHJnc0xSTGY3YnRTQWtXNGw4Y2Fyd2dnWUlOSkFnMWJXTUtiVWVweE9xY0JlNmwwTS1JSEwwTFZUWVlBUA?oc=5"
     ],
     "fetched_at": "2026-12-20"
   },
@@ -96,54 +97,54 @@
         "platform": "YouTube",
         "trending_keywords": [
           {
-            "keyword": "airline ceases operations cancels flights",
-            "volume": "200+",
-            "growth": 105.7
-          },
-          {
-            "keyword": "alavés - elche c. f.",
-            "volume": "200+",
-            "growth": 99.4
-          },
-          {
-            "keyword": "supercopa de arabia saudita",
-            "volume": "200+",
-            "growth": 83.5
-          },
-          {
-            "keyword": "rotoworld",
-            "volume": "200+",
-            "growth": -13.2
-          },
-          {
-            "keyword": "what football games are on today",
-            "volume": "10000+",
-            "growth": 27.1
-          },
-          {
-            "keyword": "michael badgley",
-            "volume": "200+",
-            "growth": 109.6
-          },
-          {
-            "keyword": "dolphins vs packers",
+            "keyword": "sonny styles",
             "volume": "2000+",
-            "growth": 73.0
+            "growth": 54.4
           },
           {
-            "keyword": "genoa vs udinese",
-            "volume": "200+",
-            "growth": -18.5
-          },
-          {
-            "keyword": "jaguars backup qb",
-            "volume": "200+",
-            "growth": 26.8
-          },
-          {
-            "keyword": "annie potts",
+            "keyword": "uva basketball",
             "volume": "500+",
-            "growth": 107.8
+            "growth": 32.9
+          },
+          {
+            "keyword": "jared verse",
+            "volume": "200+",
+            "growth": 120.8
+          },
+          {
+            "keyword": "rockets vs raptors",
+            "volume": "5000+",
+            "growth": 59.2
+          },
+          {
+            "keyword": "tommy tremble",
+            "volume": "2000+",
+            "growth": 74.7
+          },
+          {
+            "keyword": "panthers schedule",
+            "volume": "5000+",
+            "growth": 6.1
+          },
+          {
+            "keyword": "kyle pitts",
+            "volume": "500+",
+            "growth": 21.1
+          },
+          {
+            "keyword": "jaxson dart",
+            "volume": "500+",
+            "growth": 97.9
+          },
+          {
+            "keyword": "montaric brown",
+            "volume": "200+",
+            "growth": 15.7
+          },
+          {
+            "keyword": "jaylen wright",
+            "volume": "200+",
+            "growth": 113.7
           }
         ],
         "business_opportunity": "YouTube平台\"Power Tools\"相关搜索趋势上升，跨境电商卖家可关注该品类的选品和营销布局机会",
@@ -194,17 +195,17 @@
         "trending_keywords": [
           {
             "keyword": "#ToolTok",
-            "volume": "43B views",
+            "volume": "24B views",
             "growth": 100.3
           },
           {
             "keyword": "#DIYProjects",
-            "volume": "47B views",
+            "volume": "35B views",
             "growth": 122.2
           },
           {
             "keyword": "#WorkshopSetup",
-            "volume": "41B views",
+            "volume": "32B views",
             "growth": 87.4
           }
         ],
@@ -250,6 +251,18 @@
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQnBBR25ROElSbThENlA2LWVFUnRXTWFjNG9YLVp4UzZ2Sm1QUDdqQ2NRSmJuR0VWMERMUTFjSmlTclNLa09RQV9yXzZHUUMxd1hrTnIxRy1ud296OGRGNjhKNEU3Mmh1OHktcUt5cnZYY2tLVVlUcXhROXBrZlhUcWdmS0dHZkZTSWNRUll1STRoV1V5VkJ1SXgtSy0xS29vYjI2RVhpMEhOSUNEbzNLRGpB?oc=5",
         "published": "Fri, 18 Dec 2026",
         "source": "Mayer Brown"
+      },
+      {
+        "title": "CBP Rule on Foreign Importers of Record: What to Know - Flexport",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxOY2gyMFpGQ1JnS085UlJ2bmh1b213S2VGaUJTR1JVVGpwd1phdU5QcHZqNXg1b3IxMEF3SV9lTFpLcWZTNlN3allBTExpTEZXRWdOOGpPLUtvZkNTeW9YS3pKemJ1RDhEWklVTGNBa3QzUGQ5dk5HUjlJblRhZ2ZaQlppbllzdw?oc=5\" target=\"_blank\">CBP Rule on Foreign Importers of Record: What",
+        "country": "Unknown",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOY2gyMFpGQ1JnS085UlJ2bmh1b213S2VGaUJTR1JVVGpwd1phdU5QcHZqNXg1b3IxMEF3SV9lTFpLcWZTNlN3allBTExpTEZXRWdOOGpPLUtvZkNTeW9YS3pKemJ1RDhEWklVTGNBa3QzUGQ5dk5HUjlJblRhZ2ZaQlppbllzdw?oc=5",
+        "published": "Mon, 14 Dec 2026",
+        "source": "Flexport"
       },
       {
         "title": "Megaprojects in US Stymied by Power Gridlock - Global Finance Magazine",
@@ -322,37 +335,25 @@
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVmROdlhaYzBJa1kyQ3F5RlhQd1dWS2lsaVpIQkUyT2FUazlmbjNxOGJoM3c5anlrWndTSVBQcFZ2ekZaTkg2eEs5bHVlQ280NEUwNGFsX01rcWJnckNWMS1tbzZUN2hYaURIMUlSdUhnMGpYdEZwTlFUSHNkTXRQZXZ6ZFhFM0NOZmd4VEhB?oc=5",
         "published": "Wed, 16 Dec 2026",
         "source": "shattered.io"
-      },
-      {
-        "title": "CBSA Investigating Power Cables From China - Legal 500",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVFJyLWxDX0RZQW9YVFQ3OWVjdjhrVW1QUUNMa005WWVycXRkUUxGREJReUJvMTJyaW9OTFNaQlU4WGljV3JDOXVsbzhBZi03SWVMUTRtV3plNmt3ek92aFd6YWljalN1RW8tT29qTUNFaDVJcThON2pPaGpZOGxkbjhCaDgteFVzWjRlRkxMY0p2Z0tveWFMal96X2doWTNucUNRZnYtS1M?oc=5\" target=\"_blank\">",
-        "country": "EU",
-        "policy_type": "compliance",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "direct",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVFJyLWxDX0RZQW9YVFQ3OWVjdjhrVW1QUUNMa005WWVycXRkUUxGREJReUJvMTJyaW9OTFNaQlU4WGljV3JDOXVsbzhBZi03SWVMUTRtV3plNmt3ek92aFd6YWljalN1RW8tT29qTUNFaDVJcThON2pPaGpZOGxkbjhCaDgteFVzWjRlRkxMY0p2Z0tveWFMal96X2doWTNucUNRZnYtS1M?oc=5",
-        "published": "Sat, 19 Dec 2026",
-        "source": "Legal 500"
       }
     ],
     "country_summary": {
       "US": {
         "trend": "tightening",
         "key_policies": [
-          "sanction",
-          "compliance"
+          "compliance",
+          "sanction"
         ],
         "impact": "negative"
       },
-      "CN": {
+      "Unknown": {
         "trend": "neutral",
         "key_policies": [
           "compliance"
         ],
         "impact": "neutral"
       },
-      "EU": {
+      "CN": {
         "trend": "neutral",
         "key_policies": [
           "compliance"

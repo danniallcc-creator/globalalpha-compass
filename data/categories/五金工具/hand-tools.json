@@ -35,9 +35,10 @@
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 54,
+      "interest_score": 44,
       "trend_direction": "stable",
-      "source": "deterministic_fallback",
+      "related_topics": [],
+      "source": "google_suggest_api",
       "fetched_at": "2026-12-20"
     }
   },
@@ -94,54 +95,54 @@
         "platform": "YouTube",
         "trending_keywords": [
           {
-            "keyword": "airline ceases operations cancels flights",
-            "volume": "200+",
-            "growth": 105.7
-          },
-          {
-            "keyword": "alavés - elche c. f.",
-            "volume": "200+",
-            "growth": 99.4
-          },
-          {
-            "keyword": "supercopa de arabia saudita",
-            "volume": "200+",
-            "growth": 83.5
-          },
-          {
-            "keyword": "rotoworld",
-            "volume": "200+",
-            "growth": -13.2
-          },
-          {
-            "keyword": "what football games are on today",
-            "volume": "10000+",
-            "growth": 27.1
-          },
-          {
-            "keyword": "michael badgley",
-            "volume": "200+",
-            "growth": 109.6
-          },
-          {
-            "keyword": "dolphins vs packers",
+            "keyword": "sonny styles",
             "volume": "2000+",
-            "growth": 73.0
+            "growth": 54.4
           },
           {
-            "keyword": "genoa vs udinese",
-            "volume": "200+",
-            "growth": -18.5
-          },
-          {
-            "keyword": "jaguars backup qb",
-            "volume": "200+",
-            "growth": 26.8
-          },
-          {
-            "keyword": "annie potts",
+            "keyword": "uva basketball",
             "volume": "500+",
-            "growth": 107.8
+            "growth": 32.9
+          },
+          {
+            "keyword": "jared verse",
+            "volume": "200+",
+            "growth": 120.8
+          },
+          {
+            "keyword": "rockets vs raptors",
+            "volume": "5000+",
+            "growth": 59.2
+          },
+          {
+            "keyword": "tommy tremble",
+            "volume": "2000+",
+            "growth": 74.7
+          },
+          {
+            "keyword": "panthers schedule",
+            "volume": "5000+",
+            "growth": 6.1
+          },
+          {
+            "keyword": "kyle pitts",
+            "volume": "500+",
+            "growth": 21.1
+          },
+          {
+            "keyword": "jaxson dart",
+            "volume": "500+",
+            "growth": 97.9
+          },
+          {
+            "keyword": "montaric brown",
+            "volume": "200+",
+            "growth": 15.7
+          },
+          {
+            "keyword": "jaylen wright",
+            "volume": "200+",
+            "growth": 113.7
           }
         ],
         "business_opportunity": "YouTube平台\"Hand Tools\"相关搜索趋势上升，跨境电商卖家可关注该品类的选品和营销布局机会",
@@ -192,17 +193,17 @@
         "trending_keywords": [
           {
             "keyword": "#ToolTok",
-            "volume": "56B views",
+            "volume": "33B views",
             "growth": 100.3
           },
           {
             "keyword": "#DIYProjects",
-            "volume": "59B views",
+            "volume": "38B views",
             "growth": 122.2
           },
           {
             "keyword": "#WorkshopSetup",
-            "volume": "58B views",
+            "volume": "29B views",
             "growth": 87.4
           }
         ],
@@ -238,18 +239,6 @@
         "source": "IndexBox"
       },
       {
-        "title": "Automated Positioning Table Market Size, Share & Forecast 2036 - Fact.MR",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFAzTmlqYVNPaW40XzdaMHJWNDRlYTlKMEdnNENocVpLYnN4c1JVaTI4VGpBVGtfamlCeUVzTDRObEhSVXQ0eV9NbUJVZGhKRC1JY2hqRVlJUnBOYlZGQnJNX3RjOHVWaFVrRVpKRHdvVko3UQ?oc=5\" target=\"_blank\">Automated Positioning Table Market Size, Share & Forecast 2036</a>&nbsp;&",
-        "country": "EU",
-        "policy_type": "compliance",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzTmlqYVNPaW40XzdaMHJWNDRlYTlKMEdnNENocVpLYnN4c1JVaTI4VGpBVGtfamlCeUVzTDRObEhSVXQ0eV9NbUJVZGhKRC1JY2hqRVlJUnBOYlZGQnJNX3RjOHVWaFVrRVpKRHdvVko3UQ?oc=5",
-        "published": "Thu, 17 Dec 2026",
-        "source": "Fact.MR"
-      },
-      {
         "title": "Grease Guns Market in Italy: Size, Trends and Forecast to 2035 - IndexBox",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNMy1kWEpkeTBtVmhFaW1ycDJJTkRzeVd1NU5mRmZiMlliaDdpTEc0dzB0VnVzcXA2Q2hLdS1YM3h2ZHIxMWFKUWxwQ3lJZ2VvaEw0bDdna2hfRC05WEhlek9wMEhBRUdOeWtPcmdSaEFvUVlwVE5aYUdkckdndGQta2RreEZlM3lzRWhjd0ctUVhsQmF0OGNsT04taUVqR3c?oc=5\" target=\"_blank\">Grease Guns ",
         "country": "Unknown",
@@ -283,13 +272,6 @@
         "impact": "neutral"
       },
       "Unknown": {
-        "trend": "neutral",
-        "key_policies": [
-          "compliance"
-        ],
-        "impact": "neutral"
-      },
-      "EU": {
         "trend": "neutral",
         "key_policies": [
           "compliance"
