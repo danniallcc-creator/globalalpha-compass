@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "清洁家电：海外社媒「appliance new arrival」增速 250%，搜索端「appliance market 2026」热度上行，US Amazon BSR Top-12，Bloomberg关注「China’s Booming Exports Obscure...」。",
+    "trend_summary": "清洁家电：海外社媒「appliance market alert」增速 241%，搜索端「appliance b2b export」热度上行，US Amazon BSR Top-12，Bloomberg.com关注「China’s Booming Exports Obscure...」。",
     "product_profile": {
       "外观": "嵌入式一体化 / 圆润 R 角设计 / 哑光磨砂面板",
       "成分": "ABS 工程塑料 / 食品级不锈钢 304 / BLDC 无刷电机",
@@ -48,59 +48,59 @@
     },
     "reasons": [
       "欧盟 CE 标志强制准入 → 清洁家电 出口需通过合规认证",
-      "海外社媒「appliance new arrival」增速 250% 领跑 → 清洁家电社媒种草热度爆发"
+      "海外社媒「appliance market alert」增速 241% 领跑 → 清洁家电社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "instagram",
-        "kw": "appliance new arrival",
-        "growth": 249.5,
-        "vol": "708K",
+        "platform": "x",
+        "kw": "appliance market alert",
+        "growth": 241.0,
+        "vol": "172K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "youtube",
+        "kw": "appliance top 10",
+        "growth": 233.5,
+        "vol": "553K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "tiktok",
         "kw": "appliance tiktok made me buy",
-        "growth": 236.5,
-        "vol": "698K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "tiktok",
-        "kw": "appliance trending now",
-        "growth": 221.0,
-        "vol": "128K",
-        "hits": 0
-      },
-      {
-        "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "appliance market 2026",
-        "growth": 111.5,
+        "growth": 189.5,
+        "vol": "309K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "appliance b2b export",
-        "growth": 98.0,
+        "growth": 160.0,
+        "hits": 0
+      },
+      {
+        "dim": "搜索",
+        "source": "Google Trends",
+        "kw": "appliance market 2026",
+        "growth": 143.5,
         "hits": 0
       },
       {
         "dim": "媒体",
-        "title": "China’s Booming Exports Obscure Economic Strain at Home - Bloomberg",
-        "source": "Bloomberg",
+        "title": "China’s Booming Exports Obscure Economic Strain at Home - Bloomberg.com",
+        "source": "Bloomberg.com",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcy1XZVFtNF9ZTHNqeGNUZHBRTkw1SDlWbEMtTGpDS1FJY085WXNtMEFDSC1RT2xZVkhDMVk4cVotY3ZSU21oYlpLcUJRcFluTzBaN05kYThsTThFOFRLcHh0OHNmN3h3djk0M2pabEhybWVndi1OVWVxS2NrRWwxc2kzZjdmbTN0cFVSbnllY3JMTlBWWlNlZHdzdEd4X0VzdEIwU2E2SlJvN0hj?oc=5",
         "hits": 0
       },
       {
         "dim": "媒体",
-        "title": "Domestic demand, jobs, and incomes: What to Expect from China's Economy in 2027? - Yahoo Finance",
-        "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa3BSOE9TeE9FLUdCUGtMYTNZNjBseTJoNGhQZDY1c09BZkZqQUlJaG1pYXU4RXRpUXFtWHE5TU1jaGtqOHdGUDdac3V6OEVLSjVhWEtNUXE2SVdsWE1TaFlqUVdjM2xvcmNjQVduNmh1UnJoQjlLeDA3TUZMQVdVd2tnczlYdXVBRTZqS0NLTGdkOWtCSmhRSQ?oc=5",
+        "title": "Wired for Beijing: How China Captured the Home Appliance Industry and Reached Into American Homes - Coalition For A Prosperous America",
+        "source": "Coalition For A Prosperous America",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTy1zOUJNdlE5cU96dVFlWkpJZXdqcVkxSUx0b2hvTXNWcGp4X1dCXzlZY1BzX0hFVHR6R0RiWVNMR0Y1cDVXVEROZkMxLUxQUDhfZTRSb0lPVmExRC1aYUQ5ZTVqSWlHODZnU2szUWlkNHlaTjluMGJaUjdXbkNPZ3E2X0RmZ2NhOGpBUm8xeE0yMDZKTFg3Y3cwWEFDNVZRdWVVUEN5N3Q2SE9zRmt6VmpubUt1bXRxNFFCNzdiYzh4aWdqc2c?oc=5",
         "hits": 0
       },
       {
@@ -123,7 +123,7 @@
       }
     ],
     "domain": "home_appliance",
-    "generated_at": "2026-12-20",
+    "generated_at": "2026-12-21",
     "l1_ref": "家用电器"
   }
 }

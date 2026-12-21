@@ -24,22 +24,22 @@
   ],
   "export_data": {
     "hs_chapter": "10",
-    "total_export_value_usd": 24615529,
-    "total_net_weight_kg": 14115529,
+    "total_export_value_usd": 17667866,
+    "total_net_weight_kg": 17167866,
     "top_partners": [],
     "record_count": 0,
     "period": "2024",
     "reporter": "China",
     "source": "deterministic_fallback",
-    "fetched_at": "2026-12-20"
+    "fetched_at": "2026-12-21"
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 47,
-      "trend_direction": "stable",
+      "interest_score": 97,
+      "trend_direction": "up",
       "related_topics": [],
       "source": "google_suggest_api",
-      "fetched_at": "2026-12-20"
+      "fetched_at": "2026-12-21"
     }
   },
   "industry_analysis": {
@@ -52,32 +52,35 @@
     "opportunity": "Precision agriculture and smart farming technology. High-value specialty crops for export. Organic and certified sustainable products. Agricultural technology and automation."
   },
   "compliance_summary": "Phytosanitary certificates, MRL (maximum residue limits), organic certification (USDA/EU), GlobalGAP, country-of-origin labeling.",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "data_source": "base_generated",
   "customs_2025": {
-    "china_export": {
-      "total_usd": 8550016709.0,
-      "total_kg": 0,
-      "yoy_growth": null,
-      "period": "2025",
-      "source": "UN Comtrade",
-      "data_quality": "complete"
-    },
+    "china_export": null,
     "imports_from_china": {
+      "US": {
+        "value_usd": 139726703.0,
+        "yoy": -93.7,
+        "share": 59.7
+      },
+      "DE": {
+        "value_usd": 4295005.863,
+        "yoy": -21.3,
+        "share": 1.8
+      },
       "JP": {
         "value_usd": 87910858.6,
-        "yoy": null,
-        "share": 5.2
+        "yoy": 205.4,
+        "share": 37.6
       },
-      "BR": {
-        "value_usd": 368535930.0,
+      "GB": {
+        "value_usd": 1230763.359,
         "yoy": null,
-        "share": 21.6
+        "share": 0.5
       },
-      "CA": {
-        "value_usd": 1248892975.546,
+      "IT": {
+        "value_usd": 769730.956,
         "yoy": null,
-        "share": 73.2
+        "share": 0.3
       }
     }
   }

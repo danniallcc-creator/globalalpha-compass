@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "乳制品：海外社媒「beverage new arrival」增速 250%，搜索端「food market 2026」热度上行，US Amazon BSR Top-12，Tridge关注「Oat Milk Suppliers & Manufacturers,...」。",
+    "trend_summary": "乳制品：海外社媒「food #fyp」增速 256%，搜索端「beverage b2b export」热度上行，US Amazon BSR Top-12，Tridge关注「Oat Milk Suppliers & Manufacturers,...」。",
     "product_profile": {
       "外观": "透明可视包装 / 极简日系 / 国风插画",
       "成分": "零添加 / 有机认证 / 清真 Halal / 植物基",
@@ -50,45 +50,45 @@
       "欧盟 CE 标志强制准入 → 乳制品 出口需通过合规认证",
       "美国 FDA 注册要求 → 乳制品 进入北美市场必备门槛",
       "美国 IRA 通胀削减法案补贴 → 乳制品 北美本地化制造红利",
-      "海外社媒「beverage new arrival」增速 250% 领跑 → 乳制品社媒种草热度爆发"
+      "海外社媒「food #fyp」增速 256% 领跑 → 乳制品社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
+        "platform": "tiktok",
+        "kw": "food #fyp",
+        "growth": 256.5,
+        "vol": "5K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "x",
+        "kw": "beverage analyst",
+        "growth": 239.5,
+        "vol": "761K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
         "platform": "instagram",
-        "kw": "beverage new arrival",
-        "growth": 249.5,
-        "vol": "717K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "google",
-        "kw": "beverage industry report",
-        "growth": 245.5,
-        "vol": "486K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "youtube",
-        "kw": "food review 2026",
-        "growth": 234.5,
-        "vol": "588K",
+        "kw": "food #trending",
+        "growth": 237.5,
+        "vol": "642K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
-        "kw": "food market 2026",
-        "growth": 219.5,
+        "kw": "beverage b2b export",
+        "growth": 177.0,
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "snack wholesale supplier",
-        "growth": 172.5,
+        "growth": 140.5,
         "hits": 0
       },
       {
@@ -100,9 +100,9 @@
       },
       {
         "dim": "媒体",
-        "title": "Why the Next Growth Opportunity for CPGs Might Lie Beyond U.S. Borders - Progressive Grocer",
-        "source": "Progressive Grocer",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTnF1UXlRTzdMVGRTS000Q0JhQnRzWUhMSjAtQXpud0w0YXFDbThhZS01V2ZEZEk5cnlGUE5vVzNTcHdBTmI4OHRaWGhFS2pxVDhPLUxaNlRxa296a2FwRGZhcHV2OGlEdUFCUFJ6Q3laMlNRVFNWXzk3ZmpUcVNHOTU0cHVBZk5oSDdNTnVmVy1scnZP?oc=5",
+        "title": "Grapefruit Juice Suppliers, Trade & Prices — Market Overview 2026 - Tridge",
+        "source": "Tridge",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMUU9NX1hzUlgzMU9IWUp2Q2FJQ2hrRThrX3BVb1ZHYi1JZ0dXQW5uTDFHOEY0cmFseGcwVzdhdXBLWFRIdURPNUluX08yV0thOXRVSHl6TVFtTktkX3RoMjY1Y3dyZw?oc=5",
         "hits": 0
       },
       {
@@ -125,7 +125,7 @@
       }
     ],
     "domain": "food_beverage",
-    "generated_at": "2026-12-20",
+    "generated_at": "2026-12-21",
     "l1_ref": "食品及饮料"
   }
 }

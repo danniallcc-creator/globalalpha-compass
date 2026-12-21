@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "时尚&商品：海外社媒「industrial design review 2026」增速 256%，搜索端「industrial design wholesale supplier」热度上行，US Amazon BSR Top-12，CSIS | Center for Strategic and International Studies关注「Seventeen Ships: The Chokepoint in...」。",
+    "trend_summary": "时尚&商品：海外社媒「industrial design b2b export」增速 240%，搜索端「industrial design b2b export」热度上行，US Amazon BSR Top-12，CGTN关注「China unveils services trade plan to...」。",
     "product_profile": {
       "外观": "宽松廓形（Oversize）/ 无缝一体织 / 多口袋工装",
       "成分": "再生 PET 面料 / 有机棉 GOTS / 莱卡弹力纤维 / Cordura",
@@ -48,52 +48,45 @@
     },
     "reasons": [
       "欧盟 CE 标志强制准入 → 时尚&商品 出口需通过合规认证",
-      "海外社媒「industrial design review 2026」增速 256% 领跑 → 时尚&商品社媒种草热度爆发"
+      "海外社媒「industrial design b2b export」增速 240% 领跑 → 时尚&商品社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
+        "platform": "google",
+        "kw": "industrial design b2b export",
+        "growth": 240.0,
+        "vol": "526K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
         "platform": "youtube",
-        "kw": "industrial design review 2026",
-        "growth": 255.5,
-        "vol": "655K",
+        "kw": "industrial design top 10",
+        "growth": 239.5,
+        "vol": "220K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "tiktok",
-        "kw": "industrial design trending now",
-        "growth": 247.0,
-        "vol": "336K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "google",
-        "kw": "industrial design wholesale supplier",
-        "growth": 241.5,
-        "vol": "641K",
-        "hits": 0
-      },
-      {
-        "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "industrial design wholesale supplier",
-        "growth": 238.5,
+        "kw": "industrial design tiktok made me buy",
+        "growth": 219.5,
+        "vol": "311K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "industrial design b2b export",
-        "growth": 176.0,
+        "growth": 237.0,
         "hits": 0
       },
       {
-        "dim": "媒体",
-        "title": "Seventeen Ships: The Chokepoint in Russia’s Arctic LNG Trade - CSIS | Center for Strategic and International Studies",
-        "source": "CSIS | Center for Strategic and International Studies",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQlFyb2h5SUo0MFE3ZDR0Vm85T2N3N20zODJ5Q2ktdTFvYTI4UXQ3ZTU0UzBoZVJfSjNPclhFaUdYLVJONG0yYmtpakpnNXlXOXh5RVB3X195azR2MXZCY3ltZkxqODlHaDFTWFFwSWx6U2d3YjRZUDRGMmo3aDB1TzlySWQzTVNn?oc=5",
+        "dim": "搜索",
+        "source": "Linkedin",
+        "kw": "design services export opportunity emerging markets",
+        "growth": 87,
         "hits": 0
       },
       {
@@ -101,6 +94,13 @@
         "title": "China unveils services trade plan to boost global competitiveness - CGTN",
         "source": "CGTN",
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWlNJaTV2QVV6NkxDeWU1clQzUzd0QzB3ZnN0Q0tjejVfbWw2bzJYMm9HYWZ0b0ZCS0w2SG94S2lncmQ3bXRyZDdOc052WDFjU2MxdmtwZVpqN2RjanB1b1pWa282UnM2SlhtNFRiSkRCek9wVkZMQk1kR3JuX3Y1dHhkTVlHOFhZSGs4UW0zQVhmclp2M2kxWVl1S1Z5a3A5cm9aZDNna0wxOTMwSzlxNnBUV2R4UG12aUlpRlVUQQ?oc=5",
+        "hits": 0
+      },
+      {
+        "dim": "媒体",
+        "title": "China unveils 5-year services trade plan to widen market access, advance high-level opening-up despite global complexity - Global Times",
+        "source": "Global Times",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SRm9lYmViOXA5dEY0Z1ZnQ0V3VnJYanlpTWRnYVhQSnc5cnc2UlJvZ2JuaEdKR0pTUEp5WTdqeXRkeDZBNnJWemplaDRqV2hkc3ZmVm54bmVkdnNOaXVsbVpR?oc=5",
         "hits": 0
       },
       {
@@ -123,7 +123,7 @@
       }
     ],
     "domain": "apparel_fashion",
-    "generated_at": "2026-12-20",
+    "generated_at": "2026-12-21",
     "l1_ref": "设计服务"
   }
 }

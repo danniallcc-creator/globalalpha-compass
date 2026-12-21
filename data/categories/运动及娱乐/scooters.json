@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "滑板车：海外社媒「outdoor unboxing」增速 232%，搜索端「fitness wholesale supplier」热度上行，US Amazon BSR Top-12，Reuters关注「US states sue to block new federal rule...」。",
+    "trend_summary": "滑板车：海外社媒「fitness tutorial」增速 254%，搜索端「sports market 2026」热度上行，US Amazon BSR Top-12，Vogue关注「Who Will Win the Chinese Sportswear...」。",
     "product_profile": {
       "外观": "流线型低风阻 / 贯穿式尾灯 / 极简内饰",
       "成分": "三元锂/磷酸铁锂电池 / 高强度钢铝混合车身",
@@ -48,52 +48,45 @@
     },
     "reasons": [
       "欧盟 CE 标志强制准入 → 滑板车 出口需通过合规认证",
-      "海外社媒「outdoor unboxing」增速 232% 领跑 → 滑板车社媒种草热度爆发"
+      "海外社媒「fitness tutorial」增速 254% 领跑 → 滑板车社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
         "platform": "youtube",
+        "kw": "fitness tutorial",
+        "growth": 253.5,
+        "vol": "595K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "youtube",
         "kw": "outdoor unboxing",
-        "growth": 232.0,
-        "vol": "698K",
+        "growth": 251.0,
+        "vol": "594K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
-        "platform": "x",
-        "kw": "sports industry news",
-        "growth": 227.0,
-        "vol": "296K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "tiktok",
-        "kw": "sports #fyp",
-        "growth": 221.5,
-        "vol": "459K",
+        "platform": "google",
+        "kw": "sports market 2026",
+        "growth": 245.5,
+        "vol": "141K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
-        "kw": "fitness wholesale supplier",
-        "growth": 131.5,
+        "kw": "sports market 2026",
+        "growth": 242.5,
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "outdoor b2b export",
-        "growth": 96.0,
-        "hits": 0
-      },
-      {
-        "dim": "媒体",
-        "title": "US states sue to block new federal rule governing prediction markets - Reuters",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX1JGOHRkcEZnSVhITGJlQnp0elFWcHdZdzF1NEZVWVdjcHl3NDRicU42YVh6QXhaREhnYXgwRWtCbXozeXM3Z1JUcDllLXplc0VpdW1qUzRZZ2gweEJsdWg5bmQwUnpkelppaFJZZjNjYVVTZzdKSTJkVWk4a0JqSmNubzRCcmg1MnE3YzFBdUZtWTg0WkJRTEd2WDVNbnA5bnJyRHRKN05KV28?oc=5",
+        "growth": 227.0,
         "hits": 0
       },
       {
@@ -101,6 +94,13 @@
         "title": "Who Will Win the Chinese Sportswear Race? - Vogue",
         "source": "Vogue",
         "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5vTWI4bWdjU1lUa05YUHdhNk1OSGFibnpPOW5mdmd1U3U1UnYwTldtZTZ3VldHWVpFVUNpSXdhX1ozMXZHNWtoNk1lMW9WTW1uXzNEMjRGaU8zbFYxcGV2UjJ3LWlaSlA0cDNRVXljSG8zX0pnLTRoZUF3?oc=5",
+        "hits": 0
+      },
+      {
+        "dim": "媒体",
+        "title": "Academy Sports And Outdoors Stock Price Forecast. Should You Buy ASO? - StockInvest.us",
+        "source": "StockInvest.us",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAzYl80SkFQR3FoQTJvdkhNUmhiQ0JHdTBPNW0tMnhkN21nRDJRa1dZdkNmVV9EX2paeGctQ1BPRXI1Z3J0WEJR?oc=5",
         "hits": 0
       },
       {
@@ -123,7 +123,7 @@
       }
     ],
     "domain": "vehicles_ev",
-    "generated_at": "2026-12-20",
+    "generated_at": "2026-12-21",
     "l1_ref": "运动及娱乐"
   }
 }
