@@ -35,10 +35,9 @@
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 55,
+      "interest_score": 65,
       "trend_direction": "up",
-      "related_topics": [],
-      "source": "google_suggest_api",
+      "source": "deterministic_fallback",
       "fetched_at": "2026-12-22"
     }
   },
@@ -55,21 +54,19 @@
   "last_updated": "2026-12-22",
   "data_source": "base_generated",
   "news_sentiment": {
-    "article_count": 2,
+    "article_count": 1,
     "sentiment": {
-      "overall": "neutral",
-      "positive_pct": 50.0,
+      "overall": "positive",
+      "positive_pct": 100.0,
       "negative_pct": 0.0,
-      "neutral_pct": 50.0,
-      "articles_analyzed": 2
+      "neutral_pct": 0.0,
+      "articles_analyzed": 1
     },
     "top_headlines": [
-      "GreatNeckTools - yespress.io",
-      "Drain Snake Kit Market in Russia: Size, Trends and Forecast to 2035 - IndexBox"
+      "GreatNeckTools - yespress.io"
     ],
     "source_urls": [
-      "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1wbFV3V056blhfcmdpYkMyZ2hVX3NHc1lTTzNwZ2RJMUprRVMwcTdKNjltXzVjcmMtRWZfS2kxZjJ4SjJFbWg1SGJB?oc=5",
-      "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRjh0aFlzRUNZU25fNVJ6bFplLWNBS0c1YVRrUVo0dnUzb3gzd1NrVG16Ty1vY1JRNkk4YW40UXlpQzVxOXV3TjNIcWRHZEJEOFVuQVpaSHU4UUJfZzdCdkFiMDVEaWpoeFVseE9xR0t5R21qRjkwa3pOckpXelhMYTRPRVhOVHBOTjhEQ0ZPTHVDNC05N08yUzJtUVZIX1VxSVhxTEpJRWo0M0hqSFBV?oc=5"
+      "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1wbFV3V056blhfcmdpYkMyZ2hVX3NHc1lTTzNwZ2RJMUprRVMwcTdKNjltXzVjcmMtRWZfS2kxZjJ4SjJFbWg1SGJB?oc=5"
     ],
     "fetched_at": "2026-12-22"
   },
@@ -93,54 +90,54 @@
         "platform": "YouTube",
         "trending_keywords": [
           {
-            "keyword": "indiana pacers",
-            "volume": "2000+",
-            "growth": 13.3
+            "keyword": "fire country",
+            "volume": "500+",
+            "growth": 85.3
           },
           {
-            "keyword": "patriots nfl standings",
-            "volume": "50000+",
-            "growth": 117.4
+            "keyword": "jeremy pruitt",
+            "volume": "500+",
+            "growth": 67.4
           },
           {
-            "keyword": "clippers",
-            "volume": "2000+",
-            "growth": 17.2
+            "keyword": "weapons",
+            "volume": "200+",
+            "growth": 114.6
           },
           {
-            "keyword": "nfl week 16",
+            "keyword": "sacred heart basketball",
             "volume": "1000+",
-            "growth": 113.8
+            "growth": 83.3
           },
           {
-            "keyword": "browns playoff chances",
+            "keyword": "shannon brown",
+            "volume": "1000+",
+            "growth": 118.5
+          },
+          {
+            "keyword": "alabama a&m vs nc state",
+            "volume": "1000+",
+            "growth": 9.4
+          },
+          {
+            "keyword": "what did taylor swift's choreographer say about the pregnancy rumors",
+            "volume": "10000+",
+            "growth": -2.3
+          },
+          {
+            "keyword": "kelvin sheppard",
+            "volume": "1000+",
+            "growth": 0.7
+          },
+          {
+            "keyword": "irs immigrant tax credit limits",
+            "volume": "1000+",
+            "growth": -12.2
+          },
+          {
+            "keyword": "lucy guo",
             "volume": "500+",
-            "growth": 127.4
-          },
-          {
-            "keyword": "nfl wild card standings",
-            "volume": "200+",
-            "growth": 18.7
-          },
-          {
-            "keyword": "mahomes pass bounces kelce helmet",
-            "volume": "500+",
-            "growth": 75.4
-          },
-          {
-            "keyword": "49ers vs chiefs",
-            "volume": "2000+",
-            "growth": 10.6
-          },
-          {
-            "keyword": "week 16 nfl schedule",
-            "volume": "200+",
-            "growth": 60.1
-          },
-          {
-            "keyword": "broncos standings",
-            "volume": "200+",
-            "growth": 107.8
+            "growth": 63.1
           }
         ],
         "business_opportunity": "YouTube平台\"Hand Tools\"相关搜索趋势上升，跨境电商卖家可关注该品类的选品和营销布局机会",
@@ -191,17 +188,17 @@
         "trending_keywords": [
           {
             "keyword": "#ToolTok",
-            "volume": "35B views",
+            "volume": "8B views",
             "growth": 87.5
           },
           {
             "keyword": "#DIYProjects",
-            "volume": "18B views",
+            "volume": "22B views",
             "growth": 99.9
           },
           {
             "keyword": "#WorkshopSetup",
-            "volume": "38B views",
+            "volume": "57B views",
             "growth": 128.9
           }
         ],
@@ -225,6 +222,18 @@
         "source": "Pink Sheet"
       },
       {
+        "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill - NPR",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPYmJ4VzZpZTlQM1ItN0RjTWZaSW9BMDFVQWlrNVJiRVpVZTg2cVBiTUV1T0RpWWYzN2piLWdncEoxVVVuQ0dsTE5wLXg2TktWZmVZQmhfX0dpVGxwZ1F0WWRIVTVoYVdfcVgwMzUwN3NISXlNSEsxOFotUGxLX24yMU0tQi1LeVpBZmE4UGRaaw?oc=5\" target=\"_blank\">Congress just made it harder to s",
+        "country": "US",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYmJ4VzZpZTlQM1ItN0RjTWZaSW9BMDFVQWlrNVJiRVpVZTg2cVBiTUV1T0RpWWYzN2piLWdncEoxVVVuQ0dsTE5wLXg2TktWZmVZQmhfX0dpVGxwZ1F0WWRIVTVoYVdfcVgwMzUwN3NISXlNSEsxOFotUGxLX24yMU0tQi1LeVpBZmE4UGRaaw?oc=5",
+        "published": "Mon, 21 Dec 2026",
+        "source": "NPR"
+      },
+      {
         "title": "Top 6 Public Policy Issues to Watch in 2027 - Bloomberg Government",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU3VjemxvUFBCMHNQbFdIcm83bXRaNEMtQS1SSDBaQ1dCdWJyTkJnejZGWVFRcndmZ2E4OHRjaVhETUtPSDI5SVN5Q3ZMbmhJdk1QVWVJZ3VvTnRpSUNUcDhtc0JXbS1kdjdyZzFWTGpuS1owZDJscUFvNHI5eURCZFVseUU0U0VfTldV?oc=5\" target=\"_blank\">Top 6 Public Policy Issues to Watch in ",
         "country": "US",
@@ -235,6 +244,42 @@
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU3VjemxvUFBCMHNQbFdIcm83bXRaNEMtQS1SSDBaQ1dCdWJyTkJnejZGWVFRcndmZ2E4OHRjaVhETUtPSDI5SVN5Q3ZMbmhJdk1QVWVJZ3VvTnRpSUNUcDhtc0JXbS1kdjdyZzFWTGpuS1owZDJscUFvNHI5eURCZFVseUU0U0VfTldV?oc=5",
         "published": "Mon, 21 Dec 2026",
         "source": "Bloomberg Government"
+      },
+      {
+        "title": "Just In Time (JIT) Inventory Consulting Services Market Size, Share & Forecast 2036 - FactMR",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVmFpd2ItUGJwaGxsZU9wb0FZY2VRSWE2Zk5qOC1yTUxkbzhXS1dkWnhfVzlGRmNFTzNpbnk2dUJNRTFmUHNFc2ZseEN2dmh3TDBHZ2dJdUhLM3VJU3huVkllRjIzcG1keFFld1hCOXRPR19YNkV2ZjhFX1poN0ZBYU53QWtoZWRySlhv?oc=5\" target=\"_blank\">Just In Time (JIT) Inventory Consulting",
+        "country": "US",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVmFpd2ItUGJwaGxsZU9wb0FZY2VRSWE2Zk5qOC1yTUxkbzhXS1dkWnhfVzlGRmNFTzNpbnk2dUJNRTFmUHNFc2ZseEN2dmh3TDBHZ2dJdUhLM3VJU3huVkllRjIzcG1keFFld1hCOXRPR19YNkV2ZjhFX1poN0ZBYU53QWtoZWRySlhv?oc=5",
+        "published": "Mon, 21 Dec 2026",
+        "source": "FactMR"
+      },
+      {
+        "title": "Waste exports: European recyclers warn Brussels against turning environmental rules into trade barriers - Ricicla News",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcWNVQzZQa2laY1I3MGZpb044MVgwaUwwYWNTVTc1czhvNTVVZUk0YXI1dm1Hdk1fN0dkNzhKR1lacnJGZmwySWNRemhNeXhXWUhPUTRlT0JPN29VWWVSLUZjbEUwRVVZOGNVWEt2R1FONEFhWHdKU3FzNU1wamk5XzVDV3NsSHRjVkFjZUM3NzBMdGV0TUcwQ3dwUkZTOHRnYkhEUUtPQWN0MEJoYndfUkgtVmt5UnpvST",
+        "country": "US",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcWNVQzZQa2laY1I3MGZpb044MVgwaUwwYWNTVTc1czhvNTVVZUk0YXI1dm1Hdk1fN0dkNzhKR1lacnJGZmwySWNRemhNeXhXWUhPUTRlT0JPN29VWWVSLUZjbEUwRVVZOGNVWEt2R1FONEFhWHdKU3FzNU1wamk5XzVDV3NsSHRjVkFjZUM3NzBMdGV0TUcwQ3dwUkZTOHRnYkhEUUtPQWN0MEJoYndfUkgtVmt5UnpvSTdqckZfRDVCTnAtYVFJY0swR3ZudkhIbEtnZ0IyNjRveWxmQUhQRlo1dXJOcTJQY2t0cA?oc=5",
+        "published": "Thu, 17 Dec 2026",
+        "source": "Ricicla News"
+      },
+      {
+        "title": "Infrared Firefighter Mask Market Size, Share & Forecast 2036 - FactMR",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE0zWjRrNHlhYjRXZlFDOEpFRE1GZkFHZ0tfbDlreTVtd1c4Y0V0UENMdVpMTUx2d2QzVUg5YUV5Uk04MUQ3al9jTTRGbnpJelh6TEJzRmM3MUJuQmNZUlo1cHhrYnNhTm9zbXNkdkYyZw?oc=5\" target=\"_blank\">Infrared Firefighter Mask Market Size, Share & Forecast 2036</a>&nbsp;&nbsp;<",
+        "country": "GB",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0zWjRrNHlhYjRXZlFDOEpFRE1GZkFHZ0tfbDlreTVtd1c4Y0V0UENMdVpMTUx2d2QzVUg5YUV5Uk04MUQ3al9jTTRGbnpJelh6TEJzRmM3MUJuQmNZUlo1cHhrYnNhTm9zbXNkdkYyZw?oc=5",
+        "published": "Mon, 21 Dec 2026",
+        "source": "FactMR"
       },
       {
         "title": "Mightier Than The Sword: The EU’s Legal Armoury Against US Tech Coercion – Analysis - Eurasia Review",
@@ -251,6 +296,13 @@
     ],
     "country_summary": {
       "US": {
+        "trend": "neutral",
+        "key_policies": [
+          "compliance"
+        ],
+        "impact": "neutral"
+      },
+      "GB": {
         "trend": "neutral",
         "key_policies": [
           "compliance"

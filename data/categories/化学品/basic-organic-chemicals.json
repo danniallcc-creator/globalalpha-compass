@@ -55,37 +55,29 @@
   "last_updated": "2026-12-22",
   "data_source": "base_generated",
   "customs_2025": {
-    "china_export": null,
+    "china_export": {
+      "total_usd": 134018030794.0,
+      "total_kg": 0,
+      "yoy_growth": null,
+      "period": "2025",
+      "source": "UN Comtrade",
+      "data_quality": "complete"
+    },
     "imports_from_china": {
-      "US": {
-        "value_usd": 12707361317.0,
-        "yoy": null,
-        "share": 26.3
-      },
-      "JP": {
-        "value_usd": 8108607627.119,
-        "yoy": null,
-        "share": 16.8
-      },
-      "KR": {
-        "value_usd": 15315818341.0,
-        "yoy": null,
-        "share": 31.7
+      "DE": {
+        "value_usd": 4865712381.017,
+        "yoy": -1.3,
+        "share": 38.3
       },
       "BR": {
         "value_usd": 6083708003.0,
         "yoy": null,
-        "share": 12.6
+        "share": 47.9
       },
-      "SA": {
-        "value_usd": 3460235312.587,
-        "yoy": 3.5,
-        "share": 7.2
-      },
-      "NL": {
-        "value_usd": 2585781517.878,
+      "CA": {
+        "value_usd": 1751501789.039,
         "yoy": null,
-        "share": 5.4
+        "share": 13.8
       }
     }
   }

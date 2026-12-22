@@ -58,8 +58,8 @@
     "article_count": 5,
     "sentiment": {
       "overall": "neutral",
-      "positive_pct": 20.0,
-      "negative_pct": 20.0,
+      "positive_pct": 40.0,
+      "negative_pct": 0.0,
       "neutral_pct": 60.0,
       "articles_analyzed": 5
     },
@@ -68,7 +68,7 @@
       "Refrigeration Technologies Launches The Lab - Supply House Times",
       "Stuller, Inc. - yespress.io",
       "2026 Wholesale Diamond Guide Released for Houston Buyers and Sellers - TradingView",
-      "OFAC Adds Lebanon Metals Entity to SDGT Sanctions - CASRAI"
+      "Wholesale Essential Oils Suppliers Guide (2026) - Shopify"
     ],
     "source_urls": [
       "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY0xoYVZEZUdXcHZXQmloSEJERWdNREJvVEozdk85WG5OX01HMGxmS3Bpb25XQ0pmQ0ZxdGlDRFFGdTgtb3huUWNFN3hBVVMtQVY3ZGFYOVVuRmtNVmlWOXRSR2Rzc3NPYXU1dUR6aEE5WE5ZdGU4TEFZTjFRNDNQWGFHZVRISDBoRGZtU3cwcl9Pc0xNTGZQX3Zma2ZLakZzdUE?oc=5",
@@ -80,18 +80,6 @@
   "policy_updates": {
     "articles": [
       {
-        "title": "Seafood Import Prohibitions and Certification of Admissibility Requirements under the Marine Mammal Protection Act Impor",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxON09UbVhPWU84Y2RsODVVQUhpcktTX1N4OU1BLXNKUWtOT3N0enpzTnk1ZklFdWZUZ2R6ZlBXajY5b250NWVFVGJQNVpBbDY3aGdrRWdvT1VUUlpWZHBocmg4eDNrRHk1b0ZuamVDRmNONUNDQVYtcHhmbzJ4c2k4YkRIR21kMDVpaW5wSGJRS2ZXbmlNWVJ3TVkzTjYwTWxJNm9TTDdNa3pyMFpBQ3NPcHdnSDNZdHVCVU",
-        "country": "Unknown",
-        "policy_type": "compliance",
-        "impact": "neutral",
-        "impact_score": 0.2,
-        "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxON09UbVhPWU84Y2RsODVVQUhpcktTX1N4OU1BLXNKUWtOT3N0enpzTnk1ZklFdWZUZ2R6ZlBXajY5b250NWVFVGJQNVpBbDY3aGdrRWdvT1VUUlpWZHBocmg4eDNrRHk1b0ZuamVDRmNONUNDQVYtcHhmbzJ4c2k4YkRIR21kMDVpaW5wSGJRS2ZXbmlNWVJ3TVkzTjYwTWxJNm9TTDdNa3pyMFpBQ3NPcHdnSDNZdHVCVUVLWVRLUEQ?oc=5",
-        "published": "Tue, 15 Dec 2026",
-        "source": "NOAA Fisheries (.gov)"
-      },
-      {
         "title": "Europe’s Automotive Industry Between Chinese Competition and EU Industrial Policy - Intereconomics | Review of European ",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxOLTRaMEphTjVEbGdyV1E2QnA3cFZuTE9oVUFvOTZJU1h2WnRIUEpzUHoycWQwc09hTndpQ0J4RS1oYkRjR0NtcHRIcmRpMEphNkVkVjFadEZGUjdJeVdKc1RKekpmMlNnU2NMZjVLRXJNZkpaelMxamtmWFZGYkozNHVWd25XUFVwblhhWUs1WGxuVU84dWtXd09tMEJfV25kZVNteWdiLUV4cTlBNklvLVpzUURzdjJfY2",
         "country": "US",
@@ -100,8 +88,20 @@
         "impact_score": 0.3,
         "category_relevance": "indirect",
         "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOLTRaMEphTjVEbGdyV1E2QnA3cFZuTE9oVUFvOTZJU1h2WnRIUEpzUHoycWQwc09hTndpQ0J4RS1oYkRjR0NtcHRIcmRpMEphNkVkVjFadEZGUjdJeVdKc1RKekpmMlNnU2NMZjVLRXJNZkpaelMxamtmWFZGYkozNHVWd25XUFVwblhhWUs1WGxuVU84dWtXd09tMEJfV25kZVNteWdiLUV4cTlBNklvLVpzUURzdjJfY2EwamN3Zm9VZ3RHVW4tSVJOUTB0VnlIY2pqekppb2lwLUltdHM3YmcxemxDRFE?oc=5",
-        "published": "Mon, 21 Dec 2026",
+        "published": "Tue, 22 Dec 2026",
         "source": "Intereconomics | Review of European Economic Policy"
+      },
+      {
+        "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill - NPR",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPYmJ4VzZpZTlQM1ItN0RjTWZaSW9BMDFVQWlrNVJiRVpVZTg2cVBiTUV1T0RpWWYzN2piLWdncEoxVVVuQ0dsTE5wLXg2TktWZmVZQmhfX0dpVGxwZ1F0WWRIVTVoYVdfcVgwMzUwN3NISXlNSEsxOFotUGxLX24yMU0tQi1LeVpBZmE4UGRaaw?oc=5\" target=\"_blank\">Congress just made it harder to s",
+        "country": "US",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYmJ4VzZpZTlQM1ItN0RjTWZaSW9BMDFVQWlrNVJiRVpVZTg2cVBiTUV1T0RpWWYzN2piLWdncEoxVVVuQ0dsTE5wLXg2TktWZmVZQmhfX0dpVGxwZ1F0WWRIVTVoYVdfcVgwMzUwN3NISXlNSEsxOFotUGxLX24yMU0tQi1LeVpBZmE4UGRaaw?oc=5",
+        "published": "Mon, 21 Dec 2026",
+        "source": "NPR"
       },
       {
         "title": "What’s shaping green tax policy? - kpmg.com",
@@ -116,16 +116,16 @@
         "source": "kpmg.com"
       },
       {
-        "title": "Updated: Sustainability tools to use in 2026 - Trellis Group",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE50WWZlTms5Y05DMTZaUVBjYlFBSjhoSG9hcndCZ3BuMDBYUDJZeGhlZ1RJMHhseXJpSnNWYUZqUmd0U0VScGxKYmlkbldLTHZHOVRPUlhIQng2bjFqWUJLLVdlcV8wUWt4Q2xhY3Fab05nTGtq?oc=5\" target=\"_blank\">Updated: Sustainability tools to use in 2026</a>&nbsp;&nbsp;<font color",
-        "country": "US",
+        "title": "Isinglass Market Size, Share & Forecast 2036 - FactMR",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJV3UzcDQ1VHBLU3R6dTBLczUyRC04LWdJbzNWSi1ZRDBMWEdFVjdLZldvUTMyQndpdmVPSWRad08tSGRDVUlzRzl4UWZLVGZaWE1mU0FXbzZKUQ?oc=5\" target=\"_blank\">Isinglass Market Size, Share & Forecast 2036</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FactMR</font>",
+        "country": "Unknown",
         "policy_type": "compliance",
         "impact": "neutral",
         "impact_score": 0.3,
         "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE50WWZlTms5Y05DMTZaUVBjYlFBSjhoSG9hcndCZ3BuMDBYUDJZeGhlZ1RJMHhseXJpSnNWYUZqUmd0U0VScGxKYmlkbldLTHZHOVRPUlhIQng2bjFqWUJLLVdlcV8wUWt4Q2xhY3Fab05nTGtq?oc=5",
-        "published": "Tue, 15 Dec 2026",
-        "source": "Trellis Group"
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJV3UzcDQ1VHBLU3R6dTBLczUyRC04LWdJbzNWSi1ZRDBMWEdFVjdLZldvUTMyQndpdmVPSWRad08tSGRDVUlzRzl4UWZLVGZaWE1mU0FXbzZKUQ?oc=5",
+        "published": "Mon, 21 Dec 2026",
+        "source": "FactMR"
       },
       {
         "title": "India-EU FTA signed: What India gains, and the one major concern - The Indian Express",
@@ -140,16 +140,28 @@
         "source": "The Indian Express"
       },
       {
-        "title": "Certified Reference Standards Market Advances Toward 2035 as Pharmaceutical Quality Control Expands - IndexBox",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTmlHaHNwVVZxWFN5NnltNEZrbjl5bkFCUGljWi12bzY5anNWY29wOGVFTWJWclo4WkkzWHc5eHhmcjZnV2RoNl9wUUU0VklmTndaQ2dDeTh0dzZjR3oxdUFwM0RITlAydGt0VnBkZE1Fa2VOVFh0LW1GWW16WkJnZm9ycHRtczNuZnVseHVZbjkxeHdnVVRQRWVPeEdmUV9nVGV4TXF2cUREdHJUX1lnZ01heXd3cmZWcV",
-        "country": "EU",
+        "title": "EU approves India to import scrap metal under new waste export rules - The Economic Times",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxNT0swWV9TdVFKUnJFc1dJcWF0ci10Z05UaUZwV3QtV3NuS0w4MXlMUUdKN2ZhbzRpVDRZWlJ6NzBLOC1aamVDeDJWM2hXb0ZVR1lBaW9aWk1IdFhsVDJKWWJFamlZZGc1RjRiYUw1OERFM1RjdU1TVW1mZDhlZ1lpa1dEYkY0aE51QXh4R09jODFrUnZtem8yd1lNRFBrVEk0MHF1dnpkendtaEN4U2hHUmM0bTV3Y01ncF",
+        "country": "US",
         "policy_type": "compliance",
         "impact": "neutral",
         "impact_score": 0.3,
         "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTmlHaHNwVVZxWFN5NnltNEZrbjl5bkFCUGljWi12bzY5anNWY29wOGVFTWJWclo4WkkzWHc5eHhmcjZnV2RoNl9wUUU0VklmTndaQ2dDeTh0dzZjR3oxdUFwM0RITlAydGt0VnBkZE1Fa2VOVFh0LW1GWW16WkJnZm9ycHRtczNuZnVseHVZbjkxeHdnVVRQRWVPeEdmUV9nVGV4TXF2cUREdHJUX1lnZ01heXd3cmZWcVMxU0VBeDZkNXlFSElXTA?oc=5",
-        "published": "Sun, 20 Dec 2026",
-        "source": "IndexBox"
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNT0swWV9TdVFKUnJFc1dJcWF0ci10Z05UaUZwV3QtV3NuS0w4MXlMUUdKN2ZhbzRpVDRZWlJ6NzBLOC1aamVDeDJWM2hXb0ZVR1lBaW9aWk1IdFhsVDJKWWJFamlZZGc1RjRiYUw1OERFM1RjdU1TVW1mZDhlZ1lpa1dEYkY0aE51QXh4R09jODFrUnZtem8yd1lNRFBrVEk0MHF1dnpkendtaEN4U2hHUmM0bTV3Y01ncFN6YlROQnA0U1FpMEUzdkhudUhreUZyYy1idGpxRVpJNk9kS2ZULXJxONIB6AFBVV95cUxPcGR5bnBBSTRpeHBtc2Y5OS1VeC1HZWpFWUNtME5vZ2hDM2xfdndnZnFPRFVSakNTMG1oNnFSeTFrTWZ5VC1xZjJlbDJEbC1jQTRjemdzYk9fQnBISXBWQTF0VWZMNkU1RlRmRDFUSzN6UU4xalAtdmRqd0thSkRQSWJYa05rcWw1RzdObVhTMHdsR25NellzTzlKd0UwQnBDQzZ5a1FwNUYzbXRoMWRSOWhLQXlpZjRsZ2ZNVi1hYjBCNGhOV3ctekpIYlhPYnFJUGV3UjV1QlhfZ1dNWEh4SVlyR24xNTNL?oc=5",
+        "published": "Wed, 16 Dec 2026",
+        "source": "The Economic Times"
+      },
+      {
+        "title": "India-United States Interim Bilateral Trade Agreement - Press Information Bureau",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQcWpJMVlxT1lRdDVobVYyM1U4djVuV3BUd3IyUHNpZkh2MllJZDZBNEIyNFNNY2ppRC11TzdMNGhDUzJNZDN3ZnhhNmV5MWlEbzF4endUOGM3Z2dIUWZQU2swRnpPWld0OUdpTmhtODYxWmd1bndNc1NjSWNOQmxYMlptTkNiWDdGWFpFUTRyQQ?oc=5\" target=\"_blank\">India-United States Interim Bilat",
+        "country": "US",
+        "policy_type": "FTA",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcWpJMVlxT1lRdDVobVYyM1U4djVuV3BUd3IyUHNpZkh2MllJZDZBNEIyNFNNY2ppRC11TzdMNGhDUzJNZDN3ZnhhNmV5MWlEbzF4endUOGM3Z2dIUWZQU2swRnpPWld0OUdpTmhtODYxWmd1bndNc1NjSWNOQmxYMlptTkNiWDdGWFpFUTRyQQ?oc=5",
+        "published": "Wed, 16 Dec 2026",
+        "source": "Press Information Bureau"
       },
       {
         "title": "Fluorosuccinates Market Size, Share & Forecast 2036 - Fact.MR",
@@ -164,59 +176,47 @@
         "source": "Fact.MR"
       },
       {
-        "title": "EU approves India to import scrap metal under new waste export rules - The Economic Times",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxNT0swWV9TdVFKUnJFc1dJcWF0ci10Z05UaUZwV3QtV3NuS0w4MXlMUUdKN2ZhbzRpVDRZWlJ6NzBLOC1aamVDeDJWM2hXb0ZVR1lBaW9aWk1IdFhsVDJKWWJFamlZZGc1RjRiYUw1OERFM1RjdU1TVW1mZDhlZ1lpa1dEYkY0aE51QXh4R09jODFrUnZtem8yd1lNRFBrVEk0MHF1dnpkendtaEN4U2hHUmM0bTV3Y01ncF",
-        "country": "US",
+        "title": "K-12 Makerspace Materials Market Size, Share & Forecast 2036 - FactMR",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE1WNFU5aFZ5MzBkcWJDTmswTnFPT2paaGxGLWxJdGJ6RDF3ZnpKZy1YTTlseWhBUHAyNjRpOHhXNXFjbjRZSmlFbFVuTzQtQ3FNTC1hcEp6OThWMFhpVmhmLUlZODZPUUdYeTM5dl83MA?oc=5\" target=\"_blank\">K-12 Makerspace Materials Market Size, Share & Forecast 2036</a>&nbsp;&nbsp;<",
+        "country": "Unknown",
         "policy_type": "compliance",
         "impact": "neutral",
         "impact_score": 0.3,
         "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNT0swWV9TdVFKUnJFc1dJcWF0ci10Z05UaUZwV3QtV3NuS0w4MXlMUUdKN2ZhbzRpVDRZWlJ6NzBLOC1aamVDeDJWM2hXb0ZVR1lBaW9aWk1IdFhsVDJKWWJFamlZZGc1RjRiYUw1OERFM1RjdU1TVW1mZDhlZ1lpa1dEYkY0aE51QXh4R09jODFrUnZtem8yd1lNRFBrVEk0MHF1dnpkendtaEN4U2hHUmM0bTV3Y01ncFN6YlROQnA0U1FpMEUzdkhudUhreUZyYy1idGpxRVpJNk9kS2ZULXJxONIB6AFBVV95cUxPcGR5bnBBSTRpeHBtc2Y5OS1VeC1HZWpFWUNtME5vZ2hDM2xfdndnZnFPRFVSakNTMG1oNnFSeTFrTWZ5VC1xZjJlbDJEbC1jQTRjemdzYk9fQnBISXBWQTF0VWZMNkU1RlRmRDFUSzN6UU4xalAtdmRqd0thSkRQSWJYa05rcWw1RzdObVhTMHdsR25NellzTzlKd0UwQnBDQzZ5a1FwNUYzbXRoMWRSOWhLQXlpZjRsZ2ZNVi1hYjBCNGhOV3ctekpIYlhPYnFJUGV3UjV1QlhfZ1dNWEh4SVlyR24xNTNL?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WNFU5aFZ5MzBkcWJDTmswTnFPT2paaGxGLWxJdGJ6RDF3ZnpKZy1YTTlseWhBUHAyNjRpOHhXNXFjbjRZSmlFbFVuTzQtQ3FNTC1hcEp6OThWMFhpVmhmLUlZODZPUUdYeTM5dl83MA?oc=5",
+        "published": "Mon, 21 Dec 2026",
+        "source": "FactMR"
+      },
+      {
+        "title": "Cheerleading Equipment Market Size, Share & Forecast 2036 - Fact.MR",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBZdC04ckhMYW11Z3JTU25fN1dhSGpSUzhsQ3RfUUE5Slh1b1BFdDRSbmZfSFZnNGpfTU1DQlJRSHNBX2xUWHRiRUtuOUl4X3BBeFlXbVpTU0l5dklrS3pFOHdfSTZLTmxBcHZn?oc=5\" target=\"_blank\">Cheerleading Equipment Market Size, Share & Forecast 2036</a>&nbsp;&nbsp;<font colo",
+        "country": "Unknown",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZdC04ckhMYW11Z3JTU25fN1dhSGpSUzhsQ3RfUUE5Slh1b1BFdDRSbmZfSFZnNGpfTU1DQlJRSHNBX2xUWHRiRUtuOUl4X3BBeFlXbVpTU0l5dklrS3pFOHdfSTZLTmxBcHZn?oc=5",
         "published": "Wed, 16 Dec 2026",
-        "source": "The Economic Times"
-      },
-      {
-        "title": "India-US Trade Reset - Drishti IAS",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTFhrai1pTTJrRDVWM3hwNU5YR1c0azItdjVFTGRsN3luVWlrWUYwM25FWTdRVkpVUDRYdUFramFyX3V6LV9zdkY3ajgyWTYwclZYZG5PZHByaGs4SElHdU1wek1wNHZkMXpsRnVGUFEwODhKUjAzdEVRVXpqRlZUV0VkaFRfZ3ZBWmpB?oc=5\" target=\"_blank\">India-US Trade Reset</a>&nbsp;&nbsp;<fo",
-        "country": "US",
-        "policy_type": "compliance",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTFhrai1pTTJrRDVWM3hwNU5YR1c0azItdjVFTGRsN3luVWlrWUYwM25FWTdRVkpVUDRYdUFramFyX3V6LV9zdkY3ajgyWTYwclZYZG5PZHByaGs4SElHdU1wek1wNHZkMXpsRnVGUFEwODhKUjAzdEVRVXpqRlZUV0VkaFRfZ3ZBWmpB?oc=5",
-        "published": "Fri, 18 Dec 2026",
-        "source": "Drishti IAS"
-      },
-      {
-        "title": "India–U.S. Trade Deal Announced, but Key Tariff and Market Access Details Remain Unclear - India Business Trade",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOWEVrWHNlWHYwc00yZmtxal9Va3hvTTdDV1RPZW1OUmg2LVhmcmVGSTNteW1ZWGIxdDVfQlVZVnJQekJKSU5JTHN4TDlpdjkxZDQyUzd6VGd5NF9SWmo2ZndEenJpR1AwWWdWU092cTY2Uk5ET0JmYWM2aDV3UHNQTWZ2NVZfUkc2YTlUS3JoYW81bzI0WlRjQVF6RVVpUmVPT05WTHlkWHdaVm1wenlyVVNidWtLSjE4UU",
-        "country": "US",
-        "policy_type": "tariff",
-        "impact": "positive",
-        "impact_score": 0.2,
-        "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWEVrWHNlWHYwc00yZmtxal9Va3hvTTdDV1RPZW1OUmg2LVhmcmVGSTNteW1ZWGIxdDVfQlVZVnJQekJKSU5JTHN4TDlpdjkxZDQyUzd6VGd5NF9SWmo2ZndEenJpR1AwWWdWU092cTY2Uk5ET0JmYWM2aDV3UHNQTWZ2NVZfUkc2YTlUS3JoYW81bzI0WlRjQVF6RVVpUmVPT05WTHlkWHdaVm1wenlyVVNidWtLSjE4UUdXbw?oc=5",
-        "published": "Tue, 15 Dec 2026",
-        "source": "India Business Trade"
+        "source": "Fact.MR"
       }
     ],
     "country_summary": {
-      "Unknown": {
+      "US": {
+        "trend": "neutral",
+        "key_policies": [
+          "FTA",
+          "compliance"
+        ],
+        "impact": "neutral"
+      },
+      "GB": {
         "trend": "neutral",
         "key_policies": [
           "compliance"
         ],
         "impact": "neutral"
       },
-      "US": {
-        "trend": "opening",
-        "key_policies": [
-          "tariff",
-          "compliance"
-        ],
-        "impact": "positive"
-      },
-      "GB": {
+      "Unknown": {
         "trend": "neutral",
         "key_policies": [
           "compliance"
