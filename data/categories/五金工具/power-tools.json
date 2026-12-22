@@ -35,9 +35,10 @@
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 85,
+      "interest_score": 95,
       "trend_direction": "stable",
-      "source": "deterministic_fallback",
+      "related_topics": [],
+      "source": "google_suggest_api",
       "fetched_at": "2026-12-22"
     }
   },
@@ -96,54 +97,54 @@
         "platform": "YouTube",
         "trending_keywords": [
           {
-            "keyword": "barnet vs leicester city",
+            "keyword": "nc central vs south carolina",
             "volume": "200+",
-            "growth": 16.8
+            "growth": 48.4
           },
           {
-            "keyword": "meghan harry family outing london",
+            "keyword": "uc riverside vs ucla",
             "volume": "200+",
-            "growth": 55.5
+            "growth": -11.8
           },
           {
-            "keyword": "fire country",
-            "volume": "500+",
-            "growth": 85.3
+            "keyword": "derrick rose",
+            "volume": "200+",
+            "growth": -17.1
           },
           {
-            "keyword": "jeremy pruitt",
+            "keyword": "binghamton vs syracuse",
             "volume": "1000+",
-            "growth": 67.4
+            "growth": 14.2
           },
           {
-            "keyword": "weapons",
-            "volume": "500+",
-            "growth": 114.6
+            "keyword": "jared goff",
+            "volume": "1000+",
+            "growth": 31.7
           },
           {
-            "keyword": "sacred heart basketball",
+            "keyword": "tornado watch vs warning",
+            "volume": "1000+",
+            "growth": 61.5
+          },
+          {
+            "keyword": "spacex starship flight 16 launch",
             "volume": "5000+",
-            "growth": 83.3
+            "growth": 2.3
           },
           {
-            "keyword": "shannon brown",
-            "volume": "1000+",
-            "growth": 118.5
+            "keyword": "joe buck",
+            "volume": "20000+",
+            "growth": 75.0
           },
           {
-            "keyword": "alabama a&m vs nc state",
-            "volume": "1000+",
-            "growth": 9.4
+            "keyword": "shilo sanders",
+            "volume": "500+",
+            "growth": -3.6
           },
           {
-            "keyword": "what did taylor swift's choreographer say about the pregnancy rumors",
-            "volume": "10000+",
-            "growth": -2.3
-          },
-          {
-            "keyword": "irs immigrant tax credit limits",
-            "volume": "1000+",
-            "growth": -12.2
+            "keyword": "killing castro",
+            "volume": "500+",
+            "growth": 11.8
           }
         ],
         "business_opportunity": "YouTube平台\"Power Tools\"相关搜索趋势上升，跨境电商卖家可关注该品类的选品和营销布局机会",
@@ -194,17 +195,17 @@
         "trending_keywords": [
           {
             "keyword": "#ToolTok",
-            "volume": "37B views",
+            "volume": "10B views",
             "growth": 87.5
           },
           {
             "keyword": "#DIYProjects",
-            "volume": "49B views",
+            "volume": "12B views",
             "growth": 99.9
           },
           {
             "keyword": "#WorkshopSetup",
-            "volume": "37B views",
+            "volume": "8B views",
             "growth": 128.9
           }
         ],
@@ -215,6 +216,18 @@
   },
   "policy_updates": {
     "articles": [
+      {
+        "title": "Foreign-Trade News - Sandler, Travis & Rosenberg, P.A.",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQN2sxWDlaM0VjQ0hxa1B4Rzl1Y3JOOTNVZjdPa2xPVWVDVjVNdFM0RDI0Q3VuMkNoNGdWRWVNdFRrVmFYd1RfLUllRVhwSktfdHdmVk5yOEM5cDZqbkdhS1kzYzdxY0hhRFZPd1l4elNRVzItQW5sMXFNb3pDSnlkMDFtUU1NQ2FubXBCVng2aXBZT01l?oc=5\" target=\"_blank\">Foreign-Trade News</a>&nbsp",
+        "country": "Unknown",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN2sxWDlaM0VjQ0hxa1B4Rzl1Y3JOOTNVZjdPa2xPVWVDVjVNdFM0RDI0Q3VuMkNoNGdWRWVNdFRrVmFYd1RfLUllRVhwSktfdHdmVk5yOEM5cDZqbkdhS1kzYzdxY0hhRFZPd1l4elNRVzItQW5sMXFNb3pDSnlkMDFtUU1NQ2FubXBCVng2aXBZT01l?oc=5",
+        "published": "Tue, 22 Dec 2026",
+        "source": "Sandler, Travis & Rosenberg, P.A."
+      },
       {
         "title": "Industry Leaders Clear Air As India Agrees Interim Trade Deal With US, Signs One With EU - Pink Sheet",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAJBVV95cUxPelV6Q1lpOV9jd0NyalNibm5idllZUDNqdWE2eDFMNFh4Rk41UDAxamo0SDRGcGsweWFNRHI2eHpMV21feFc2cEFRcmtkNks0eVhONFZ2ZkF2akdOSXhlWGZnempUVEdMMmp3VXhnMF9Xa1hMZlNPM29SVUhndm9JYVFVa3lmamtBM013NGVXVENsblIzeVhhay1peVlWbFVYa0VIVzNjVXN6TEVEclpWVXhOZjh6Q3pwSm",
@@ -252,18 +265,6 @@
         "source": "China Briefing"
       },
       {
-        "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill - NPR",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPYmJ4VzZpZTlQM1ItN0RjTWZaSW9BMDFVQWlrNVJiRVpVZTg2cVBiTUV1T0RpWWYzN2piLWdncEoxVVVuQ0dsTE5wLXg2TktWZmVZQmhfX0dpVGxwZ1F0WWRIVTVoYVdfcVgwMzUwN3NISXlNSEsxOFotUGxLX24yMU0tQi1LeVpBZmE4UGRaaw?oc=5\" target=\"_blank\">Congress just made it harder to s",
-        "country": "US",
-        "policy_type": "compliance",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYmJ4VzZpZTlQM1ItN0RjTWZaSW9BMDFVQWlrNVJiRVpVZTg2cVBiTUV1T0RpWWYzN2piLWdncEoxVVVuQ0dsTE5wLXg2TktWZmVZQmhfX0dpVGxwZ1F0WWRIVTVoYVdfcVgwMzUwN3NISXlNSEsxOFotUGxLX24yMU0tQi1LeVpBZmE4UGRaaw?oc=5",
-        "published": "Mon, 21 Dec 2026",
-        "source": "NPR"
-      },
-      {
         "title": "TRAI Leased Circuits: 15-Day Tariff Reporting Rule - shattered.io",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPWTctbnluRkxwaTBQMmVyNUxXcC1QSDlrUUtZMFdmV3doSTRVYV9HNm5IbWNSb3d1YUxJZGxIOUlzdW1ZS21QdGNnS3RTT1p6Um5SN3JhNTZ3ODRZT3VMQ2FDckhYZWRBbVpucy1zck9TVXYyUEZWak9pNDdaZkFVLWlSMW16Vjg4dFZhd1RrWGZUTHhyS3lJY2l3?oc=5\" target=\"_blank\">TRAI Leased Circuit",
         "country": "Unknown",
@@ -276,6 +277,18 @@
         "source": "shattered.io"
       },
       {
+        "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill - NPR",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPYmJ4VzZpZTlQM1ItN0RjTWZaSW9BMDFVQWlrNVJiRVpVZTg2cVBiTUV1T0RpWWYzN2piLWdncEoxVVVuQ0dsTE5wLXg2TktWZmVZQmhfX0dpVGxwZ1F0WWRIVTVoYVdfcVgwMzUwN3NISXlNSEsxOFotUGxLX24yMU0tQi1LeVpBZmE4UGRaaw?oc=5\" target=\"_blank\">Congress just made it harder to s",
+        "country": "US",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYmJ4VzZpZTlQM1ItN0RjTWZaSW9BMDFVQWlrNVJiRVpVZTg2cVBiTUV1T0RpWWYzN2piLWdncEoxVVVuQ0dsTE5wLXg2TktWZmVZQmhfX0dpVGxwZ1F0WWRIVTVoYVdfcVgwMzUwN3NISXlNSEsxOFotUGxLX24yMU0tQi1LeVpBZmE4UGRaaw?oc=5",
+        "published": "Mon, 21 Dec 2026",
+        "source": "NPR"
+      },
+      {
         "title": "Megaprojects in US Stymied by Power Gridlock - Global Finance Magazine",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNMWt3QmVGZm5DYnZ1Qm1fSzJmaUJWNXdJSjV3cGxaaVFVeC1rbVF1cU13bTh3OU55bTc1Q2ZldDdSODJJUEtFTGJ6X3dLX1lrMmV3Y1FnVHlXalpjS082dS1CRVN4ZDZOb1NxSXpNLVRaUTNZSjZ1SENxQ1dnYl95T0VmNmxFTlBXaTZXNl9UN0lmYXp4NkE?oc=5\" target=\"_blank\">Megaprojects in US Stymi",
         "country": "US",
@@ -286,6 +299,18 @@
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMWt3QmVGZm5DYnZ1Qm1fSzJmaUJWNXdJSjV3cGxaaVFVeC1rbVF1cU13bTh3OU55bTc1Q2ZldDdSODJJUEtFTGJ6X3dLX1lrMmV3Y1FnVHlXalpjS082dS1CRVN4ZDZOb1NxSXpNLVRaUTNZSjZ1SENxQ1dnYl95T0VmNmxFTlBXaTZXNl9UN0lmYXp4NkE?oc=5",
         "published": "Fri, 18 Dec 2026",
         "source": "Global Finance Magazine"
+      },
+      {
+        "title": "Electrical Steel Safeguard Investigation Extended - HKTDC Research",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1nOXB2MUtuMml2UTlhamZtbTlrempaYnBiM3pwWVR0SXVSUG9YTUJ4RXJsMld4a1ZZZ0xBbDB0bzZEa3NvWjByRHczWldldU1zRXh2QW5xY0Z0MVgyLW1EWUR3?oc=5\" target=\"_blank\">Electrical Steel Safeguard Investigation Extended</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">HKTDC Re",
+        "country": "Unknown",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1nOXB2MUtuMml2UTlhamZtbTlrempaYnBiM3pwWVR0SXVSUG9YTUJ4RXJsMld4a1ZZZ0xBbDB0bzZEa3NvWjByRHczWldldU1zRXh2QW5xY0Z0MVgyLW1EWUR3?oc=5",
+        "published": "Mon, 21 Dec 2026",
+        "source": "HKTDC Research"
       },
       {
         "title": "US chemical production recovery in 2027 may open export and specialty chemical opportunities for India - ET Chemicals",
@@ -310,48 +335,18 @@
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU3VjemxvUFBCMHNQbFdIcm83bXRaNEMtQS1SSDBaQ1dCdWJyTkJnejZGWVFRcndmZ2E4OHRjaVhETUtPSDI5SVN5Q3ZMbmhJdk1QVWVJZ3VvTnRpSUNUcDhtc0JXbS1kdjdyZzFWTGpuS1owZDJscUFvNHI5eURCZFVseUU0U0VfTldV?oc=5",
         "published": "Mon, 21 Dec 2026",
         "source": "Bloomberg Government"
-      },
-      {
-        "title": "India must turn trade deals into fresh manufacturing investments - The Economic Times",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxQR0c2Zjg1VktOSVFMNnRramJ6UDNwaWIzV2VvRjNmZUlVcS0tall6SWlnT1dZQXktMThwUmc5UlNOQW1WejJNenp1eUloNTVjRmhzNUQtelo0d21BdTZlLVRxVC1XbEI5V2FISjd3RlRKTG95MXJURXlpUUpkSm55eDFOWi1FRFhibUpmdC1aTS1oaW1pcjZuc1pEOXFEOHB1Y1Y4ZUdnYm5mUFRnREJfT2NWTXI0cDM3Wl",
-        "country": "US",
-        "policy_type": "compliance",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQR0c2Zjg1VktOSVFMNnRramJ6UDNwaWIzV2VvRjNmZUlVcS0tall6SWlnT1dZQXktMThwUmc5UlNOQW1WejJNenp1eUloNTVjRmhzNUQtelo0d21BdTZlLVRxVC1XbEI5V2FISjd3RlRKTG95MXJURXlpUUpkSm55eDFOWi1FRFhibUpmdC1aTS1oaW1pcjZuc1pEOXFEOHB1Y1Y4ZUdnYm5mUFRnREJfT2NWTXI0cDM3WlVZSFI3Y1AwRzVFdlJSVlNfVTZheEgzUDRkemtfRdIB3AFBVV95cUxOZE1RQjdQV21sUkk3Q2N3cnhVc2U4bnpCQjZGTWNDTmRqckxVOC1sb0Q0MV9RdFBQY1N6M2JXY3REdW4yMTZGdVF5RG93clhGcXZHclp4ZlVvQm5EYW5CaUlFYjBDZjktM0tzdlc5bVdGS3VHRlkzU09yUlQ3VmRRMGJXX0w3T2FDYlJldllBaUlSUDBQTldPbUVWMElDNHBaQzJWNWZ0QjUyRklYeVpTakt6T3FWZ0syQmVwOGdBb19hOUZJWjdZNHpOdXB2RGduYW1OYWJFM0VMNVJT?oc=5",
-        "published": "Mon, 21 Dec 2026",
-        "source": "The Economic Times"
-      },
-      {
-        "title": "CBSA Investigating Power Cables From China - Legal 500",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVFJyLWxDX0RZQW9YVFQ3OWVjdjhrVW1QUUNMa005WWVycXRkUUxGREJReUJvMTJyaW9OTFNaQlU4WGljV3JDOXVsbzhBZi03SWVMUTRtV3plNmt3ek92aFd6YWljalN1RW8tT29qTUNFaDVJcThON2pPaGpZOGxkbjhCaDgteFVzWjRlRkxMY0p2Z0tveWFMal96X2doWTNucUNRZnYtS1M?oc=5\" target=\"_blank\">",
-        "country": "EU",
-        "policy_type": "compliance",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "direct",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVFJyLWxDX0RZQW9YVFQ3OWVjdjhrVW1QUUNMa005WWVycXRkUUxGREJReUJvMTJyaW9OTFNaQlU4WGljV3JDOXVsbzhBZi03SWVMUTRtV3plNmt3ek92aFd6YWljalN1RW8tT29qTUNFaDVJcThON2pPaGpZOGxkbjhCaDgteFVzWjRlRkxMY0p2Z0tveWFMal96X2doWTNucUNRZnYtS1M?oc=5",
-        "published": "Sat, 19 Dec 2026",
-        "source": "Legal 500"
       }
     ],
     "country_summary": {
-      "US": {
+      "Unknown": {
         "trend": "neutral",
         "key_policies": [
+          "tariff",
           "compliance"
         ],
         "impact": "neutral"
       },
-      "Unknown": {
-        "trend": "neutral",
-        "key_policies": [
-          "tariff"
-        ],
-        "impact": "neutral"
-      },
-      "EU": {
+      "US": {
         "trend": "neutral",
         "key_policies": [
           "compliance"
