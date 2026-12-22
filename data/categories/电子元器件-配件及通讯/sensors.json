@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "传感器：海外社媒「electronic component b2b export」增速 244%，搜索端「electronic component b2b export」热度上行，US Amazon BSR Top-12，Reuters关注「Reactions to India-US trade deal -...」。",
+    "trend_summary": "传感器：海外社媒「electronic component unboxing」增速 251%，搜索端「5g market 2026」热度上行，US Amazon BSR Top-12，Reuters关注「Reactions to India-US trade deal -...」。",
     "product_profile": {
       "外观": "手持便携 / 台式精密 / IP67 工业级",
       "成分": "航空铝外壳 / MEMS 传感器 / 蓝宝石视窗",
@@ -50,45 +50,45 @@
       "欧盟 REACH 法规限制有害化学物 → 驱动 传感器 供应链合规升级",
       "欧盟 RoHS 限制有害物质 → 无铅/无卤 传感器 成主流",
       "欧盟 CE 标志强制准入 → 传感器 出口需通过合规认证",
-      "海外社媒「electronic component b2b export」增速 244% 领跑 → 传感器社媒种草热度爆发"
+      "海外社媒「electronic component unboxing」增速 251% 领跑 → 传感器社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
+        "platform": "youtube",
+        "kw": "electronic component unboxing",
+        "growth": 251.0,
+        "vol": "226K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "instagram",
+        "kw": "5g new arrival",
+        "growth": 238.5,
+        "vol": "49K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
         "platform": "google",
-        "kw": "electronic component b2b export",
-        "growth": 244.0,
-        "vol": "271K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "x",
-        "kw": "5g breaking",
-        "growth": 231.5,
-        "vol": "742K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "tiktok",
-        "kw": "chip tiktok made me buy",
-        "growth": 208.5,
-        "vol": "67K",
-        "hits": 0
-      },
-      {
-        "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "electronic component b2b export",
-        "growth": 241.0,
+        "kw": "5g industry report",
+        "growth": 237.5,
+        "vol": "596K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "5g market 2026",
-        "growth": 193.5,
+        "growth": 149.5,
+        "hits": 0
+      },
+      {
+        "dim": "搜索",
+        "source": "Google Trends",
+        "kw": "chip wholesale supplier",
+        "growth": 135.5,
         "hits": 0
       },
       {
@@ -125,7 +125,7 @@
       }
     ],
     "domain": "instruments",
-    "generated_at": "2026-12-21",
+    "generated_at": "2026-12-22",
     "l1_ref": "电子元器件、配件及通讯"
   }
 }
