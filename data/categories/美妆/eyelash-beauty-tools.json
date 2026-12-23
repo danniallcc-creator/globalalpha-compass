@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "假睫毛及工具：海外社媒「beauty must have」增速 221%，搜索端「beauty market 2026」热度上行，US Amazon BSR Top-12，CNBC关注「K-beauty’s global boom draws investors...」。",
+    "trend_summary": "假睫毛及工具：海外社媒「cosmetic analyst」增速 222%，搜索端「skincare wholesale supplier」热度上行，US Amazon BSR Top-12，CNBC关注「K-beauty’s global boom draws investors...」。",
     "product_profile": {
       "外观": "磨砂玻璃瓶 / 金属磁吸盖 / 极简极简主义",
       "成分": "烟酰胺 / 视黄醇 / 玻尿酸 / 植物提取物（Clean Beauty）",
@@ -50,38 +50,38 @@
       "欧盟 CE 标志强制准入 → 假睫毛及工具 出口需通过合规认证",
       "美国 FDA 注册要求 → 假睫毛及工具 进入北美市场必备门槛",
       "GMP 生产质量管理 → 医药/食品类 假睫毛及工具 制造门槛",
-      "海外社媒「beauty must have」增速 221% 领跑 → 假睫毛及工具社媒种草热度爆发"
+      "海外社媒「cosmetic analyst」增速 222% 领跑 → 假睫毛及工具社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "instagram",
-        "kw": "beauty must have",
+        "platform": "x",
+        "kw": "cosmetic analyst",
+        "growth": 222.5,
+        "vol": "764K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "youtube",
+        "kw": "cosmetic unboxing",
         "growth": 221.0,
-        "vol": "482K",
+        "vol": "220K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "instagram",
         "kw": "cosmetic aesthetic",
-        "growth": 218.0,
-        "vol": "603K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "youtube",
-        "kw": "beauty factory tour",
-        "growth": 212.0,
-        "vol": "299K",
+        "growth": 216.0,
+        "vol": "489K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
-        "kw": "beauty market 2026",
-        "growth": 158.5,
+        "kw": "skincare wholesale supplier",
+        "growth": 153.5,
         "hits": 0
       },
       {
@@ -100,9 +100,9 @@
       },
       {
         "dim": "媒体",
-        "title": "US Cosmetics Exports Fall As Competition, Trade Uncertainty Grow - HBW Insight",
-        "source": "HBW Insight",
-        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWThURFY4aDlpOUNCamt6UkVGbnJKV1N2LXZXT3BWX1BVaGg0Smp5MW9jRmVUYk1YRjhZWmFpOWpjZnF3ZGE0OUFnRWNrazRGbzM2aXUySmdkcFJoSldfaE1TZ1ZvdUNWOFh0dWZGa0c0eXJBa2VKeGptemxlZVRlRnQtSS11UUx5REhGNXRPcmIxV2FBc0wxVG1oYVNmOTdmMEtYbkJ4MkVlS3NsdWItaDR6enNIYklfQ01xSG45LVZfdmNxWUM2dGtTdlpuX1NUQ3RiNkdyTElLX3BXMTBHaldLWmFVWHowREMwemJXMDBUbnBR?oc=5",
+        "title": "S. Korea becomes 2nd largest exporter of cosmetics in 2025 - upi",
+        "source": "upi",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSDVNWE14N0ZKRzk4VjFtbV9sTWQyZG1ZU3BGTDF6QXpLNnhqS1dOVkotblRSdTIycjZPM0d3Q2ZkRTk3MlRscy1PWGFuNG5mZHJhWWFzSFl3VnJpYTdnR0dJTTFwR1NhTmNvRlpRLXgtUDYycG0zNmJyMnpGSS1mRU81azVmVTRJd0NBdWdzZEFVbzdpdDQ1ZnNWVml0UXg5TFl5NFQ1RnloT0V5dWV5cnNYdzZsa1phd0FvX3VzRlIteFl0VjhQdGlSSdIB0AFBVV95cUxPNENWamNzem5yWnp3R2xLVDVMd2dzR3dFdnUzT05UN2xZeTk0X3NaSTR6eEZKZ1FubzdCZFA1Y1JNSTJfSjg2c0NBWGVmMGtqN3h0enlCcGRYSEptc2FNU2FxRVpkZHVlMUtvN1JLZnJISXdnRFBVMzQzQmNyd2tQSkkwZ2hKTlRRS0tXLXd6MVFKbTVIUjl1TXJuRFcycUkweFJxRFB5YzlPOTJpSzUyZ0xqaGZUYUNCVXJSb09fcGdaYlEtXzMxVjMzbEhCMlhD?oc=5",
         "hits": 0
       },
       {
@@ -125,7 +125,7 @@
       }
     ],
     "domain": "beauty_cosmetics",
-    "generated_at": "2026-12-22",
+    "generated_at": "2026-12-23",
     "l1_ref": "美妆"
   }
 }

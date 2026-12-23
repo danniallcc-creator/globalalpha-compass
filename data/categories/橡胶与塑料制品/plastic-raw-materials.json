@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "塑料原材料：海外社媒「rubber review 2026」增速 248%，搜索端「rubber market 2026」热度上行，US Amazon BSR Top-12，IndexBox关注「Plastic Pellets Market in Mexico: Size,...」。",
+    "trend_summary": "塑料原材料：海外社媒「rubber supply chain」增速 250%，搜索端「plastic b2b export」热度上行，US Amazon BSR Top-12，The Economic Times关注「India-US trade deal FAQs: What gets...」。",
     "product_profile": {
       "外观": "工业标准桶 / IBC 吨桶 / 小瓶试剂",
       "成分": "水性 / 无溶剂 / 低 VOC / 生物基替代",
@@ -50,45 +50,52 @@
       "欧盟 REACH 法规限制有害化学物 → 驱动 塑料原材料 供应链合规升级",
       "欧盟 RoHS 限制有害物质 → 无铅/无卤 塑料原材料 成主流",
       "欧盟 CE 标志强制准入 → 塑料原材料 出口需通过合规认证",
-      "海外社媒「rubber review 2026」增速 248% 领跑 → 塑料原材料社媒种草热度爆发"
+      "海外社媒「rubber supply chain」增速 250% 领跑 → 塑料原材料社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "youtube",
-        "kw": "rubber review 2026",
-        "growth": 248.5,
-        "vol": "181K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
         "platform": "x",
-        "kw": "rubber breaking",
-        "growth": 244.5,
-        "vol": "458K",
+        "kw": "rubber supply chain",
+        "growth": 249.5,
+        "vol": "12K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "tiktok",
         "kw": "rubber tiktok made me buy",
-        "growth": 239.5,
-        "vol": "528K",
+        "growth": 241.5,
+        "vol": "111K",
         "hits": 0
       },
       {
-        "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "rubber market 2026",
-        "growth": 188.5,
+        "dim": "海外社媒",
+        "platform": "instagram",
+        "kw": "plastic aesthetic",
+        "growth": 240.0,
+        "vol": "207K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "plastic b2b export",
-        "growth": 154.0,
+        "growth": 161.0,
+        "hits": 0
+      },
+      {
+        "dim": "搜索",
+        "source": "Google Trends",
+        "kw": "rubber market 2026",
+        "growth": 132.5,
+        "hits": 0
+      },
+      {
+        "dim": "媒体",
+        "title": "India-US trade deal FAQs: What gets cheaper, which sectors gain an edge and how $500 billion trade dream f - The Economic Times",
+        "source": "The Economic Times",
+        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPZTJpS0JZMTFXMFBYSmR5a2l1eTkwaXo2eVN1ZXhreS1zVEZBN05TcTJ6X01IX296RVE5TUwyZ0Q4ZXMyc1VJMDc3RmkwQTQ5VjR4d04zQ3R0TDV5bHBnRkxpVGUzY0k2Z2pmNGtvSnBIeVhuekhyR0hKbjhQbHlsWTgtc2Vaazc5dE1yVGUyc2NpTmROSTAyb0oycVpNOEItYXhmTkQxV1FjY3I1cEVrMnZ3LV82THBvUGdSRnFvcWJVa29CVkluakpHb3R6QXFvdkVIYjlGN1RJdHMtYXBHVHVBUFpmU3QtaUgxOUZnVmo0VlMzVk5INlNGSTlKeHZMbko5R0x4aHBBSzlNNjZzeWVsd0VnRE4wamfSAZ8CQVVfeXFMT19IZXdoZXI1S0daMlF1bjlfaVNuekVfQjRzeEE4eVZ3WFhSWlFZRS1JaGV4UTlVQ3RVWFhGM1RxenpxQnJXWDVaTlVaZUlEYktiQXFtTUdqUUtiMk42OHh0M1B0SC1WVmxTUEc4U2pfNDlqS3hfZWxGX1BsRm83NlBmdjZKSmgtSU9tTXpRNnh4X0UzWmF0dnlQdEpNcTlOcGR3VkVaV0l3T3IyN2gtYXN3dUFkR01WRGQxSzZlV0Fyb05BRG92SjJUYkpobFZGYk9uTVROTVZ2eU4tYTBvWWxNWjRrUDJPbmhURmZBb1NvbDlRcC1HN2RIdUdycVFraXJpSVlTNm1BNEk0TUZxUjhHRlhvcUlPQUhoUUxBZVE?oc=5",
         "hits": 0
       },
       {
@@ -96,13 +103,6 @@
         "title": "Plastic Pellets Market in Mexico: Size, Trends and Forecast to 2035 - IndexBox",
         "source": "IndexBox",
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTUJGclI4ZzdNbE9qSWxxSWhaakZmb1FleUZFTFQ4amlENkV6QmlWREk4aEQ5ajk1RlhuNU9RZDlJeXhhb3dkeV9XNWpOVy1sd0ZsNmpUY01fR1lIUzBQazh3UGlmQ19vZTNQYWk0WjlnNHVjZE5JR0lfYWgyMnloTnJJYWV1TEVuNzNwaFhteER4N01pRTJzUGEyRV9xcUFIWTdVZmNR?oc=5",
-        "hits": 0
-      },
-      {
-        "dim": "媒体",
-        "title": "Competing with China - Plastics News",
-        "source": "Plastics News",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV2U5SW5KeGZYV2xqUzEyQmtjZzl4VVF3V1BKSjc2TXcwemZHMm5YejdMcGVHeVRSZVRNZXpyZ244Sy1rMzRtQ2U1REpkS0lBTl8yeU92T1AxS0xLeW5zZHNDbjBOSUhsX29QSTJpVG5zdkpMZVgxVDdKVm1SbXJCZldpNmFnTEZ4MmtjczVMc19GMDUxWEpN?oc=5",
         "hits": 0
       },
       {
@@ -125,7 +125,7 @@
       }
     ],
     "domain": "chemicals",
-    "generated_at": "2026-12-22",
+    "generated_at": "2026-12-23",
     "l1_ref": "橡胶与塑料制品"
   }
 }
