@@ -35,9 +35,10 @@
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 38,
+      "interest_score": 88,
       "trend_direction": "up",
-      "source": "deterministic_fallback",
+      "related_topics": [],
+      "source": "google_suggest_api",
       "fetched_at": "2026-12-24"
     }
   },
@@ -54,21 +55,19 @@
   "last_updated": "2026-12-24",
   "data_source": "base_generated",
   "news_sentiment": {
-    "article_count": 2,
+    "article_count": 1,
     "sentiment": {
-      "overall": "neutral",
-      "positive_pct": 50.0,
+      "overall": "positive",
+      "positive_pct": 100.0,
       "negative_pct": 0.0,
-      "neutral_pct": 50.0,
-      "articles_analyzed": 2
+      "neutral_pct": 0.0,
+      "articles_analyzed": 1
     },
     "top_headlines": [
-      "GreatNeckTools - yespress.io",
-      "Wire Stripper Kit Market in Brazil: Size, Trends and Forecast to 2035 - IndexBox"
+      "GreatNeckTools - yespress.io"
     ],
     "source_urls": [
-      "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1wbFV3V056blhfcmdpYkMyZ2hVX3NHc1lTTzNwZ2RJMUprRVMwcTdKNjltXzVjcmMtRWZfS2kxZjJ4SjJFbWg1SGJB?oc=5",
-      "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNTVySjZpX0Nya3ZUQllGRV9YMjVaUEZMR3dfRXA5WTVMaHdlUjVSVnMwalpvNEFwUjh0dzFyY3pTVnRoM2tsYzRNeDllY1ZoRDFPemp5RUc2cXYtN05neWhfZGpmV0ZxMmxyTDZoaHd0cUh1NTJpbHc1WGpmaC1Pb2ZuU1RUQVUxNG5IQXFral9TeTBVUDR1aC04QkVJS2duUmtxYnJ6dXJiYjdUSWoteFNR?oc=5"
+      "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1wbFV3V056blhfcmdpYkMyZ2hVX3NHc1lTTzNwZ2RJMUprRVMwcTdKNjltXzVjcmMtRWZfS2kxZjJ4SjJFbWg1SGJB?oc=5"
     ],
     "fetched_at": "2026-12-24"
   },
@@ -92,54 +91,54 @@
         "platform": "YouTube",
         "trending_keywords": [
           {
-            "keyword": "jamal murray",
-            "volume": "500+",
-            "growth": 13.9
-          },
-          {
-            "keyword": "bre tiesi before",
+            "keyword": "xo kitty season 4",
             "volume": "200+",
-            "growth": 121.2
+            "growth": 94.2
           },
           {
-            "keyword": "amanda bynes nitrous oxide",
+            "keyword": "ceramica cleopatra vs al ahly",
             "volume": "200+",
-            "growth": 105.5
+            "growth": 87.4
           },
           {
-            "keyword": "dakota johnson",
-            "volume": "500+",
-            "growth": 118.6
+            "keyword": "norad response to peta",
+            "volume": "200+",
+            "growth": 21.7
           },
           {
-            "keyword": "jokic",
-            "volume": "500+",
-            "growth": 29.4
+            "keyword": "skye nicolson",
+            "volume": "200+",
+            "growth": 35.6
           },
           {
-            "keyword": "connections hint dec 23",
-            "volume": "500+",
-            "growth": 11.0
+            "keyword": "alex singleton",
+            "volume": "200+",
+            "growth": 2.6
           },
           {
-            "keyword": "walker kessler",
-            "volume": "500+",
-            "growth": 2.3
-          },
-          {
-            "keyword": "demar derozan",
-            "volume": "500+",
-            "growth": 24.4
-          },
-          {
-            "keyword": "nikola jokic",
-            "volume": "500+",
-            "growth": 25.9
-          },
-          {
-            "keyword": "panda",
+            "keyword": "davidson shooting",
             "volume": "1000+",
-            "growth": 32.5
+            "growth": 115.3
+          },
+          {
+            "keyword": "mizuki hiruta",
+            "volume": "200+",
+            "growth": 64.6
+          },
+          {
+            "keyword": "emma heming willis",
+            "volume": "20000+",
+            "growth": 66.4
+          },
+          {
+            "keyword": "beşiktaş vs eskişehirspor",
+            "volume": "1000+",
+            "growth": 6.1
+          },
+          {
+            "keyword": "27 year old quarterback retiring",
+            "volume": "2000+",
+            "growth": 22.0
           }
         ],
         "business_opportunity": "YouTube平台\"Hand Tools\"相关搜索趋势上升，跨境电商卖家可关注该品类的选品和营销布局机会",
@@ -190,17 +189,17 @@
         "trending_keywords": [
           {
             "keyword": "#ToolTok",
-            "volume": "8B views",
+            "volume": "49B views",
             "growth": 23.0
           },
           {
             "keyword": "#DIYProjects",
-            "volume": "13B views",
+            "volume": "45B views",
             "growth": 22.4
           },
           {
             "keyword": "#WorkshopSetup",
-            "volume": "11B views",
+            "volume": "20B views",
             "growth": 72.7
           }
         ],
@@ -236,20 +235,27 @@
         "source": "Bloomberg Government"
       },
       {
-        "title": "Wire Stripper Kit Market in Brazil: Size, Trends and Forecast to 2035 - IndexBox",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPNTVySjZpX0Nya3ZUQllGRV9YMjVaUEZMR3dfRXA5WTVMaHdlUjVSVnMwalpvNEFwUjh0dzFyY3pTVnRoM2tsYzRNeDllY1ZoRDFPemp5RUc2cXYtN05neWhfZGpmV0ZxMmxyTDZoaHd0cUh1NTJpbHc1WGpmaC1Pb2ZuU1RUQVUxNG5IQXFral9TeTBVUDR1aC04QkVJS2duUmtxYnJ6dXJiYjdUSWoteFNR?oc=5\" tar",
-        "country": "US",
+        "title": "A range of outdated technology devices will be banned from import starting in 2027: What do buyers need to know? - Vietn",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPcmtvTUljYVRHeVFRYjYxZjdMZkxUWFJCRzM2VWxsSGQ5eWlaN3RCUmZmSzM4N2pqSVZwa294T1dyTEZrekcyODUyWl9QVTc4eUlmMjQxSFFzRDN3T3hwYkRrZmJPSkFDMjRFUFZDVmE2alU0ZEdpRm1EdElWZWx4aEJOTHlLcHB2QkpaSTY3Zzhsb2dQOTBCTE1JWDZjRnVqdkNqWC1n?oc=5\" target=\"_blank\">A r",
+        "country": "EU",
         "policy_type": "compliance",
         "impact": "neutral",
         "impact_score": 0.3,
         "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNTVySjZpX0Nya3ZUQllGRV9YMjVaUEZMR3dfRXA5WTVMaHdlUjVSVnMwalpvNEFwUjh0dzFyY3pTVnRoM2tsYzRNeDllY1ZoRDFPemp5RUc2cXYtN05neWhfZGpmV0ZxMmxyTDZoaHd0cUh1NTJpbHc1WGpmaC1Pb2ZuU1RUQVUxNG5IQXFral9TeTBVUDR1aC04QkVJS2duUmtxYnJ6dXJiYjdUSWoteFNR?oc=5",
-        "published": "Wed, 23 Dec 2026",
-        "source": "IndexBox"
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcmtvTUljYVRHeVFRYjYxZjdMZkxUWFJCRzM2VWxsSGQ5eWlaN3RCUmZmSzM4N2pqSVZwa294T1dyTEZrekcyODUyWl9QVTc4eUlmMjQxSFFzRDN3T3hwYkRrZmJPSkFDMjRFUFZDVmE2alU0ZEdpRm1EdElWZWx4aEJOTHlLcHB2QkpaSTY3Zzhsb2dQOTBCTE1JWDZjRnVqdkNqWC1n?oc=5",
+        "published": "Thu, 24 Dec 2026",
+        "source": "Vietnam.vn"
       }
     ],
     "country_summary": {
       "US": {
+        "trend": "neutral",
+        "key_policies": [
+          "compliance"
+        ],
+        "impact": "neutral"
+      },
+      "EU": {
         "trend": "neutral",
         "key_policies": [
           "compliance"
