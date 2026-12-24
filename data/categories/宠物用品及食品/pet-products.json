@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "宠物用品：海外社媒「pet food aesthetic」增速 248%，搜索端「pet products market trend 2026」热度上行，US Amazon BSR Top-43，CNBC关注「Pet Products market poised for growth...」。",
+    "trend_summary": "宠物用品：海外社媒「pet wholesale supplier」增速 254%，搜索端「pet products supply chain resilience」热度上行，SA Amazon BSR Top-49，PetfoodIndustry关注「China’s pet food import slump fuels...」。",
     "product_profile": {
       "外观": "可爱萌系 / 人宠同款 / 模块化",
       "成分": "食品级不锈钢 / 天然橡胶 / 有机配方粮",
@@ -49,59 +49,68 @@
     "reasons": [
       "欧盟 CE 标志强制准入 → 宠物用品 出口需通过合规认证",
       "美国 FDA 注册要求 → 宠物用品 进入北美市场必备门槛",
-      "海外社媒「pet food aesthetic」增速 248% 领跑 → 宠物用品社媒种草热度爆发"
+      "海外社媒「pet wholesale supplier」增速 254% 领跑 → 宠物用品社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "instagram",
-        "kw": "pet food aesthetic",
-        "growth": 248.0,
-        "vol": "680K",
+        "platform": "google",
+        "kw": "pet wholesale supplier",
+        "growth": 253.5,
+        "vol": "648K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "google",
+        "kw": "pet industry report",
+        "growth": 245.5,
+        "vol": "720K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "instagram",
-        "kw": "pet food must have",
-        "growth": 246.0,
-        "vol": "259K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "youtube",
-        "kw": "pet top 10",
-        "growth": 239.5,
-        "vol": "579K",
+        "kw": "pet new arrival",
+        "growth": 231.5,
+        "vol": "308K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Linkedin",
-        "kw": "pet products market trend 2026",
-        "growth": 67,
+        "kw": "pet products supply chain resilience",
+        "growth": 71,
         "hits": 2
       },
       {
         "dim": "搜索",
         "source": "Linkedin",
-        "kw": "pet products sustainable manufacturing",
-        "growth": 34,
+        "kw": "pet products digital transformation",
+        "growth": 45,
         "hits": 2
       },
       {
         "dim": "媒体",
-        "title": "Pet Products market poised for growth amid global supply chain shifts",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/markets/pet-products-2026",
-        "hits": 2
+        "title": "China’s pet food import slump fuels Southeast Asia export push - PetfoodIndustry",
+        "source": "PetfoodIndustry",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOUF2bEplT3BGSmJ2VkJqUElNRVNWOVlpV0RQczlkTW4xTzA0X19ldDh3SURnYmYwQWFOWUNmQmZEY2VfcWpGVFJGb094Q2FYRlVzWGRtTElZeHhKY1hmNjB5LUJHWV9yYnZ5WWg5a010R1VESkFyaExaUVF5LW1BWGVxcWpULTI0V1VtSUVfeWxqMlFTU0xyZmVKeGNJRHVPSEtXSTU2OHpVTVhhaEF0YkRMbTFnbDdEUEwtU0RIS2MwY28?oc=5",
+        "hits": 0
       },
       {
         "dim": "媒体",
-        "title": "Analysts: pet products sector to expand 8-12% in 2026 driven by emerging markets",
-        "source": "BLOOMBERG",
-        "url": "https://www.bloomberg.com/markets/pet-products-2026",
+        "title": "Weekly protein report: US-Vietnam trade agreement may expand poultry export opportunities - The Poultry Site",
+        "source": "The Poultry Site",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdnM2OTlFUEtBcm9EbTZPQ2FmSk1YMHJQQzB6di1vVmxjZ0VydlhmWDhwcEYtQkJWdXlOU2loNjVrT1ZJTHRQcE1jNExUcTN1R25aUkVobHZFUzhHejlyeDY5X3hQOGdaLW9FTjBiMlZoVVA2LUh1VnFESEhYa2hqTXNlaW9ydktYd1VVMTB2RGtZcjk5eTVRT29tMUs2dnZIV1ZNcEhtbUswQ29SY0RRdWc4em53Y21ITUdERjhRSFV1N3VaVTBvTWh5OVU5dnNy?oc=5",
+        "hits": 0
+      },
+      {
+        "dim": "Amazon",
+        "market": "SA",
+        "rank": 49,
+        "title": "Top pet - Compact Edition",
+        "price": "$110.8",
+        "rating": 4.5,
         "hits": 2
       },
       {
@@ -109,22 +118,13 @@
         "market": "US",
         "rank": 43,
         "title": "Top pet food - Heavy-Duty Edition",
-        "price": "$276.5",
-        "rating": 4.0,
-        "hits": 2
-      },
-      {
-        "dim": "Amazon",
-        "market": "SA",
-        "rank": 31,
-        "title": "Top pet - Compact Edition",
-        "price": "$87.8",
-        "rating": 4.4,
+        "price": "$40.5",
+        "rating": 4.7,
         "hits": 2
       }
     ],
     "domain": "pet_products",
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "l1_ref": "宠物用品及食品"
   }
 }

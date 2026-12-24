@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "宠物食品：海外社媒「pet food aesthetic」增速 248%，搜索端「pet food b2b export」热度上行，SA Amazon BSR Top-31，CNBC关注「Pet Products market poised for growth...」。",
+    "trend_summary": "宠物食品：海外社媒「pet food industry news」增速 225%，搜索端「pet food b2b export」热度上行，SA Amazon BSR Top-49，PetfoodIndustry关注「China’s pet food import slump fuels...」。",
     "product_profile": {
       "外观": "可爱萌系 / 人宠同款 / 模块化",
       "成分": "食品级不锈钢 / 天然橡胶 / 有机配方粮",
@@ -49,82 +49,82 @@
     "reasons": [
       "欧盟 CE 标志强制准入 → 宠物食品 出口需通过合规认证",
       "美国 FDA 注册要求 → 宠物食品 进入北美市场必备门槛",
-      "海外社媒「pet food aesthetic」增速 248% 领跑 → 宠物食品社媒种草热度爆发"
+      "海外社媒「pet food industry news」增速 225% 领跑 → 宠物食品社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
+        "platform": "x",
+        "kw": "pet food industry news",
+        "growth": 225.0,
+        "vol": "618K",
+        "hits": 2
+      },
+      {
+        "dim": "海外社媒",
         "platform": "instagram",
         "kw": "pet food aesthetic",
-        "growth": 248.0,
-        "vol": "680K",
+        "growth": 176.0,
+        "vol": "62K",
         "hits": 2
       },
       {
         "dim": "海外社媒",
-        "platform": "instagram",
-        "kw": "pet food must have",
-        "growth": 246.0,
-        "vol": "259K",
-        "hits": 2
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "tiktok",
-        "kw": "pet food viral hack",
-        "growth": 201.0,
-        "vol": "780K",
+        "platform": "x",
+        "kw": "pet food market alert",
+        "growth": 167.0,
+        "vol": "537K",
         "hits": 2
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "pet food b2b export",
-        "growth": 154.0,
+        "growth": 153.0,
         "hits": 2
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
-        "kw": "pet market 2026",
-        "growth": 192.5,
+        "kw": "pet wholesale supplier",
+        "growth": 250.5,
         "hits": 0
       },
       {
         "dim": "媒体",
-        "title": "Pet Products market poised for growth amid global supply chain shifts",
-        "source": "CNBC",
-        "url": "https://www.cnbc.com/markets/pet-products-2026",
-        "hits": 0
+        "title": "China’s pet food import slump fuels Southeast Asia export push - PetfoodIndustry",
+        "source": "PetfoodIndustry",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOUF2bEplT3BGSmJ2VkJqUElNRVNWOVlpV0RQczlkTW4xTzA0X19ldDh3SURnYmYwQWFOWUNmQmZEY2VfcWpGVFJGb094Q2FYRlVzWGRtTElZeHhKY1hmNjB5LUJHWV9yYnZ5WWg5a010R1VESkFyaExaUVF5LW1BWGVxcWpULTI0V1VtSUVfeWxqMlFTU0xyZmVKeGNJRHVPSEtXSTU2OHpVTVhhaEF0YkRMbTFnbDdEUEwtU0RIS2MwY28?oc=5",
+        "hits": 2
       },
       {
         "dim": "媒体",
-        "title": "Analysts: pet products sector to expand 8-12% in 2026 driven by emerging markets",
-        "source": "BLOOMBERG",
-        "url": "https://www.bloomberg.com/markets/pet-products-2026",
-        "hits": 0
+        "title": "Japan’s demand for human-grade pet food could boost Thai exports - Nation Thailand",
+        "source": "Nation Thailand",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rNjh5c1gxN1I0OXdrLVFzTHhhUnZfODQ4d3BBZ1QwV3B0RUJMOXlmQ1YzaXM4NjBIVVNGNzNqNnpJblc5QTF4VlZSR2lZVzh3N0lMQUd3Ri02UkFTbG1xYXU2WjMzQVU?oc=5",
+        "hits": 2
       },
       {
         "dim": "Amazon",
         "market": "SA",
-        "rank": 31,
+        "rank": 49,
         "title": "Top pet - Compact Edition",
-        "price": "$87.8",
-        "rating": 4.4,
+        "price": "$110.8",
+        "rating": 4.5,
         "hits": 0
       },
       {
         "dim": "Amazon",
-        "market": "JP",
-        "rank": 26,
-        "title": "Top pet - Eco Edition",
-        "price": "$139.4",
-        "rating": 4.9,
+        "market": "US",
+        "rank": 41,
+        "title": "Top pet - Premium Edition",
+        "price": "$219.0",
+        "rating": 4.6,
         "hits": 0
       }
     ],
     "domain": "pet_products",
-    "generated_at": "2026-12-23",
+    "generated_at": "2026-12-24",
     "l1_ref": "宠物用品及食品"
   }
 }
