@@ -5734,6 +5734,20 @@ def main():
     print("  SCFI: %s" % risk_indicators.get('scfi_index'))
     print("  source status: %s" % risk_indicators.get('_source_status'))
 
+    # ---- SCFI 历史序列（周度读数 + 近12个月月均）：供「SCFI 运价走势」图 ----
+    # 增量合并官方本期/上期读数；历史缺月自动从 Wayback 官方页快照回溯。
+    try:
+        import scfi_history
+        _live = {}
+        if risk_indicators.get('scfi_index') is not None and risk_indicators.get('scfi_as_of'):
+            _live[risk_indicators['scfi_as_of']] = risk_indicators['scfi_index']
+        if risk_indicators.get('scfi_prev') is not None and risk_indicators.get('scfi_prev_as_of'):
+            _live[risk_indicators['scfi_prev_as_of']] = risk_indicators['scfi_prev']
+        _sh = scfi_history.ensure(_live)
+        print("  scfi_history: %s" % _sh)
+    except Exception as _she:
+        print("  [WARN] scfi_history update failed: %s" % _she)
+
     # 8b. 真实历史序列：当日快照入库 + 汇率按日回填（供走势图使用真实历史）
     try:
         hist = update_macro_history(risk_indicators)

@@ -4662,13 +4662,64 @@ function renderRiskKpis(ri, hotspots){
 }
 
 // —— SCFI 走势：只用真实历史读数，不再伪随机 ——
+// 优先 data/scfi_history.json（SSE 官方周度读数序列，近12个月按月均出节点，
+// 缺月由 Wayback 官方页快照回溯 + 带出处种子读数）；该文件缺失时退回按日累积读数。
+function _scfiHistFetch(bustCache) {
+  var u = 'data/scfi_history.json?' + _dailyCacheKey() + (bustCache ? '&retry=1' : '');
+  return fetch(u, bustCache ? {cache:'no-store'} : {}).then(function(r){
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    return r.json();
+  });
+}
+
+function drawScfiMonthly(ctx, note, pts, h) {
+  if (typeof Chart === 'undefined') { renderScfiDaily(ctx, note); return; }
+  ctx.style.display = '';
+  if (ctx.__chart) { try { ctx.__chart.destroy(); } catch (e) {} }
+  var totalW = h && h.weekly ? Object.keys(h.weekly).length : pts.length;
+  var miss = (h && h.missing_months && h.missing_months.length) || 0;
+  ctx.__chart = new Chart(ctx, { type:'line',
+    data:{ labels: pts.map(function(m){ return m.month.slice(2); }),
+           datasets:[{ label:'SCFI 月均', data: pts.map(function(m){ return m.avg; }),
+             borderColor:'#60a5fa', backgroundColor:'rgba(96,165,250,.08)', tension:.3, fill:true,
+             spanGaps:true, borderWidth:2,
+             pointRadius:4, pointHoverRadius:7, pointBackgroundColor:'#60a5fa',
+             pointBorderColor:'#fff', pointBorderWidth:1.5 }]},
+    // animation:false —— Chart.js 默认逐帧动画依赖 requestAnimationFrame；页面在后台标签或首屏未可见时
+    // rAF 不触发，画布会一直是空的（实测 alpha≠0 像素为 0，滚动后才出现）。关掉动画即同步绘制。
+    options:{ responsive:true, animation:false, interaction:{mode:'index',intersect:false},
+      plugins:{ legend:{display:false},
+        tooltip:{ backgroundColor:'rgba(15,23,42,.9)', titleColor:'#e2e8f0', bodyColor:'#60a5fa',
+          borderColor:'rgba(96,165,250,.3)', borderWidth:1, padding:12, cornerRadius:8, displayColors:false,
+          callbacks:{ title:function(i){ return i[0].label.replace('-','年')+'月'; },
+                      label:function(i){ var m = pts[i.dataIndex];
+                        return '月均 ' + i.raw.toLocaleString() + ' 点（' + m.n + ' 个周度读数）'; } } } },
+      scales:{ x:{ticks:{color:'#64748b',maxTicksLimit:12,font:{size:10}},grid:{color:'rgba(255,255,255,.03)'}},
+               y:{ticks:{color:'#64748b',font:{size:10},callback:function(v){ return v.toLocaleString(); }},grid:{color:'rgba(255,255,255,.05)'}} } } });
+  if (note) note.textContent = '近 12 个月按月均呈现：共 ' + totalW + ' 个真实周度读数（SSE 官方发布值，历史缺月取自 Internet Archive 官方页快照'
+    + (miss ? '；仍缺 ' + miss + ' 个月，未用估算填充' : '，12 个月全覆盖') + '）。悬停看每月读数个数。';
+  var _fit = function(){ try { if (ctx.clientWidth) ctx.__chart.resize(); } catch(e){} };
+  setTimeout(_fit, 80); setTimeout(_fit, 600);
+}
+
 function renderScfiChart() {
   var ctx = $el('scfi-chart');
   if (!ctx || ctx._done) return;
   ctx._done = true;   // 同步占位：守卫若留在异步回调里，两次激活会各建一个 Chart 实例
+  var note = $el('scfi-series-note');
+  _scfiHistFetch(false)
+    .catch(function(){ return _scfiHistFetch(true); })
+    .then(function(h){
+      var pts = ((h && h.monthly) || []).filter(function(m){ return m && _n(m.avg) !== null; });
+      if (pts.length >= 2) { drawScfiMonthly(ctx, note, pts, h); return; }
+      renderScfiDaily(ctx, note);
+    })
+    .catch(function(){ renderScfiDaily(ctx, note); });
+}
+
+function renderScfiDaily(ctx, note) {
   loadMacroHistory().then(function(hist){
     var pts = (hist || []).filter(function(h){ return _n(h.scfi) !== null; });
-    var note = $el('scfi-series-note');
     if (pts.length < 2) {
       ctx.style.display = 'none';
       var cur = _RISK_TRENDING && _RISK_TRENDING.risk_indicators ? _RISK_TRENDING.risk_indicators.scfi_index : null;
