@@ -35,9 +35,10 @@
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 52,
+      "interest_score": 82,
       "trend_direction": "up",
-      "source": "deterministic_fallback",
+      "related_topics": [],
+      "source": "google_suggest_api",
       "fetched_at": "2026-12-25"
     }
   },
@@ -96,54 +97,54 @@
         "platform": "YouTube",
         "trending_keywords": [
           {
-            "keyword": "will anderson jr.",
-            "volume": "2000+",
-            "growth": 103.8
+            "keyword": "sydney kings",
+            "volume": "100+",
+            "growth": 116.3
           },
           {
-            "keyword": "tom brady",
-            "volume": "500+",
-            "growth": -8.6
-          },
-          {
-            "keyword": "jake elliott",
-            "volume": "500+",
-            "growth": 77.4
-          },
-          {
-            "keyword": "octomom",
+            "keyword": "bel powley",
             "volume": "200+",
-            "growth": -13.8
+            "growth": 55.9
           },
           {
-            "keyword": "kurt russell",
-            "volume": "500+",
+            "keyword": "nick frost",
+            "volume": "200+",
+            "growth": 7.6
+          },
+          {
+            "keyword": "terremoto",
+            "volume": "2000+",
             "growth": 118.6
           },
           {
-            "keyword": "sony playstation",
-            "volume": "500+",
-            "growth": 114.4
-          },
-          {
-            "keyword": "nancy guthrie",
-            "volume": "500+",
+            "keyword": "star wars",
+            "volume": "100+",
             "growth": 98.1
           },
           {
-            "keyword": "michael strahan",
+            "keyword": "coach",
+            "volume": "2000+",
+            "growth": 20.4
+          },
+          {
+            "keyword": "meta glasses",
+            "volume": "1000+",
+            "growth": 40.3
+          },
+          {
+            "keyword": "prison break",
+            "volume": "100+",
+            "growth": 42.8
+          },
+          {
+            "keyword": "shakira",
+            "volume": "100+",
+            "growth": 11.2
+          },
+          {
+            "keyword": "lakers vs 76ers",
             "volume": "200+",
-            "growth": -15.6
-          },
-          {
-            "keyword": "robin williams",
-            "volume": "500+",
-            "growth": 52.1
-          },
-          {
-            "keyword": "los angeles",
-            "volume": "500+",
-            "growth": 64.0
+            "growth": 15.9
           }
         ],
         "business_opportunity": "YouTube平台\"Power Tools\"相关搜索趋势上升，跨境电商卖家可关注该品类的选品和营销布局机会",
@@ -194,17 +195,17 @@
         "trending_keywords": [
           {
             "keyword": "#ToolTok",
-            "volume": "46B views",
+            "volume": "33B views",
             "growth": 102.8
           },
           {
             "keyword": "#DIYProjects",
-            "volume": "57B views",
+            "volume": "21B views",
             "growth": 62.1
           },
           {
             "keyword": "#WorkshopSetup",
-            "volume": "24B views",
+            "volume": "45B views",
             "growth": 38.2
           }
         ],
@@ -216,16 +217,28 @@
   "policy_updates": {
     "articles": [
       {
-        "title": "US-China Relations in the Trump 2.0 Era: A Timeline - China Briefing",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQVl9rOHkwQl9VYldidlJVajgtZzY4VE5TQmt6eEQ2czIxaTk5N3Ywd3diVXdCT3dKVmhUNmxMRjJ0UnJKdGE2TUtuNklrdWx4UTVGZG5kY1pvWnNEWUhkdmZ5WkV3R0plREV6aTlGc1JEUHVQeG02VzRsVE82OERteXhsMGNfTEVPMllnN0p3?oc=5\" target=\"_blank\">US-China Relations in the Trump 2.0",
-        "country": "US",
+        "title": "Commerce Launches Section 232 Investigation Into Battery Imports - Skadden, Arps, Slate, Meagher & Flom",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOSEVJTEdMVzB5VWVNMklrR3BJcWtSTlNlNGtXZmJPZmVBU2JsaUF2RFRPdVlDeUdpTTZDc2k5OFBYSFZVUnYxaXV2YTI4azdGZnNYXzVrdFByNzZvcTFrcGJ4NjFsN0RySkdMUjNYNnVvZ0dReERIazhsR3QxWVNhVFlqZEh5VFBLVnJKc3RjYXlnRU9WcnZoRG9NRGtudw?oc=5\" target=\"_blank\">Commerce Laun",
+        "country": "EU",
         "policy_type": "compliance",
         "impact": "neutral",
         "impact_score": 0.3,
         "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVl9rOHkwQl9VYldidlJVajgtZzY4VE5TQmt6eEQ2czIxaTk5N3Ywd3diVXdCT3dKVmhUNmxMRjJ0UnJKdGE2TUtuNklrdWx4UTVGZG5kY1pvWnNEWUhkdmZ5WkV3R0plREV6aTlGc1JEUHVQeG02VzRsVE82OERteXhsMGNfTEVPMllnN0p3?oc=5",
-        "published": "Fri, 18 Dec 2026",
-        "source": "China Briefing"
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSEVJTEdMVzB5VWVNMklrR3BJcWtSTlNlNGtXZmJPZmVBU2JsaUF2RFRPdVlDeUdpTTZDc2k5OFBYSFZVUnYxaXV2YTI4azdGZnNYXzVrdFByNzZvcTFrcGJ4NjFsN0RySkdMUjNYNnVvZ0dReERIazhsR3QxWVNhVFlqZEh5VFBLVnJKc3RjYXlnRU9WcnZoRG9NRGtudw?oc=5",
+        "published": "Fri, 25 Dec 2026",
+        "source": "Skadden, Arps, Slate, Meagher & Flom"
+      },
+      {
+        "title": "Managing sanctions risk: A guide for global trade teams - Thomson Reuters tax",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPLXQwTVZCSG5vTTFUTTh5Y1lZaDlaUlZXY2h4M0ZYYWJCLTlIbk1RdDNRdXhjNkJRbmtUOUNwN1ZNVmIxVk15Zy1mUjJkOHdIZXFkQU9pby1UYUdFRlRSajZJUTlBSXV1YzcxSWZiVFM5U1p5TU5hSjVsNDZqSmR3OEp4d0FKOHBLQW9fUVUwSl9OSkxVSkcw?oc=5\" target=\"_blank\">Managing sanctions risk",
+        "country": "EU",
+        "policy_type": "sanction",
+        "impact": "negative",
+        "impact_score": 0.2,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLXQwTVZCSG5vTTFUTTh5Y1lZaDlaUlZXY2h4M0ZYYWJCLTlIbk1RdDNRdXhjNkJRbmtUOUNwN1ZNVmIxVk15Zy1mUjJkOHdIZXFkQU9pby1UYUdFRlRSajZJUTlBSXV1YzcxSWZiVFM5U1p5TU5hSjVsNDZqSmR3OEp4d0FKOHBLQW9fUVUwSl9OSkxVSkcw?oc=5",
+        "published": "Wed, 23 Dec 2026",
+        "source": "Thomson Reuters tax"
       },
       {
         "title": "TRAI Leased Circuits: 15-Day Tariff Reporting Rule - shattered.io",
@@ -240,30 +253,6 @@
         "source": "shattered.io"
       },
       {
-        "title": "DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System - POWER Magazine",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPSTZYZ2tYNEMwck5KQ203MHdkTFAxbnotNWthN0tFWWllSC1EWE9xX3F4R3FiUTVYY3lBWHhwZGl0R0NXTWZILV9NRDN1R091ZjNOMkhqM2VYT0xoUEdZc1M0Q3hqTTBpeDFjRU52LVlpSTRCNkhWM1BSZ2NndWVqVkxTUFZvOFpoay1MZVhNZUtHQmdLbDk0bXljeVFUbVZjVWdyNzRkdVVBNDRIWF9J?oc=5\" target=",
-        "country": "Unknown",
-        "policy_type": "compliance",
-        "impact": "negative",
-        "impact_score": 0.2,
-        "category_relevance": "direct",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSTZYZ2tYNEMwck5KQ203MHdkTFAxbnotNWthN0tFWWllSC1EWE9xX3F4R3FiUTVYY3lBWHhwZGl0R0NXTWZILV9NRDN1R091ZjNOMkhqM2VYT0xoUEdZc1M0Q3hqTTBpeDFjRU52LVlpSTRCNkhWM1BSZ2NndWVqVkxTUFZvOFpoay1MZVhNZUtHQmdLbDk0bXljeVFUbVZjVWdyNzRkdVVBNDRIWF9J?oc=5",
-        "published": "Thu, 24 Dec 2026",
-        "source": "POWER Magazine"
-      },
-      {
-        "title": "Megaprojects in US Stymied by Power Gridlock - Global Finance Magazine",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNMWt3QmVGZm5DYnZ1Qm1fSzJmaUJWNXdJSjV3cGxaaVFVeC1rbVF1cU13bTh3OU55bTc1Q2ZldDdSODJJUEtFTGJ6X3dLX1lrMmV3Y1FnVHlXalpjS082dS1CRVN4ZDZOb1NxSXpNLVRaUTNZSjZ1SENxQ1dnYl95T0VmNmxFTlBXaTZXNl9UN0lmYXp4NkE?oc=5\" target=\"_blank\">Megaprojects in US Stymi",
-        "country": "US",
-        "policy_type": "compliance",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "direct",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMWt3QmVGZm5DYnZ1Qm1fSzJmaUJWNXdJSjV3cGxaaVFVeC1rbVF1cU13bTh3OU55bTc1Q2ZldDdSODJJUEtFTGJ6X3dLX1lrMmV3Y1FnVHlXalpjS082dS1CRVN4ZDZOb1NxSXpNLVRaUTNZSjZ1SENxQ1dnYl95T0VmNmxFTlBXaTZXNl9UN0lmYXp4NkE?oc=5",
-        "published": "Fri, 18 Dec 2026",
-        "source": "Global Finance Magazine"
-      },
-      {
         "title": "Policy Principles for the New Congress’s AI Agenda - Cato Institute",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBuYWppNUt2d2g5djdJLUl6NDZiZHNWS21aTzI4QlpVMGVHUW55M0hNRDlyalRyX3l4dEFlRzNlTzFveHhrRnVVLTFkb0tiaGliVXlJT1hrbVYzQzVxOG11blZfdmNFNjBHQnh1SDhubllhamdy?oc=5\" target=\"_blank\">Policy Principles for the New Congress’s AI Agenda</a>&nbsp;&nbsp;<font",
         "country": "US",
@@ -274,6 +263,18 @@
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBuYWppNUt2d2g5djdJLUl6NDZiZHNWS21aTzI4QlpVMGVHUW55M0hNRDlyalRyX3l4dEFlRzNlTzFveHhrRnVVLTFkb0tiaGliVXlJT1hrbVYzQzVxOG11blZfdmNFNjBHQnh1SDhubllhamdy?oc=5",
         "published": "Tue, 22 Dec 2026",
         "source": "Cato Institute"
+      },
+      {
+        "title": "DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System - POWER Magazine",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPSTZYZ2tYNEMwck5KQ203MHdkTFAxbnotNWthN0tFWWllSC1EWE9xX3F4R3FiUTVYY3lBWHhwZGl0R0NXTWZILV9NRDN1R091ZjNOMkhqM2VYT0xoUEdZc1M0Q3hqTTBpeDFjRU52LVlpSTRCNkhWM1BSZ2NndWVqVkxTUFZvOFpoay1MZVhNZUtHQmdLbDk0bXljeVFUbVZjVWdyNzRkdVVBNDRIWF9J?oc=5\" target=",
+        "country": "Unknown",
+        "policy_type": "compliance",
+        "impact": "negative",
+        "impact_score": 0.2,
+        "category_relevance": "direct",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSTZYZ2tYNEMwck5KQ203MHdkTFAxbnotNWthN0tFWWllSC1EWE9xX3F4R3FiUTVYY3lBWHhwZGl0R0NXTWZILV9NRDN1R091ZjNOMkhqM2VYT0xoUEdZc1M0Q3hqTTBpeDFjRU52LVlpSTRCNkhWM1BSZ2NndWVqVkxTUFZvOFpoay1MZVhNZUtHQmdLbDk0bXljeVFUbVZjVWdyNzRkdVVBNDRIWF9J?oc=5",
+        "published": "Thu, 24 Dec 2026",
+        "source": "POWER Magazine"
       },
       {
         "title": "Trump announces 100% tariff on US anthracite coal imports on national security grounds - Mining.com",
@@ -300,63 +301,64 @@
         "source": "Britannica"
       },
       {
-        "title": "China Answers Cleantech Trade Walls With Work-Arounds - Energy Intelligence",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE1xNEh5TkV1RUp5ZFdVT0d6M0dvNDdYOV8xQ2Nkc2cxbktaZzJEZXVpNU9oQk1SNVpSb1haY0lyZUFrazNLMHptYXZMbjluVHpSWlpZakhaWlRZaDY0Wi1YOEZWTWZjQ0VGbVFfTVpOVU8zQQ?oc=5\" target=\"_blank\">China Answers Cleantech Trade Walls With Work-Arounds</a>&nbsp;&nbsp;<fon",
-        "country": "CN",
-        "policy_type": "compliance",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1xNEh5TkV1RUp5ZFdVT0d6M0dvNDdYOV8xQ2Nkc2cxbktaZzJEZXVpNU9oQk1SNVpSb1haY0lyZUFrazNLMHptYXZMbjluVHpSWlpZakhaWlRZaDY0Wi1YOEZWTWZjQ0VGbVFfTVpOVU8zQQ?oc=5",
-        "published": "Wed, 23 Dec 2026",
-        "source": "Energy Intelligence"
-      },
-      {
-        "title": "The Hidden Industrial Liabilities of Military Power - RealClearDefense",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSFFqY193TkY5djJZRDUxUkFKOFVHVWtyX0dFYVZzTjlIaWRGLXhYdmZUOVhVdnZ4R0VIVGpFS0toUGFTM0Yzb0l0XzR4VTE2MFE0SWNibXFIVVo0QlduOE1Zb1MzVjVDN285cjYtX2hURzN2SE1RUy1rcVdibWJPVlpJbnFjUDlsaDRDUVpfM3FSR09xOHVrMGRMalhsNkx6NmZ3ZU84dDRhTG8?oc=5\" target=\"_bla",
+        "title": "AI Tools Power Surge in Fake eCommerce Sites - PYMNTS.com",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQa19NZVp0RExjWHZDeG9FWG1ySDYyeldKLTMzdkFRelVNN190S0w0dUFyUi1qYjRtNUpzME9EeklOcnp4R1o2bFV5RGJ0NEpyVzgtQ3VXaElQQk9yRzdHUGF6aTJWVlVESXNKR0JaQTBUSGdsOG1ONnU3b2xheWd4ck9DOFpqbTRieWZPWEhQY3FuZlE?oc=5\" target=\"_blank\">AI Tools Power Surge in Fake",
         "country": "US",
         "policy_type": "compliance",
         "impact": "neutral",
         "impact_score": 0.3,
         "category_relevance": "direct",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSFFqY193TkY5djJZRDUxUkFKOFVHVWtyX0dFYVZzTjlIaWRGLXhYdmZUOVhVdnZ4R0VIVGpFS0toUGFTM0Yzb0l0XzR4VTE2MFE0SWNibXFIVVo0QlduOE1Zb1MzVjVDN285cjYtX2hURzN2SE1RUy1rcVdibWJPVlpJbnFjUDlsaDRDUVpfM3FSR09xOHVrMGRMalhsNkx6NmZ3ZU84dDRhTG8?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa19NZVp0RExjWHZDeG9FWG1ySDYyeldKLTMzdkFRelVNN190S0w0dUFyUi1qYjRtNUpzME9EeklOcnp4R1o2bFV5RGJ0NEpyVzgtQ3VXaElQQk9yRzdHUGF6aTJWVlVESXNKR0JaQTBUSGdsOG1ONnU3b2xheWd4ck9DOFpqbTRieWZPWEhQY3FuZlE?oc=5",
         "published": "Thu, 24 Dec 2026",
-        "source": "RealClearDefense"
+        "source": "PYMNTS.com"
       },
       {
-        "title": "TRIPS Moratorium Lapse Raises Policy Uncertainty for Southeast Asian Health - Bioengineer.org",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPNlAtbTBPZmtDa1I2ZzFCczI2Y3Bwc3BWRkFScjF2Tmg0QVRuTXQ1RWV2dkJOTUd0cGtHbFd2QmdibDg3Q1ExMi1xT3BPenNwN0ZLRlliNngwWkdFLXh3d2ZlM0VNVGo2NElrTkhldThET1dIeFU0bEJZMUFOZVBtVm91NF9tZFVXaTl5MmZwMFEyNGF4a1pGam1rZk9pRjAtWUE?oc=5\" target=\"_blank\">TRIPS Mo",
-        "country": "Unknown",
+        "title": "US Senate passes export-control legislation amid Nvidia concerns - Reuters",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?o",
+        "country": "US",
         "policy_type": "compliance",
         "impact": "neutral",
         "impact_score": 0.3,
         "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNlAtbTBPZmtDa1I2ZzFCczI2Y3Bwc3BWRkFScjF2Tmg0QVRuTXQ1RWV2dkJOTUd0cGtHbFd2QmdibDg3Q1ExMi1xT3BPenNwN0ZLRlliNngwWkdFLXh3d2ZlM0VNVGo2NElrTkhldThET1dIeFU0bEJZMUFOZVBtVm91NF9tZFVXaTl5MmZwMFEyNGF4a1pGam1rZk9pRjAtWUE?oc=5",
-        "published": "Thu, 24 Dec 2026",
-        "source": "Bioengineer.org"
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
+        "published": "Mon, 21 Dec 2026",
+        "source": "Reuters"
+      },
+      {
+        "title": "El Niño pushes Colombian energy rulemakings into a crowded 2027 - BNamericas",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQTUVQalNNSkZfeHlzYUZVQm41dDJEZTFQbjBFQzg2RnFsMDd0WC1IcUlTVU1xRnZFb09EMU1ieEp0RDVRTWRiRWI0eUEwVGs2TjdJZlpDSWFjbWRHdW5QUlJDLVZxM1dmM3dFYzNtRjBpVnNKYkhxbFVXNEJtVHhQQl9GNC1ENHp2S0w5cWdvc1U5czlzLUk2Y0FiUTA5VU8tUE1ObA?oc=5\" target=\"_blank\">El Ni",
+        "country": "US",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTUVQalNNSkZfeHlzYUZVQm41dDJEZTFQbjBFQzg2RnFsMDd0WC1IcUlTVU1xRnZFb09EMU1ieEp0RDVRTWRiRWI0eUEwVGs2TjdJZlpDSWFjbWRHdW5QUlJDLVZxM1dmM3dFYzNtRjBpVnNKYkhxbFVXNEJtVHhQQl9GNC1ENHp2S0w5cWdvc1U5czlzLUk2Y0FiUTA5VU8tUE1ObA?oc=5",
+        "published": "Wed, 23 Dec 2026",
+        "source": "BNamericas"
       }
     ],
     "country_summary": {
-      "US": {
-        "trend": "neutral",
+      "EU": {
+        "trend": "tightening",
         "key_policies": [
-          "tariff",
-          "compliance"
+          "compliance",
+          "sanction"
         ],
-        "impact": "neutral"
+        "impact": "negative"
       },
       "Unknown": {
         "trend": "tightening",
         "key_policies": [
-          "tariff",
-          "compliance"
+          "compliance",
+          "tariff"
         ],
         "impact": "negative"
       },
-      "CN": {
+      "US": {
         "trend": "neutral",
         "key_policies": [
-          "compliance"
+          "compliance",
+          "tariff"
         ],
         "impact": "neutral"
       }
