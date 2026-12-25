@@ -6,16 +6,25 @@ on:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
       - name: probe archive and mirrors
         run: |
-          echo "== wayback cdx =="
-          curl -sS -m 45 -o cdx.json -w "code=%{http_code} size=%{size_download}\n" "https://web.archive.org/cdx/search/cdx?url=sse.net.cn/index/singleIndex%3FindexType%3Dscfi&output=json&filter=statuscode:200&collapse=digest&from=20260601&to=20261226" || true
-          head -c 300 cdx.json || true
+          echo "== wayback cdx zh (all history)"
+          curl -sS -m 45 -o cdx_zh.json -w "code=%{http_code} size=%{size_download}\n" "https://web.archive.org/cdx/search/cdx?url=sse.net.cn/index/singleIndex%3FindexType%3Dscfi&output=json&filter=statuscode:200&collapse=digest" || true
+          python3 -c "import json;d=json.load(open('cdx_zh.json'));print('entries',len(d)-1);print([r[1][:6] for r in d[1:]])" || head -c 300 cdx_zh.json
+          echo "== wayback cdx en scfinew.jsp"
+          curl -sS -m 45 -o cdx_en.json -w "code=%{http_code} size=%{size_download}\n" "https://web.archive.org/cdx/search/cdx?url=en.sse.net.cn/indices/scfinew.jsp&output=json&filter=statuscode:200&collapse=digest" || true
+          python3 -c "import json;d=json.load(open('cdx_en.json'));print('entries',len(d)-1);print([r[1][:6] for r in d[1:]])" || head -c 300 cdx_en.json
+          echo "== commoncrawl prefix cdx zh"
+          curl -sS -m 90 -o cdx_cc.json -w "code=%{http_code} size=%{size_download}\n" "http://index.commoncrawl.org/cdx/?url=sse.net.cn/index/singleIndex&matchType=prefix&output=json&from=20251201&to=20261226&limit=2000" || true
+          head -c 260 cdx_cc.json
           echo
-          echo "== wayback snapshot sample =="
-          curl -sS -m 60 -o snap.html -w "code=%{http_code} size=%{size_download}\n" "https://web.archive.org/web/20261001000000*/x" || true
-          echo "== sse direct =="
-          curl -sS -m 30 -A "Mozilla/5.0 Chrome/125" -o sse.html -w "code=%{http_code} size=%{size_download}\n" "https://www.sse.net.cn/index/singleIndex?indexType=scfi" || true
-          grep -o "2026-[0-9][0-9]-[0-9][0-9]" sse.html | head -2 || true
+          echo "== wayback raw snapshot fetch (latest zh entry)"
+          ts=$(python3 -c "import json;d=json.load(open('cdx_zh.json'));print(d[-1][1])" || true)
+          echo "ts=$ts"
+          if [ -n "$ts" ]; then
+            curl -sS -m 90 -o snap_zh.html -w "code=%{http_code} size=%{size_download}\n" "https://web.archive.org/web/${ts}id_/https://www.sse.net.cn/index/singleIndex?indexType=scfi" || true
+            grep -oE "上期[^0-9]*20[0-9-]+|本期[^0-9]*20[0-9-]+" snap_zh.html | head -4 || true
+            grep -o "Comprehensive" snap_zh.html | head -1 || true
+          fi
