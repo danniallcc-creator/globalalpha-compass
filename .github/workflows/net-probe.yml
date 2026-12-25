@@ -1,0 +1,21 @@
+name: Net Probe (one-off)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: probe archive and mirrors
+        run: |
+          echo "== wayback cdx =="
+          curl -sS -m 45 -o cdx.json -w "code=%{http_code} size=%{size_download}\n" "https://web.archive.org/cdx/search/cdx?url=sse.net.cn/index/singleIndex%3FindexType%3Dscfi&output=json&filter=statuscode:200&collapse=digest&from=20260601&to=20261226" || true
+          head -c 300 cdx.json || true
+          echo
+          echo "== wayback snapshot sample =="
+          curl -sS -m 60 -o snap.html -w "code=%{http_code} size=%{size_download}\n" "https://web.archive.org/web/20261001000000*/x" || true
+          echo "== sse direct =="
+          curl -sS -m 30 -A "Mozilla/5.0 Chrome/125" -o sse.html -w "code=%{http_code} size=%{size_download}\n" "https://www.sse.net.cn/index/singleIndex?indexType=scfi" || true
+          grep -o "2026-[0-9][0-9]-[0-9][0-9]" sse.html | head -2 || true
