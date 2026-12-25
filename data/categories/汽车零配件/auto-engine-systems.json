@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "汽车引擎：海外社媒「auto parts must try」增速 232%，搜索端「auto parts b2b export」热度上行，US Amazon BSR Top-12，The Economic Times关注「India-US trade deal could boost auto...」。",
+    "trend_summary": "汽车引擎：海外社媒「auto parts analyst」增速 242%，搜索端「auto parts wholesale supplier」热度上行，US Amazon BSR Top-12，The Economic Times关注「India-US trade deal could boost auto...」。",
     "product_profile": {
       "外观": "OEM 原厂规格 / 改装升级款 / 赛车竞技款",
       "成分": "高强度钢 / 锻造铝合金 / 碳纤维 / 陶瓷",
@@ -48,45 +48,45 @@
     },
     "reasons": [
       "欧盟 CE 标志强制准入 → 汽车引擎 出口需通过合规认证",
-      "海外社媒「auto parts must try」增速 232% 领跑 → 汽车引擎社媒种草热度爆发"
+      "海外社媒「auto parts analyst」增速 242% 领跑 → 汽车引擎社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
+        "platform": "x",
+        "kw": "auto parts analyst",
+        "growth": 241.5,
+        "vol": "789K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
         "platform": "tiktok",
-        "kw": "auto parts must try",
-        "growth": 232.5,
-        "vol": "631K",
+        "kw": "auto parts trending now",
+        "growth": 227.0,
+        "vol": "723K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
-        "platform": "youtube",
-        "kw": "auto parts tutorial",
-        "growth": 203.5,
-        "vol": "764K",
+        "platform": "x",
+        "kw": "auto parts industry news",
+        "growth": 221.0,
+        "vol": "720K",
         "hits": 0
       },
       {
-        "dim": "海外社媒",
-        "platform": "youtube",
-        "kw": "auto parts review 2026",
-        "growth": 198.5,
-        "vol": "472K",
+        "dim": "搜索",
+        "source": "Google Trends",
+        "kw": "auto parts wholesale supplier",
+        "growth": 111.5,
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "auto parts b2b export",
-        "growth": 154.0,
-        "hits": 0
-      },
-      {
-        "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "auto parts market 2026",
-        "growth": 148.5,
+        "growth": 107.0,
         "hits": 0
       },
       {
@@ -98,9 +98,9 @@
       },
       {
         "dim": "媒体",
-        "title": "US, India sign interim deal to expand trade in agriculture, automotive parts - S&P Global",
-        "source": "S&P Global",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQaE4tdmhQVDFfQVo3amhXMk9PZ2JpaXNtMmdXdTlWLVJyaDgtbXBnS00ydDlpejJ5aHlUSmpiX0pPOTJVWGNSOUhyVzZXQm1GZ2FRRDNCR09vUUpGQ0NsYlJEcTlUSWFiRzBDNllGRk95RjlweVJQYVA1M0xtRlB4aXpqMURNZ0N3TUdPVkQtUkxfcXNhaDlTV0M2OEFnTVI3Nmw5M2x0cUNKRE9DTU4zbng5WmY0SXE3OTJodHliRTlSZWVpU2lVUzVLWThRcFY3bGRHYk1kQU4xMmk1VEk3Nm1Yb0ZBOGVqTGc?oc=5",
+        "title": "India, US finalise interim trade deal: what's in it for both sides? - Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYTdaaUxLZ2tGbTh0VWotb0lweEpJSEFiSFpsZlNZT3FVNmFpSmZlbkJuNUR1WjZtUzgwemYtd3JydmxBYTZ1aWJ5SlJHa3JnQWRGLTBXa09tQ3FzUVU0YzZFaTRXVTFyRnR6TTdJNmpMaE03Q0tPdC1fTkEtd0F1dWdaMnMzR2ZBS0t4TC1xWmItdE12b0ZORGRwMjZtNFZLX2g5cTZ5WG9oT0VOTUc1NnlDcw?oc=5",
         "hits": 0
       },
       {
@@ -123,7 +123,7 @@
       }
     ],
     "domain": "auto_parts",
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "l1_ref": "汽车零配件"
   }
 }

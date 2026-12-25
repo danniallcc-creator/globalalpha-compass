@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "箱包配件：海外社媒「backpack industry report」增速 242%，搜索端「bag wholesale supplier」热度上行，US Amazon BSR Top-12，WCYB关注「Rhode Island man accused of throwing...」。",
+    "trend_summary": "箱包配件：海外社媒「luggage price trend」增速 248%，搜索端「bag wholesale supplier」热度上行，US Amazon BSR Top-12，New Age BD关注「RFL starts exporting bags to US - New...」。",
     "product_profile": {
       "外观": "极简通勤风 / 多功能模块化 / 可折叠",
       "成分": "RPET 再生面料 / 素皮（苹果皮/仙人掌皮）/ 弹道尼龙",
@@ -50,59 +50,59 @@
       "欧盟 REACH 法规限制有害化学物 → 驱动 箱包配件 供应链合规升级",
       "欧盟 CE 标志强制准入 → 箱包配件 出口需通过合规认证",
       "欧亚 EAC (CU TR) 认证 → 俄罗斯/中亚 5 国 箱包配件 通关",
-      "海外社媒「backpack industry report」增速 242% 领跑 → 箱包配件社媒种草热度爆发"
+      "海外社媒「luggage price trend」增速 248% 领跑 → 箱包配件社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
         "platform": "google",
-        "kw": "backpack industry report",
-        "growth": 242.5,
-        "vol": "613K",
+        "kw": "luggage price trend",
+        "growth": 248.0,
+        "vol": "425K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
-        "platform": "x",
-        "kw": "backpack market alert",
-        "growth": 231.0,
-        "vol": "412K",
+        "platform": "google",
+        "kw": "bag wholesale supplier",
+        "growth": 232.5,
+        "vol": "347K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
-        "platform": "instagram",
-        "kw": "luggage #trending",
-        "growth": 196.5,
-        "vol": "371K",
+        "platform": "youtube",
+        "kw": "backpack top 10",
+        "growth": 220.5,
+        "vol": "435K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "bag wholesale supplier",
-        "growth": 184.5,
+        "growth": 229.5,
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "backpack b2b export",
-        "growth": 178.0,
+        "growth": 180.0,
         "hits": 0
       },
       {
         "dim": "媒体",
-        "title": "Rhode Island man accused of throwing bag of 'doggie doo-doo' at woman on bike path: police - WCYB",
-        "source": "WCYB",
-        "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQOU5CMWF2WGNjRk9icXlnaHRUc2hEVTN4dGpaSWZhUUx6RGlmY1NNTWlsUVY2RG1ham95RTFZOWl0U1FTZjhLY2wzYjVHZXVLWVBhNUpfV0tfMXN3MXJoQ0RtMEZreko2ZkFtc2ZMclk3OEsxUTI1UmJIdmtzVGpEM0dvZW1WOXpHSWF3UEgxemVOYl9uSm1icTRTOGFiVkxjbWc0NjVzR1d6XzlieVFFUFRWS1haVU1scDNjRzNOdGlaY0Q5NEx3MGRjWTc1UWJDekpucFA4VnJPSDVwZ2lya2M4U3RCRzB0Z1lIVm00Mi1vQzIyN0M5OThPM0lncTNvY3VWTE1NQVBQc0FiX1RMSUVPMFJrTFNUU0RmRjlGOEV4aVM4N05zYlpR?oc=5",
+        "title": "RFL starts exporting bags to US - New Age BD",
+        "source": "New Age BD",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53RkFTWXNHZUg2ZUlsck1FUThqekppNXRVLUNqLS1VUDFxbUJhLXlWUzdRUV8zLVZUVk9qcDlJS2dnT05BYm8xcmJhemZlaFBXc3NEcVo0bGNmWDljSV9LelZCU1VSRUFPTGc?oc=5",
         "hits": 0
       },
       {
         "dim": "媒体",
-        "title": "How a Bag-Switching Scam at a Toronto Airport Landed Flyers in Foreign Jails - The New York Times",
-        "source": "The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQkp2UFNYNmpENmRpcndwMG9SWmRjWHAtM3cyNEVXU0NCdjg0YUxQbG1IZ3AtZ2Npa09mRG1JMTdRRGRLcjdFMFpLZXJZeDllYXc4b3V5QkhYN005MzI5MllQQVJ4T0h1Y29kTjU1RXZEeG83WWRJOTdFc0JPNklzalEzTEhFMWN1NzE0dEZzbEVlNV9hTTZ1Nw?oc=5",
+        "title": "Human remains found in trash bag inside towed car believed to be missing 3-year-old girl - KVII",
+        "source": "KVII",
+        "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQYW9mbE9vR053SUxEanBDZnZJVEIyR21kanM3Qnk3b215elNVa0tWNTJ1M0pUQ09KTkl3TTU1aERSSDhsdFBQZlhfcmE5Vk0xcGI0enh0REFPZlRoeUdDcU1NYU1ZOFNSVWZSMkF5OTdUY1JtaE1ESFVzTHZMR3ktS3BCci02UGtVc050bElvVVNvbm1uaks1RUdTY1dlcGNUSEZkT3JJZmJqcGdUZkVGYUlWeExzZ2E4dHBKSENrT2ttTlJCUUs3ekVOMk9MOHV1SGxleGw0cjNKRlhlcEYyMDFlNmw2X0Z2TGkyWEZyX05rMHJneTd3M0V5VGVFd0phUUFGMV9OUV8xdmIwYVJuR2J0YjRQSC1ZVXgyMmZpZGh2bVhUcGl4LW5MdlJQTWZ5d2RwVGtZVzNqeEU0NkFaUEpGOUEtN1VDZERtdktBVnNMQWVwYUM5dEVKTVNBNW92bmU2LQ?oc=5",
         "hits": 0
       },
       {
@@ -125,7 +125,7 @@
       }
     ],
     "domain": "bags_luggage",
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "l1_ref": "箱包"
   }
 }

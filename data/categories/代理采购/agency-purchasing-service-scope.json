@@ -25,11 +25,11 @@
   "export_data": null,
   "global_trends": {
     "google_trends": {
-      "interest_score": 71,
-      "trend_direction": "stable",
+      "interest_score": 88,
+      "trend_direction": "up",
       "related_topics": [],
       "source": "google_suggest_api",
-      "fetched_at": "2026-12-24"
+      "fetched_at": "2026-12-25"
     }
   },
   "industry_analysis": {
@@ -42,10 +42,10 @@
     "opportunity": "Emerging markets offer significant growth potential with rising demand. Digital transformation and e-commerce create new market access channels. Innovation, differentiation, and value-added services provide competitive advantages. Cross-border trade facilitation and free trade agreements expanding market reach."
   },
   "compliance_summary": "Business licenses, trade compliance, quality inspection standards, intellectual property protection, contractual and legal compliance.",
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "代理采购服务范围：海外社媒「sourcing wholesale supplier」增速 210%，搜索端「sourcing wholesale supplier」热度上行，US Amazon BSR Top-12，The Des Moines Register关注「Zacarmate's Operating Company Listed in...」。",
+    "trend_summary": "代理采购服务范围：海外社媒「sourcing #trending」增速 246%，搜索端「sourcing market 2026」热度上行，US Amazon BSR Top-12，The Des Moines Register关注「Zacarmate's Operating Company Listed in...」。",
     "product_profile": {
       "外观": "数字化服务交付 / SaaS 平台 / 顾问报告",
       "成分": "专家知识库 / 数据库 / 合规框架",
@@ -56,45 +56,45 @@
     },
     "reasons": [
       "欧盟 CE 标志强制准入 → 代理采购服务范围 出口需通过合规认证",
-      "海外社媒「sourcing wholesale supplier」增速 210% 领跑 → 代理采购服务范围社媒种草热度爆发"
+      "海外社媒「sourcing #trending」增速 246% 领跑 → 代理采购服务范围社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "google",
-        "kw": "sourcing wholesale supplier",
-        "growth": 209.5,
-        "vol": "482K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "tiktok",
-        "kw": "sourcing tiktok made me buy",
-        "growth": 209.5,
-        "vol": "191K",
+        "platform": "instagram",
+        "kw": "sourcing #trending",
+        "growth": 245.5,
+        "vol": "448K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "youtube",
-        "kw": "sourcing top 10",
-        "growth": 208.5,
-        "vol": "349K",
+        "kw": "sourcing review 2026",
+        "growth": 239.5,
+        "vol": "663K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "youtube",
+        "kw": "procurement factory tour",
+        "growth": 226.0,
+        "vol": "280K",
+        "hits": 0
+      },
+      {
+        "dim": "搜索",
+        "source": "Google Trends",
+        "kw": "sourcing market 2026",
+        "growth": 178.5,
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "sourcing wholesale supplier",
-        "growth": 206.5,
-        "hits": 0
-      },
-      {
-        "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "procurement b2b export",
-        "growth": 146.0,
+        "growth": 121.5,
         "hits": 0
       },
       {
@@ -131,7 +131,7 @@
       }
     ],
     "domain": "business_services",
-    "generated_at": "2026-12-24",
+    "generated_at": "2026-12-25",
     "l1_ref": "代理采购"
   }
 }
