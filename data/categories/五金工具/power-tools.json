@@ -35,10 +35,9 @@
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 82,
+      "interest_score": 52,
       "trend_direction": "up",
-      "related_topics": [],
-      "source": "google_suggest_api",
+      "source": "deterministic_fallback",
       "fetched_at": "2026-12-25"
     }
   },
@@ -65,15 +64,15 @@
     },
     "top_headlines": [
       "Green Mountain Electric Supply - yespress.io",
+      "KABU&PEACE drops virtual power plant plan, citing price fall - Tokyo Brief",
       "US trade gap in goods balloons to nearly $150B as demand for AI equipment booms - New York Post",
       "Home Depot Valuation Looks Expensive: Opportunity or Warning Sign? - TradingView",
-      "KABU&PEACE drops virtual power plant plan, citing price fall - Tokyo Brief",
       "Sixth Street leads €75M Series C in energy trading marketplace enmacc - MLQ.ai"
     ],
     "source_urls": [
       "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lS08tblNnM2pxQzl4R25fOVh3TFdPRDdTMmtxLURHaW5IeFh1dGs1cFdBbEROT3RKdE5tOFdpNmxrWFNpaWJBdHJiRElOdm0tT1N1OEdmbUNfMXY2el9B?oc=5",
-      "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeHFPUm1xbDNtUUVqX01OcnBHMnozTC15SVc3dmxrNXQ5R0hORXN1QU1PVnBhSlZKaTNRSHFVQjVUaEhSYzVEYVY1RE1XTzNxZDMtU0VTSU9lZWJXbkFPdHk0OEVrNjlnaEpEYTc3MVV6bTJYVG5GdE42LWNvMFVCOTNUUG9UYmp0eUs5NHNiT0ZHTmRnRG5mcnJ4N1ZmZ3o2ZTdZTGtMYUJKVzRvdjgwMjgtZUpMR2E1TWc?oc=5",
-      "https://news.google.com/rss/articles/CBMivAFBVV95cUxORmlfNG42eXpBd0RNd256aWFlUl9HMm5tM0QxUEpXT3BDbjY2UmU1WHRrOE5yQjRYQVd6TlJTOWlLM1BfcGY1Z1VtZVRyTktUWG5YSnZRMm5OQlcxTmIzWUo5QmRETkd2M185UGh6UFg4eE9DYlRsNldnNVRESkhZVHJnc0xSTGY3YnRTQWtXNGw4Y2Fyd2dnWUlOSkFnMWJXTUtiVWVweE9xY0JlNmwwTS1JSEwwTFZUWVlBUA?oc=5"
+      "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oMmpEbjFwSGItQ1EwWHA0QUdkeW5WczlTeE9qaHUzN011YmttTUZRZUJkMllFcFM2RXJUc1BLLVdjaFlqWTlIQ0hMQ0V2NlhOWExadjV6SGNTTmJmM1hrQ3RsZ0JBSFhRVHE5YUhnUUdRem5FYV9HZUkyeDBLdw?oc=5",
+      "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeHFPUm1xbDNtUUVqX01OcnBHMnozTC15SVc3dmxrNXQ5R0hORXN1QU1PVnBhSlZKaTNRSHFVQjVUaEhSYzVEYVY1RE1XTzNxZDMtU0VTSU9lZWJXbkFPdHk0OEVrNjlnaEpEYTc3MVV6bTJYVG5GdE42LWNvMFVCOTNUUG9UYmp0eUs5NHNiT0ZHTmRnRG5mcnJ4N1ZmZ3o2ZTdZTGtMYUJKVzRvdjgwMjgtZUpMR2E1TWc?oc=5"
     ],
     "fetched_at": "2026-12-25"
   },
@@ -97,54 +96,54 @@
         "platform": "YouTube",
         "trending_keywords": [
           {
-            "keyword": "versant power outages",
-            "volume": "500+",
-            "growth": 27.0
-          },
-          {
-            "keyword": "red",
-            "volume": "100+",
-            "growth": 71.3
-          },
-          {
-            "keyword": "sydney kings",
-            "volume": "100+",
-            "growth": 116.3
-          },
-          {
-            "keyword": "bel powley",
-            "volume": "200+",
-            "growth": 55.9
-          },
-          {
-            "keyword": "nick frost",
-            "volume": "200+",
-            "growth": 7.6
-          },
-          {
-            "keyword": "terremoto",
-            "volume": "5000+",
-            "growth": 118.6
-          },
-          {
-            "keyword": "colston loveland",
-            "volume": "5000+",
-            "growth": 86.3
-          },
-          {
-            "keyword": "history",
-            "volume": "500+",
-            "growth": -2.0
-          },
-          {
-            "keyword": "star wars",
-            "volume": "100+",
-            "growth": 98.1
-          },
-          {
-            "keyword": "coach",
+            "keyword": "delta flight status",
             "volume": "2000+",
-            "growth": 20.4
+            "growth": 83.3
+          },
+          {
+            "keyword": "the guardian",
+            "volume": "100+",
+            "growth": 128.5
+          },
+          {
+            "keyword": "openai",
+            "volume": "500+",
+            "growth": 45.7
+          },
+          {
+            "keyword": "npr",
+            "volume": "100+",
+            "growth": 68.2
+          },
+          {
+            "keyword": "날씨",
+            "volume": "200+",
+            "growth": 108.2
+          },
+          {
+            "keyword": "погода",
+            "volume": "200+",
+            "growth": 105.5
+          },
+          {
+            "keyword": "kate middleton",
+            "volume": "100+",
+            "growth": 119.7
+          },
+          {
+            "keyword": "in",
+            "volume": "200+",
+            "growth": 32.6
+          },
+          {
+            "keyword": "christmas parade 2026",
+            "volume": "100+",
+            "growth": 61.0
+          },
+          {
+            "keyword": "cooper flagg girlfriend",
+            "volume": "200+",
+            "growth": 78.6
           }
         ],
         "business_opportunity": "YouTube平台\"Power Tools\"相关搜索趋势上升，跨境电商卖家可关注该品类的选品和营销布局机会",
@@ -195,17 +194,17 @@
         "trending_keywords": [
           {
             "keyword": "#ToolTok",
-            "volume": "26B views",
+            "volume": "39B views",
             "growth": 102.8
           },
           {
             "keyword": "#DIYProjects",
-            "volume": "27B views",
+            "volume": "18B views",
             "growth": 62.1
           },
           {
             "keyword": "#WorkshopSetup",
-            "volume": "58B views",
+            "volume": "33B views",
             "growth": 38.2
           }
         ],
@@ -341,16 +340,16 @@
       "Unknown": {
         "trend": "neutral",
         "key_policies": [
-          "tariff",
-          "compliance"
+          "compliance",
+          "tariff"
         ],
         "impact": "neutral"
       },
       "US": {
         "trend": "neutral",
         "key_policies": [
-          "tariff",
-          "compliance"
+          "compliance",
+          "tariff"
         ],
         "impact": "neutral"
       },
