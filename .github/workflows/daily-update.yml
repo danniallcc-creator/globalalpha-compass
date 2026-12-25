@@ -1,11 +1,9 @@
-name: Daily Data Update (Trending + Categories + Social + Policy + Trade)
+name: Data Update (every 5 hours: Trending + Categories + Social + Policy + Trade)
 
 on:
   schedule:
-    - cron: '0 0 * * *'    # UTC 00:00 = 北京 08:00
-    - cron: '0 12 * * *'   # UTC 12:00 = 北京 20:00
-    - cron: '0 16 * * *'   # UTC 16:00 = Beijing 00:00 force daily refresh
-  workflow_dispatch:
+    - cron: '0 */5 * * *'  # 每5小时（UTC 0/5/10/15/20 = 北京 08/13/18/23/04 点），集装箱运价等板块随本流水线同步刷新
+  workflow_dispatch:      # 修正原 workflow_dispatch 拼写，恢复手动触发能力
 
 permissions:
   contents: write

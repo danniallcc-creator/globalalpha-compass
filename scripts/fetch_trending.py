@@ -131,6 +131,13 @@ def safe_get(url, timeout=15, retries=2, via_proxy=False):
                 resp = SESSION.get(url, timeout=timeout)
                 if resp.status_code == 200 and len(resp.text) > 50:
                     return resp
+                # 429/503 是限流不是页面没有：按 Retry-After 或递增等待后重试，
+                # 否则会白白把周更一次的权威源（如 Drewry WCI）判成 missing:http。
+                if resp.status_code in (429, 503) and attempt + 1 < retries:
+                    ra = (resp.headers.get('Retry-After') or '').strip()
+                    wait = int(ra) if ra.isdigit() else 15 * (attempt + 1)
+                    print(f"  [WARN] GET {url[:80]}... 返回 {resp.status_code}（限流），{min(90, wait)}s 后重试")
+                    time.sleep(min(90, wait))
             except Exception as e:
                 print(f"  [WARN] GET {url[:80]}... attempt {attempt+1} failed: {e}")
                 time.sleep(2 * (attempt + 1))
@@ -2851,8 +2858,11 @@ def fetch_risk_indicators():
         if indicators['scfi_index'] is None:
             status['scfi_index'] = 'missing'
 
-    # ---- scfi_change 由真实历史计算，不再随机 ----
-    if indicators['scfi_index'] is not None:
+    # ---- scfi_change：官方「本期 vs 上期」环比优先。----
+    # 之前这里无条件用 macro_history 里最后一个历史读数重算，而脚本每天都把
+    # 同一个周度值写进历史，导致重算结果恒为 0%，把官方 +2.6% 覆盖掉了。
+    # 只有官方环比缺失（如走新闻标题兜底）时，才退回历史序列计算。
+    if indicators['scfi_index'] is not None and indicators['scfi_change'] is None:
         hist = load_macro_history()
         prev = [h.get('scfi') for h in hist if h.get('scfi') and h.get('date') != today_str()]
         if prev:
@@ -3143,7 +3153,7 @@ def fetch_sse_rate_tables():
 #   只做正则搬运：解析不到就返回空并标 missing，绝不用估算值补齐。
 # ============================================================
 DREWRY_WCI_URL = ('https://www.drewry.co.uk/supply-chain-advisors/'
-                  'supply-chain-expertise/world-container-index-assessed-by-drewry')
+                  'world-container-index-assessed-by-drewry')  # 2026-12 官网改版后的新地址（旧 supply-chain-expertise/ 路径 301）
 DREWRY_LANE_LABELS = [
     ('Shanghai to Rotterdam', '上海→鹿特丹'),
     ('Shanghai to Genoa', '上海→热那亚'),
@@ -3219,40 +3229,85 @@ def _wci_as_of(raw):
         return None
 
 
-def fetch_drewry_wci():
-    """返回 (rows, as_of, status)。rows 用前端 group.rows 口径，单位美元/FEU。"""
+def _load_prev_extra_groups():
+    """读取现存的 data/trending.json 里的 extra_groups，供本次抓取网络失败时做
+    last-good 兜底（沿用上一期真实公布值，不是估算值）。读不到返回空列表。"""
     try:
-        resp = safe_get(DREWRY_WCI_URL, timeout=20, retries=2)
-        if not resp or getattr(resp, 'status_code', 0) != 200:
-            return [], None, 'missing:http'
-        raw = resp.text
-        as_of = _wci_as_of(raw)
-        text = _plain_text(raw)
-        rows = []
-        comp = re.search(r'World Container Index \(WCI\)(.{0,240}?)per 40ft', text, re.S)
-        if comp:
-            v = _wci_usd(comp.group(1))
-            if v is not None:
-                rows.append({'name': 'WCI 综合即期运价', 'unit': '美元/FEU', 'value': v,
-                             'chg': _wci_change(comp.group(1)), 'note': '8 条主干航线加权',
-                             'as_of': as_of})
-        for en, cn in DREWRY_LANE_LABELS:
-            i = text.find(en)
-            if i < 0:
+        with open(OUTPUT_FILE, encoding='utf-8') as f:
+            old = json.load(f)
+        return (old.get('freight_pricing') or {}).get('extra_groups') or []
+    except Exception:
+        return []
+
+
+def _parse_wci_rows(raw):
+    """从 Drewry 页面解析 (rows, as_of)。解析不到返回 ([], as_of)，绝不用估算值补齐。"""
+    as_of = _wci_as_of(raw)
+    text = _plain_text(raw)
+    rows = []
+    comp = re.search(r'World Container Index \(WCI\)(.{0,240}?)per 40ft', text, re.S)
+    if comp:
+        v = _wci_usd(comp.group(1))
+        if v is not None:
+            rows.append({'name': 'WCI 综合即期运价', 'unit': '美元/FEU', 'value': v,
+                         'chg': _wci_change(comp.group(1)), 'note': '8 条主干航线加权',
+                         'as_of': as_of})
+    # 官网常把欧洲两条航线并成一句："Shanghai to Rotterdam and Shanghai to Genoa
+    # increased x% to $A and $B per 40ft container, respectively"。
+    # 若按单航线各自找第一个 $金额，热那亚会误取鹿特丹的 $A，这里先做整句解析。
+    handled = set()
+    both = re.search(r'Shanghai to Rotterdam and Shanghai to Genoa\s+(.{0,160}?)per 40ft', text)
+    if both:
+        nums = re.findall(r'\$\s*([0-9][0-9,]*)', both.group(1))
+        if len(nums) >= 2:
+            seg = both.group(0)
+            chg = _wci_change(seg)
+            rows.append({'name': '上海→鹿特丹', 'unit': '美元/FEU',
+                         'value': int(nums[0].replace(',', '')), 'chg': chg,
+                         'note': '与热那亚同句公布', 'as_of': as_of})
+            rows.append({'name': '上海→热那亚', 'unit': '美元/FEU',
+                         'value': int(nums[1].replace(',', '')), 'chg': chg,
+                         'note': '与鹿特丹同句公布', 'as_of': as_of})
+            handled = {'Shanghai to Rotterdam', 'Shanghai to Genoa'}
+    for en, cn in DREWRY_LANE_LABELS:
+        if en in handled:
+            continue
+        i = text.find(en)
+        if i < 0:
+            continue
+        seg = text[i + len(en):i + len(en) + 150].split(', while')[0].split('. ')[0]
+        v = _wci_usd(seg)
+        if v is None:
+            continue
+        rows.append({'name': cn, 'unit': '美元/FEU', 'value': v, 'chg': _wci_change(seg),
+                     'note': '', 'as_of': as_of})
+    return rows, as_of
+
+
+def fetch_drewry_wci():
+    """返回 (rows, as_of, status)。rows 用前端 group.rows 口径，单位美元/FEU。
+    直连被 429/403 拦掉时改走公开 CORS 代理再试一次（页面对浏览器 UA 是公开的）。"""
+    last_status = 'missing:http'
+    for mode in ('direct', 'proxy'):
+        try:
+            if mode == 'direct':
+                resp = safe_get(DREWRY_WCI_URL, timeout=20, retries=3)
+            else:
+                print('  Drewry WCI 直连失败，改走 CORS 代理重试…')
+                resp = safe_get(DREWRY_WCI_URL, timeout=25, via_proxy=True)
+            if not resp or getattr(resp, 'status_code', 0) != 200:
                 continue
-            seg = text[i + len(en):i + len(en) + 150].split(', while')[0].split('. ')[0]
-            v = _wci_usd(seg)
-            if v is None:
-                continue
-            rows.append({'name': cn, 'unit': '美元/FEU', 'value': v, 'chg': _wci_change(seg),
-                         'note': '', 'as_of': as_of})
-        if not rows:
-            return [], as_of, 'missing:parse'
-        print('  Drewry WCI: %d 条美元即期运价（本期 %s）' % (len(rows), as_of or '未标日期'))
-        return rows, as_of, 'live:drewry-wci-public:%d' % len(rows)
-    except Exception as e:
-        print('  [WARN] Drewry WCI failed: %s' % e)
-        return [], None, 'missing'
+            rows, as_of = _parse_wci_rows(resp.text)
+            if not rows:
+                return [], as_of, 'missing:parse'
+            print('  Drewry WCI: %d 条美元即期运价（本期 %s，经 %s）' % (
+                len(rows), as_of or '未标日期', mode))
+            return rows, as_of, 'live:drewry-wci-public:%d%s' % (
+                len(rows), '' if mode == 'direct' else ':proxy')
+        except Exception as e:
+            print('  [WARN] Drewry WCI failed (%s): %s' % (mode, e))
+            last_status = 'missing'
+    return [], None, last_status
 
 
 # ============================================================
@@ -3374,19 +3429,44 @@ def fetch_freight_pricing():
     # Drewry WCI（美元/FEU 即期运价）+ TAC/BAI（空运运价指数）：免费、无需 Key
     extra_groups, extra_status = [], {}
     wci_rows, wci_as_of, wci_status = fetch_drewry_wci()
+    wci_stale = False
+    if not wci_rows and (wci_status or '').startswith('missing:http'):
+        # 网络层失败（429/超时）≠ 该期没有公布值：沿用上一期真实公布数据并明确标注，
+        # 避免一次偶发限流把周更权威数据整块清空。页面结构变化(missing:parse)不沿用。
+        _g = [x for x in _load_prev_extra_groups() if x.get('key') == 'wci_usd_feu']
+        if _g and _g[0].get('rows'):
+            wci_rows = _g[0]['rows']
+            wci_as_of = _g[0].get('as_of')
+            wci_status = 'stale:last-good:' + (wci_as_of or 'unknown')
+            wci_stale = True
+            print('  Drewry WCI 本次抓取失败，沿用上一期真实数据 %s（%d 条）' % (wci_as_of, len(wci_rows)))
     extra_status['drewry_wci'] = wci_status
     if wci_rows:
         extra_groups.append({
-            'key': 'wci_usd_feu', 'title': '集装箱整箱即期报价（Drewry WCI）',
+            'key': 'wci_usd_feu',
+            'title': '集装箱整箱即期报价（Drewry WCI · 沿用上一期）' if wci_stale
+                     else '集装箱整箱即期报价（Drewry WCI）',
             'unit': '美元/FEU', 'rows': wci_rows, 'as_of': wci_as_of, 'chg_pct': True,
             'source': 'Drewry World Container Index 公开页',
-            'foot': '每周四发布，数值为该日公布即期价（含燃油等附加费，原币种美元，未做汇率折算）；'
-                    '综合值为 8 条主干航线加权，其余为上海出口分航线。历史序列属付费口径，此处只搬运当期公布值。'})
+            'foot': ('本次抓取被限流未成功，以下为上一期公布值（期次见「本期」标注），下次抓取自动刷新。'
+                     if wci_stale else '')
+                    + '每周四发布，数值为该日公布即期价（含燃油等附加费，原币种美元，未做汇率折算）；'
+                      '综合值为 8 条主干航线加权，其余为上海出口分航线。历史序列属付费口径，此处只搬运当期公布值。'})
     bai_rows, bai_as_of, bai_status = fetch_tac_bai()
+    if not bai_rows and (bai_status or '').startswith('missing:http'):
+        _g = [x for x in _load_prev_extra_groups() if x.get('key') == 'tac_air_index']
+        if _g and _g[0].get('rows'):
+            bai_rows = _g[0]['rows']
+            bai_as_of = _g[0].get('as_of')
+            bai_status = 'stale:last-good:' + (bai_as_of or 'unknown')
+            print('  TAC/BAI 本次抓取失败，沿用上一期真实数据 %s（%d 条）' % (bai_as_of, len(bai_rows)))
     extra_status['tac_bai'] = bai_status
     if bai_rows:
         extra_groups.append({
-            'key': 'tac_air_index', 'title': '国际空运运价指数（TAC / BAI）',
+            'key': 'tac_air_index',
+            'title': ('国际空运运价指数（TAC / BAI · 沿用上一期）'
+                      if str(bai_status).startswith('stale')
+                      else '国际空运运价指数（TAC / BAI）'),
             'unit': '指数点', 'rows': bai_rows, 'as_of': bai_as_of, 'chg_pct': True,
             'source': 'TAC Index（波罗的海空运运价指数）公开 JSON 接口',
             'foot': '口径为出线口岸的运价指数点数，不是美元/公斤单价——单价序列 api.tacindex.com/freight/price/ 返回 401 需登录。'
