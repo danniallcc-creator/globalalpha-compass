@@ -35,12 +35,10 @@
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 31,
-      "trend_direction": "down",
-      "avg_interest": 58.1,
-      "peak_interest": 100,
-      "data_points": 92,
-      "source": "pytrends",
+      "interest_score": 92,
+      "trend_direction": "stable",
+      "related_topics": [],
+      "source": "google_suggest_api",
       "fetched_at": "2026-12-26"
     }
   },
@@ -59,19 +57,19 @@
   "news_sentiment": {
     "article_count": 1,
     "sentiment": {
-      "overall": "positive",
-      "positive_pct": 100.0,
+      "overall": "neutral",
+      "positive_pct": 0.0,
       "negative_pct": 0.0,
-      "neutral_pct": 0.0,
+      "neutral_pct": 100.0,
       "articles_analyzed": 1
     },
     "top_headlines": [
-      "Kimball Midwest - Industrial Supplies and Restocking - yespress.io"
+      "A regulatory wave unlike anything before - Fastener + Fixing Magazine"
     ],
     "source_urls": [
-      "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1VRW45WUN3U0VoaUdYejlaMWhtYjVZS2Y3bHJHRFJzVEdaampRMTNLZWk0d3RwT1dSREx5UnQzODFjMnBkSUh4azdyUQ?oc=5"
+      "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVnROeDBSS3lGRDgtUVBmNXFsajlWQkJ0Sk5HTnpTS1BabzlMaFJOcm9UZDBSNG1DbkV3TklfaDNUQnBQak41Ny03QnpVelQ2c1VUY012bWJVSURSVHlGYkZLcllRMzFuM0JCM0VHRGZfMG9XRjhCMy01MmgzVnc4S29kM2lpdw?oc=5"
     ],
-    "fetched_at": "2026-12-25"
+    "fetched_at": "2026-12-26"
   },
   "customs_2025": {
     "china_export": {

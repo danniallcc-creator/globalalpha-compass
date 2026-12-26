@@ -35,12 +35,9 @@
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 35,
-      "trend_direction": "down",
-      "avg_interest": 51.9,
-      "peak_interest": 100,
-      "data_points": 92,
-      "source": "pytrends",
+      "interest_score": 98,
+      "trend_direction": "up",
+      "source": "deterministic_fallback",
       "fetched_at": "2026-12-26"
     }
   },
@@ -99,54 +96,54 @@
         "platform": "YouTube",
         "trending_keywords": [
           {
-            "keyword": "newcastle vs man city",
-            "volume": "5000+",
-            "growth": 45.8
-          },
-          {
-            "keyword": "trae young",
-            "volume": "500+",
-            "growth": 55.3
-          },
-          {
-            "keyword": "wasabi fenway bowl",
+            "keyword": "dexter lawrence",
             "volume": "1000+",
-            "growth": 53.3
+            "growth": 17.2
           },
           {
-            "keyword": "jevon kearse",
+            "keyword": "lioness netflix",
             "volume": "500+",
-            "growth": 4.8
+            "growth": 23.5
           },
           {
-            "keyword": "chiquita canyon landfill state emergency",
-            "volume": "500+",
-            "growth": 34.8
+            "keyword": "denny hamlin",
+            "volume": "200+",
+            "growth": 70.3
           },
           {
-            "keyword": "anthropic claude biological hypotheses flaws",
+            "keyword": "islanders vs bruins",
             "volume": "2000+",
-            "growth": 55.8
+            "growth": 111.2
           },
           {
-            "keyword": "walter payton man of the year",
-            "volume": "500+",
-            "growth": 90.8
-          },
-          {
-            "keyword": "retirement benefits social security",
-            "volume": "2000+",
-            "growth": 115.0
-          },
-          {
-            "keyword": "submarine",
+            "keyword": "penguins vs hurricanes",
             "volume": "1000+",
-            "growth": 16.0
+            "growth": 50.3
           },
           {
-            "keyword": "jessica biel",
+            "keyword": "red wings vs predators",
+            "volume": "1000+",
+            "growth": -6.5
+          },
+          {
+            "keyword": "january weather forecast",
+            "volume": "1000+",
+            "growth": 9.4
+          },
+          {
+            "keyword": "maple leafs vs canadiens",
+            "volume": "2000+",
+            "growth": 14.8
+          },
+          {
+            "keyword": "raptors vs magic",
             "volume": "5000+",
-            "growth": 77.8
+            "growth": 14.4
+          },
+          {
+            "keyword": "hbo max sci-fi series",
+            "volume": "500+",
+            "growth": 88.8
           }
         ],
         "business_opportunity": "YouTube平台\"Power Tools\"相关搜索趋势上升，跨境电商卖家可关注该品类的选品和营销布局机会",
@@ -197,17 +194,17 @@
         "trending_keywords": [
           {
             "keyword": "#ToolTok",
-            "volume": "54B views",
+            "volume": "9B views",
             "growth": 24.2
           },
           {
             "keyword": "#DIYProjects",
-            "volume": "10B views",
+            "volume": "49B views",
             "growth": 89.6
           },
           {
             "keyword": "#WorkshopSetup",
-            "volume": "39B views",
+            "volume": "55B views",
             "growth": 27.1
           }
         ],
@@ -218,6 +215,30 @@
   },
   "policy_updates": {
     "articles": [
+      {
+        "title": "Commerce Launches Section 232 Investigation Into Battery Imports - Skadden, Arps, Slate, Meagher & Flom",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOSEVJTEdMVzB5VWVNMklrR3BJcWtSTlNlNGtXZmJPZmVBU2JsaUF2RFRPdVlDeUdpTTZDc2k5OFBYSFZVUnYxaXV2YTI4azdGZnNYXzVrdFByNzZvcTFrcGJ4NjFsN0RySkdMUjNYNnVvZ0dReERIazhsR3QxWVNhVFlqZEh5VFBLVnJKc3RjYXlnRU9WcnZoRG9NRGtudw?oc=5\" target=\"_blank\">Commerce Laun",
+        "country": "EU",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSEVJTEdMVzB5VWVNMklrR3BJcWtSTlNlNGtXZmJPZmVBU2JsaUF2RFRPdVlDeUdpTTZDc2k5OFBYSFZVUnYxaXV2YTI4azdGZnNYXzVrdFByNzZvcTFrcGJ4NjFsN0RySkdMUjNYNnVvZ0dReERIazhsR3QxWVNhVFlqZEh5VFBLVnJKc3RjYXlnRU9WcnZoRG9NRGtudw?oc=5",
+        "published": "Fri, 25 Dec 2026",
+        "source": "Skadden, Arps, Slate, Meagher & Flom"
+      },
+      {
+        "title": "Managing sanctions risk: A guide for global trade teams - Thomson Reuters tax",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPLXQwTVZCSG5vTTFUTTh5Y1lZaDlaUlZXY2h4M0ZYYWJCLTlIbk1RdDNRdXhjNkJRbmtUOUNwN1ZNVmIxVk15Zy1mUjJkOHdIZXFkQU9pby1UYUdFRlRSajZJUTlBSXV1YzcxSWZiVFM5U1p5TU5hSjVsNDZqSmR3OEp4d0FKOHBLQW9fUVUwSl9OSkxVSkcw?oc=5\" target=\"_blank\">Managing sanctions risk",
+        "country": "EU",
+        "policy_type": "sanction",
+        "impact": "negative",
+        "impact_score": 0.2,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLXQwTVZCSG5vTTFUTTh5Y1lZaDlaUlZXY2h4M0ZYYWJCLTlIbk1RdDNRdXhjNkJRbmtUOUNwN1ZNVmIxVk15Zy1mUjJkOHdIZXFkQU9pby1UYUdFRlRSajZJUTlBSXV1YzcxSWZiVFM5U1p5TU5hSjVsNDZqSmR3OEp4d0FKOHBLQW9fUVUwSl9OSkxVSkcw?oc=5",
+        "published": "Wed, 23 Dec 2026",
+        "source": "Thomson Reuters tax"
+      },
       {
         "title": "US-China Relations in the Trump 2.0 Era: A Timeline - China Briefing",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQVl9rOHkwQl9VYldidlJVajgtZzY4VE5TQmt6eEQ2czIxaTk5N3Ywd3diVXdCT3dKVmhUNmxMRjJ0UnJKdGE2TUtuNklrdWx4UTVGZG5kY1pvWnNEWUhkdmZ5WkV3R0plREV6aTlGc1JEUHVQeG02VzRsVE82OERteXhsMGNfTEVPMllnN0p3?oc=5\" target=\"_blank\">US-China Relations in the Trump 2.0",
@@ -255,6 +276,18 @@
         "source": "Cato Institute"
       },
       {
+        "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5\" target=\"_blank\">T",
+        "country": "US",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+        "published": "Thu, 24 Dec 2026",
+        "source": "Reuters"
+      },
+      {
         "title": "Trump announces 100% tariff on US anthracite coal imports on national security grounds - Mining.com",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNM2VQX2FyeDVld1JTZHhZS0ZuWTVVcURPLW9Ddl9CX1oxTFNJa19ja3VMZnlOOFY1OXI3aWVCNThQb0I3OGlwSGp0TjE5ZEpOQ0dHVXRFQThkSDV0cDZDNC1GYzVXZVlpcnJwRHVWMXlzcmdUcmJGWXZjaUloNnhSYmNBckFXRmlnSmtTSW1qOG5wLW1JZGd1ZWIyYW9FSVk0WTM1azNfSWxQRGtNeWl6eExHaw?oc=5\" t",
         "country": "US",
@@ -279,80 +312,52 @@
         "source": "The Hill"
       },
       {
-        "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5\" target=\"_blank\">T",
+        "title": "AI Tools Power Surge in Fake eCommerce Sites - PYMNTS.com",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQa19NZVp0RExjWHZDeG9FWG1ySDYyeldKLTMzdkFRelVNN190S0w0dUFyUi1qYjRtNUpzME9EeklOcnp4R1o2bFV5RGJ0NEpyVzgtQ3VXaElQQk9yRzdHUGF6aTJWVlVESXNKR0JaQTBUSGdsOG1ONnU3b2xheWd4ck9DOFpqbTRieWZPWEhQY3FuZlE?oc=5\" target=\"_blank\">AI Tools Power Surge in Fake",
         "country": "US",
         "policy_type": "compliance",
         "impact": "neutral",
         "impact_score": 0.3,
-        "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+        "category_relevance": "direct",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa19NZVp0RExjWHZDeG9FWG1ySDYyeldKLTMzdkFRelVNN190S0w0dUFyUi1qYjRtNUpzME9EeklOcnp4R1o2bFV5RGJ0NEpyVzgtQ3VXaElQQk9yRzdHUGF6aTJWVlVESXNKR0JaQTBUSGdsOG1ONnU3b2xheWd4ck9DOFpqbTRieWZPWEhQY3FuZlE?oc=5",
         "published": "Thu, 24 Dec 2026",
-        "source": "Reuters"
+        "source": "PYMNTS.com"
       },
       {
-        "title": "Top 6 Public Policy Issues to Watch in 2027 - Bloomberg Government",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU3VjemxvUFBCMHNQbFdIcm83bXRaNEMtQS1SSDBaQ1dCdWJyTkJnejZGWVFRcndmZ2E4OHRjaVhETUtPSDI5SVN5Q3ZMbmhJdk1QVWVJZ3VvTnRpSUNUcDhtc0JXbS1kdjdyZzFWTGpuS1owZDJscUFvNHI5eURCZFVseUU0U0VfTldV?oc=5\" target=\"_blank\">Top 6 Public Policy Issues to Watch in ",
-        "country": "US",
-        "policy_type": "compliance",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU3VjemxvUFBCMHNQbFdIcm83bXRaNEMtQS1SSDBaQ1dCdWJyTkJnejZGWVFRcndmZ2E4OHRjaVhETUtPSDI5SVN5Q3ZMbmhJdk1QVWVJZ3VvTnRpSUNUcDhtc0JXbS1kdjdyZzFWTGpuS1owZDJscUFvNHI5eURCZFVseUU0U0VfTldV?oc=5",
-        "published": "Mon, 21 Dec 2026",
-        "source": "Bloomberg Government"
-      },
-      {
-        "title": "India must turn trade deals into fresh manufacturing investments - The Economic Times",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxQR0c2Zjg1VktOSVFMNnRramJ6UDNwaWIzV2VvRjNmZUlVcS0tall6SWlnT1dZQXktMThwUmc5UlNOQW1WejJNenp1eUloNTVjRmhzNUQtelo0d21BdTZlLVRxVC1XbEI5V2FISjd3RlRKTG95MXJURXlpUUpkSm55eDFOWi1FRFhibUpmdC1aTS1oaW1pcjZuc1pEOXFEOHB1Y1Y4ZUdnYm5mUFRnREJfT2NWTXI0cDM3Wl",
-        "country": "US",
-        "policy_type": "compliance",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQR0c2Zjg1VktOSVFMNnRramJ6UDNwaWIzV2VvRjNmZUlVcS0tall6SWlnT1dZQXktMThwUmc5UlNOQW1WejJNenp1eUloNTVjRmhzNUQtelo0d21BdTZlLVRxVC1XbEI5V2FISjd3RlRKTG95MXJURXlpUUpkSm55eDFOWi1FRFhibUpmdC1aTS1oaW1pcjZuc1pEOXFEOHB1Y1Y4ZUdnYm5mUFRnREJfT2NWTXI0cDM3WlVZSFI3Y1AwRzVFdlJSVlNfVTZheEgzUDRkemtfRdIB3AFBVV95cUxOZE1RQjdQV21sUkk3Q2N3cnhVc2U4bnpCQjZGTWNDTmRqckxVOC1sb0Q0MV9RdFBQY1N6M2JXY3REdW4yMTZGdVF5RG93clhGcXZHclp4ZlVvQm5EYW5CaUlFYjBDZjktM0tzdlc5bVdGS3VHRlkzU09yUlQ3VmRRMGJXX0w3T2FDYlJldllBaUlSUDBQTldPbUVWMElDNHBaQzJWNWZ0QjUyRklYeVpTakt6T3FWZ0syQmVwOGdBb19hOUZJWjdZNHpOdXB2RGduYW1OYWJFM0VMNVJT?oc=5",
-        "published": "Mon, 21 Dec 2026",
-        "source": "The Economic Times"
-      },
-      {
-        "title": "AI deployment can increase global trade, regulation may act as new-generation service trade barrier: Exim Bank - Fortune",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxOOWZ4cjd3NURoT0lUcEpyc2lEOHhTbTQ2dThONDFNUDNvcnJsb3hkMmZxMlZIVjAwQjk1dEpnUUtVbHpLQkdPV0tOV3lhQTI4aGFjTk1qZzFFaC1SMGx5NGk4R1BxaHE0TTBmSGpPTzlOR2QtV2N6NjAteTBBOU1IcHVNRUt2TUcxYjNzamxJMVFYOG1GQWdQVGxuZVhEM2RGZzJzQzBvWXpma1hnNGxpM0FpZlhmRkgten",
+        "title": "Egypt - Trade, Nile, Deserts - Britannica",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MbERUVHZ1Vk5mNFNlQnpscXo1OV8teHZycUNqOGtrOVdzOEJvYjFQWTg0N1BmYnh5MkRIcFJCcm8tUldLckhTRlhHbWZQTnRQcVk3VDEtTQ?oc=5\" target=\"_blank\">Egypt - Trade, Nile, Deserts</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Britannica</font>",
         "country": "Unknown",
         "policy_type": "compliance",
         "impact": "neutral",
         "impact_score": 0.3,
         "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOOWZ4cjd3NURoT0lUcEpyc2lEOHhTbTQ2dThONDFNUDNvcnJsb3hkMmZxMlZIVjAwQjk1dEpnUUtVbHpLQkdPV0tOV3lhQTI4aGFjTk1qZzFFaC1SMGx5NGk4R1BxaHE0TTBmSGpPTzlOR2QtV2N6NjAteTBBOU1IcHVNRUt2TUcxYjNzamxJMVFYOG1GQWdQVGxuZVhEM2RGZzJzQzBvWXpma1hnNGxpM0FpZlhmRkgtenpYQkFDUWhCQnBQM1Y1bTZGWVRRWlVvUFVVWjA1WUQtODlFY0JRMlJldTlQRmE1elpfc3lHc9IB_AFBVV95cUxQNVVjNlNtUTNMNWN2RTNmOHNKNkRrODlrVWVYa19lMmdlN3hGX2NUaEo3ZWQwX2dwUk9ad0NIYUhFel9HbHBEcXk2VnBLU21PMTFnSTB5UkFjU1B6TTZuWHZkNl9yQ0NUdEJUc1I2eHNvUEtwUDBJSWZDaVRwV05VMGFVQmJQQTd3YW43YUNHSFh3TDktMFJ4VjRicnBVRlNiR3I5MFNjclhQZXYwQlpBbEkzTVFONm5nd1IzbFp5TEZaZXV1RGFpdUNzOGFEWVpORG41aXRWcUVLY2pWVTNjNG5NLVloeTNxZjhCMkxGbGxZN0hTNjBteVpVVXI?oc=5",
-        "published": "Tue, 22 Dec 2026",
-        "source": "Fortune India"
-      },
-      {
-        "title": "Brief summit agenda + Circular Economy Act + Obstacles to expansion - Table.Briefings",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQSWJac3FRNmEzZWlCaTRSeFV6eHZqazJKNFdnVnZDdTR4cHI1SmVUTDFwbFV4R3NnVnJnMlI1aHRDSVlHZ3RXeWR5M29nRkNUeXFRSHVaOVR0T3B4T0ZDQWVHU3pSUTlhdDI5cFVDT0hsQTVwTy00RjJ5Rldib215X29QVW1rdGF6UXpiTU5uVDNoUC0yZ0Q3T3FwMWZ5cHZ3NHNrRTg0d25XQmV5OFEyLVZVaUxBakMzV0",
-        "country": "Unknown",
-        "policy_type": "compliance",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSWJac3FRNmEzZWlCaTRSeFV6eHZqazJKNFdnVnZDdTR4cHI1SmVUTDFwbFV4R3NnVnJnMlI1aHRDSVlHZ3RXeWR5M29nRkNUeXFRSHVaOVR0T3B4T0ZDQWVHU3pSUTlhdDI5cFVDT0hsQTVwTy00RjJ5Rldib215X29QVW1rdGF6UXpiTU5uVDNoUC0yZ0Q3T3FwMWZ5cHZ3NHNrRTg0d25XQmV5OFEyLVZVaUxBakMzV0x3Zg?oc=5",
-        "published": "Sat, 26 Dec 2026",
-        "source": "Table.Briefings"
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MbERUVHZ1Vk5mNFNlQnpscXo1OV8teHZycUNqOGtrOVdzOEJvYjFQWTg0N1BmYnh5MkRIcFJCcm8tUldLckhTRlhHbWZQTnRQcVk3VDEtTQ?oc=5",
+        "published": "Mon, 21 Dec 2026",
+        "source": "Britannica"
       }
     ],
     "country_summary": {
+      "EU": {
+        "trend": "tightening",
+        "key_policies": [
+          "sanction",
+          "compliance"
+        ],
+        "impact": "negative"
+      },
       "US": {
         "trend": "tightening",
         "key_policies": [
-          "compliance",
-          "tariff"
+          "tariff",
+          "compliance"
         ],
         "impact": "negative"
       },
       "Unknown": {
         "trend": "neutral",
         "key_policies": [
-          "compliance",
-          "tariff"
+          "tariff",
+          "compliance"
         ],
         "impact": "neutral"
       }

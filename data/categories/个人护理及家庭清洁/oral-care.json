@@ -35,9 +35,10 @@
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 33,
+      "interest_score": 53,
       "trend_direction": "stable",
-      "source": "deterministic_fallback",
+      "related_topics": [],
+      "source": "google_suggest_api",
       "fetched_at": "2026-12-26"
     }
   },
@@ -54,24 +55,23 @@
   "last_updated": "2026-12-26",
   "data_source": "base_generated",
   "news_sentiment": {
-    "article_count": 4,
+    "article_count": 3,
     "sentiment": {
       "overall": "neutral",
-      "positive_pct": 50.0,
+      "positive_pct": 33.3,
       "negative_pct": 0.0,
-      "neutral_pct": 50.0,
-      "articles_analyzed": 4
+      "neutral_pct": 66.7,
+      "articles_analyzed": 3
     },
     "top_headlines": [
       "A Dentist’s Kitchen Experiment Grows Into a Nano-Hydroxyapatite Oral Care Brand - CityWatch LA",
       "Does AI Shopping Actually Drive Sales For Small Brands? - Forbes",
-      "Mud Pie - yespress.io",
       "Canada's economy posts modest 0.2% growth in October, matching expectations - NewsBreak: Local News "
     ],
     "source_urls": [
       "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbThDZGpVRDI3SjlFaGNFc2J1Y2kzLXQwTVpocC04NWxCZlVId0RDWUotVm51YkdLd29qU042WGZhOHBFOE5ETkZPd1FsdWdFOVR6dDQtd3dBLXlCVHROeFZlSmRXOXN4Wk4zRlRVQUx4RjJYMVB3T2FYUDRGdnl5YjVvMk9XSHdLQ0lYTndzSXd0UDUtS3dPb3Rma0o1Z2RaaXlUV2lVc2NPcTR0WXdSTHU3RG5qLTBXM1cyV1NR?oc=5",
       "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYkhqLWV5bkNNRm1adEVyaV9YQ1k5Zk5CYW41d2hxUmFYOVNtd2U3ZVAwbFVzcTlDM0dMYzlFSE1TTmlzZ0hIWG9OSGVSYV9lS1RfTVNiS3FBUTNnRFZjdUZBRktmRlJpMWEzYlVFMVZVSERYSHlsNG9fTUpXNWd5QkdMSXZoLWdfcVZKZzZ1NUlpX2xNMldpM0xhaU9LMnpJVVFlT1E0MklrcUdsbHZtVWRRVVhMMDg?oc=5",
-      "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5jdlllMG5vNVlpeUpxeUZJcURveW9mLTgwclEyNUotQjE5NVkxZjU0bmlPd2NmRVFZNjV5VjVSa0U?oc=5"
+      "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUG8wNTAtZVFqeGszdXp1UzdnelphcV9hbXIwTE5fc1RxOW9pVXplU3B1TGZkUGFaaEJmRmJXd2hkWEFha1hFQVl1amx1SmFZMmtHcHNkamlORl96REdfOHNzei15V05qZDRBNTRrT0NEelhLRHBYOGQ1ZTc2Q2Y0dWRwSXhqQlNXc25HRTZRbTZLY2x6enFZSFJwaUY1R1hPbkhxMjFQdVNnYzUtT0xFR2Q3OUU2RHRTQmdPUWlDaHBoaXNGZ0lB?oc=5"
     ],
     "fetched_at": "2026-12-26"
   },

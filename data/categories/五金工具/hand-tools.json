@@ -35,10 +35,9 @@
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 63,
+      "interest_score": 83,
       "trend_direction": "down",
-      "related_topics": [],
-      "source": "google_suggest_api",
+      "source": "deterministic_fallback",
       "fetched_at": "2026-12-26"
     }
   },
@@ -55,22 +54,20 @@
   "last_updated": "2026-12-26",
   "data_source": "base_generated",
   "news_sentiment": {
-    "article_count": 3,
+    "article_count": 2,
     "sentiment": {
       "overall": "neutral",
-      "positive_pct": 33.3,
+      "positive_pct": 50.0,
       "negative_pct": 0.0,
-      "neutral_pct": 66.7,
-      "articles_analyzed": 3
+      "neutral_pct": 50.0,
+      "articles_analyzed": 2
     },
     "top_headlines": [
       "GreatNeckTools - yespress.io",
-      "World Magnetic Socket Wrench Set - Market Analysis, Forecast, Size, Trends and Insights - IndexBox",
       "Tandy Leather - yespress.io"
     ],
     "source_urls": [
       "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1wbFV3V056blhfcmdpYkMyZ2hVX3NHc1lTTzNwZ2RJMUprRVMwcTdKNjltXzVjcmMtRWZfS2kxZjJ4SjJFbWg1SGJB?oc=5",
-      "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaFNrQUN6RXFsODJhUzhzM21oRk9lNzZObGRTSS1RbkZ3SzF6WkdvNUtzai1Rd19Mdy1ublRReUlVTWczNmpIN0d2RlQ3Sk12N2JMdEJvMU94cnhFQjk1VmZXMllXOFUwWDVlVTZHdzEyMEhETThueHNGc2hzc19Yd1c0TWEyU3pSM2NPSzh5cWZpc3dfcTFCVkUzRW1qM2dmYkdVZnBfTVpOTHlnWHFwMTRET2FWZ1pUTkhMMmZtYzgtaEwzNGk3cQ?oc=5",
       "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBXMnVmRlA0X3lfWl9iT3VGNlN1V0ZxRjNGTWdBRE9hZlRaUnNXT2hYWmhzdkhtTmtyTGlHV2hKR1c4elg2Z0VGeQ?oc=5"
     ],
     "fetched_at": "2026-12-26"
@@ -95,54 +92,54 @@
         "platform": "YouTube",
         "trending_keywords": [
           {
-            "keyword": "newcastle vs man city",
-            "volume": "5000+",
-            "growth": 45.8
-          },
-          {
-            "keyword": "trae young",
-            "volume": "500+",
-            "growth": 55.3
-          },
-          {
-            "keyword": "wasabi fenway bowl",
+            "keyword": "dexter lawrence",
             "volume": "1000+",
-            "growth": 53.3
+            "growth": 17.2
           },
           {
-            "keyword": "jevon kearse",
+            "keyword": "lioness netflix",
             "volume": "500+",
-            "growth": 4.8
+            "growth": 23.5
           },
           {
-            "keyword": "chiquita canyon landfill state emergency",
-            "volume": "500+",
-            "growth": 34.8
+            "keyword": "denny hamlin",
+            "volume": "200+",
+            "growth": 70.3
           },
           {
-            "keyword": "anthropic claude biological hypotheses flaws",
+            "keyword": "islanders vs bruins",
             "volume": "2000+",
-            "growth": 55.8
+            "growth": 111.2
           },
           {
-            "keyword": "walter payton man of the year",
-            "volume": "500+",
-            "growth": 90.8
-          },
-          {
-            "keyword": "retirement benefits social security",
-            "volume": "2000+",
-            "growth": 115.0
-          },
-          {
-            "keyword": "submarine",
+            "keyword": "penguins vs hurricanes",
             "volume": "1000+",
-            "growth": 16.0
+            "growth": 50.3
           },
           {
-            "keyword": "jessica biel",
+            "keyword": "red wings vs predators",
+            "volume": "1000+",
+            "growth": -6.5
+          },
+          {
+            "keyword": "january weather forecast",
+            "volume": "1000+",
+            "growth": 9.4
+          },
+          {
+            "keyword": "maple leafs vs canadiens",
+            "volume": "2000+",
+            "growth": 14.8
+          },
+          {
+            "keyword": "raptors vs magic",
             "volume": "5000+",
-            "growth": 77.8
+            "growth": 14.4
+          },
+          {
+            "keyword": "hbo max sci-fi series",
+            "volume": "500+",
+            "growth": 88.8
           }
         ],
         "business_opportunity": "YouTube平台\"Hand Tools\"相关搜索趋势上升，跨境电商卖家可关注该品类的选品和营销布局机会",
@@ -193,17 +190,17 @@
         "trending_keywords": [
           {
             "keyword": "#ToolTok",
-            "volume": "58B views",
+            "volume": "25B views",
             "growth": 24.2
           },
           {
             "keyword": "#DIYProjects",
-            "volume": "18B views",
+            "volume": "44B views",
             "growth": 89.6
           },
           {
             "keyword": "#WorkshopSetup",
-            "volume": "37B views",
+            "volume": "38B views",
             "growth": 27.1
           }
         ],

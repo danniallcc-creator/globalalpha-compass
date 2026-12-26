@@ -35,12 +35,10 @@
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 52,
-      "trend_direction": "down",
-      "avg_interest": 63.6,
-      "peak_interest": 100,
-      "data_points": 92,
-      "source": "pytrends",
+      "interest_score": 53,
+      "trend_direction": "stable",
+      "related_topics": [],
+      "source": "google_suggest_api",
       "fetched_at": "2026-12-26"
     }
   },
@@ -60,22 +58,22 @@
     "article_count": 5,
     "sentiment": {
       "overall": "positive",
-      "positive_pct": 60.0,
+      "positive_pct": 80.0,
       "negative_pct": 0.0,
-      "neutral_pct": 40.0,
+      "neutral_pct": 20.0,
       "articles_analyzed": 5
     },
     "top_headlines": [
       "Fresh Mamey Sapote Fruit Suppliers, Trade & Prices — Market Overview 2026 - Tridge",
       "US: Trade groups applaud Farm Bill passage - Hortidaily",
-      "U.S. fresh fruit and vegetable imports stagnate - FreshPlaza",
       "Fresh Dragon Fruit Suppliers, Trade & Prices — Market Overview 2026 - Tridge",
-      "Produce associations celebrate historic Farm Bill victory - Hortidaily"
+      "Produce associations celebrate historic Farm Bill victory - Hortidaily",
+      "Fresh Sweet Granadilla Fruit Suppliers, Trade & Prices — Market Overview 2026 - Tridge"
     ],
     "source_urls": [
       "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiczNwbFl1WFRrNjRXVDVXa2htaFRFYzBsS2lvaF9hV1FndjJfVGRyLWZvUDNpUzZuYzNUTUFLOW1vOHZiWXBvUVlNbGd2NTByZ0dPUUUyYUVQbW5WOE1KZi1KelR6VkNlQVZMRW5Xa0M?oc=5",
       "https://news.google.com/rss/articles/CBMijgFBVV95cUxNXy1lLUVVOHdidHdLZ3YweGFrOFFyVV9nR2g1X0taS05idkpheEpabFNBSklBVTJUeFJtU0pNVGxST3RERUlKYldTRGVmSjlTQlFPcU4yMGpCT3NkeER4eVBUdTc2SkxSVFI5aEhvSDYtTXdndmNHZEMtSllOSU1BZF85WGpsTHVpQVAxS2VB?oc=5",
-      "https://news.google.com/rss/articles/CBMipwFBVV95cUxON19YYVROcTNfRHpnSURsM21KbkNNNmw4aTRSZ2t3MW9VY2ZsNlA0ZzMxYjNVVXdYa1VKMHMyQjN2ZE9IOVcxekI3NlVPWnNkRHg3aGk5TWJMTkRzUWZpZld4NHBBTk8xaWpsWXpadFlkYTJQeDBrMGdYNWRab3FOMXlMNU1WRG5yemgyWE5ld3pUcWh0QUZHaFdqQ3dQY1lHcEQwQ0dVVQ?oc=5"
+      "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxdy1jY3loYUpKb1JxdllvbVBhMUhoeEk1NS1YMUZfQlBzSWtSNW41cUM3RnJ1dkpkaVc0U29XQmk1ZllCTTByTW96d1p3aXMyWFFkekRnTTJ6eWozSjdTZGZuMUlOV25O?oc=5"
     ],
     "fetched_at": "2026-12-26"
   },
@@ -99,54 +97,54 @@
         "platform": "YouTube",
         "trending_keywords": [
           {
-            "keyword": "newcastle vs man city",
-            "volume": "5000+",
-            "growth": 45.8
-          },
-          {
-            "keyword": "trae young",
-            "volume": "500+",
-            "growth": 55.3
-          },
-          {
-            "keyword": "wasabi fenway bowl",
+            "keyword": "dexter lawrence",
             "volume": "1000+",
-            "growth": 53.3
+            "growth": 17.2
           },
           {
-            "keyword": "jevon kearse",
+            "keyword": "lioness netflix",
             "volume": "500+",
-            "growth": 4.8
+            "growth": 23.5
           },
           {
-            "keyword": "chiquita canyon landfill state emergency",
-            "volume": "500+",
-            "growth": 34.8
+            "keyword": "denny hamlin",
+            "volume": "200+",
+            "growth": 70.3
           },
           {
-            "keyword": "anthropic claude biological hypotheses flaws",
+            "keyword": "islanders vs bruins",
             "volume": "2000+",
-            "growth": 55.8
+            "growth": 111.2
           },
           {
-            "keyword": "walter payton man of the year",
-            "volume": "500+",
-            "growth": 90.8
-          },
-          {
-            "keyword": "retirement benefits social security",
-            "volume": "2000+",
-            "growth": 115.0
-          },
-          {
-            "keyword": "submarine",
+            "keyword": "penguins vs hurricanes",
             "volume": "1000+",
-            "growth": 16.0
+            "growth": 50.3
           },
           {
-            "keyword": "jessica biel",
+            "keyword": "red wings vs predators",
+            "volume": "1000+",
+            "growth": -6.5
+          },
+          {
+            "keyword": "january weather forecast",
+            "volume": "1000+",
+            "growth": 9.4
+          },
+          {
+            "keyword": "maple leafs vs canadiens",
+            "volume": "2000+",
+            "growth": 14.8
+          },
+          {
+            "keyword": "raptors vs magic",
             "volume": "5000+",
-            "growth": 77.8
+            "growth": 14.4
+          },
+          {
+            "keyword": "hbo max sci-fi series",
+            "volume": "500+",
+            "growth": 88.8
           }
         ],
         "business_opportunity": "YouTube平台\"Fresh Fruit\"相关搜索趋势上升，跨境电商卖家可关注该品类的选品和营销布局机会",
@@ -197,17 +195,17 @@
         "trending_keywords": [
           {
             "keyword": "#TikTokMadeMeBuyIt",
-            "volume": "56B views",
+            "volume": "58B views",
             "growth": 9.4
           },
           {
             "keyword": "#AmazonFinds",
-            "volume": "20B views",
+            "volume": "6B views",
             "growth": 19.8
           },
           {
             "keyword": "#Trending",
-            "volume": "43B views",
+            "volume": "58B views",
             "growth": 112.6
           }
         ],
