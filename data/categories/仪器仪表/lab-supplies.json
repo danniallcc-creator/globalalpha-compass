@@ -35,10 +35,12 @@
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 82,
-      "trend_direction": "up",
-      "related_topics": [],
-      "source": "google_suggest_api",
+      "interest_score": 10,
+      "trend_direction": "down",
+      "avg_interest": 26.9,
+      "peak_interest": 100,
+      "data_points": 92,
+      "source": "pytrends",
       "fetched_at": "2026-12-26"
     }
   },
@@ -92,18 +94,6 @@
         "source": "Atlantic Council"
       },
       {
-        "title": "TRIPS Moratorium Lapse Raises Policy Uncertainty for Southeast Asian Health - Bioengineer.org",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPNlAtbTBPZmtDa1I2ZzFCczI2Y3Bwc3BWRkFScjF2Tmg0QVRuTXQ1RWV2dkJOTUd0cGtHbFd2QmdibDg3Q1ExMi1xT3BPenNwN0ZLRlliNngwWkdFLXh3d2ZlM0VNVGo2NElrTkhldThET1dIeFU0bEJZMUFOZVBtVm91NF9tZFVXaTl5MmZwMFEyNGF4a1pGam1rZk9pRjAtWUE?oc=5\" target=\"_blank\">TRIPS Mo",
-        "country": "Unknown",
-        "policy_type": "compliance",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNlAtbTBPZmtDa1I2ZzFCczI2Y3Bwc3BWRkFScjF2Tmg0QVRuTXQ1RWV2dkJOTUd0cGtHbFd2QmdibDg3Q1ExMi1xT3BPenNwN0ZLRlliNngwWkdFLXh3d2ZlM0VNVGo2NElrTkhldThET1dIeFU0bEJZMUFOZVBtVm91NF9tZFVXaTl5MmZwMFEyNGF4a1pGam1rZk9pRjAtWUE?oc=5",
-        "published": "Thu, 24 Dec 2026",
-        "source": "Bioengineer.org"
-      },
-      {
         "title": "BKL Fair Trade Report: Subcontracting Rules Must Balance Supply Chain Fairness and Competitiveness - 매일경제",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vNk45ZWxKYWJWelhiMEVmX3B4OGMxNUt6Nlgxd3ZUU1AtdS1vTWdHLU1aeEZhLTZUelZObHJDdS1NdXhCQ0t2NzU1MWh1UVRFYlE?oc=5\" target=\"_blank\">BKL Fair Trade Report: Subcontracting Rules Must Balance Supply Chain Fairness and Competitiveness</a>&nbsp;&nbsp;<f",
         "country": "US",
@@ -138,18 +128,6 @@
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDMWVYZXJQOVFTbDhTck9sSk5JZmhQQWt0bFRlYV9FbTZLUlhJcEg3cDZ2Ym96MmRYQ3NuZnZxa3Azb1ZqWjNCWG1wb2RYc0ZCLVB6eW1XR0JoWmhmSkstcUVjMjRkWEV6a1dKQnBpSENIZUU?oc=5",
         "published": "Sat, 26 Dec 2026",
         "source": "FactMR"
-      },
-      {
-        "title": "Trump Announces 100% Anthracite Coal Import Tariff - India Business Trade",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ3Y3bHFlYkEzbXlrZEdZMmI3LVZ4Y043aXcyTFFoSkhhR3cyWUNtS0wxOV92M1I4Q0pvU2lDV0tFWU1UdlpjMHFqbHJDZnRfT3drTXRvVUJxd0toOGc3ZUJ1WmJFUVFZMkVPUWFQSlB6S0JyNmNVUTN4b3JRckJscWdkeTU5R2FiV1Fn?oc=5\" target=\"_blank\">Trump Announces 100% Anthracite Coal Im",
-        "country": "US",
-        "policy_type": "tariff",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ3Y3bHFlYkEzbXlrZEdZMmI3LVZ4Y043aXcyTFFoSkhhR3cyWUNtS0wxOV92M1I4Q0pvU2lDV0tFWU1UdlpjMHFqbHJDZnRfT3drTXRvVUJxd0toOGc3ZUJ1WmJFUVFZMkVPUWFQSlB6S0JyNmNVUTN4b3JRckJscWdkeTU5R2FiV1Fn?oc=5",
-        "published": "Fri, 25 Dec 2026",
-        "source": "India Business Trade"
       },
       {
         "title": "A range of outdated technology devices will be banned from import starting in 2027: What do buyers need to know? - Vietn",
@@ -192,19 +170,18 @@
       "US": {
         "trend": "neutral",
         "key_policies": [
-          "tariff",
           "compliance"
         ],
         "impact": "neutral"
       },
-      "Unknown": {
+      "GB": {
         "trend": "neutral",
         "key_policies": [
           "compliance"
         ],
         "impact": "neutral"
       },
-      "GB": {
+      "Unknown": {
         "trend": "neutral",
         "key_policies": [
           "compliance"

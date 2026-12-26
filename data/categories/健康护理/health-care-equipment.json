@@ -35,10 +35,12 @@
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 51,
+      "interest_score": 10,
       "trend_direction": "down",
-      "related_topics": [],
-      "source": "google_suggest_api",
+      "avg_interest": 32.0,
+      "peak_interest": 100,
+      "data_points": 92,
+      "source": "pytrends",
       "fetched_at": "2026-12-26"
     }
   },

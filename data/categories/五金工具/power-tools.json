@@ -35,10 +35,12 @@
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 58,
-      "trend_direction": "up",
-      "related_topics": [],
-      "source": "google_suggest_api",
+      "interest_score": 35,
+      "trend_direction": "down",
+      "avg_interest": 51.9,
+      "peak_interest": 100,
+      "data_points": 92,
+      "source": "pytrends",
       "fetched_at": "2026-12-26"
     }
   },
@@ -57,23 +59,23 @@
   "news_sentiment": {
     "article_count": 5,
     "sentiment": {
-      "overall": "negative",
-      "positive_pct": 0.0,
-      "negative_pct": 60.0,
+      "overall": "neutral",
+      "positive_pct": 40.0,
+      "negative_pct": 20.0,
       "neutral_pct": 40.0,
       "articles_analyzed": 5
     },
     "top_headlines": [
-      "Power groups call on DOE to avoid ‘blanket restrictions’ on foreign grid parts - Utility Dive",
-      "DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System - POWER Magazi",
-      "Housecall Pro co-founder: Your plumber is probably using AI. Our data shows just how much the trades",
-      "DOE Releases NOPR Meant to Cut Risks from Foreign Grid Components - RTO Insider",
-      "U.S. Energy Department proposes rules to restrict risky foreign power-grid equipment - PrimeXBT"
+      "Green Mountain Electric Supply - yespress.io",
+      "US trade gap in goods balloons to nearly $150B as demand for AI equipment booms - New York Post",
+      "Home Depot Valuation Looks Expensive: Opportunity or Warning Sign? - TradingView",
+      "KABU&PEACE drops virtual power plant plan, citing price fall - Tokyo Brief",
+      "Sixth Street leads €75M Series C in energy trading marketplace enmacc - MLQ.ai"
     ],
     "source_urls": [
-      "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNGZWdkQtclpUblhYVExYdmhGTXVmQ0FmTnEtU3RGc3AtbmpsYUJ3OHllbUJoQVdQTDBxVFdmX2pfRnlPcjZVZUt2VGpVNktuandLa25FdHlpQURfLXVxbDZic3dJSGVGZWpPTlA2SXlpbFZjQmZyVk5wWU1YakRYOFpheTdDUXRoZWdqTnpYb013MHJReEhBZjVkRElYTWZGM0hnUDEydVVQcUp0Vy1MX1dn?oc=5",
-      "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSTZYZ2tYNEMwck5KQ203MHdkTFAxbnotNWthN0tFWWllSC1EWE9xX3F4R3FiUTVYY3lBWHhwZGl0R0NXTWZILV9NRDN1R091ZjNOMkhqM2VYT0xoUEdZc1M0Q3hqTTBpeDFjRU52LVlpSTRCNkhWM1BSZ2NndWVqVkxTUFZvOFpoay1MZVhNZUtHQmdLbDk0bXljeVFUbVZjVWdyNzRkdVVBNDRIWF9J?oc=5",
-      "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNW8wbDlIdDk0Q3RIcWhmc29UR3BOaUJaRF94UnppeFpzQzBfMDQzbHNjd1hwSXA1NlZEYWo3dUFUMUVFTmhSYzJkZ2xteXNjTC1rQVZqNm95cTFSTDd6WmlibUI5czI1S1o2NmxybEE2bmV5b3ZGQTZmc1lhaEhZYnFrMng0UmEtWGEtYXBScV9pa1U?oc=5"
+      "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lS08tblNnM2pxQzl4R25fOVh3TFdPRDdTMmtxLURHaW5IeFh1dGs1cFdBbEROT3RKdE5tOFdpNmxrWFNpaWJBdHJiRElOdm0tT1N1OEdmbUNfMXY2el9B?oc=5",
+      "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeHFPUm1xbDNtUUVqX01OcnBHMnozTC15SVc3dmxrNXQ5R0hORXN1QU1PVnBhSlZKaTNRSHFVQjVUaEhSYzVEYVY1RE1XTzNxZDMtU0VTSU9lZWJXbkFPdHk0OEVrNjlnaEpEYTc3MVV6bTJYVG5GdE42LWNvMFVCOTNUUG9UYmp0eUs5NHNiT0ZHTmRnRG5mcnJ4N1ZmZ3o2ZTdZTGtMYUJKVzRvdjgwMjgtZUpMR2E1TWc?oc=5",
+      "https://news.google.com/rss/articles/CBMivAFBVV95cUxORmlfNG42eXpBd0RNd256aWFlUl9HMm5tM0QxUEpXT3BDbjY2UmU1WHRrOE5yQjRYQVd6TlJTOWlLM1BfcGY1Z1VtZVRyTktUWG5YSnZRMm5OQlcxTmIzWUo5QmRETkd2M185UGh6UFg4eE9DYlRsNldnNVRESkhZVHJnc0xSTGY3YnRTQWtXNGw4Y2Fyd2dnWUlOSkFnMWJXTUtiVWVweE9xY0JlNmwwTS1JSEwwTFZUWVlBUA?oc=5"
     ],
     "fetched_at": "2026-12-26"
   },
@@ -97,54 +99,54 @@
         "platform": "YouTube",
         "trending_keywords": [
           {
-            "keyword": "west virginia state police",
-            "volume": "100+",
-            "growth": 27.4
+            "keyword": "newcastle vs man city",
+            "volume": "5000+",
+            "growth": 45.8
           },
           {
-            "keyword": "lawsuit",
-            "volume": "100+",
-            "growth": 118.6
+            "keyword": "trae young",
+            "volume": "500+",
+            "growth": 55.3
           },
           {
-            "keyword": "rob manfred",
+            "keyword": "wasabi fenway bowl",
+            "volume": "1000+",
+            "growth": 53.3
+          },
+          {
+            "keyword": "jevon kearse",
+            "volume": "500+",
+            "growth": 4.8
+          },
+          {
+            "keyword": "chiquita canyon landfill state emergency",
+            "volume": "500+",
+            "growth": 34.8
+          },
+          {
+            "keyword": "anthropic claude biological hypotheses flaws",
             "volume": "2000+",
-            "growth": 125.2
+            "growth": 55.8
           },
           {
-            "keyword": "marilee burt",
-            "volume": "100+",
-            "growth": 55.5
-          },
-          {
-            "keyword": "illinois football",
+            "keyword": "walter payton man of the year",
             "volume": "500+",
-            "growth": 1.4
+            "growth": 90.8
           },
           {
-            "keyword": "pointclickcare outage",
-            "volume": "500+",
-            "growth": 54.1
+            "keyword": "retirement benefits social security",
+            "volume": "2000+",
+            "growth": 115.0
           },
           {
-            "keyword": "philadelphia phillies",
-            "volume": "200+",
-            "growth": 85.1
+            "keyword": "submarine",
+            "volume": "1000+",
+            "growth": 16.0
           },
           {
-            "keyword": "milwaukee brewers",
-            "volume": "200+",
-            "growth": 58.3
-          },
-          {
-            "keyword": "what time does walmart open today",
-            "volume": "200000+",
-            "growth": 37.0
-          },
-          {
-            "keyword": "nfl games yesterday",
-            "volume": "200+",
-            "growth": 80.7
+            "keyword": "jessica biel",
+            "volume": "5000+",
+            "growth": 77.8
           }
         ],
         "business_opportunity": "YouTube平台\"Power Tools\"相关搜索趋势上升，跨境电商卖家可关注该品类的选品和营销布局机会",
@@ -195,17 +197,17 @@
         "trending_keywords": [
           {
             "keyword": "#ToolTok",
-            "volume": "49B views",
+            "volume": "54B views",
             "growth": 24.2
           },
           {
             "keyword": "#DIYProjects",
-            "volume": "50B views",
+            "volume": "10B views",
             "growth": 89.6
           },
           {
             "keyword": "#WorkshopSetup",
-            "volume": "36B views",
+            "volume": "39B views",
             "growth": 27.1
           }
         ],
@@ -289,18 +291,6 @@
         "source": "Reuters"
       },
       {
-        "title": "TRIPS Moratorium Lapse Raises Policy Uncertainty for Southeast Asian Health - Bioengineer.org",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPNlAtbTBPZmtDa1I2ZzFCczI2Y3Bwc3BWRkFScjF2Tmg0QVRuTXQ1RWV2dkJOTUd0cGtHbFd2QmdibDg3Q1ExMi1xT3BPenNwN0ZLRlliNngwWkdFLXh3d2ZlM0VNVGo2NElrTkhldThET1dIeFU0bEJZMUFOZVBtVm91NF9tZFVXaTl5MmZwMFEyNGF4a1pGam1rZk9pRjAtWUE?oc=5\" target=\"_blank\">TRIPS Mo",
-        "country": "Unknown",
-        "policy_type": "compliance",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNlAtbTBPZmtDa1I2ZzFCczI2Y3Bwc3BWRkFScjF2Tmg0QVRuTXQ1RWV2dkJOTUd0cGtHbFd2QmdibDg3Q1ExMi1xT3BPenNwN0ZLRlliNngwWkdFLXh3d2ZlM0VNVGo2NElrTkhldThET1dIeFU0bEJZMUFOZVBtVm91NF9tZFVXaTl5MmZwMFEyNGF4a1pGam1rZk9pRjAtWUE?oc=5",
-        "published": "Thu, 24 Dec 2026",
-        "source": "Bioengineer.org"
-      },
-      {
         "title": "Top 6 Public Policy Issues to Watch in 2027 - Bloomberg Government",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU3VjemxvUFBCMHNQbFdIcm83bXRaNEMtQS1SSDBaQ1dCdWJyTkJnejZGWVFRcndmZ2E4OHRjaVhETUtPSDI5SVN5Q3ZMbmhJdk1QVWVJZ3VvTnRpSUNUcDhtc0JXbS1kdjdyZzFWTGpuS1owZDJscUFvNHI5eURCZFVseUU0U0VfTldV?oc=5\" target=\"_blank\">Top 6 Public Policy Issues to Watch in ",
         "country": "US",
@@ -335,22 +325,34 @@
         "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOOWZ4cjd3NURoT0lUcEpyc2lEOHhTbTQ2dThONDFNUDNvcnJsb3hkMmZxMlZIVjAwQjk1dEpnUUtVbHpLQkdPV0tOV3lhQTI4aGFjTk1qZzFFaC1SMGx5NGk4R1BxaHE0TTBmSGpPTzlOR2QtV2N6NjAteTBBOU1IcHVNRUt2TUcxYjNzamxJMVFYOG1GQWdQVGxuZVhEM2RGZzJzQzBvWXpma1hnNGxpM0FpZlhmRkgtenpYQkFDUWhCQnBQM1Y1bTZGWVRRWlVvUFVVWjA1WUQtODlFY0JRMlJldTlQRmE1elpfc3lHc9IB_AFBVV95cUxQNVVjNlNtUTNMNWN2RTNmOHNKNkRrODlrVWVYa19lMmdlN3hGX2NUaEo3ZWQwX2dwUk9ad0NIYUhFel9HbHBEcXk2VnBLU21PMTFnSTB5UkFjU1B6TTZuWHZkNl9yQ0NUdEJUc1I2eHNvUEtwUDBJSWZDaVRwV05VMGFVQmJQQTd3YW43YUNHSFh3TDktMFJ4VjRicnBVRlNiR3I5MFNjclhQZXYwQlpBbEkzTVFONm5nd1IzbFp5TEZaZXV1RGFpdUNzOGFEWVpORG41aXRWcUVLY2pWVTNjNG5NLVloeTNxZjhCMkxGbGxZN0hTNjBteVpVVXI?oc=5",
         "published": "Tue, 22 Dec 2026",
         "source": "Fortune India"
+      },
+      {
+        "title": "Brief summit agenda + Circular Economy Act + Obstacles to expansion - Table.Briefings",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQSWJac3FRNmEzZWlCaTRSeFV6eHZqazJKNFdnVnZDdTR4cHI1SmVUTDFwbFV4R3NnVnJnMlI1aHRDSVlHZ3RXeWR5M29nRkNUeXFRSHVaOVR0T3B4T0ZDQWVHU3pSUTlhdDI5cFVDT0hsQTVwTy00RjJ5Rldib215X29QVW1rdGF6UXpiTU5uVDNoUC0yZ0Q3T3FwMWZ5cHZ3NHNrRTg0d25XQmV5OFEyLVZVaUxBakMzV0",
+        "country": "Unknown",
+        "policy_type": "compliance",
+        "impact": "neutral",
+        "impact_score": 0.3,
+        "category_relevance": "indirect",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSWJac3FRNmEzZWlCaTRSeFV6eHZqazJKNFdnVnZDdTR4cHI1SmVUTDFwbFV4R3NnVnJnMlI1aHRDSVlHZ3RXeWR5M29nRkNUeXFRSHVaOVR0T3B4T0ZDQWVHU3pSUTlhdDI5cFVDT0hsQTVwTy00RjJ5Rldib215X29QVW1rdGF6UXpiTU5uVDNoUC0yZ0Q3T3FwMWZ5cHZ3NHNrRTg0d25XQmV5OFEyLVZVaUxBakMzV0x3Zg?oc=5",
+        "published": "Sat, 26 Dec 2026",
+        "source": "Table.Briefings"
       }
     ],
     "country_summary": {
       "US": {
         "trend": "tightening",
         "key_policies": [
-          "tariff",
-          "compliance"
+          "compliance",
+          "tariff"
         ],
         "impact": "negative"
       },
       "Unknown": {
         "trend": "neutral",
         "key_policies": [
-          "tariff",
-          "compliance"
+          "compliance",
+          "tariff"
         ],
         "impact": "neutral"
       }

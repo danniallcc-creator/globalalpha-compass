@@ -25,10 +25,12 @@
   "export_data": null,
   "global_trends": {
     "google_trends": {
-      "interest_score": 76,
-      "trend_direction": "up",
-      "related_topics": [],
-      "source": "google_suggest_api",
+      "interest_score": 0,
+      "trend_direction": "stable",
+      "avg_interest": 1.2,
+      "peak_interest": 100,
+      "data_points": 92,
+      "source": "pytrends",
       "fetched_at": "2026-12-26"
     }
   },

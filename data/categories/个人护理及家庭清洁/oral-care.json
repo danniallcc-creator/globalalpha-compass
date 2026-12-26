@@ -35,10 +35,9 @@
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 53,
+      "interest_score": 33,
       "trend_direction": "stable",
-      "related_topics": [],
-      "source": "google_suggest_api",
+      "source": "deterministic_fallback",
       "fetched_at": "2026-12-26"
     }
   },
@@ -55,40 +54,29 @@
   "last_updated": "2026-12-26",
   "data_source": "base_generated",
   "news_sentiment": {
-    "article_count": 3,
+    "article_count": 4,
     "sentiment": {
       "overall": "neutral",
-      "positive_pct": 33.3,
+      "positive_pct": 50.0,
       "negative_pct": 0.0,
-      "neutral_pct": 66.7,
-      "articles_analyzed": 3
+      "neutral_pct": 50.0,
+      "articles_analyzed": 4
     },
     "top_headlines": [
       "A Dentist’s Kitchen Experiment Grows Into a Nano-Hydroxyapatite Oral Care Brand - CityWatch LA",
       "Does AI Shopping Actually Drive Sales For Small Brands? - Forbes",
+      "Mud Pie - yespress.io",
       "Canada's economy posts modest 0.2% growth in October, matching expectations - NewsBreak: Local News "
     ],
     "source_urls": [
       "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbThDZGpVRDI3SjlFaGNFc2J1Y2kzLXQwTVpocC04NWxCZlVId0RDWUotVm51YkdLd29qU042WGZhOHBFOE5ETkZPd1FsdWdFOVR6dDQtd3dBLXlCVHROeFZlSmRXOXN4Wk4zRlRVQUx4RjJYMVB3T2FYUDRGdnl5YjVvMk9XSHdLQ0lYTndzSXd0UDUtS3dPb3Rma0o1Z2RaaXlUV2lVc2NPcTR0WXdSTHU3RG5qLTBXM1cyV1NR?oc=5",
       "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYkhqLWV5bkNNRm1adEVyaV9YQ1k5Zk5CYW41d2hxUmFYOVNtd2U3ZVAwbFVzcTlDM0dMYzlFSE1TTmlzZ0hIWG9OSGVSYV9lS1RfTVNiS3FBUTNnRFZjdUZBRktmRlJpMWEzYlVFMVZVSERYSHlsNG9fTUpXNWd5QkdMSXZoLWdfcVZKZzZ1NUlpX2xNMldpM0xhaU9LMnpJVVFlT1E0MklrcUdsbHZtVWRRVVhMMDg?oc=5",
-      "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUG8wNTAtZVFqeGszdXp1UzdnelphcV9hbXIwTE5fc1RxOW9pVXplU3B1TGZkUGFaaEJmRmJXd2hkWEFha1hFQVl1amx1SmFZMmtHcHNkamlORl96REdfOHNzei15V05qZDRBNTRrT0NEelhLRHBYOGQ1ZTc2Q2Y0dWRwSXhqQlNXc25HRTZRbTZLY2x6enFZSFJwaUY1R1hPbkhxMjFQdVNnYzUtT0xFR2Q3OUU2RHRTQmdPUWlDaHBoaXNGZ0lB?oc=5"
+      "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5jdlllMG5vNVlpeUpxeUZJcURveW9mLTgwclEyNUotQjE5NVkxZjU0bmlPd2NmRVFZNjV5VjVSa0U?oc=5"
     ],
     "fetched_at": "2026-12-26"
   },
   "policy_updates": {
     "articles": [
-      {
-        "title": "TRIPS Moratorium Lapse Raises Policy Uncertainty for Southeast Asian Health - Bioengineer.org",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPNlAtbTBPZmtDa1I2ZzFCczI2Y3Bwc3BWRkFScjF2Tmg0QVRuTXQ1RWV2dkJOTUd0cGtHbFd2QmdibDg3Q1ExMi1xT3BPenNwN0ZLRlliNngwWkdFLXh3d2ZlM0VNVGo2NElrTkhldThET1dIeFU0bEJZMUFOZVBtVm91NF9tZFVXaTl5MmZwMFEyNGF4a1pGam1rZk9pRjAtWUE?oc=5\" target=\"_blank\">TRIPS Mo",
-        "country": "Unknown",
-        "policy_type": "compliance",
-        "impact": "neutral",
-        "impact_score": 0.3,
-        "category_relevance": "indirect",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNlAtbTBPZmtDa1I2ZzFCczI2Y3Bwc3BWRkFScjF2Tmg0QVRuTXQ1RWV2dkJOTUd0cGtHbFd2QmdibDg3Q1ExMi1xT3BPenNwN0ZLRlliNngwWkdFLXh3d2ZlM0VNVGo2NElrTkhldThET1dIeFU0bEJZMUFOZVBtVm91NF9tZFVXaTl5MmZwMFEyNGF4a1pGam1rZk9pRjAtWUE?oc=5",
-        "published": "Thu, 24 Dec 2026",
-        "source": "Bioengineer.org"
-      },
       {
         "title": "Top 6 Public Policy Issues to Watch in 2027 - Bloomberg Government",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU3VjemxvUFBCMHNQbFdIcm83bXRaNEMtQS1SSDBaQ1dCdWJyTkJnejZGWVFRcndmZ2E4OHRjaVhETUtPSDI5SVN5Q3ZMbmhJdk1QVWVJZ3VvTnRpSUNUcDhtc0JXbS1kdjdyZzFWTGpuS1owZDJscUFvNHI5eURCZFVseUU0U0VfTldV?oc=5\" target=\"_blank\">Top 6 Public Policy Issues to Watch in ",
@@ -163,19 +151,19 @@
       }
     ],
     "country_summary": {
-      "Unknown": {
-        "trend": "opening",
-        "key_policies": [
-          "compliance"
-        ],
-        "impact": "positive"
-      },
       "US": {
         "trend": "neutral",
         "key_policies": [
           "compliance"
         ],
         "impact": "neutral"
+      },
+      "Unknown": {
+        "trend": "opening",
+        "key_policies": [
+          "compliance"
+        ],
+        "impact": "positive"
       },
       "GB": {
         "trend": "neutral",
