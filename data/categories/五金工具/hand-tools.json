@@ -35,9 +35,10 @@
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 83,
+      "interest_score": 63,
       "trend_direction": "down",
-      "source": "deterministic_fallback",
+      "related_topics": [],
+      "source": "google_suggest_api",
       "fetched_at": "2026-12-26"
     }
   },
@@ -54,21 +55,24 @@
   "last_updated": "2026-12-26",
   "data_source": "base_generated",
   "news_sentiment": {
-    "article_count": 2,
+    "article_count": 4,
     "sentiment": {
       "overall": "neutral",
       "positive_pct": 50.0,
       "negative_pct": 0.0,
       "neutral_pct": 50.0,
-      "articles_analyzed": 2
+      "articles_analyzed": 4
     },
     "top_headlines": [
       "GreatNeckTools - yespress.io",
-      "World Magnetic Socket Wrench Set - Market Analysis, Forecast, Size, Trends and Insights - IndexBox"
+      "World Magnetic Socket Wrench Set - Market Analysis, Forecast, Size, Trends and Insights - IndexBox",
+      "Hammer Kit Market Growth Through 2035 Supported by DIY Upgrades and Professional Demand - IndexBox",
+      "World Latex Caulk Gun - Market Analysis, Forecast, Size, Trends and Insights - IndexBox"
     ],
     "source_urls": [
       "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1wbFV3V056blhfcmdpYkMyZ2hVX3NHc1lTTzNwZ2RJMUprRVMwcTdKNjltXzVjcmMtRWZfS2kxZjJ4SjJFbWg1SGJB?oc=5",
-      "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaFNrQUN6RXFsODJhUzhzM21oRk9lNzZObGRTSS1RbkZ3SzF6WkdvNUtzai1Rd19Mdy1ublRReUlVTWczNmpIN0d2RlQ3Sk12N2JMdEJvMU94cnhFQjk1VmZXMllXOFUwWDVlVTZHdzEyMEhETThueHNGc2hzc19Yd1c0TWEyU3pSM2NPSzh5cWZpc3dfcTFCVkUzRW1qM2dmYkdVZnBfTVpOTHlnWHFwMTRET2FWZ1pUTkhMMmZtYzgtaEwzNGk3cQ?oc=5"
+      "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaFNrQUN6RXFsODJhUzhzM21oRk9lNzZObGRTSS1RbkZ3SzF6WkdvNUtzai1Rd19Mdy1ublRReUlVTWczNmpIN0d2RlQ3Sk12N2JMdEJvMU94cnhFQjk1VmZXMllXOFUwWDVlVTZHdzEyMEhETThueHNGc2hzc19Yd1c0TWEyU3pSM2NPSzh5cWZpc3dfcTFCVkUzRW1qM2dmYkdVZnBfTVpOTHlnWHFwMTRET2FWZ1pUTkhMMmZtYzgtaEwzNGk3cQ?oc=5",
+      "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQy1WLWlid0lRVFJsMXBMQ2M0TWRqVUY1YndNWUdOQnRTR01VQWFnUUhPRkRvZVpXYy1GVFBhaEc2aGtSVFFWb0VaRFUwVkZUUmZRekQxd1VpS1Y4cnZ6Yzl3bVRJOVdUd3otTWtDenBLLW03VkJSckFZcE50RTRMdHpNaWJ5b1k1MFhiQzBOVEtwZV9haG9fNm5HUHlUU1ZDbTc5M0lkSUI0RXl4QV81WXVqOG5UdDkt?oc=5"
     ],
     "fetched_at": "2026-12-26"
   },
@@ -92,54 +96,54 @@
         "platform": "YouTube",
         "trending_keywords": [
           {
-            "keyword": "warriors game",
+            "keyword": "west virginia state police",
+            "volume": "100+",
+            "growth": 27.4
+          },
+          {
+            "keyword": "lawsuit",
+            "volume": "100+",
+            "growth": 118.6
+          },
+          {
+            "keyword": "rob manfred",
             "volume": "2000+",
-            "growth": 12.1
+            "growth": 125.2
           },
           {
-            "keyword": "if the rams lose today are they out of the playoffs",
+            "keyword": "marilee burt",
+            "volume": "100+",
+            "growth": 55.5
+          },
+          {
+            "keyword": "illinois football",
             "volume": "500+",
-            "growth": 14.5
+            "growth": 1.4
           },
           {
-            "keyword": "david fincher",
+            "keyword": "pointclickcare outage",
             "volume": "500+",
-            "growth": 13.1
+            "growth": 54.1
           },
           {
-            "keyword": "tutu atwell",
+            "keyword": "philadelphia phillies",
             "volume": "200+",
-            "growth": 33.2
+            "growth": 85.1
           },
           {
-            "keyword": "ashton kutcher",
+            "keyword": "milwaukee brewers",
             "volume": "200+",
-            "growth": 49.6
+            "growth": 58.3
           },
           {
-            "keyword": "ty simpson",
+            "keyword": "what time does walmart open today",
+            "volume": "200000+",
+            "growth": 37.0
+          },
+          {
+            "keyword": "nfl games yesterday",
             "volume": "200+",
-            "growth": 95.8
-          },
-          {
-            "keyword": "devon witherspoon",
-            "volume": "2000+",
-            "growth": 62.5
-          },
-          {
-            "keyword": "karen gillan",
-            "volume": "500+",
-            "growth": -11.0
-          },
-          {
-            "keyword": "cuba invasion",
-            "volume": "200+",
-            "growth": 82.6
-          },
-          {
-            "keyword": "draymond green",
-            "volume": "500+",
-            "growth": 64.3
+            "growth": 80.7
           }
         ],
         "business_opportunity": "YouTube平台\"Hand Tools\"相关搜索趋势上升，跨境电商卖家可关注该品类的选品和营销布局机会",
@@ -190,17 +194,17 @@
         "trending_keywords": [
           {
             "keyword": "#ToolTok",
-            "volume": "36B views",
+            "volume": "44B views",
             "growth": 24.2
           },
           {
             "keyword": "#DIYProjects",
-            "volume": "23B views",
+            "volume": "33B views",
             "growth": 89.6
           },
           {
             "keyword": "#WorkshopSetup",
-            "volume": "15B views",
+            "volume": "21B views",
             "growth": 27.1
           }
         ],
