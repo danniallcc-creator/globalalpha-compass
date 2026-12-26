@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "公交汽车零部件及配件：海外社媒「auto parts analyst」增速 242%，搜索端「auto parts wholesale supplier」热度上行，US Amazon BSR Top-12，The Economic Times关注「India-US trade deal could boost auto...」。",
+    "trend_summary": "公交汽车零部件及配件：海外社媒「auto parts industry news」增速 205%，搜索端「auto parts market 2026」热度上行，US Amazon BSR Top-12，The Economic Times关注「India-US trade deal could boost auto...」。",
     "product_profile": {
       "外观": "流线型低风阻 / 贯穿式尾灯 / 极简内饰",
       "成分": "三元锂/磷酸铁锂电池 / 高强度钢铝混合车身",
@@ -48,45 +48,45 @@
     },
     "reasons": [
       "欧盟 CE 标志强制准入 → 公交汽车零部件及配件 出口需通过合规认证",
-      "海外社媒「auto parts analyst」增速 242% 领跑 → 公交汽车零部件及配件社媒种草热度爆发"
+      "海外社媒「auto parts industry news」增速 205% 领跑 → 公交汽车零部件及配件社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
         "platform": "x",
-        "kw": "auto parts analyst",
-        "growth": 241.5,
-        "vol": "789K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "tiktok",
-        "kw": "auto parts trending now",
-        "growth": 227.0,
-        "vol": "723K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "x",
         "kw": "auto parts industry news",
-        "growth": 221.0,
-        "vol": "720K",
+        "growth": 205.0,
+        "vol": "557K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "youtube",
+        "kw": "auto parts unboxing",
+        "growth": 199.0,
+        "vol": "155K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "youtube",
+        "kw": "auto parts factory tour",
+        "growth": 199.0,
+        "vol": "669K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
-        "kw": "auto parts wholesale supplier",
-        "growth": 111.5,
+        "kw": "auto parts market 2026",
+        "growth": 170.5,
         "hits": 0
       },
       {
         "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "auto parts b2b export",
-        "growth": 107.0,
+        "source": "Linkedin",
+        "kw": "auto parts supply chain resilience",
+        "growth": 81,
         "hits": 0
       },
       {
@@ -98,9 +98,9 @@
       },
       {
         "dim": "媒体",
-        "title": "US, India sign interim deal to expand trade in agriculture, automotive parts - S&P Global",
-        "source": "S&P Global",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQaE4tdmhQVDFfQVo3amhXMk9PZ2JpaXNtMmdXdTlWLVJyaDgtbXBnS00ydDlpejJ5aHlUSmpiX0pPOTJVWGNSOUhyVzZXQm1GZ2FRRDNCR09vUUpGQ0NsYlJEcTlUSWFiRzBDNllGRk95RjlweVJQYVA1M0xtRlB4aXpqMURNZ0N3TUdPVkQtUkxfcXNhaDlTV0M2OEFnTVI3Nmw5M2x0cUNKRE9DTU4zbng5WmY0SXE3OTJodHliRTlSZWVpU2lVUzVLWThRcFY3bGRHYk1kQU4xMmk1VEk3Nm1Yb0ZBOGVqTGc?oc=5",
+        "title": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground - FreightWaves",
+        "source": "FreightWaves",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc0QtaDV6THNMbGV2WnBrRG92VHNnT2JieGxkT3paeWFaTER4STBtc2FtSUxGTlZaWVRiX29kMFp1SzlTQUVMZWRUR1h3ZFRucUQ2T2Z5a1pRc0I2dkxWWl9nWmo4bUEtamhpc0xVUTFCZlVrWjNNdlU4ZHo1SDZkUFhBQW9uM2dqYlpTcGpZcUVRRmUxS1RCMDR6VzZRcnRlbDVHTHVtaWtIRFpiRmN2SnNXRWdmZndQNFBCa19USF9VQQ?oc=5",
         "hits": 0
       },
       {
@@ -123,7 +123,7 @@
       }
     ],
     "domain": "vehicles_ev",
-    "generated_at": "2026-12-25",
+    "generated_at": "2026-12-26",
     "l1_ref": "汽车零配件"
   }
 }

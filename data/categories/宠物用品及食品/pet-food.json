@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "宠物食品：海外社媒「pet food trending now」增速 199%，搜索端「pet food b2b export」热度上行，SA Amazon BSR Top-34，PetfoodIndustry关注「China’s pet food import slump fuels...」。",
+    "trend_summary": "宠物食品：海外社媒「pet food unboxing」增速 245%，搜索端「pet food b2b export」热度上行，JP Amazon BSR Top-25，PetfoodIndustry关注「China’s pet food import slump fuels...」。",
     "product_profile": {
       "外观": "可爱萌系 / 人宠同款 / 模块化",
       "成分": "食品级不锈钢 / 天然橡胶 / 有机配方粮",
@@ -49,45 +49,45 @@
     "reasons": [
       "欧盟 CE 标志强制准入 → 宠物食品 出口需通过合规认证",
       "美国 FDA 注册要求 → 宠物食品 进入北美市场必备门槛",
-      "海外社媒「pet food trending now」增速 199% 领跑 → 宠物食品社媒种草热度爆发"
+      "海外社媒「pet food unboxing」增速 245% 领跑 → 宠物食品社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "tiktok",
-        "kw": "pet food trending now",
-        "growth": 199.0,
-        "vol": "391K",
+        "platform": "youtube",
+        "kw": "pet food unboxing",
+        "growth": 245.0,
+        "vol": "718K",
         "hits": 2
       },
       {
         "dim": "海外社媒",
         "platform": "x",
-        "kw": "pet food market alert",
-        "growth": 176.0,
-        "vol": "48K",
+        "kw": "pet food industry news",
+        "growth": 245.0,
+        "vol": "562K",
         "hits": 2
       },
       {
         "dim": "海外社媒",
         "platform": "instagram",
         "kw": "pet food must have",
-        "growth": 161.0,
-        "vol": "150K",
+        "growth": 235.0,
+        "vol": "674K",
         "hits": 2
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "pet food b2b export",
-        "growth": 46.0,
+        "growth": 56.0,
         "hits": 2
       },
       {
         "dim": "搜索",
-        "source": "Linkedin",
-        "kw": "pet products market trend 2026",
-        "growth": 79,
+        "source": "Google Trends",
+        "kw": "pet wholesale supplier",
+        "growth": 198.5,
         "hits": 0
       },
       {
@@ -99,32 +99,32 @@
       },
       {
         "dim": "媒体",
-        "title": "Japan’s demand for human-grade pet food could boost Thai exports - Nation Thailand",
-        "source": "Nation Thailand",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rNjh5c1gxN1I0OXdrLVFzTHhhUnZfODQ4d3BBZ1QwV3B0RUJMOXlmQ1YzaXM4NjBIVVNGNzNqNnpJblc5QTF4VlZSR2lZVzh3N0lMQUd3Ri02UkFTbG1xYXU2WjMzQVU?oc=5",
-        "hits": 2
+        "title": "Weekly protein report: US-Vietnam trade agreement may expand poultry export opportunities - The Poultry Site",
+        "source": "The Poultry Site",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdnM2OTlFUEtBcm9EbTZPQ2FmSk1YMHJQQzB6di1vVmxjZ0VydlhmWDhwcEYtQkJWdXlOU2loNjVrT1ZJTHRQcE1jNExUcTN1R25aUkVobHZFUzhHejlyeDY5X3hQOGdaLW9FTjBiMlZoVVA2LUh1VnFESEhYa2hqTXNlaW9ydktYd1VVMTB2RGtZcjk5eTVRT29tMUs2dnZIV1ZNcEhtbUswQ29SY0RRdWc4em53Y21ITUdERjhRSFV1N3VaVTBvTWh5OVU5dnNy?oc=5",
+        "hits": 0
       },
       {
         "dim": "Amazon",
-        "market": "SA",
-        "rank": 34,
-        "title": "Top pet - Compact Edition",
-        "price": "$93.8",
-        "rating": 4.6,
+        "market": "JP",
+        "rank": 25,
+        "title": "Top pet - Eco Edition",
+        "price": "$216.4",
+        "rating": 4.1,
         "hits": 0
       },
       {
         "dim": "Amazon",
         "market": "US",
-        "rank": 27,
+        "rank": 10,
         "title": "Top pet - Premium Edition",
-        "price": "$130.0",
-        "rating": 4.9,
+        "price": "$215.0",
+        "rating": 4.3,
         "hits": 0
       }
     ],
     "domain": "pet_products",
-    "generated_at": "2026-12-25",
+    "generated_at": "2026-12-26",
     "l1_ref": "宠物用品及食品"
   }
 }
