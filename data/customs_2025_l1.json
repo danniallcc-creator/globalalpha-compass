@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated_at": "2026-12-26T23:46:10",
-    "date": "2026-12-26",
+    "updated_at": "2026-12-27T03:58:33",
+    "date": "2026-12-27",
     "l1_count": 47,
     "building_materials_excluded": true,
     "excluded_l1s": [
@@ -20,7 +20,7 @@
         "china_export": {
           "total_usd": 251350915116.0,
           "total_kg": 0,
-          "yoy_growth": 0.0,
+          "yoy_growth": 7.9,
           "data_quality": "complete",
           "l2_breakdown": [
             {
@@ -139,14 +139,14 @@
             "share": 0.0
           },
           "GB": {
-            "value_usd": 7173998217.41,
-            "yoy": 0,
-            "share": 61.4
-          },
-          "JP": {
             "value_usd": 0,
             "yoy": 0,
             "share": 0.0
+          },
+          "JP": {
+            "value_usd": 28616160374.7,
+            "yoy": 0,
+            "share": 65.5
           },
           "AU": {
             "value_usd": 0,
@@ -154,9 +154,9 @@
             "share": 0.0
           },
           "KR": {
-            "value_usd": 0,
+            "value_usd": 13086675378.0,
             "yoy": 0,
-            "share": 0.0
+            "share": 29.9
           },
           "IN": {
             "value_usd": 0,
@@ -169,9 +169,9 @@
             "share": 0.0
           },
           "MX": {
-            "value_usd": 2499694110.0,
+            "value_usd": 0,
             "yoy": 0,
-            "share": 21.4
+            "share": 0.0
           },
           "AE": {
             "value_usd": 0,
@@ -186,7 +186,7 @@
           "SA": {
             "value_usd": 2011870111.56,
             "yoy": 0,
-            "share": 17.2
+            "share": 4.6
           },
           "FR": {
             "value_usd": 0,
@@ -239,19 +239,6 @@
             "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Ta3FOME1ueXIwNHFQSUZWZGlMUjZiZG5FXzhXc1pKMGpHWXMyYS14ZVJSM2dkblRYRVRYWGM3Q2ROUnRtRWZyM0hBRkFBQk9vTXFjTVA0SElDT01qNndQRXIyRHk?oc=5",
             "published": "Tue, 22 Dec 2026",
             "source": "Tridge",
-            "l2_source": "卫生用品"
-          },
-          {
-            "title": "India-EU FTA to boost India's export competitiveness, says FICCI - Fibre2Fashion",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdVIzZ0MtdW5OOVhoeFpfOFk0TTlUZ2lyMXMyYkhjU1hHX1gtQXdKc1ZfajB4NVVzNFh5RHRJV2RZdlJxR2JTQ1pKY09ZS3RXLUlKbHNzOWlhNjdRSV8wUENsSmdVS0J6RVBIQTNyUTc3S3VIU2NjX3IzSXp3dDduZWoweTcyd2UzR0ZfNFlxY0ZfYS1tSGZxRUhGenNicmNJeUFIb3pUS1gwVFh0MUhvbjlUOGIwc1BuQU",
-            "country": "US",
-            "policy_type": "compliance",
-            "impact": "positive",
-            "impact_score": 0.2,
-            "category_relevance": "indirect",
-            "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdVIzZ0MtdW5OOVhoeFpfOFk0TTlUZ2lyMXMyYkhjU1hHX1gtQXdKc1ZfajB4NVVzNFh5RHRJV2RZdlJxR2JTQ1pKY09ZS3RXLUlKbHNzOWlhNjdRSV8wUENsSmdVS0J6RVBIQTNyUTc3S3VIU2NjX3IzSXp3dDduZWoweTcyd2UzR0ZfNFlxY0ZfYS1tSGZxRUhGenNicmNJeUFIb3pUS1gwVFh0MUhvbjlUOGIwc1BuQUlJN3hSVjFLWjNVOTFOZ2l3OUZnMU1OMGpJamFCYTJJNFhST25tM1lzbw?oc=5",
-            "published": "Thu, 24 Dec 2026",
-            "source": "Fibre2Fashion",
             "l2_source": "卫生用品"
           },
           {
@@ -493,8 +480,8 @@
           "Unknown": {
             "trend": "neutral",
             "key_policies": [
-              "tariff",
-              "compliance"
+              "compliance",
+              "tariff"
             ],
             "impact": "positive",
             "affected_l2s": [
@@ -502,19 +489,6 @@
               "口腔护理",
               "女性护理",
               "衣物清洁护理",
-              "身体护理"
-            ]
-          },
-          "US": {
-            "trend": "opening",
-            "key_policies": [
-              "compliance"
-            ],
-            "impact": "positive",
-            "affected_l2s": [
-              "卫生用品",
-              "口腔护理",
-              "沐浴用品",
               "身体护理"
             ]
           },
@@ -526,6 +500,18 @@
             "impact": "neutral",
             "affected_l2s": [
               "厨卫清洁护理"
+            ]
+          },
+          "US": {
+            "trend": "neutral",
+            "key_policies": [
+              "compliance"
+            ],
+            "impact": "neutral",
+            "affected_l2s": [
+              "口腔护理",
+              "沐浴用品",
+              "身体护理"
             ]
           },
           "GB": {
@@ -560,133 +546,133 @@
       "l3_count": 167,
       "customs_2025": {
         "china_export": {
-          "total_usd": 2182910624532.0,
+          "total_usd": 428567349806.0,
           "total_kg": 0,
           "yoy_growth": 0.0,
           "data_quality": "complete",
           "l2_breakdown": [
             {
-              "name_cn": "泵及配件",
-              "name_en": "Pumps & Parts",
-              "total_usd": 877171637363.0,
-              "share_pct": 40.2
-            },
-            {
-              "name_cn": "阀门",
-              "name_en": "Valves",
-              "total_usd": 877171637363.0,
-              "share_pct": 40.2
-            },
-            {
               "name_cn": "紧固件",
               "name_en": "Fasteners",
               "total_usd": 116639871787.0,
-              "share_pct": 5.3
+              "share_pct": 27.2
             },
             {
               "name_cn": "五金",
               "name_en": "Hardware",
               "total_usd": 27234282674.0,
-              "share_pct": 1.2
+              "share_pct": 6.4
             },
             {
               "name_cn": "动力工具",
               "name_en": "Power Tools",
               "total_usd": 27234282674.0,
-              "share_pct": 1.2
+              "share_pct": 6.4
             },
             {
               "name_cn": "园林工具",
               "name_en": "Garden Tools",
               "total_usd": 27234282674.0,
-              "share_pct": 1.2
+              "share_pct": 6.4
             },
             {
               "name_cn": "工具收纳盒",
               "name_en": "Tool Storage",
               "total_usd": 27234282674.0,
-              "share_pct": 1.2
+              "share_pct": 6.4
             },
             {
               "name_cn": "手动工具",
               "name_en": "Hand Tools",
               "total_usd": 27234282674.0,
-              "share_pct": 1.2
+              "share_pct": 6.4
             },
             {
               "name_cn": "机械加工",
               "name_en": "Machining",
               "total_usd": 27234282674.0,
-              "share_pct": 1.2
+              "share_pct": 6.4
             },
             {
               "name_cn": "气动工具",
               "name_en": "Pneumatic Tools",
               "total_usd": 27234282674.0,
-              "share_pct": 1.2
+              "share_pct": 6.4
             },
             {
               "name_cn": "液压工具",
               "name_en": "Hydraulic Tools",
               "total_usd": 27234282674.0,
-              "share_pct": 1.2
+              "share_pct": 6.4
             },
             {
               "name_cn": "焊接配套用品",
               "name_en": "Welding & Soldering Supplies",
               "total_usd": 27234282674.0,
-              "share_pct": 1.2
+              "share_pct": 6.4
             },
             {
               "name_cn": "电动工具配件",
               "name_en": "Power Tool Accessories",
               "total_usd": 27234282674.0,
-              "share_pct": 1.2
+              "share_pct": 6.4
             },
             {
               "name_cn": "钻头",
               "name_en": "Drill Bits",
               "total_usd": 27234282674.0,
-              "share_pct": 1.2
+              "share_pct": 6.4
             },
             {
               "name_cn": "研磨材料",
               "name_en": "Abrasives",
               "total_usd": 12350368605.0,
-              "share_pct": 0.6
+              "share_pct": 2.9
+            },
+            {
+              "name_cn": "泵及配件",
+              "name_en": "Pumps & Parts",
+              "total_usd": 0.0,
+              "share_pct": 0.0
+            },
+            {
+              "name_cn": "阀门",
+              "name_en": "Valves",
+              "total_usd": 0.0,
+              "share_pct": 0.0
             }
           ]
         },
         "imports_from_china": {
           "US": {
-            "value_usd": 0,
+            "value_usd": 139847640756.0,
             "yoy": 0,
-            "share": 0.0
+            "share": 44.7
           },
           "DE": {
             "value_usd": 26365300467.66,
             "yoy": 0,
-            "share": 13.4
+            "share": 8.4
           },
           "GB": {
-            "value_usd": 0,
+            "value_usd": 45472594125.15,
             "yoy": 0,
-            "share": 0.0
+            "share": 14.5
           },
           "JP": {
-            "value_usd": 134565395277.09,
+            "value_usd": 6590775061.57,
             "yoy": 0,
-            "share": 68.6
+            "share": 2.1
           },
           "AU": {
             "value_usd": 5381435241.53,
             "yoy": 0,
-            "share": 2.7
+            "share": 1.7
           },
           "KR": {
             "value_usd": 921755441.0,
             "yoy": 0,
-            "share": 0.5
+            "share": 0.3
           },
           "IN": {
             "value_usd": 0,
@@ -699,9 +685,9 @@
             "share": 0.0
           },
           "MX": {
-            "value_usd": 185222984.0,
+            "value_usd": 56418605308.0,
             "yoy": 0,
-            "share": 0.1
+            "share": 18.0
           },
           "AE": {
             "value_usd": 0,
@@ -709,9 +695,9 @@
             "share": 0.0
           },
           "CA": {
-            "value_usd": 0,
+            "value_usd": 2878777039.9,
             "yoy": 0,
-            "share": 0.0
+            "share": 0.9
           },
           "SA": {
             "value_usd": 0,
@@ -726,7 +712,7 @@
           "BR": {
             "value_usd": 28730643869.0,
             "yoy": 0,
-            "share": 14.6
+            "share": 9.2
           },
           "ID": {
             "value_usd": 0,
@@ -745,32 +731,6 @@
       },
       "policy_updates": {
         "articles": [
-          {
-            "title": "Commerce Launches Section 232 Investigation Into Battery Imports - Skadden, Arps, Slate, Meagher & Flom",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOSEVJTEdMVzB5VWVNMklrR3BJcWtSTlNlNGtXZmJPZmVBU2JsaUF2RFRPdVlDeUdpTTZDc2k5OFBYSFZVUnYxaXV2YTI4azdGZnNYXzVrdFByNzZvcTFrcGJ4NjFsN0RySkdMUjNYNnVvZ0dReERIazhsR3QxWVNhVFlqZEh5VFBLVnJKc3RjYXlnRU9WcnZoRG9NRGtudw?oc=5\" target=\"_blank\">Commerce Laun",
-            "country": "EU",
-            "policy_type": "compliance",
-            "impact": "neutral",
-            "impact_score": 0.3,
-            "category_relevance": "indirect",
-            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSEVJTEdMVzB5VWVNMklrR3BJcWtSTlNlNGtXZmJPZmVBU2JsaUF2RFRPdVlDeUdpTTZDc2k5OFBYSFZVUnYxaXV2YTI4azdGZnNYXzVrdFByNzZvcTFrcGJ4NjFsN0RySkdMUjNYNnVvZ0dReERIazhsR3QxWVNhVFlqZEh5VFBLVnJKc3RjYXlnRU9WcnZoRG9NRGtudw?oc=5",
-            "published": "Fri, 25 Dec 2026",
-            "source": "Skadden, Arps, Slate, Meagher & Flom",
-            "l2_source": "动力工具"
-          },
-          {
-            "title": "Managing sanctions risk: A guide for global trade teams - Thomson Reuters tax",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPLXQwTVZCSG5vTTFUTTh5Y1lZaDlaUlZXY2h4M0ZYYWJCLTlIbk1RdDNRdXhjNkJRbmtUOUNwN1ZNVmIxVk15Zy1mUjJkOHdIZXFkQU9pby1UYUdFRlRSajZJUTlBSXV1YzcxSWZiVFM5U1p5TU5hSjVsNDZqSmR3OEp4d0FKOHBLQW9fUVUwSl9OSkxVSkcw?oc=5\" target=\"_blank\">Managing sanctions risk",
-            "country": "EU",
-            "policy_type": "sanction",
-            "impact": "negative",
-            "impact_score": 0.2,
-            "category_relevance": "indirect",
-            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLXQwTVZCSG5vTTFUTTh5Y1lZaDlaUlZXY2h4M0ZYYWJCLTlIbk1RdDNRdXhjNkJRbmtUOUNwN1ZNVmIxVk15Zy1mUjJkOHdIZXFkQU9pby1UYUdFRlRSajZJUTlBSXV1YzcxSWZiVFM5U1p5TU5hSjVsNDZqSmR3OEp4d0FKOHBLQW9fUVUwSl9OSkxVSkcw?oc=5",
-            "published": "Wed, 23 Dec 2026",
-            "source": "Thomson Reuters tax",
-            "l2_source": "动力工具"
-          },
           {
             "title": "US-China Relations in the Trump 2.0 Era: A Timeline - China Briefing",
             "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQVl9rOHkwQl9VYldidlJVajgtZzY4VE5TQmt6eEQ2czIxaTk5N3Ywd3diVXdCT3dKVmhUNmxMRjJ0UnJKdGE2TUtuNklrdWx4UTVGZG5kY1pvWnNEWUhkdmZ5WkV3R0plREV6aTlGc1JEUHVQeG02VzRsVE82OERteXhsMGNfTEVPMllnN0p3?oc=5\" target=\"_blank\">US-China Relations in the Trump 2.0",
@@ -811,19 +771,6 @@
             "l2_source": "动力工具"
           },
           {
-            "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5\" target=\"_blank\">T",
-            "country": "US",
-            "policy_type": "compliance",
-            "impact": "neutral",
-            "impact_score": 0.3,
-            "category_relevance": "indirect",
-            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
-            "published": "Thu, 24 Dec 2026",
-            "source": "Reuters",
-            "l2_source": "动力工具"
-          },
-          {
             "title": "Trump announces 100% tariff on US anthracite coal imports on national security grounds - Mining.com",
             "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNM2VQX2FyeDVld1JTZHhZS0ZuWTVVcURPLW9Ddl9CX1oxTFNJa19ja3VMZnlOOFY1OXI3aWVCNThQb0I3OGlwSGp0TjE5ZEpOQ0dHVXRFQThkSDV0cDZDNC1GYzVXZVlpcnJwRHVWMXlzcmdUcmJGWXZjaUloNnhSYmNBckFXRmlnSmtTSW1qOG5wLW1JZGd1ZWIyYW9FSVk0WTM1azNfSWxQRGtNeWl6eExHaw?oc=5\" t",
             "country": "US",
@@ -850,29 +797,68 @@
             "l2_source": "动力工具"
           },
           {
-            "title": "AI Tools Power Surge in Fake eCommerce Sites - PYMNTS.com",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQa19NZVp0RExjWHZDeG9FWG1ySDYyeldKLTMzdkFRelVNN190S0w0dUFyUi1qYjRtNUpzME9EeklOcnp4R1o2bFV5RGJ0NEpyVzgtQ3VXaElQQk9yRzdHUGF6aTJWVlVESXNKR0JaQTBUSGdsOG1ONnU3b2xheWd4ck9DOFpqbTRieWZPWEhQY3FuZlE?oc=5\" target=\"_blank\">AI Tools Power Surge in Fake",
+            "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5\" target=\"_blank\">T",
             "country": "US",
             "policy_type": "compliance",
             "impact": "neutral",
             "impact_score": 0.3,
-            "category_relevance": "direct",
-            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa19NZVp0RExjWHZDeG9FWG1ySDYyeldKLTMzdkFRelVNN190S0w0dUFyUi1qYjRtNUpzME9EeklOcnp4R1o2bFV5RGJ0NEpyVzgtQ3VXaElQQk9yRzdHUGF6aTJWVlVESXNKR0JaQTBUSGdsOG1ONnU3b2xheWd4ck9DOFpqbTRieWZPWEhQY3FuZlE?oc=5",
-            "published": "Thu, 24 Dec 2026",
-            "source": "PYMNTS.com",
+            "category_relevance": "indirect",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+            "published": "Fri, 25 Dec 2026",
+            "source": "Reuters",
             "l2_source": "动力工具"
           },
           {
-            "title": "Egypt - Trade, Nile, Deserts - Britannica",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MbERUVHZ1Vk5mNFNlQnpscXo1OV8teHZycUNqOGtrOVdzOEJvYjFQWTg0N1BmYnh5MkRIcFJCcm8tUldLckhTRlhHbWZQTnRQcVk3VDEtTQ?oc=5\" target=\"_blank\">Egypt - Trade, Nile, Deserts</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Britannica</font>",
+            "title": "Top 6 Public Policy Issues to Watch in 2027 - Bloomberg Government",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU3VjemxvUFBCMHNQbFdIcm83bXRaNEMtQS1SSDBaQ1dCdWJyTkJnejZGWVFRcndmZ2E4OHRjaVhETUtPSDI5SVN5Q3ZMbmhJdk1QVWVJZ3VvTnRpSUNUcDhtc0JXbS1kdjdyZzFWTGpuS1owZDJscUFvNHI5eURCZFVseUU0U0VfTldV?oc=5\" target=\"_blank\">Top 6 Public Policy Issues to Watch in ",
+            "country": "US",
+            "policy_type": "compliance",
+            "impact": "neutral",
+            "impact_score": 0.3,
+            "category_relevance": "indirect",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU3VjemxvUFBCMHNQbFdIcm83bXRaNEMtQS1SSDBaQ1dCdWJyTkJnejZGWVFRcndmZ2E4OHRjaVhETUtPSDI5SVN5Q3ZMbmhJdk1QVWVJZ3VvTnRpSUNUcDhtc0JXbS1kdjdyZzFWTGpuS1owZDJscUFvNHI5eURCZFVseUU0U0VfTldV?oc=5",
+            "published": "Mon, 21 Dec 2026",
+            "source": "Bloomberg Government",
+            "l2_source": "动力工具"
+          },
+          {
+            "title": "India must turn trade deals into fresh manufacturing investments - The Economic Times",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxQR0c2Zjg1VktOSVFMNnRramJ6UDNwaWIzV2VvRjNmZUlVcS0tall6SWlnT1dZQXktMThwUmc5UlNOQW1WejJNenp1eUloNTVjRmhzNUQtelo0d21BdTZlLVRxVC1XbEI5V2FISjd3RlRKTG95MXJURXlpUUpkSm55eDFOWi1FRFhibUpmdC1aTS1oaW1pcjZuc1pEOXFEOHB1Y1Y4ZUdnYm5mUFRnREJfT2NWTXI0cDM3Wl",
+            "country": "US",
+            "policy_type": "compliance",
+            "impact": "neutral",
+            "impact_score": 0.3,
+            "category_relevance": "indirect",
+            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQR0c2Zjg1VktOSVFMNnRramJ6UDNwaWIzV2VvRjNmZUlVcS0tall6SWlnT1dZQXktMThwUmc5UlNOQW1WejJNenp1eUloNTVjRmhzNUQtelo0d21BdTZlLVRxVC1XbEI5V2FISjd3RlRKTG95MXJURXlpUUpkSm55eDFOWi1FRFhibUpmdC1aTS1oaW1pcjZuc1pEOXFEOHB1Y1Y4ZUdnYm5mUFRnREJfT2NWTXI0cDM3WlVZSFI3Y1AwRzVFdlJSVlNfVTZheEgzUDRkemtfRdIB3AFBVV95cUxOZE1RQjdQV21sUkk3Q2N3cnhVc2U4bnpCQjZGTWNDTmRqckxVOC1sb0Q0MV9RdFBQY1N6M2JXY3REdW4yMTZGdVF5RG93clhGcXZHclp4ZlVvQm5EYW5CaUlFYjBDZjktM0tzdlc5bVdGS3VHRlkzU09yUlQ3VmRRMGJXX0w3T2FDYlJldllBaUlSUDBQTldPbUVWMElDNHBaQzJWNWZ0QjUyRklYeVpTakt6T3FWZ0syQmVwOGdBb19hOUZJWjdZNHpOdXB2RGduYW1OYWJFM0VMNVJT?oc=5",
+            "published": "Mon, 21 Dec 2026",
+            "source": "The Economic Times",
+            "l2_source": "动力工具"
+          },
+          {
+            "title": "AI deployment can increase global trade, regulation may act as new-generation service trade barrier: Exim Bank - Fortune",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7wFBVV95cUxOOWZ4cjd3NURoT0lUcEpyc2lEOHhTbTQ2dThONDFNUDNvcnJsb3hkMmZxMlZIVjAwQjk1dEpnUUtVbHpLQkdPV0tOV3lhQTI4aGFjTk1qZzFFaC1SMGx5NGk4R1BxaHE0TTBmSGpPTzlOR2QtV2N6NjAteTBBOU1IcHVNRUt2TUcxYjNzamxJMVFYOG1GQWdQVGxuZVhEM2RGZzJzQzBvWXpma1hnNGxpM0FpZlhmRkgten",
             "country": "Unknown",
             "policy_type": "compliance",
             "impact": "neutral",
             "impact_score": 0.3,
             "category_relevance": "indirect",
-            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MbERUVHZ1Vk5mNFNlQnpscXo1OV8teHZycUNqOGtrOVdzOEJvYjFQWTg0N1BmYnh5MkRIcFJCcm8tUldLckhTRlhHbWZQTnRQcVk3VDEtTQ?oc=5",
-            "published": "Mon, 21 Dec 2026",
-            "source": "Britannica",
+            "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOOWZ4cjd3NURoT0lUcEpyc2lEOHhTbTQ2dThONDFNUDNvcnJsb3hkMmZxMlZIVjAwQjk1dEpnUUtVbHpLQkdPV0tOV3lhQTI4aGFjTk1qZzFFaC1SMGx5NGk4R1BxaHE0TTBmSGpPTzlOR2QtV2N6NjAteTBBOU1IcHVNRUt2TUcxYjNzamxJMVFYOG1GQWdQVGxuZVhEM2RGZzJzQzBvWXpma1hnNGxpM0FpZlhmRkgtenpYQkFDUWhCQnBQM1Y1bTZGWVRRWlVvUFVVWjA1WUQtODlFY0JRMlJldTlQRmE1elpfc3lHc9IB_AFBVV95cUxQNVVjNlNtUTNMNWN2RTNmOHNKNkRrODlrVWVYa19lMmdlN3hGX2NUaEo3ZWQwX2dwUk9ad0NIYUhFel9HbHBEcXk2VnBLU21PMTFnSTB5UkFjU1B6TTZuWHZkNl9yQ0NUdEJUc1I2eHNvUEtwUDBJSWZDaVRwV05VMGFVQmJQQTd3YW43YUNHSFh3TDktMFJ4VjRicnBVRlNiR3I5MFNjclhQZXYwQlpBbEkzTVFONm5nd1IzbFp5TEZaZXV1RGFpdUNzOGFEWVpORG41aXRWcUVLY2pWVTNjNG5NLVloeTNxZjhCMkxGbGxZN0hTNjBteVpVVXI?oc=5",
+            "published": "Tue, 22 Dec 2026",
+            "source": "Fortune India",
+            "l2_source": "动力工具"
+          },
+          {
+            "title": "US launches commercial ethanol-to-hydrogen plant, opening opportunities for India's bio-ethanol and green hy.. - ET Chem",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgJBVV95cUxQZ0FkTTVUU0lnOFdnTC1ZdEtYdmc4U0tBdmVVRFE5M3ItMGI2Y0lxNnJnMzFaa25WaE9Sc2dQdTR1LWF0OFdKbmxkMHFzMVhtNUtFdkIzcENhTlFsUDR6dVhiazRuN2h1NlktSmRZT3hHUE94Q1BiMmtBSGpZUVJOZkFmUVd6LTFZZFVSaXRnRUxMR0ZoWDFrekxUUVZFZDhzNGZBd2xITHJqamx5di03NVBTSTZCUkloNn",
+            "country": "US",
+            "policy_type": "compliance",
+            "impact": "neutral",
+            "impact_score": 0.3,
+            "category_relevance": "indirect",
+            "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQZ0FkTTVUU0lnOFdnTC1ZdEtYdmc4U0tBdmVVRFE5M3ItMGI2Y0lxNnJnMzFaa25WaE9Sc2dQdTR1LWF0OFdKbmxkMHFzMVhtNUtFdkIzcENhTlFsUDR6dVhiazRuN2h1NlktSmRZT3hHUE94Q1BiMmtBSGpZUVJOZkFmUVd6LTFZZFVSaXRnRUxMR0ZoWDFrekxUUVZFZDhzNGZBd2xITHJqamx5di03NVBTSTZCUkloNnBkWW5uMHdzVmJ0TlhuWUdNMmtxZHVNVm5rdGtrVkpqbzNza3lPb2EzSElEbUQzQ2tOdXRSOHdlMFF0MWJxTnNIdzRVZXR1dmp2b2xsMFlneEtBaGlibFVmMVdGTENlcGpUemRoM3E3cXR0Z0FCYUpn0gGvAkFVX3lxTE1tTXI1dWlGX3VsUFUtYXRSVkdYRHQ5aUdTNGtNQzY1ZjZJMnFReWpZR0tmQjNOcGxoU010LV9nMUU0aGVMb3EtdkMySjFhLVhWRG9mMmE3Y3FLSHJDN1VjQndYci1qVmF3dHRSUjdZaUpTZUhoXzVfVUQ5Q3BBWlBlbmpWZGJjcEdfY0FUcUV1S0tfemVZM1c5azF4TjVkeEx2X3FkeWxqNG5WN21uMGlwc194Z0g4WkZWdzNLLTVfWkJQOGpfbEdfRUE0dEZOYzlMckVrLTBNRXBtRTdVYm5yc05lM1VjUndGUnlGTjg5bGsyTnFDdHprc0VsbElWX1puUTd4SjlpZWEyTDdJSTIzWHg0OEUxSWxseXNGa3NRaTNXQUlRZzB0aGFPaHNHUQ?oc=5",
+            "published": "Tue, 22 Dec 2026",
+            "source": "ET Chemicals",
             "l2_source": "动力工具"
           },
           {
@@ -887,32 +873,6 @@
             "published": "Mon, 21 Dec 2026",
             "source": "NPR",
             "l2_source": "园林工具"
-          },
-          {
-            "title": "Industry Leaders Clear Air As India Agrees Interim Trade Deal With US, Signs One With EU - Pink Sheet",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAJBVV95cUxPelV6Q1lpOV9jd0NyalNibm5idllZUDNqdWE2eDFMNFh4Rk41UDAxamo0SDRGcGsweWFNRHI2eHpMV21feFc2cEFRcmtkNks0eVhONFZ2ZkF2akdOSXhlWGZnempUVEdMMmp3VXhnMF9Xa1hMZlNPM29SVUhndm9JYVFVa3lmamtBM013NGVXVENsblIzeVhhay1peVlWbFVYa0VIVzNjVXN6TEVEclpWVXhOZjh6Q3pwSm",
-            "country": "US",
-            "policy_type": "compliance",
-            "impact": "neutral",
-            "impact_score": 0.3,
-            "category_relevance": "indirect",
-            "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPelV6Q1lpOV9jd0NyalNibm5idllZUDNqdWE2eDFMNFh4Rk41UDAxamo0SDRGcGsweWFNRHI2eHpMV21feFc2cEFRcmtkNks0eVhONFZ2ZkF2akdOSXhlWGZnempUVEdMMmp3VXhnMF9Xa1hMZlNPM29SVUhndm9JYVFVa3lmamtBM013NGVXVENsblIzeVhhay1peVlWbFVYa0VIVzNjVXN6TEVEclpWVXhOZjh6Q3pwSmFrZFVjZVhhMVN3a0FoOTZqWm9GRV9tZHRBTnVodGZHVjZTSUJENXdKd21tTTBTcEp5OEZfRUZmeGRKQUpRNmpfZGcyQVNJSEdubA?oc=5",
-            "published": "Mon, 21 Dec 2026",
-            "source": "Pink Sheet",
-            "l2_source": "手动工具"
-          },
-          {
-            "title": "Top 6 Public Policy Issues to Watch in 2027 - Bloomberg Government",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU3VjemxvUFBCMHNQbFdIcm83bXRaNEMtQS1SSDBaQ1dCdWJyTkJnejZGWVFRcndmZ2E4OHRjaVhETUtPSDI5SVN5Q3ZMbmhJdk1QVWVJZ3VvTnRpSUNUcDhtc0JXbS1kdjdyZzFWTGpuS1owZDJscUFvNHI5eURCZFVseUU0U0VfTldV?oc=5\" target=\"_blank\">Top 6 Public Policy Issues to Watch in ",
-            "country": "US",
-            "policy_type": "compliance",
-            "impact": "neutral",
-            "impact_score": 0.3,
-            "category_relevance": "indirect",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU3VjemxvUFBCMHNQbFdIcm83bXRaNEMtQS1SSDBaQ1dCdWJyTkJnejZGWVFRcndmZ2E4OHRjaVhETUtPSDI5SVN5Q3ZMbmhJdk1QVWVJZ3VvTnRpSUNUcDhtc0JXbS1kdjdyZzFWTGpuS1owZDJscUFvNHI5eURCZFVseUU0U0VfTldV?oc=5",
-            "published": "Mon, 21 Dec 2026",
-            "source": "Bloomberg Government",
-            "l2_source": "手动工具"
           },
           {
             "title": "A range of outdated technology devices will be banned from import starting in 2027: What do buyers need to know? - Vietn",
@@ -994,23 +954,11 @@
           }
         ],
         "country_summary": {
-          "EU": {
-            "trend": "tightening",
-            "key_policies": [
-              "sanction",
-              "compliance"
-            ],
-            "impact": "negative",
-            "affected_l2s": [
-              "动力工具",
-              "手动工具"
-            ]
-          },
           "US": {
             "trend": "tightening",
             "key_policies": [
-              "tariff",
-              "compliance"
+              "compliance",
+              "tariff"
             ],
             "impact": "negative",
             "affected_l2s": [
@@ -1024,13 +972,23 @@
           "Unknown": {
             "trend": "neutral",
             "key_policies": [
-              "tariff",
-              "compliance"
+              "compliance",
+              "tariff"
             ],
             "impact": "neutral",
             "affected_l2s": [
               "动力工具",
               "钻头"
+            ]
+          },
+          "EU": {
+            "trend": "neutral",
+            "key_policies": [
+              "compliance"
+            ],
+            "impact": "neutral",
+            "affected_l2s": [
+              "手动工具"
             ]
           },
           "MX": {
@@ -1415,7 +1373,7 @@
       "l3_count": 25,
       "customs_2025": {
         "china_export": {
-          "total_usd": 3508686549452.0,
+          "total_usd": 0.0,
           "total_kg": 0,
           "yoy_growth": 0.0,
           "data_quality": "complete",
@@ -1423,34 +1381,34 @@
             {
               "name_cn": "传动件",
               "name_en": "Power Transmission Parts",
-              "total_usd": 877171637363.0,
-              "share_pct": 25.0
+              "total_usd": 0.0,
+              "share_pct": 0
             },
             {
               "name_cn": "电机",
               "name_en": "Motors",
-              "total_usd": 877171637363.0,
-              "share_pct": 25.0
+              "total_usd": 0.0,
+              "share_pct": 0
             },
             {
               "name_cn": "轴承",
               "name_en": "Bearings",
-              "total_usd": 877171637363.0,
-              "share_pct": 25.0
+              "total_usd": 0.0,
+              "share_pct": 0
             },
             {
               "name_cn": "轴承附件",
               "name_en": "Bearing Accessories",
-              "total_usd": 877171637363.0,
-              "share_pct": 25.0
+              "total_usd": 0.0,
+              "share_pct": 0
             }
           ]
         },
         "imports_from_china": {
           "US": {
-            "value_usd": 0,
+            "value_usd": 259565931984.0,
             "yoy": 0,
-            "share": 0.0
+            "share": 50.6
           },
           "DE": {
             "value_usd": 0,
@@ -1458,14 +1416,14 @@
             "share": 0.0
           },
           "GB": {
+            "value_usd": 90945188250.3,
+            "yoy": 0,
+            "share": 17.7
+          },
+          "JP": {
             "value_usd": 0,
             "yoy": 0,
             "share": 0.0
-          },
-          "JP": {
-            "value_usd": 255949240431.03,
-            "yoy": 0,
-            "share": 82.6
           },
           "AU": {
             "value_usd": 0,
@@ -1488,9 +1446,9 @@
             "share": 0.0
           },
           "MX": {
-            "value_usd": 0,
+            "value_usd": 108390555900.0,
             "yoy": 0,
-            "share": 0.0
+            "share": 21.1
           },
           "AE": {
             "value_usd": 0,
@@ -1515,7 +1473,7 @@
           "BR": {
             "value_usd": 53857704248.0,
             "yoy": 0,
-            "share": 17.4
+            "share": 10.5
           },
           "ID": {
             "value_usd": 0,
@@ -1719,109 +1677,109 @@
       "l3_count": 66,
       "customs_2025": {
         "china_export": {
-          "total_usd": 1010282113007.0,
+          "total_usd": 133110475644.0,
           "total_kg": 0,
-          "yoy_growth": -0.1,
+          "yoy_growth": -0.9,
           "data_quality": "estimated",
           "l2_breakdown": [
-            {
-              "name_cn": "农用设备",
-              "name_en": "Agricultural Equipment",
-              "total_usd": 877171637363.0,
-              "share_pct": 86.8
-            },
             {
               "name_cn": "木材原料",
               "name_en": "Timber Raw Materials",
               "total_usd": 32298957000.0,
-              "share_pct": 3.2
+              "share_pct": 24.3
             },
             {
               "name_cn": "新鲜水果",
               "name_en": "Fresh Fruit",
               "total_usd": 28791124339.0,
-              "share_pct": 2.8
+              "share_pct": 21.6
             },
             {
               "name_cn": "冷冻产品",
               "name_en": "Frozen Products",
               "total_usd": 14036341513.0,
-              "share_pct": 1.4
+              "share_pct": 10.5
             },
             {
               "name_cn": "新鲜蔬菜",
               "name_en": "Fresh Vegetables",
               "total_usd": 14036341513.0,
-              "share_pct": 1.4
+              "share_pct": 10.5
             },
             {
               "name_cn": "蘑菇与松露",
               "name_en": "Mushrooms & Truffles",
               "total_usd": 14036341513.0,
-              "share_pct": 1.4
+              "share_pct": 10.5
             },
             {
               "name_cn": "豆类",
               "name_en": "Beans",
               "total_usd": 14036341513.0,
-              "share_pct": 1.4
+              "share_pct": 10.5
             },
             {
               "name_cn": "谷物",
               "name_en": "Grain",
               "total_usd": 8550016709.0,
-              "share_pct": 0.8
+              "share_pct": 6.4
             },
             {
               "name_cn": "工业大麻产品",
               "name_en": "Industrial Hemp Products",
               "total_usd": 3231650567.0,
-              "share_pct": 0.3
+              "share_pct": 2.4
             },
             {
               "name_cn": "动物制品",
               "name_en": "Animal Products",
               "total_usd": 3083264995.0,
-              "share_pct": 0.3
+              "share_pct": 2.3
             },
             {
               "name_cn": "观赏植物",
               "name_en": "Ornamental Plants",
               "total_usd": 1010095982.0,
-              "share_pct": 0.1
+              "share_pct": 0.8
+            },
+            {
+              "name_cn": "农用设备",
+              "name_en": "Agricultural Equipment",
+              "total_usd": 0.0,
+              "share_pct": 0.0
             }
           ]
         },
         "imports_from_china": {
           "US": {
-            "value_usd": 2418978118.0,
+            "value_usd": 67310461114.0,
             "yoy": 0,
-            "share": 2.6
+            "share": 46.3
           },
           "DE": {
             "value_usd": 841104015.45,
             "yoy": 0,
-            "share": 0.9
+            "share": 0.6
           },
           "GB": {
-            "value_usd": 726818324.35,
+            "value_usd": 23463115386.92,
             "yoy": 0,
-            "share": 0.8
+            "share": 16.1
           },
           "JP": {
-            "value_usd": 70569186564.57,
+            "value_usd": 6581876456.82,
             "yoy": 0,
-            "share": 74.5
+            "share": 4.5
           },
           "AU": {
             "value_usd": 922995056.35,
             "yoy": 0,
-            "share": 1.0
+            "share": 0.6
           },
           "KR": {
             "value_usd": 2873512911.0,
             "yoy": 0,
-            "share": 3.0
+            "share": 2.0
           },
           "IN": {
             "value_usd": 0,
@@ -1834,9 +1792,9 @@
             "share": 0.0
           },
           "MX": {
-            "value_usd": 146332280.0,
+            "value_usd": 27243971255.0,
             "yoy": 0,
-            "share": 0.2
+            "share": 18.7
           },
           "AE": {
             "value_usd": 0,
@@ -1846,12 +1804,12 @@
           "CA": {
             "value_usd": 1234889054.98,
             "yoy": 0,
-            "share": 1.3
+            "share": 0.8
           },
           "SA": {
             "value_usd": 814536423.25,
             "yoy": 0,
-            "share": 0.9
+            "share": 0.6
           },
           "FR": {
             "value_usd": 0,
@@ -1861,7 +1819,7 @@
           "BR": {
             "value_usd": 14173094439.0,
             "yoy": 0,
-            "share": 15.0
+            "share": 9.7
           },
           "ID": {
             "value_usd": 0,
@@ -1904,6 +1862,19 @@
             "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9LVFdKcnY1eVpiM2RZVFhWVGRIZ01sQ3h0QzVaVHFpU0hMOFIyZXdFRE1DTGlicDVyYXBzZDUwWW9JZGNJUnJNYS1PZEk5X3M3aFpQeGs0NA?oc=5",
             "published": "Thu, 24 Dec 2026",
             "source": "Belt and Road Portal",
+            "l2_source": "新鲜水果"
+          },
+          {
+            "title": "Two trade deals, one rulebook: Exporter's desk guide - AgroSpectrum India",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNYkVCakEzRHpOemU2QnJMUlB4Vnc5MWF5c1NwS1g5YkRDUVdtY3ZQa0RhX2U1c1Vmand5SFJwYUQ4VUh4Tm1RZUN5XzNBWDJud25DSElObGJhazhyaDdVaHlWYUNSbm9wVU55OW90bExyZ29LTHFRRGNRWGZoR0JwdUhtbUY0VWRYS0VHcFFqMF9EOFhtMUxLRnZZRTFodnlNT1VzSw?oc=5\" target=\"_blank\">Two t",
+            "country": "IN",
+            "policy_type": "compliance",
+            "impact": "neutral",
+            "impact_score": 0.3,
+            "category_relevance": "indirect",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYkVCakEzRHpOemU2QnJMUlB4Vnc5MWF5c1NwS1g5YkRDUVdtY3ZQa0RhX2U1c1Vmand5SFJwYUQ4VUh4Tm1RZUN5XzNBWDJud25DSElObGJhazhyaDdVaHlWYUNSbm9wVU55OW90bExyZ29LTHFRRGNRWGZoR0JwdUhtbUY0VWRYS0VHcFFqMF9EOFhtMUxLRnZZRTFodnlNT1VzSw?oc=5",
+            "published": "Wed, 23 Dec 2026",
+            "source": "AgroSpectrum India",
             "l2_source": "新鲜水果"
           },
           {
@@ -1959,6 +1930,19 @@
             "l2_source": "新鲜水果"
           },
           {
+            "title": "Low Yields, Fragmented Farms to Face EU Entry - albania daily news",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPbkJmSHhEamtGWUdaZjlqTDltbjhvUVBaOXN0b3JKNVl0NWdnQnd5Rnl2VU9YelhXdHRDQjdxWWhYMi1WRVRfY2otemNHSGFFNmZEbGdEWDVWcmVER254eFdRNEZtZE9KRHFlQ2pQUVl2Tk9yYnlqSW1zeHFqb2NhYlJOd2RLQQ?oc=5\" target=\"_blank\">Low Yields, Fragmented Farms to Face EU Entry",
+            "country": "EU",
+            "policy_type": "compliance",
+            "impact": "neutral",
+            "impact_score": 0.3,
+            "category_relevance": "indirect",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbkJmSHhEamtGWUdaZjlqTDltbjhvUVBaOXN0b3JKNVl0NWdnQnd5Rnl2VU9YelhXdHRDQjdxWWhYMi1WRVRfY2otemNHSGFFNmZEbGdEWDVWcmVER254eFdRNEZtZE9KRHFlQ2pQUVl2Tk9yYnlqSW1zeHFqb2NhYlJOd2RLQQ?oc=5",
+            "published": "Mon, 21 Dec 2026",
+            "source": "albania daily news",
+            "l2_source": "新鲜水果"
+          },
+          {
             "title": "Garden of Europe Campaign Highlights How European Apples and Kiwifruit Stay Fresh in Indonesia’s Warm Climate - ANTARA N",
             "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdGhfOE5FQWxWaDFNeDNnMVpVNzkxUm9XMXdDMkRjTGJKYVVOcjV0RHFnYjVIY0NxbkhnbTlSSUhfSnJxSUdYTW5oMVBocGxUUUVUNmZGaDdJdU9IN0M2cnpCS2xrQjdNMkpldzRVcHpGUVFULWRwMm9DZlpfSE1aRWprYUp6UUE1X003VEVGdnN3WlRJbjJKNERHc2lNS19tYnVnTjRUOS1XYUdCbHA1NTEwdVA3SGZCVV",
             "country": "EU",
@@ -1985,32 +1969,6 @@
             "l2_source": "新鲜水果"
           },
           {
-            "title": "EU seeks feedback on 2030 fresh produce packaging restrictions - Hortidaily",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMzRLZXdoUk9EWElLSHRLR3hkTURzcnVDT3B6djhiN3ZZbmh5N1JqQnpxUDZLV2YydGJjNEpPcjJFVTNWb1hQb3JDR3lBejNNczc0eTh6ek1vcGZvMTBXeHlwaWtYRGhEdW9mdWxJU2RCSGVNeVhTUHZUM1lqRVlXTGJHUzhobnVVMlRobV9FV2VjZ0lqRjVlLXF5aW5fdG5HeG5kTmRFb2ktQQ?oc=5\" target=\"_blan",
-            "country": "EU",
-            "policy_type": "compliance",
-            "impact": "negative",
-            "impact_score": 0.2,
-            "category_relevance": "direct",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMzRLZXdoUk9EWElLSHRLR3hkTURzcnVDT3B6djhiN3ZZbmh5N1JqQnpxUDZLV2YydGJjNEpPcjJFVTNWb1hQb3JDR3lBejNNczc0eTh6ek1vcGZvMTBXeHlwaWtYRGhEdW9mdWxJU2RCSGVNeVhTUHZUM1lqRVlXTGJHUzhobnVVMlRobV9FV2VjZ0lqRjVlLXF5aW5fdG5HeG5kTmRFb2ktQQ?oc=5",
-            "published": "Wed, 23 Dec 2026",
-            "source": "Hortidaily",
-            "l2_source": "新鲜水果"
-          },
-          {
-            "title": "Palm Oil Exports Between IEU-CEPA and Anti-Deforestation Standards - Tempo.co English",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNcDRkTnpFeEpWOXcxdHlrMzhuMDNZYUtUa254Y0VaS1RDdlYwVm1CSUo5bkJYNXlfSDY3UFhZNjdxZUo3NkNfNEtmb1drZlhvdkxrSWFKS1h0RFZzQW82VHBSYXQ1cUFyTEZYaEFnT1JkOTBxWVFILUZDbklQSDJDbl94UmJBRjBUc3h4NlZLb1ZLdG9lTFcxTmVVVTU4VjE3?oc=5\" target=\"_blank\">Palm Oil Ex",
-            "country": "EU",
-            "policy_type": "compliance",
-            "impact": "neutral",
-            "impact_score": 0.3,
-            "category_relevance": "indirect",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcDRkTnpFeEpWOXcxdHlrMzhuMDNZYUtUa254Y0VaS1RDdlYwVm1CSUo5bkJYNXlfSDY3UFhZNjdxZUo3NkNfNEtmb1drZlhvdkxrSWFKS1h0RFZzQW82VHBSYXQ1cUFyTEZYaEFnT1JkOTBxWVFILUZDbklQSDJDbl94UmJBRjBUc3h4NlZLb1ZLdG9lTFcxTmVVVTU4VjE3?oc=5",
-            "published": "Thu, 24 Dec 2026",
-            "source": "Tempo.co English",
-            "l2_source": "新鲜水果"
-          },
-          {
             "title": "Global Trade Symposium Shows How Tariffs, Confusion Harm Produce Movement, Imports and Exports - Produce Business",
             "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNRlBUMGl2bHY3VDdzQ2Q1NldjYzFpRXVNSmhIT1ZfaGZDaEEtdnZ2V2xSSmxNR3EtNEUxZmdpT3F3OVhPRnYtWjVUNFVoU2h2dTBwVXJ4Y19EOGpYdnlFb1FsWFdDZkxkVExIUEE3SDUyTDFmMDJndTlqRWNlN28zQ1ZXM2hLVkxxSGgtdnZqRTUzbEhGLUp2M09Ha1ItNHdpNVpVV1dud1h0a2FNTG5vRHZVRHZ3cHpUOF",
             "country": "US",
@@ -2024,6 +1982,19 @@
             "l2_source": "新鲜蔬菜"
           },
           {
+            "title": "EU seeks feedback on 2030 fresh produce packaging restrictions - Hortidaily",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMzRLZXdoUk9EWElLSHRLR3hkTURzcnVDT3B6djhiN3ZZbmh5N1JqQnpxUDZLV2YydGJjNEpPcjJFVTNWb1hQb3JDR3lBejNNczc0eTh6ek1vcGZvMTBXeHlwaWtYRGhEdW9mdWxJU2RCSGVNeVhTUHZUM1lqRVlXTGJHUzhobnVVMlRobV9FV2VjZ0lqRjVlLXF5aW5fdG5HeG5kTmRFb2ktQQ?oc=5\" target=\"_blan",
+            "country": "EU",
+            "policy_type": "compliance",
+            "impact": "negative",
+            "impact_score": 0.2,
+            "category_relevance": "direct",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMzRLZXdoUk9EWElLSHRLR3hkTURzcnVDT3B6djhiN3ZZbmh5N1JqQnpxUDZLV2YydGJjNEpPcjJFVTNWb1hQb3JDR3lBejNNczc0eTh6ek1vcGZvMTBXeHlwaWtYRGhEdW9mdWxJU2RCSGVNeVhTUHZUM1lqRVlXTGJHUzhobnVVMlRobV9FV2VjZ0lqRjVlLXF5aW5fdG5HeG5kTmRFb2ktQQ?oc=5",
+            "published": "Wed, 23 Dec 2026",
+            "source": "Hortidaily",
+            "l2_source": "新鲜蔬菜"
+          },
+          {
             "title": "EU seeks input on 2030 fresh produce plastic packaging ban - FreshPlaza",
             "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNeWd2OTV3Si1aVGExOUctX3Z6ZXBQczNkSHlXamZmTTJvVGxUU1ZaVkpaUWFjVmMwYTNrU0NjczFreU1Fa095M2MzV2sxZVR5bnlFMDBfbVlhQmRSNlA3TW5XVFB4VGRvUWdsRkpLMFY3Q0ZybW1sb0VJNmhGc3FTNFA3dHA5WDFqMkxkNnVUU2FkR04ycFdrN2JnQWNKOS1FZDhiWjlRQlVoZUhyZFllV1A4ZjdacEE?oc",
             "country": "EU",
@@ -2034,19 +2005,6 @@
             "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeWd2OTV3Si1aVGExOUctX3Z6ZXBQczNkSHlXamZmTTJvVGxUU1ZaVkpaUWFjVmMwYTNrU0NjczFreU1Fa095M2MzV2sxZVR5bnlFMDBfbVlhQmRSNlA3TW5XVFB4VGRvUWdsRkpLMFY3Q0ZybW1sb0VJNmhGc3FTNFA3dHA5WDFqMkxkNnVUU2FkR04ycFdrN2JnQWNKOS1FZDhiWjlRQlVoZUhyZFllV1A4ZjdacEE?oc=5",
             "published": "Wed, 23 Dec 2026",
             "source": "FreshPlaza",
-            "l2_source": "新鲜蔬菜"
-          },
-          {
-            "title": "India must turn trade deals into fresh manufacturing investments - The Economic Times",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxQR0c2Zjg1VktOSVFMNnRramJ6UDNwaWIzV2VvRjNmZUlVcS0tall6SWlnT1dZQXktMThwUmc5UlNOQW1WejJNenp1eUloNTVjRmhzNUQtelo0d21BdTZlLVRxVC1XbEI5V2FISjd3RlRKTG95MXJURXlpUUpkSm55eDFOWi1FRFhibUpmdC1aTS1oaW1pcjZuc1pEOXFEOHB1Y1Y4ZUdnYm5mUFRnREJfT2NWTXI0cDM3Wl",
-            "country": "US",
-            "policy_type": "compliance",
-            "impact": "neutral",
-            "impact_score": 0.3,
-            "category_relevance": "direct",
-            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQR0c2Zjg1VktOSVFMNnRramJ6UDNwaWIzV2VvRjNmZUlVcS0tall6SWlnT1dZQXktMThwUmc5UlNOQW1WejJNenp1eUloNTVjRmhzNUQtelo0d21BdTZlLVRxVC1XbEI5V2FISjd3RlRKTG95MXJURXlpUUpkSm55eDFOWi1FRFhibUpmdC1aTS1oaW1pcjZuc1pEOXFEOHB1Y1Y4ZUdnYm5mUFRnREJfT2NWTXI0cDM3WlVZSFI3Y1AwRzVFdlJSVlNfVTZheEgzUDRkemtfRdIB3AFBVV95cUxOZE1RQjdQV21sUkk3Q2N3cnhVc2U4bnpCQjZGTWNDTmRqckxVOC1sb0Q0MV9RdFBQY1N6M2JXY3REdW4yMTZGdVF5RG93clhGcXZHclp4ZlVvQm5EYW5CaUlFYjBDZjktM0tzdlc5bVdGS3VHRlkzU09yUlQ3VmRRMGJXX0w3T2FDYlJldllBaUlSUDBQTldPbUVWMElDNHBaQzJWNWZ0QjUyRklYeVpTakt6T3FWZ0syQmVwOGdBb19hOUZJWjdZNHpOdXB2RGduYW1OYWJFM0VMNVJT?oc=5",
-            "published": "Mon, 21 Dec 2026",
-            "source": "The Economic Times",
             "l2_source": "新鲜蔬菜"
           },
           {
@@ -2076,6 +2034,16 @@
             ]
           },
           "CN": {
+            "trend": "neutral",
+            "key_policies": [
+              "compliance"
+            ],
+            "impact": "neutral",
+            "affected_l2s": [
+              "新鲜水果"
+            ]
+          },
+          "IN": {
             "trend": "neutral",
             "key_policies": [
               "compliance"
@@ -2367,6 +2335,19 @@
             "l2_source": "打印机耗材"
           },
           {
+            "title": "Lipophilic Dye Market Size, Share & Forecast 2036 - FactMR",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NZGdHeWtpcllUTDBlMGRFMF9GRnprTnNmaGFVM29xM3FUOHplVVloTjJDZGlTQTlaVENPeVdEdjhYbHBzeWFNUWNnMHFCMVRVb1V5b1U0djF1Vl9OZ21fcQ?oc=5\" target=\"_blank\">Lipophilic Dye Market Size, Share & Forecast 2036</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FactMR</fo",
+            "country": "Unknown",
+            "policy_type": "compliance",
+            "impact": "neutral",
+            "impact_score": 0.3,
+            "category_relevance": "indirect",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NZGdHeWtpcllUTDBlMGRFMF9GRnprTnNmaGFVM29xM3FUOHplVVloTjJDZGlTQTlaVENPeVdEdjhYbHBzeWFNUWNnMHFCMVRVb1V5b1U0djF1Vl9OZ21fcQ?oc=5",
+            "published": "Mon, 21 Dec 2026",
+            "source": "FactMR",
+            "l2_source": "打印机耗材"
+          },
+          {
             "title": "Additive-Manufactured Catalyst Systems Market Size, Share & Forecast 2036 - FactMR",
             "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1RMQ0FtQjRXX21pQkR5REdEUHZQQlpHTHVfYVdjbzVmanhFZ05leWJfN0ZlanJJd2g0Z3RqcnBuczZGRG5EVlltY1ZaV2lhM09QNTgtUHJiR1d6ZTZuOU9ZWkV2eXZQc2NZc3VWUHpVMUljQmZkbG94ZUhSWjRVXw?oc=5\" target=\"_blank\">Additive-Manufactured Catalyst Systems Market Size, S",
             "country": "EU",
@@ -2493,24 +2474,24 @@
         },
         "imports_from_china": {
           "US": {
-            "value_usd": 5177810827.0,
+            "value_usd": 15242485591.0,
             "yoy": 0,
-            "share": 9.9
+            "share": 22.6
           },
           "DE": {
             "value_usd": 7325792982.79,
             "yoy": 0,
-            "share": 14.0
+            "share": 10.9
           },
           "GB": {
             "value_usd": 779034407.72,
             "yoy": 0,
-            "share": 1.5
+            "share": 1.2
           },
           "JP": {
             "value_usd": 20361028760.37,
             "yoy": 0,
-            "share": 38.9
+            "share": 30.2
           },
           "AU": {
             "value_usd": 0,
@@ -2520,7 +2501,7 @@
           "KR": {
             "value_usd": 11520393655.0,
             "yoy": 0,
-            "share": 22.0
+            "share": 17.1
           },
           "IN": {
             "value_usd": 0,
@@ -2533,9 +2514,9 @@
             "share": 0.0
           },
           "MX": {
-            "value_usd": 545796250.0,
+            "value_usd": 2583900624.0,
             "yoy": 0,
-            "share": 1.0
+            "share": 3.8
           },
           "AE": {
             "value_usd": 0,
@@ -2543,14 +2524,14 @@
             "share": 0.0
           },
           "CA": {
-            "value_usd": 1234889054.98,
+            "value_usd": 4113666094.88,
             "yoy": 0,
-            "share": 2.4
+            "share": 6.1
           },
           "SA": {
             "value_usd": 927036226.25,
             "yoy": 0,
-            "share": 1.8
+            "share": 1.4
           },
           "FR": {
             "value_usd": 0,
@@ -2560,7 +2541,7 @@
           "BR": {
             "value_usd": 4496435578.0,
             "yoy": 0,
-            "share": 8.6
+            "share": 6.7
           },
           "ID": {
             "value_usd": 0,

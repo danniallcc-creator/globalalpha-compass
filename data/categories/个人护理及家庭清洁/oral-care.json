@@ -24,22 +24,22 @@
   ],
   "export_data": {
     "hs_chapter": "34",
-    "total_export_value_usd": 25871353,
-    "total_net_weight_kg": 5371353,
+    "total_export_value_usd": 30382911,
+    "total_net_weight_kg": 19882911,
     "top_partners": [],
     "record_count": 0,
     "period": "2024",
     "reporter": "China",
     "source": "deterministic_fallback",
-    "fetched_at": "2026-12-26"
+    "fetched_at": "2026-12-27"
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 53,
-      "trend_direction": "stable",
+      "interest_score": 55,
+      "trend_direction": "up",
       "related_topics": [],
       "source": "google_suggest_api",
-      "fetched_at": "2026-12-26"
+      "fetched_at": "2026-12-27"
     }
   },
   "industry_analysis": {
@@ -52,28 +52,29 @@
     "opportunity": "Emerging markets show strong growth potential. Private label and white-label opportunities. Cross-border e-commerce channels expanding rapidly. Probiotic and fermented ingredients trending globally."
   },
   "compliance_summary": "Cosmetic safety assessment, GMP certification, REACH compliance (EU), ingredient labeling, stability testing, preservative efficacy testing.",
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-27",
   "data_source": "base_generated",
   "news_sentiment": {
-    "article_count": 3,
+    "article_count": 4,
     "sentiment": {
       "overall": "neutral",
-      "positive_pct": 33.3,
+      "positive_pct": 50.0,
       "negative_pct": 0.0,
-      "neutral_pct": 66.7,
-      "articles_analyzed": 3
+      "neutral_pct": 50.0,
+      "articles_analyzed": 4
     },
     "top_headlines": [
       "A Dentist’s Kitchen Experiment Grows Into a Nano-Hydroxyapatite Oral Care Brand - CityWatch LA",
       "Does AI Shopping Actually Drive Sales For Small Brands? - Forbes",
+      "Mud Pie - yespress.io",
       "Canada's economy posts modest 0.2% growth in October, matching expectations - NewsBreak: Local News "
     ],
     "source_urls": [
       "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbThDZGpVRDI3SjlFaGNFc2J1Y2kzLXQwTVpocC04NWxCZlVId0RDWUotVm51YkdLd29qU042WGZhOHBFOE5ETkZPd1FsdWdFOVR6dDQtd3dBLXlCVHROeFZlSmRXOXN4Wk4zRlRVQUx4RjJYMVB3T2FYUDRGdnl5YjVvMk9XSHdLQ0lYTndzSXd0UDUtS3dPb3Rma0o1Z2RaaXlUV2lVc2NPcTR0WXdSTHU3RG5qLTBXM1cyV1NR?oc=5",
       "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYkhqLWV5bkNNRm1adEVyaV9YQ1k5Zk5CYW41d2hxUmFYOVNtd2U3ZVAwbFVzcTlDM0dMYzlFSE1TTmlzZ0hIWG9OSGVSYV9lS1RfTVNiS3FBUTNnRFZjdUZBRktmRlJpMWEzYlVFMVZVSERYSHlsNG9fTUpXNWd5QkdMSXZoLWdfcVZKZzZ1NUlpX2xNMldpM0xhaU9LMnpJVVFlT1E0MklrcUdsbHZtVWRRVVhMMDg?oc=5",
-      "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUG8wNTAtZVFqeGszdXp1UzdnelphcV9hbXIwTE5fc1RxOW9pVXplU3B1TGZkUGFaaEJmRmJXd2hkWEFha1hFQVl1amx1SmFZMmtHcHNkamlORl96REdfOHNzei15V05qZDRBNTRrT0NEelhLRHBYOGQ1ZTc2Q2Y0dWRwSXhqQlNXc25HRTZRbTZLY2x6enFZSFJwaUY1R1hPbkhxMjFQdVNnYzUtT0xFR2Q3OUU2RHRTQmdPUWlDaHBoaXNGZ0lB?oc=5"
+      "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5jdlllMG5vNVlpeUpxeUZJcURveW9mLTgwclEyNUotQjE5NVkxZjU0bmlPd2NmRVFZNjV5VjVSa0U?oc=5"
     ],
-    "fetched_at": "2026-12-26"
+    "fetched_at": "2026-12-27"
   },
   "policy_updates": {
     "articles": [
@@ -178,26 +179,31 @@
     "china_export": {
       "total_usd": 14785347948.0,
       "total_kg": 0,
-      "yoy_growth": null,
+      "yoy_growth": 7.9,
       "period": "2025",
       "source": "UN Comtrade",
       "data_quality": "complete"
     },
     "imports_from_china": {
-      "GB": {
-        "value_usd": 421999895.14199996,
+      "JP": {
+        "value_usd": 1683303551.453,
         "yoy": null,
-        "share": 61.4
+        "share": 59.3
+      },
+      "KR": {
+        "value_usd": 769804434.0,
+        "yoy": null,
+        "share": 27.1
       },
       "SA": {
         "value_usd": 118345300.67999999,
         "yoy": null,
-        "share": 17.2
+        "share": 4.2
       },
-      "MX": {
-        "value_usd": 147040830.0,
+      "IT": {
+        "value_usd": 267330441.736,
         "yoy": null,
-        "share": 21.4
+        "share": 9.4
       }
     }
   }

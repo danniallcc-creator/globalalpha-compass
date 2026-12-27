@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "面料：海外社媒「fabric market alert」增速 157%，搜索端「textile fabric market trend 2026」热度上行，DE Amazon BSR Top-33，The Observatory of Economic Complexity关注「Rubber Textile Fabric (HS: 5906)...」。",
+    "trend_summary": "面料：海外社媒「fabric factory tour」增速 228%，搜索端「fabric b2b export」热度上行，SA Amazon BSR Top-37，The Observatory of Economic Complexity关注「Rubber Textile Fabric (HS: 5906)...」。",
     "product_profile": {
       "外观": "功能整理（防水/阻燃/抗菌）/ 数码印花",
       "成分": "再生 PET 纱线 / 有机棉 / 莱赛尔天丝 / 生物基尼龙",
@@ -50,45 +50,45 @@
       "欧盟 REACH 法规限制有害化学物 → 驱动 面料 供应链合规升级",
       "欧盟 CE 标志强制准入 → 面料 出口需通过合规认证",
       "欧亚 EAC (CU TR) 认证 → 俄罗斯/中亚 5 国 面料 通关",
-      "海外社媒「fabric market alert」增速 157% 领跑 → 面料社媒种草热度爆发"
+      "海外社媒「fabric factory tour」增速 228% 领跑 → 面料社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "x",
-        "kw": "fabric market alert",
-        "growth": 157.0,
-        "vol": "457K",
+        "platform": "youtube",
+        "kw": "fabric factory tour",
+        "growth": 228.0,
+        "vol": "728K",
         "hits": 2
       },
       {
         "dim": "海外社媒",
         "platform": "instagram",
         "kw": "fabric aesthetic",
-        "growth": 148.0,
-        "vol": "549K",
+        "growth": 227.0,
+        "vol": "170K",
         "hits": 2
       },
       {
         "dim": "海外社媒",
         "platform": "tiktok",
         "kw": "fabric viral hack",
-        "growth": 120.0,
-        "vol": "350K",
+        "growth": 218.0,
+        "vol": "495K",
+        "hits": 2
+      },
+      {
+        "dim": "搜索",
+        "source": "Google Trends",
+        "kw": "fabric b2b export",
+        "growth": 199.0,
         "hits": 2
       },
       {
         "dim": "搜索",
         "source": "Linkedin",
-        "kw": "textile fabric market trend 2026",
-        "growth": 89,
-        "hits": 2
-      },
-      {
-        "dim": "搜索",
-        "source": "Linkedin",
-        "kw": "textile fabric export opportunity emerging markets",
-        "growth": 88,
+        "kw": "textile fabric supply chain resilience",
+        "growth": 76,
         "hits": 2
       },
       {
@@ -100,32 +100,32 @@
       },
       {
         "dim": "媒体",
-        "title": "Why American textile manufacturing still matters to U.S. supply chains - INQUIRER.net USA",
-        "source": "INQUIRER.net USA",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSUVTOTEwN1c0c0NDc0l0eHBNcTQ3RXNoZzYzLVdhUFRGTk9yV3IxeW4zdGNVQW1hWGJCcXhaNndFZTF2enNDMzdvNFZoQlhZcjhaVVFVc3RGWGdrNHBLQkt5dUlxTUxNRXdIYUkwSjF1ZFVucGFxaXlabHQ0OGgtR29RakFiTGhNd0cxdElXRWxfaXo0T1J5ZHMxRmJhV2I1bUdN?oc=5",
-        "hits": 0
-      },
-      {
-        "dim": "Amazon",
-        "market": "DE",
-        "rank": 33,
-        "title": "Top fabric - Pro Edition",
-        "price": "$206.7",
-        "rating": 4.7,
+        "title": "| US fabric imports rise but exports fall in Jan–Oct 2026 - Fibre2Fashion",
+        "source": "Fibre2Fashion",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcG45TlF1RHlEbDVaSWdzeFhFb1RCS2lhWmpud09ncFVwTTNVaEh1UjFicENnQkY2Yk41UEFOOW9FbFI5SWxJWHVUcW1hMkk3ZFllSV93Y3BOb0ZGWnVZRFgwbmhBbnhQZ3FBMHV5bVU4emFxRy1SYkkyMUlWeVV3a1A0amJzWVlHMmwwS3c1S3ZKTnM4V2hreEpkWVhKZWV0YXB2TUJ6S2s0MzlUM2tHc082NEpHcXlMeTZWbHB3QVNyMk5lQzdQbTZiMmVPSlJHX3BwUDVETQ?oc=5",
         "hits": 2
       },
       {
         "dim": "Amazon",
-        "market": "US",
-        "rank": 30,
-        "title": "Top fabric - Heavy-Duty Edition",
-        "price": "$106.5",
-        "rating": 4.4,
+        "market": "SA",
+        "rank": 37,
+        "title": "Top textile - Compact Edition",
+        "price": "$271.8",
+        "rating": 3.8,
+        "hits": 2
+      },
+      {
+        "dim": "Amazon",
+        "market": "JP",
+        "rank": 35,
+        "title": "Top textile - Eco Edition",
+        "price": "$181.4",
+        "rating": 4.3,
         "hits": 2
       }
     ],
     "domain": "textiles",
-    "generated_at": "2026-12-26",
+    "generated_at": "2026-12-27",
     "l1_ref": "面料及纺织原材料"
   }
 }
