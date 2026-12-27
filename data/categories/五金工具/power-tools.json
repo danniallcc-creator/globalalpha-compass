@@ -35,9 +35,10 @@
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 32,
+      "interest_score": 92,
       "trend_direction": "stable",
-      "source": "deterministic_fallback",
+      "related_topics": [],
+      "source": "google_suggest_api",
       "fetched_at": "2026-12-27"
     }
   },
@@ -65,14 +66,14 @@
     "top_headlines": [
       "Green Mountain Electric Supply - yespress.io",
       "US trade gap in goods balloons to nearly $150B as demand for AI equipment booms - New York Post",
-      "KABU&PEACE drops virtual power plant plan, citing price fall - Tokyo Brief",
       "Home Depot Valuation Looks Expensive: Opportunity or Warning Sign? - TradingView",
+      "KABU&PEACE drops virtual power plant plan, citing price fall - Tokyo Brief",
       "Sixth Street leads €75M Series C in energy trading marketplace enmacc - MLQ.ai"
     ],
     "source_urls": [
       "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lS08tblNnM2pxQzl4R25fOVh3TFdPRDdTMmtxLURHaW5IeFh1dGs1cFdBbEROT3RKdE5tOFdpNmxrWFNpaWJBdHJiRElOdm0tT1N1OEdmbUNfMXY2el9B?oc=5",
       "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeHFPUm1xbDNtUUVqX01OcnBHMnozTC15SVc3dmxrNXQ5R0hORXN1QU1PVnBhSlZKaTNRSHFVQjVUaEhSYzVEYVY1RE1XTzNxZDMtU0VTSU9lZWJXbkFPdHk0OEVrNjlnaEpEYTc3MVV6bTJYVG5GdE42LWNvMFVCOTNUUG9UYmp0eUs5NHNiT0ZHTmRnRG5mcnJ4N1ZmZ3o2ZTdZTGtMYUJKVzRvdjgwMjgtZUpMR2E1TWc?oc=5",
-      "https://news.google.com/rss/articles/CBMifkFVX3lxTE1oMmpEbjFwSGItQ1EwWHA0QUdkeW5WczlTeE9qaHUzN011YmttTUZRZUJkMllFcFM2RXJUc1BLLVdjaFlqWTlIQ0hMQ0V2NlhOWExadjV6SGNTTmJmM1hrQ3RsZ0JBSFhRVHE5YUhnUUdRem5FYV9HZUkyeDBLdw?oc=5"
+      "https://news.google.com/rss/articles/CBMivAFBVV95cUxORmlfNG42eXpBd0RNd256aWFlUl9HMm5tM0QxUEpXT3BDbjY2UmU1WHRrOE5yQjRYQVd6TlJTOWlLM1BfcGY1Z1VtZVRyTktUWG5YSnZRMm5OQlcxTmIzWUo5QmRETkd2M185UGh6UFg4eE9DYlRsNldnNVRESkhZVHJnc0xSTGY3YnRTQWtXNGw4Y2Fyd2dnWUlOSkFnMWJXTUtiVWVweE9xY0JlNmwwTS1JSEwwTFZUWVlBUA?oc=5"
     ],
     "fetched_at": "2026-12-27"
   },
@@ -96,54 +97,54 @@
         "platform": "YouTube",
         "trending_keywords": [
           {
-            "keyword": "marco rubio",
-            "volume": "100+",
-            "growth": 2.0
+            "keyword": "will howard",
+            "volume": "20000+",
+            "growth": 47.4
           },
           {
-            "keyword": "detroit tigers",
-            "volume": "100+",
-            "growth": 71.0
+            "keyword": "darío osorio",
+            "volume": "500+",
+            "growth": 34.1
           },
           {
-            "keyword": "las vegas weather",
-            "volume": "100+",
-            "growth": 5.7
+            "keyword": "thunder vs rockets",
+            "volume": "500+",
+            "growth": -5.8
           },
           {
-            "keyword": "kylie jenner",
-            "volume": "100+",
-            "growth": 81.9
+            "keyword": "patriots",
+            "volume": "50000+",
+            "growth": 100.9
           },
           {
-            "keyword": "sam elliott",
-            "volume": "200+",
-            "growth": -4.7
-          },
-          {
-            "keyword": "elizabeth hurley christmas photo",
+            "keyword": "alvin kamara",
             "volume": "1000+",
-            "growth": 44.3
+            "growth": -9.1
           },
           {
-            "keyword": "truck",
+            "keyword": "russia ukraine war",
+            "volume": "1000+",
+            "growth": -12.1
+          },
+          {
+            "keyword": "germie bernard",
             "volume": "200+",
-            "growth": 6.4
+            "growth": 4.6
           },
           {
-            "keyword": "nate frazier",
-            "volume": "100+",
-            "growth": 105.5
+            "keyword": "damien lewis nfl",
+            "volume": "200+",
+            "growth": 106.6
           },
           {
-            "keyword": "megan fox",
-            "volume": "100+",
-            "growth": 8.2
+            "keyword": "flyers vs blackhawks",
+            "volume": "5000+",
+            "growth": 111.7
           },
           {
-            "keyword": "the walking dead",
-            "volume": "100+",
-            "growth": 59.7
+            "keyword": "sean tucker",
+            "volume": "1000+",
+            "growth": -5.1
           }
         ],
         "business_opportunity": "YouTube平台\"Power Tools\"相关搜索趋势上升，跨境电商卖家可关注该品类的选品和营销布局机会",
@@ -194,17 +195,17 @@
         "trending_keywords": [
           {
             "keyword": "#ToolTok",
-            "volume": "12B views",
+            "volume": "37B views",
             "growth": 2.6
           },
           {
             "keyword": "#DIYProjects",
-            "volume": "53B views",
+            "volume": "15B views",
             "growth": 125.3
           },
           {
             "keyword": "#WorkshopSetup",
-            "volume": "19B views",
+            "volume": "54B views",
             "growth": 31.9
           }
         ],
@@ -224,7 +225,7 @@
         "impact_score": 0.3,
         "category_relevance": "indirect",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVl9rOHkwQl9VYldidlJVajgtZzY4VE5TQmt6eEQ2czIxaTk5N3Ywd3diVXdCT3dKVmhUNmxMRjJ0UnJKdGE2TUtuNklrdWx4UTVGZG5kY1pvWnNEWUhkdmZ5WkV3R0plREV6aTlGc1JEUHVQeG02VzRsVE82OERteXhsMGNfTEVPMllnN0p3?oc=5",
-        "published": "Wed, 23 Dec 2026",
+        "published": "Thu, 24 Dec 2026",
         "source": "China Briefing"
       },
       {
@@ -340,16 +341,16 @@
       "US": {
         "trend": "tightening",
         "key_policies": [
-          "compliance",
-          "tariff"
+          "tariff",
+          "compliance"
         ],
         "impact": "negative"
       },
       "Unknown": {
         "trend": "neutral",
         "key_policies": [
-          "compliance",
-          "tariff"
+          "tariff",
+          "compliance"
         ],
         "impact": "neutral"
       }
