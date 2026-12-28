@@ -334,21 +334,16 @@
         "JP": {
           "value_usd": 1063613936.767,
           "yoy": null,
-          "share": 49.0
+          "share": 76.7
         },
-        "KR": {
-          "value_usd": 921755441.0,
+        "BR": {
+          "value_usd": 322746162.0,
           "yoy": null,
-          "share": 42.5
-        },
-        "MX": {
-          "value_usd": 185222984.0,
-          "yoy": null,
-          "share": 8.5
+          "share": 23.3
         }
       }
     },
-    "fetched_at": "2026-12-20"
+    "fetched_at": "2026-12-28"
   },
   "2025_HS90": {
     "data": {
@@ -361,34 +356,19 @@
         "data_quality": "complete"
       },
       "imports_from_china": {
-        "DE": {
-          "value_usd": 15339733761.094002,
+        "JP": {
+          "value_usd": 13212170222.795,
           "yoy": null,
-          "share": 47.8
+          "share": 77.6
         },
-        "KR": {
-          "value_usd": 8700620631.0,
+        "NL": {
+          "value_usd": 3804998268.211,
           "yoy": null,
-          "share": 27.1
-        },
-        "BR": {
-          "value_usd": 1876633694.0,
-          "yoy": null,
-          "share": 5.8
-        },
-        "IT": {
-          "value_usd": 2742249676.473,
-          "yoy": null,
-          "share": 8.5
-        },
-        "MX": {
-          "value_usd": 3451412725.0,
-          "yoy": null,
-          "share": 10.7
+          "share": 22.4
         }
       }
     },
-    "fetched_at": "2026-12-20"
+    "fetched_at": "2026-12-28"
   },
   "2025_HS85": {
     "data": {
@@ -419,16 +399,16 @@
         "DE": {
           "value_usd": 2396845497.06,
           "yoy": null,
-          "share": 83.0
+          "share": 83.8
         },
-        "AU": {
-          "value_usd": 489221385.59400004,
+        "NL": {
+          "value_usd": 462176114.885,
           "yoy": null,
-          "share": 17.0
+          "share": 16.2
         }
       }
     },
-    "fetched_at": "2026-12-20"
+    "fetched_at": "2026-12-28"
   },
   "2025_HS70": {
     "data": {
@@ -505,25 +485,35 @@
       "china_export": {
         "total_usd": 15424126739.0,
         "total_kg": 0,
-        "yoy_growth": null,
+        "yoy_growth": 14.5,
         "period": "2025",
         "source": "UN Comtrade",
         "data_quality": "complete"
       },
       "imports_from_china": {
-        "DE": {
-          "value_usd": 644327872.994,
+        "US": {
+          "value_usd": 1163706114.0,
           "yoy": null,
-          "share": 58.3
+          "share": 54.7
         },
-        "NL": {
-          "value_usd": 461235758.737,
+        "KR": {
+          "value_usd": 677151946.0,
           "yoy": null,
-          "share": 41.7
+          "share": 31.9
+        },
+        "SA": {
+          "value_usd": 29542522.768999998,
+          "yoy": null,
+          "share": 1.4
+        },
+        "CA": {
+          "value_usd": 255503423.27299997,
+          "yoy": null,
+          "share": 12.0
         }
       }
     },
-    "fetched_at": "2026-12-20"
+    "fetched_at": "2026-12-28"
   },
   "2025_HS07": {
     "data": {
@@ -588,32 +578,27 @@
   "2025_HS13": {
     "data": {
       "china_export": {
-        "total_usd": 2618300527.0,
+        "total_usd": 2555124343.0,
         "total_kg": 0,
         "yoy_growth": null,
-        "period": "2024 (proxy)",
+        "period": "2025",
         "source": "UN Comtrade",
-        "data_quality": "estimated"
+        "data_quality": "complete"
       },
       "imports_from_china": {
-        "GB": {
-          "value_usd": 42903748.734,
-          "yoy": null,
-          "share": 32.6
+        "DE": {
+          "value_usd": 86826975.078,
+          "yoy": -2.0,
+          "share": 65.0
         },
-        "BR": {
-          "value_usd": 50880433.0,
+        "AU": {
+          "value_usd": 46825667.736999996,
           "yoy": null,
-          "share": 38.7
-        },
-        "NL": {
-          "value_usd": 37731524.663,
-          "yoy": null,
-          "share": 28.7
+          "share": 35.0
         }
       }
     },
-    "fetched_at": "2026-12-20"
+    "fetched_at": "2026-12-28"
   },
   "2025_HS53": {
     "data": {
@@ -632,16 +617,16 @@
   "2025_HS08": {
     "data": {
       "china_export": {
-        "total_usd": 28791124339.0,
+        "total_usd": 27366567039.0,
         "total_kg": 0,
         "yoy_growth": null,
-        "period": "2025",
+        "period": "2024 (proxy)",
         "source": "UN Comtrade",
-        "data_quality": "complete"
+        "data_quality": "estimated"
       },
       "imports_from_china": {}
     },
-    "fetched_at": "2026-12-20"
+    "fetched_at": "2026-12-28"
   },
   "2025_HS05": {
     "data": {
