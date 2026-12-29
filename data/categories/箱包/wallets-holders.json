@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "钱包和卡包：海外社媒「backpack must try」增速 238%，搜索端「backpack b2b export」热度上行，US Amazon BSR Top-12，WOAI关注「Human remains found in trash bag inside...」。",
+    "trend_summary": "钱包和卡包：海外社媒「bag tutorial」增速 246%，搜索端「luggage market 2026」热度上行，US Amazon BSR Top-12，The Tribune关注「ONEGO Expands Its Presence in Indias...」。",
     "product_profile": {
       "外观": "极简通勤风 / 多功能模块化 / 可折叠",
       "成分": "RPET 再生面料 / 素皮（苹果皮/仙人掌皮）/ 弹道尼龙",
@@ -50,52 +50,45 @@
       "欧盟 REACH 法规限制有害化学物 → 驱动 钱包和卡包 供应链合规升级",
       "欧盟 CE 标志强制准入 → 钱包和卡包 出口需通过合规认证",
       "欧亚 EAC (CU TR) 认证 → 俄罗斯/中亚 5 国 钱包和卡包 通关",
-      "海外社媒「backpack must try」增速 238% 领跑 → 钱包和卡包社媒种草热度爆发"
+      "海外社媒「bag tutorial」增速 246% 领跑 → 钱包和卡包社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
+        "platform": "youtube",
+        "kw": "bag tutorial",
+        "growth": 246.5,
+        "vol": "581K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
         "platform": "tiktok",
-        "kw": "backpack must try",
-        "growth": 238.5,
-        "vol": "347K",
+        "kw": "backpack viral hack",
+        "growth": 240.0,
+        "vol": "542K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "google",
-        "kw": "backpack b2b export",
-        "growth": 228.0,
-        "vol": "617K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "instagram",
-        "kw": "luggage must have",
-        "growth": 224.0,
-        "vol": "725K",
-        "hits": 0
-      },
-      {
-        "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "backpack b2b export",
-        "growth": 225.0,
+        "kw": "luggage market 2026",
+        "growth": 234.5,
+        "vol": "647K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "luggage market 2026",
-        "growth": 191.5,
+        "growth": 231.5,
         "hits": 0
       },
       {
-        "dim": "媒体",
-        "title": "Human remains found in trash bag inside towed car believed to be missing 3-year-old girl - WOAI",
-        "source": "WOAI",
-        "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQOE1UakhxamNKN1hLUC01LTE0N05qLTJTVVFiUkJGU19NRHh5OVVhQ3BsVGxMTHp4X3R4UVdWa1Z0bEtCUGtrdF9XRUkwM1dmV2lsMDVSSEhZQVJGcFNKTXRPa3JTUGh2c0ozTkJvU3c5bzI4WWVCcmozNE0xYndEc0pzckJMSEdaR3JsTlBSV2pYay1IVjFGN2NhR0MyTW9vX2oxM3FjVDk5cFFMb3d4YVNzNXc1Q3lrRzgxVnM0clJ5RjZuVzV0Ykdsai1nYTJpYXFfMDl0c1JNMHFQTXc4WW5CNTZQeThYdFZuR0wyVElmRGJTOXd1R0JFTmdjbHFFSjlyejFMNDdjT2VTNmdIZ2JTb25zdGtzRUUwSXYtSmVjTGxmeVRMVTExN18tYkQwSDhhR1pVdTd5YWFXSkhKV2VRNnlic2pFeE5uR2NWUzlVN3p2U1E5X2xmZUFuekZZX1o1YTdyOHE?oc=5",
+        "dim": "搜索",
+        "source": "Google Trends",
+        "kw": "backpack b2b export",
+        "growth": 112.0,
         "hits": 0
       },
       {
@@ -103,6 +96,13 @@
         "title": "ONEGO Expands Its Presence in Indias Bags and Luggage Market with a Diverse Range of Backpacks and Travel Accessories - The Tribune",
         "source": "The Tribune",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxObWZZVXNXdlpjYnJpbE9uSWJVcDh5bGprZ3Z3VlJyN2s4UmZHOVdwUG5IWW9WdjdqZFFHd0QtbU5hZ3czcHNCTi1oVXJLWjhmdl9FTmFSTHhlTDZwR0ZMYkZBX08yUUFQaHMzdVN2RTdFRHF2TGNUbDFJc09VdmJvQnRkVkJvZTZMTkVMWUJxQXN3YnJWQW1oNEV5S1JNX3JrSUVnakEtVVViTFdHZHMwWVl0ekZZeDVybzVLaHJhT2VPRkxrYk1UNGJfRUFPczVCR2FkdnpIaFZyUnU4RmNwU25SMXhQRmJuXzk0SkJDaFJ4d03SAfcBQVVfeXFMTkZPdE1FMUZaWU9vVXJ0SVk5UWhKcWQ1NXFfNmZiMDlFZ3NzTlg4V1ZTcDZiWTNZS2pQYnFMRjYtOWk0MlAzMXU3Zm91OGR0emE5ejBSTC13ZzN6ajU5TmZXSGtjYTFWbkp3LU1mZXRodldRT1ZxdHFhX0IyN2dvSGhpMnJaRGNrR2FpS0M1bndkNFZLdWY3LXF3cmhkVjZQWm0wajE3a1BkLWo3UGZsT3gzV3FLQTJGWUdwcDhvV1lZWUlDMTdORXRFeHJjOVFpYXdMQlNyREJ2LXBIUEdyaUVZQnhVUEwwakRuSzMxZHhURllBY28tWQ?oc=5",
+        "hits": 0
+      },
+      {
+        "dim": "媒体",
+        "title": "Human remains found in trash bag inside towed car believed to be missing 3-year-old girl - KVII",
+        "source": "KVII",
+        "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQYW9mbE9vR053SUxEanBDZnZJVEIyR21kanM3Qnk3b215elNVa0tWNTJ1M0pUQ09KTkl3TTU1aERSSDhsdFBQZlhfcmE5Vk0xcGI0enh0REFPZlRoeUdDcU1NYU1ZOFNSVWZSMkF5OTdUY1JtaE1ESFVzTHZMR3ktS3BCci02UGtVc050bElvVVNvbm1uaks1RUdTY1dlcGNUSEZkT3JJZmJqcGdUZkVGYUlWeExzZ2E4dHBKSENrT2ttTlJCUUs3ekVOMk9MOHV1SGxleGw0cjNKRlhlcEYyMDFlNmw2X0Z2TGkyWEZyX05rMHJneTd3M0V5VGVFd0phUUFGMV9OUV8xdmIwYVJuR2J0YjRQSC1ZVXgyMmZpZGh2bVhUcGl4LW5MdlJQTWZ5d2RwVGtZVzNqeEU0NkFaUEpGOUEtN1VDZERtdktBVnNMQWVwYUM5dEVKTVNBNW92bmU2LQ?oc=5",
         "hits": 0
       },
       {
@@ -125,7 +125,7 @@
       }
     ],
     "domain": "bags_luggage",
-    "generated_at": "2026-12-28",
+    "generated_at": "2026-12-29",
     "l1_ref": "箱包"
   }
 }

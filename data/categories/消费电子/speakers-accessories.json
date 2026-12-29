@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "扬声器及配件：海外社媒「smartphone viral hack」增速 218%，搜索端「consumer electronics market 2026」热度上行，US Amazon BSR Top-12，USDA Foreign Agricultural Service (.gov)关注「Singapore - December 2026 - USDA...」。",
+    "trend_summary": "扬声器及配件：海外社媒「consumer electronics #trending」增速 256%，搜索端「consumer electronics market 2026」热度上行，US Amazon BSR Top-12，Reuters关注「Micron flags pressure on chip demand...」。",
     "product_profile": {
       "外观": "根据目标市场偏好定制（简约/工业风/彩色）",
       "成分": "符合目标市场合规要求（REACH/RoHS/FDA 等）",
@@ -50,45 +50,52 @@
       "欧盟 RoHS 限制有害物质 → 无铅/无卤 扬声器及配件 成主流",
       "欧盟 CE 标志强制准入 → 扬声器及配件 出口需通过合规认证",
       "美国 FCC 电磁兼容认证 → 电子类 扬声器及配件 合规刚需",
-      "海外社媒「smartphone viral hack」增速 218% 领跑 → 扬声器及配件社媒种草热度爆发"
+      "海外社媒「consumer electronics #trending」增速 256% 领跑 → 扬声器及配件社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "tiktok",
-        "kw": "smartphone viral hack",
-        "growth": 218.0,
-        "vol": "269K",
+        "platform": "instagram",
+        "kw": "consumer electronics #trending",
+        "growth": 256.5,
+        "vol": "185K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
-        "platform": "youtube",
-        "kw": "consumer electronics factory tour",
-        "growth": 216.0,
-        "vol": "263K",
+        "platform": "google",
+        "kw": "consumer electronics market 2026",
+        "growth": 232.5,
+        "vol": "741K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
-        "platform": "x",
-        "kw": "smartphone analyst",
-        "growth": 204.5,
-        "vol": "636K",
+        "platform": "instagram",
+        "kw": "smartphone aesthetic",
+        "growth": 231.0,
+        "vol": "270K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "consumer electronics market 2026",
-        "growth": 178.5,
+        "growth": 229.5,
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "earbuds wholesale supplier",
-        "growth": 169.5,
+        "growth": 137.5,
+        "hits": 0
+      },
+      {
+        "dim": "媒体",
+        "title": "Micron flags pressure on chip demand from export controls, China weakness - Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczluN0ZIQ09xUFNNRXlsY2JUTVFPV21PTjd3dENJaWk1X3A5UC1jMjhnTDhERENQMzVoekVrbFlwUFM2ZUhMSXJxVENLcWdUbS1rSUIyMzc2aGExTHRxOWVfSXFWUzVHbTEyNzliLS04cC1TMmRZUnoyZ05DZ0ZDcUU4Y1B1TE1KSjN6djdDd1RBaHZRdWhac0ZqTDQ2a3RSa3lzckJjdHFLcG9DbVlwdTk3VS1FdmdWdEFXbTlOQ3g5M3d2?oc=5",
         "hits": 0
       },
       {
@@ -96,13 +103,6 @@
         "title": "Singapore - December 2026 - USDA Foreign Agricultural Service (.gov)",
         "source": "USDA Foreign Agricultural Service (.gov)",
         "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSakNFU1N4UTZtbkU0ZGhwN2JocmJzcnphd21WeTg1NDJvRlpmQnYtX1FLVkdlTjhqSE9FY19HaTRHbGNwaUVRY0VTWHNGaWVQcjE0THk5SGR0cTk4bzJ6N3JIZE9jYnZFNElwU2lLOEZDTU12QzUzZzFn?oc=5",
-        "hits": 0
-      },
-      {
-        "dim": "媒体",
-        "title": "What’s happening this week in economics? - Deloitte",
-        "source": "Deloitte",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcV9VYnV0R0RPcWN0d2g1SHJIVlNmaVA1TV9nXzRKdVlFcWtSMjQ1T1B0djE4dDNRanZvSVFGX0ZBNUd6cnZkVnAtenFuMnFzdU9zYzg5cFdkTVRxU1F5YVVXVFhVWGdhd2RsTDBkNS1Xcm9ub1FnMFp5NnB3WVBYa3JJa1FVbG5IT0ZRRHphTUhtNThkenVJS1ZrdWNDdw?oc=5",
         "hits": 0
       },
       {
@@ -125,7 +125,7 @@
       }
     ],
     "domain": "generic",
-    "generated_at": "2026-12-28",
+    "generated_at": "2026-12-29",
     "l1_ref": "消费电子"
   }
 }
