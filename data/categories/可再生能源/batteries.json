@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "电池：海外社媒「photovoltaic b2b export」增速 252%，搜索端「photovoltaic b2b export」热度上行，US Amazon BSR Top-12，Brookings关注「US-Canada energy flows - Brookings」。",
+    "trend_summary": "电池：海外社媒「energy storage supply chain」增速 236%，搜索端「solar market 2026」热度上行，US Amazon BSR Top-12，Briefs Finance关注「China's Solar Exports Power Cuba's Grid...」。",
     "product_profile": {
       "外观": "极简白电化 / 可堆叠模块化 / IP65 户外防护外壳",
       "成分": "LiFePO4 磷酸铁锂电芯 / 单晶硅 PERC/TOPCon/HJT 电池片",
@@ -48,45 +48,52 @@
     },
     "reasons": [
       "欧盟 CE 标志强制准入 → 电池 出口需通过合规认证",
-      "海外社媒「photovoltaic b2b export」增速 252% 领跑 → 电池社媒种草热度爆发"
+      "海外社媒「energy storage supply chain」增速 236% 领跑 → 电池社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "google",
-        "kw": "photovoltaic b2b export",
-        "growth": 252.0,
-        "vol": "699K",
+        "platform": "x",
+        "kw": "energy storage supply chain",
+        "growth": 235.5,
+        "vol": "572K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
-        "platform": "x",
-        "kw": "solar breaking",
-        "growth": 224.5,
-        "vol": "403K",
+        "platform": "google",
+        "kw": "solar market 2026",
+        "growth": 233.5,
+        "vol": "612K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "tiktok",
         "kw": "solar must try",
-        "growth": 223.5,
-        "vol": "224K",
+        "growth": 233.5,
+        "vol": "798K",
+        "hits": 0
+      },
+      {
+        "dim": "搜索",
+        "source": "Google Trends",
+        "kw": "solar market 2026",
+        "growth": 230.5,
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "photovoltaic b2b export",
-        "growth": 249.0,
+        "growth": 145.0,
         "hits": 0
       },
       {
-        "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "energy storage wholesale supplier",
-        "growth": 108.5,
+        "dim": "媒体",
+        "title": "China's Solar Exports Power Cuba's Grid - Briefs Finance",
+        "source": "Briefs Finance",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOFFrZ3JpNHFXQ0Z6S1JLMTZnQl85NVJoOGxSTXNocnVKdE5VUG9ZdXNFZkNVYVhOVUk2SFBnWjluWHgtLXhibXNrakdqT094TEczeGd4aXJGS0wybS1zZVE0cjg5amQ2eW5kRWNPSHY1REtmb2NYZGtEX2s2RHRlSEl0YmJLNjVoVUtkeUFtTTg?oc=5",
         "hits": 0
       },
       {
@@ -94,13 +101,6 @@
         "title": "US-Canada energy flows - Brookings",
         "source": "Brookings",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VZ1dTLVBJV3VyU1M2YWtaeF9fM0R6Tm56ZkJrQ3laUy1ac0xmaXVqcTkwY2c3QkY2RXVkU0V2aUV1WWp5ZVZIMmExOEl0eE5CR29jbTh3WWZoMEZBZGM0WEJVNTRVY1BsNWc?oc=5",
-        "hits": 0
-      },
-      {
-        "dim": "媒体",
-        "title": "Green ETFs to Watch as China Continues to Dominate Renewable Exports - Nasdaq",
-        "source": "Nasdaq",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdHc1NVN6alQ3STByeWxiVE05aTIxWlNkMXNtZmpaR1kzY1Z5N3Zva21DakRlamF1c0JwY2FfazVUUVh6aEFINmRLMTFBNjlWRG5kVE1LVWliSk5JRlBCRFpxVXpEX0R3el9yU1BwUjFLaUY1TDdVaHF2UUlvOThhSnItSmpKeXVNYUVKckh0SmFaamk4OFE?oc=5",
         "hits": 0
       },
       {
@@ -123,7 +123,7 @@
       }
     ],
     "domain": "renewable_energy",
-    "generated_at": "2026-12-29",
+    "generated_at": "2026-12-30",
     "l1_ref": "可再生能源"
   }
 }

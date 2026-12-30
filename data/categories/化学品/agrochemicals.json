@@ -24,22 +24,22 @@
   ],
   "export_data": {
     "hs_chapter": "38",
-    "total_export_value_usd": 47866133,
-    "total_net_weight_kg": 17366133,
+    "total_export_value_usd": 45502795,
+    "total_net_weight_kg": 5002795,
     "top_partners": [],
     "record_count": 0,
     "period": "2024",
     "reporter": "China",
     "source": "deterministic_fallback",
-    "fetched_at": "2026-12-29"
+    "fetched_at": "2026-12-30"
   },
   "global_trends": {
     "google_trends": {
-      "interest_score": 79,
-      "trend_direction": "up",
+      "interest_score": 80,
+      "trend_direction": "stable",
       "related_topics": [],
       "source": "google_suggest_api",
-      "fetched_at": "2026-12-29"
+      "fetched_at": "2026-12-30"
     }
   },
   "industry_analysis": {
@@ -52,32 +52,37 @@
     "opportunity": "Green chemistry and bio-based chemicals. Specialty chemicals for electronics and batteries. Water treatment chemicals for scarcity solutions. Advanced materials and nanomaterials."
   },
   "compliance_summary": "REACH registration (EU), TSCA compliance (US), GHS labeling, SDS requirements, transport regulations (ADR/IMDG/IATA).",
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "data_source": "base_generated",
   "customs_2025": {
     "china_export": {
-      "total_usd": 55919666628.0,
+      "total_usd": 54046723047.0,
       "total_kg": 0,
       "yoy_growth": null,
-      "period": "2025",
+      "period": "2024 (proxy)",
       "source": "UN Comtrade",
-      "data_quality": "complete"
+      "data_quality": "estimated"
     },
     "imports_from_china": {
-      "US": {
-        "value_usd": 3926108241.0,
+      "DE": {
+        "value_usd": 2649078294.107,
         "yoy": null,
-        "share": 78.6
+        "share": 63.2
       },
-      "GB": {
-        "value_usd": 618693588.1930001,
+      "AU": {
+        "value_usd": 864667163.7470001,
         "yoy": null,
-        "share": 12.4
+        "share": 20.6
+      },
+      "SA": {
+        "value_usd": 229059177.264,
+        "yoy": null,
+        "share": 5.5
       },
       "CA": {
         "value_usd": 451900597.91800004,
         "yoy": null,
-        "share": 9.0
+        "share": 10.8
       }
     }
   }

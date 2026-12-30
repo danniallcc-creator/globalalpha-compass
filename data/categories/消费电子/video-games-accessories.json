@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "电子游戏及配件：海外社媒「consumer electronics #trending」增速 256%，搜索端「consumer electronics market 2026」热度上行，US Amazon BSR Top-12，Reuters关注「Micron flags pressure on chip demand...」。",
+    "trend_summary": "电子游戏及配件：海外社媒「smartphone industry report」增速 240%，搜索端「earbuds wholesale supplier」热度上行，US Amazon BSR Top-12，Reuters关注「Micron flags pressure on chip demand...」。",
     "product_profile": {
       "外观": "根据目标市场偏好定制（简约/工业风/彩色）",
       "成分": "符合目标市场合规要求（REACH/RoHS/FDA 等）",
@@ -50,45 +50,45 @@
       "欧盟 RoHS 限制有害物质 → 无铅/无卤 电子游戏及配件 成主流",
       "欧盟 CE 标志强制准入 → 电子游戏及配件 出口需通过合规认证",
       "美国 FCC 电磁兼容认证 → 电子类 电子游戏及配件 合规刚需",
-      "海外社媒「consumer electronics #trending」增速 256% 领跑 → 电子游戏及配件社媒种草热度爆发"
+      "海外社媒「smartphone industry report」增速 240% 领跑 → 电子游戏及配件社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "instagram",
-        "kw": "consumer electronics #trending",
-        "growth": 256.5,
-        "vol": "185K",
+        "platform": "google",
+        "kw": "smartphone industry report",
+        "growth": 239.5,
+        "vol": "233K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "google",
-        "kw": "consumer electronics market 2026",
-        "growth": 232.5,
-        "vol": "741K",
+        "kw": "earbuds wholesale supplier",
+        "growth": 234.5,
+        "vol": "485K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
-        "platform": "instagram",
-        "kw": "smartphone aesthetic",
-        "growth": 231.0,
-        "vol": "270K",
-        "hits": 0
-      },
-      {
-        "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "consumer electronics market 2026",
-        "growth": 229.5,
+        "platform": "tiktok",
+        "kw": "smartphone viral hack",
+        "growth": 222.0,
+        "vol": "720K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "earbuds wholesale supplier",
-        "growth": 137.5,
+        "growth": 231.5,
+        "hits": 0
+      },
+      {
+        "dim": "搜索",
+        "source": "Google Trends",
+        "kw": "smartphone b2b export",
+        "growth": 166.0,
         "hits": 0
       },
       {
@@ -100,9 +100,9 @@
       },
       {
         "dim": "媒体",
-        "title": "Chip Exports Bill In Focus As Attention Shifts To CES, Anthropic Lockup Expiry In January - Stocktwits",
-        "source": "Stocktwits",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVklLdUp0Z2thQjJmT244MTNvZ3U4ZWtTR0J5eUtJdlIzZ1Z5d1prSHpKckdjSFlmNks3UGQxR1BNNER1d1p6X3ZhSWdXNm9HOW50U1dVM0pTN0lFV2RJR3VGWHBmUDl1V2hyUVRSSzltblN0TEZZWlBYQUcxUTFCUmhiMkRvR2R5WE5obklGOXVyZUVTTXl6ZU5FYXQweVNlNlJ6VFFiaS12QVFQRTVNMllESUt1TTd1SFhyMk91MVR1MWRuWkthR0pnSkR1dURIZG16T2dyTEtQanNZY0tDa3p1eW5OTGM?oc=5",
+        "title": "The Trade War Is Back, and US Farmers Are Paying the Price - The Equation - Union of Concerned Scientists",
+        "source": "The Equation - Union of Concerned Scientists",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeEQteXozSzVuOTZ5VUI2TkxYcGxzOFpJWWMzdDI0VFFGZEVSOXhOUklQSGotMm5LazhpbXI1YVNzblh0N08zNWxDbEpWa3JHTFVsNTZTeEVrblM3N0JMVVZ0TXV6SlQ3M0pzdnhlOEwyTmhhdFJfQW1YU1hYTFhUbjQxT3gwNmxKZnQ4eE9HR1R0Z2ZiUnVEYWZqS3dYRUl2?oc=5",
         "hits": 0
       },
       {
@@ -125,7 +125,7 @@
       }
     ],
     "domain": "generic",
-    "generated_at": "2026-12-29",
+    "generated_at": "2026-12-30",
     "l1_ref": "消费电子"
   }
 }

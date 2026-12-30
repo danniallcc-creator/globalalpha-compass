@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "乐器：海外社媒「outdoor industry report」增速 250%，搜索端「sports market 2026」热度上行，US Amazon BSR Top-12，Yahoo Finance关注「3 Canadian Export Stocks Outside US...」。",
+    "trend_summary": "乐器：海外社媒「outdoor must try」增速 250%，搜索端「outdoor b2b export」热度上行，US Amazon BSR Top-12，Yahoo Finance关注「3 Canadian Export Stocks Outside US...」。",
     "product_profile": {
       "外观": "手持便携 / 台式精密 / IP67 工业级",
       "成分": "航空铝外壳 / MEMS 传感器 / 蓝宝石视窗",
@@ -48,45 +48,45 @@
     },
     "reasons": [
       "欧盟 CE 标志强制准入 → 乐器 出口需通过合规认证",
-      "海外社媒「outdoor industry report」增速 250% 领跑 → 乐器社媒种草热度爆发"
+      "海外社媒「outdoor must try」增速 250% 领跑 → 乐器社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
+        "platform": "tiktok",
+        "kw": "outdoor must try",
+        "growth": 250.5,
+        "vol": "29K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
         "platform": "google",
-        "kw": "outdoor industry report",
-        "growth": 249.5,
-        "vol": "456K",
+        "kw": "sports price trend",
+        "growth": 219.0,
+        "vol": "385K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "youtube",
-        "kw": "sports review 2026",
-        "growth": 238.5,
-        "vol": "96K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "instagram",
-        "kw": "sports must have",
-        "growth": 237.0,
-        "vol": "635K",
+        "kw": "sports factory tour",
+        "growth": 208.0,
+        "vol": "752K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
-        "kw": "sports market 2026",
-        "growth": 164.5,
+        "kw": "outdoor b2b export",
+        "growth": 160.0,
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "fitness wholesale supplier",
-        "growth": 107.5,
+        "growth": 137.5,
         "hits": 0
       },
       {
@@ -123,7 +123,7 @@
       }
     ],
     "domain": "instruments",
-    "generated_at": "2026-12-29",
+    "generated_at": "2026-12-30",
     "l1_ref": "运动及娱乐"
   }
 }
