@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "厨房小家电：海外社媒「appliance industry news」增速 245%，搜索端「appliance wholesale supplier」热度上行，US Amazon BSR Top-12，New Age BD关注「US trade deficit widens in May amid...」。",
+    "trend_summary": "厨房小家电：海外社媒「appliance top 10」增速 246%，搜索端「appliance b2b export」热度上行，US Amazon BSR Top-12，RealMoney Pro关注「U.S. Strikes Cuba, Trump’s Chip Export...」。",
     "product_profile": {
       "外观": "嵌入式一体化 / 圆润 R 角设计 / 哑光磨砂面板",
       "成分": "ABS 工程塑料 / 食品级不锈钢 304 / BLDC 无刷电机",
@@ -48,59 +48,59 @@
     },
     "reasons": [
       "欧盟 CE 标志强制准入 → 厨房小家电 出口需通过合规认证",
-      "海外社媒「appliance industry news」增速 245% 领跑 → 厨房小家电社媒种草热度爆发"
+      "海外社媒「appliance top 10」增速 246% 领跑 → 厨房小家电社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "x",
-        "kw": "appliance industry news",
-        "growth": 245.0,
-        "vol": "776K",
+        "platform": "youtube",
+        "kw": "appliance top 10",
+        "growth": 245.5,
+        "vol": "701K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "youtube",
-        "kw": "appliance factory tour",
-        "growth": 237.0,
-        "vol": "255K",
+        "kw": "appliance unboxing",
+        "growth": 239.0,
+        "vol": "49K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
-        "platform": "instagram",
-        "kw": "appliance new arrival",
-        "growth": 227.5,
-        "vol": "114K",
-        "hits": 0
-      },
-      {
-        "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "appliance wholesale supplier",
-        "growth": 201.5,
+        "platform": "google",
+        "kw": "appliance industry report",
+        "growth": 232.5,
+        "vol": "470K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "appliance b2b export",
-        "growth": 123.0,
+        "growth": 137.0,
+        "hits": 0
+      },
+      {
+        "dim": "搜索",
+        "source": "Linkedin",
+        "kw": "home appliance market trend 2026",
+        "growth": 77,
         "hits": 0
       },
       {
         "dim": "媒体",
-        "title": "US trade deficit widens in May amid tariffs - New Age BD",
-        "source": "New Age BD",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ET0laTGVqT2VDZ2hVOVNtWFRjalo5VWZfTmxuYS14XzZyc1h3ZlpGMjVkVFNJZ2pfQXJyYm5ZNjhXSC1oTzR0LWZ3ZzBLNEV1N19LYVFTTmcxTDhZSUhXNXBLc2lhNDZSYU9jTXdNejNYbkYzWkxlM3lucnp1QQ?oc=5",
+        "title": "U.S. Strikes Cuba, Trump’s Chip Export Control Move: 8 Key Items Shaping the Stock Market Monday - RealMoney Pro",
+        "source": "RealMoney Pro",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOVBodGxndVM2cmNfN0dndm41bmtmRVFIZkZMVWRsY0Z0VmV6bExxUDktb0x2a3lFZ0R6RkVsU2ZQTDVkVGtRcDBqMmJYR1paV1dyZDdXM1IzS29sSWRUX1ZGQ2taMG4wWHVjLUlXcUZCS3ZRTXdvajZMb2pqSTdJUGpBU0xLQnN4SWludERKOEZWLUVXSmllRlU0aFFuZ0ttSGtKWTI2UlZiYXpCVWFtRTJyX2c4SFpQb2xTeW5BUUt6V3JYNFBB?oc=5",
         "hits": 0
       },
       {
         "dim": "媒体",
-        "title": "EU states agree ‘prohibitive’ tariffs on Russia grain imports - New Age BD",
-        "source": "New Age BD",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa2JZcjJpWHIybkk2UkY5b19qWm00NUE5al9jejBaZkdPeHBJcGQxWjFPc0k4UGdHQnhJTnUxakg2cU5sQWtpcXlhX0FpSTYxaVhWUDFESndKZVRpLVAxZWJCNFI0Z0xkcTJKTjJGcEIwZUlBdE5YMGc0WFBNdmM4eWdNSFBJMUJFVEFITHIwUzhVVDdCWE1YQVd4Zw?oc=5",
+        "title": "China's consumer subsidy boom fades, leaving demand problem unsolved - Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQX05WeXVYZTdhTk9Kdm1tTFhhMEVJcXlMWnpHOUVlSHFDempEaDcyX0RCMWhNcnY0TVBWVmNJeC1DVV9sMWdjcWZFbkpMZklBcmpKUWlwU3hNUDJGNXlCT0dMMFVkZ0xYYUg4VGpyUDU1M3RXS09RS0EtLThLdXNLTUxBU1dXR1NNTHNwVG9sRzJ4MFlrRVlVdjRCdlV4Qm5GeUZPOTJvekU1NkVhUVE3Z2stTi13b3N6aEE1c3dhbk9YZWhHSjRIVk1PeWw?oc=5",
         "hits": 0
       },
       {
@@ -123,7 +123,7 @@
       }
     ],
     "domain": "home_appliance",
-    "generated_at": "2026-12-30",
+    "generated_at": "2026-12-31",
     "l1_ref": "家用电器"
   }
 }

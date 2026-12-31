@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "软件开发：海外社媒「tech service top 10」增速 222%，搜索端「software outsourcing b2b export」热度上行，US Amazon BSR Top-12，Sandler, Travis & Rosenberg, P.A.关注「Defense Export Licenses to be...」。",
+    "trend_summary": "软件开发：海外社媒「tech service supply chain」增速 252%，搜索端「software outsourcing b2b export」热度上行，US Amazon BSR Top-12，China Briefing关注「China's 2026 Economy: Key Growth Trends...」。",
     "product_profile": {
       "外观": "根据目标市场偏好定制（简约/工业风/彩色）",
       "成分": "符合目标市场合规要求（REACH/RoHS/FDA 等）",
@@ -48,45 +48,52 @@
     },
     "reasons": [
       "欧盟 CE 标志强制准入 → 软件开发 出口需通过合规认证",
-      "海外社媒「tech service top 10」增速 222% 领跑 → 软件开发社媒种草热度爆发"
+      "海外社媒「tech service supply chain」增速 252% 领跑 → 软件开发社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
+        "platform": "x",
+        "kw": "tech service supply chain",
+        "growth": 252.5,
+        "vol": "535K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "x",
+        "kw": "tech service breaking",
+        "growth": 228.5,
+        "vol": "442K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
         "platform": "youtube",
-        "kw": "tech service top 10",
-        "growth": 222.5,
-        "vol": "565K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "tiktok",
-        "kw": "tech service tiktok made me buy",
-        "growth": 221.5,
-        "vol": "30K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "google",
-        "kw": "software outsourcing b2b export",
-        "growth": 220.0,
-        "vol": "782K",
+        "kw": "software outsourcing unboxing",
+        "growth": 228.0,
+        "vol": "17K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "software outsourcing b2b export",
-        "growth": 217.0,
+        "growth": 169.0,
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
-        "kw": "tech service wholesale supplier",
-        "growth": 167.5,
+        "kw": "tech service market 2026",
+        "growth": 132.5,
+        "hits": 0
+      },
+      {
+        "dim": "媒体",
+        "title": "China's 2026 Economy: Key Growth Trends and Headwinds - China Briefing",
+        "source": "China Briefing",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZV9pLTFUeXBqQnlqN0NZQXY3YThqTTFDSUhlZzJsN1E4bnZsT08zSzRYdmZpMnlJa2lnalRVT0I4al9vSkNISElPdlVzNzJLMlFDNnZ5dVd4ZFlKdG9fN0g2ZkRhMWxILVl2VlpRcjVFTzF2MnFHRGxBRjdlSGVzUGJiV2hqMHNOekZtUlFBMkg3Zw?oc=5",
         "hits": 0
       },
       {
@@ -94,13 +101,6 @@
         "title": "Defense Export Licenses to be Accelerated - Sandler, Travis & Rosenberg, P.A.",
         "source": "Sandler, Travis & Rosenberg, P.A.",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNDNvX1lkbGtFRldPWnFIcmNoMlg1VTRuNWZFRHRCaEFUbmx5aVN6NjR5Y2dvOHcyTHZoNXB0WG90V1dJLUxqYUJ2amlmbXFVRmpCQUJIQ1NJblgxN3l3Wjc2SENMSmtKeEFTSk82ZUpKeWVwYzJQcDB0c21ZZkhxTTJwRmJKcGhWR1JrMmFfbzcwaDVPb1V0U3JQckNVc0c0QlZFYmp2SFVibkJjcW9iMGJnTQ?oc=5",
-        "hits": 0
-      },
-      {
-        "dim": "媒体",
-        "title": "AI-related surge in imports keeps US trade deficit under pressure - Reuters",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUDR6cHVocXo1UGEzU0lIZ0tGdUY2RDhLV3hWS1Z6SnNWdngxZVZDc2xWYmFwUDZKZ2NCNVV0RHIxUEs4V093aDJQQzhGNE5meEhsNUthdTlsU3hPUWtUM2laaklsREhsYUloVHZyMUZWNlYxQkFoMDl2c2V5ZmR3eHg2YmZyUWZDM01LejE4ZGZsNUMtamdWTmZyN0kxaFg1MlIwMA?oc=5",
         "hits": 0
       },
       {
@@ -123,7 +123,7 @@
       }
     ],
     "domain": "generic",
-    "generated_at": "2026-12-30",
+    "generated_at": "2026-12-31",
     "l1_ref": "开发与技术服务"
   }
 }

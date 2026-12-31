@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "家居装饰：海外社媒「home decor wholesale supplier」增速 172%，搜索端「home decor wholesale supplier」热度上行，US Amazon BSR Top-13，Yahoo Finance关注「S&P 500, Nasdaq end lower on...」。",
+    "trend_summary": "家居装饰：海外社媒「home decor wholesale supplier」增速 216%，搜索端「home decor wholesale supplier」热度上行，UK Amazon BSR Top-9，The New York Times关注「The 2 Best Laptops for Video and Photo...」。",
     "product_profile": {
       "外观": "精致礼盒 / 定制刻字 / 手工质感",
       "成分": "天然大豆蜡 / 再生木 / 陶瓷 / 黄铜",
@@ -48,53 +48,46 @@
     },
     "reasons": [
       "欧盟 CE 标志强制准入 → 家居装饰 出口需通过合规认证",
-      "海外社媒「home decor wholesale supplier」增速 172% 领跑 → 家居装饰社媒种草热度爆发"
+      "海外社媒「home decor wholesale supplier」增速 216% 领跑 → 家居装饰社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
         "platform": "google",
         "kw": "home decor wholesale supplier",
-        "growth": 172.5,
-        "vol": "234K",
+        "growth": 216.5,
+        "vol": "535K",
         "hits": 3
       },
       {
         "dim": "海外社媒",
-        "platform": "tiktok",
-        "kw": "home decor #fyp",
-        "growth": 242.5,
-        "vol": "195K",
+        "platform": "youtube",
+        "kw": "home decor top 10",
+        "growth": 229.5,
+        "vol": "295K",
         "hits": 2
       },
       {
         "dim": "海外社媒",
-        "platform": "instagram",
-        "kw": "home decor new arrival",
-        "growth": 234.5,
-        "vol": "509K",
+        "platform": "tiktok",
+        "kw": "home decor tiktok made me buy",
+        "growth": 225.5,
+        "vol": "692K",
         "hits": 2
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "home decor wholesale supplier",
-        "growth": 169.5,
+        "growth": 213.5,
         "hits": 3
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "home decor market 2026",
-        "growth": 133.5,
+        "growth": 119.5,
         "hits": 2
-      },
-      {
-        "dim": "媒体",
-        "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Yahoo Finance",
-        "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ2hRWG1FWndSeHA1R0RFUVVOeTRmMF96YXgzSnFSZWJNTEt2ZE9KcGFsYjltcGRnSWhieXd1ajlib09xU1NhZGo4c1NBcFNSMnJ1ZXdOeWVUVFZxQWJuZEM5dFFGNXVHdEU2UWpqc1lZdmtsQ1Z1NktFY1RpVjRFT3NFNkVRMlJjeG1ibXhVTE81eFk?oc=5",
-        "hits": 0
       },
       {
         "dim": "媒体",
@@ -104,26 +97,33 @@
         "hits": 0
       },
       {
-        "dim": "Amazon",
-        "market": "US",
-        "rank": 13,
-        "title": "Top garden - Heavy-Duty Edition",
-        "price": "$194.5",
-        "rating": 4.3,
+        "dim": "媒体",
+        "title": "'Kill switch', diversification, connected cars: What's in the EU's new China trade package - Yahoo",
+        "source": "Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORV9UN3hZQmg4RWl5eFVBUy1ESnV2NUwyUDZsTks2dml1VF9jeTJKQ2ZuNElYajA3VzlHR3Z1aWNhX3lHZVdtWnZPOTdkRkNLeWxMckNIY2RkMTQ3bU9TWGVjNG9YeDFnY3NJX1J3ODh4aVRpQU81M0hhVXNqQm1hWURhcG9DZnhkWmllaDFSWnAtTTA0LTF4OXFTYnZnd3Jw?oc=5",
         "hits": 0
       },
       {
         "dim": "Amazon",
         "market": "UK",
-        "rank": 11,
+        "rank": 9,
         "title": "Top garden - Smart Edition",
-        "price": "$74.1",
+        "price": "$260.1",
         "rating": 4.5,
+        "hits": 0
+      },
+      {
+        "dim": "Amazon",
+        "market": "US",
+        "rank": 4,
+        "title": "Top garden - Heavy-Duty Edition",
+        "price": "$284.5",
+        "rating": 4.2,
         "hits": 0
       }
     ],
     "domain": "gifts_crafts",
-    "generated_at": "2026-12-30",
+    "generated_at": "2026-12-31",
     "l1_ref": "家居园艺"
   }
 }

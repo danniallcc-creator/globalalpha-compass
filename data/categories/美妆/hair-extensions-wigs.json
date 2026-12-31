@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "接发用品与假发：海外社媒「beauty price trend」增速 250%，搜索端「cosmetic b2b export」热度上行，US Amazon BSR Top-12，Personal Care Insights关注「Personal Care Insights reviews 2026:...」。",
+    "trend_summary": "接发用品与假发：海外社媒「skincare viral」增速 246%，搜索端「skincare wholesale supplier」热度上行，US Amazon BSR Top-12，The Observatory of Economic Complexity关注「Beauty Products (HS: 3304) Product...」。",
     "product_profile": {
       "外观": "磨砂玻璃瓶 / 金属磁吸盖 / 极简极简主义",
       "成分": "烟酰胺 / 视黄醇 / 玻尿酸 / 植物提取物（Clean Beauty）",
@@ -50,52 +50,45 @@
       "欧盟 CE 标志强制准入 → 接发用品与假发 出口需通过合规认证",
       "美国 FDA 注册要求 → 接发用品与假发 进入北美市场必备门槛",
       "GMP 生产质量管理 → 医药/食品类 接发用品与假发 制造门槛",
-      "海外社媒「beauty price trend」增速 250% 领跑 → 接发用品与假发社媒种草热度爆发"
+      "海外社媒「skincare viral」增速 246% 领跑 → 接发用品与假发社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "google",
-        "kw": "beauty price trend",
-        "growth": 250.0,
-        "vol": "379K",
+        "platform": "instagram",
+        "kw": "skincare viral",
+        "growth": 246.5,
+        "vol": "602K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
-        "platform": "x",
-        "kw": "skincare supply chain",
-        "growth": 240.5,
-        "vol": "294K",
+        "platform": "instagram",
+        "kw": "beauty must have",
+        "growth": 227.0,
+        "vol": "368K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
-        "platform": "youtube",
-        "kw": "skincare tutorial",
-        "growth": 238.5,
-        "vol": "194K",
+        "platform": "instagram",
+        "kw": "beauty #trending",
+        "growth": 221.5,
+        "vol": "164K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
-        "kw": "cosmetic b2b export",
-        "growth": 203.0,
+        "kw": "skincare wholesale supplier",
+        "growth": 194.5,
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "beauty market 2026",
-        "growth": 97.5,
-        "hits": 0
-      },
-      {
-        "dim": "媒体",
-        "title": "Personal Care Insights reviews 2026: Global trade shake-ups, mega-mergers, beauty–wellness convergence - Personal Care Insights",
-        "source": "Personal Care Insights",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBjbVNFWGpsRVBlZjJNbDIxLS1nZTY1WlV0bE1GWm5adEZwTUhYbkVNQXNGUXE4RmdsRHZYSXBDSEZxaFZKdVBtSzhfTDdaNTRUX2JrenhqMmFMa2l1OXlUQ3RkS3FmOWUtSXBtWWNQVXZxdWU1LUNfbDU0clA?oc=5",
+        "growth": 145.5,
         "hits": 0
       },
       {
@@ -103,6 +96,13 @@
         "title": "Beauty Products (HS: 3304) Product Trade, Exporters and Importers - The Observatory of Economic Complexity",
         "source": "The Observatory of Economic Complexity",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FS3ZIRUUtQlk4UXNLNGpuYi1kYUlaVm5velYwWm8wMWpVMGczRlI0UEk3d2NnYkw5aEh0cklad2ZhQ2F1ckdZUEVfLVZ1OE5vLUVLOF85WXlnZkU?oc=5",
+        "hits": 0
+      },
+      {
+        "dim": "媒体",
+        "title": "Flying the K-Beauty boom across borders - The STAT Trade Times",
+        "source": "The STAT Trade Times",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMnpYZWgzR19ISF8zZngyWmI0ODlwamJEYVAyRmtqSFZWNWxNVWtTVUtVVklJZDZXOTVCcXUwVF9pWktIVXdOV1ZGTGx3c1JMTjFmR2RiLTAwUk14V19aWkZEWmVwUkU0WWpQX1p4QV84Vl8yTVNFcmpoX29hcVFLX1g2YS16Y1dIaXVGTdIBkgFBVV95cUxQZzlwV3JlNGhCbjBldU9DYlVwQXptQjVDWHJvamlJeFRwQk1hV3lvamV1MHdpSGpYN2hQNzUydEttWDZVdGxmb0VrcnlUdEhwSS10MFI3dE9pTi1DZm9DbEFjUGUzcWxQdXg5Z0RjMFhiZk1wTE0yTTR4czljSnBQeGN2ZzlWUElrOFpYdE02UjVnQQ?oc=5",
         "hits": 0
       },
       {
@@ -125,7 +125,7 @@
       }
     ],
     "domain": "beauty_cosmetics",
-    "generated_at": "2026-12-30",
+    "generated_at": "2026-12-31",
     "l1_ref": "美妆"
   }
 }

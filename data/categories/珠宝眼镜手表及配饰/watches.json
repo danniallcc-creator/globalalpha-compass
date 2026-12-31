@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "手表：海外社媒「watch aesthetic」增速 243%，搜索端「jewelry watches export opportunity emerging markets」热度上行，US Amazon BSR Top-35，Something About Rocks关注「EU-India trade deal opens new...」。",
+    "trend_summary": "手表：海外社媒「watch market alert」增速 251%，搜索端「jewelry watches digital transformation」热度上行，UK Amazon BSR Top-40，Something About Rocks关注「EU-India trade deal opens new...」。",
     "product_profile": {
       "外观": "极简几何 / 层叠叠戴 / 复古 Vintage",
       "成分": "钛钢 316L / 925 银 / 培育钻石（Lab-Grown）/ 再生金",
@@ -48,44 +48,44 @@
     },
     "reasons": [
       "欧盟 CE 标志强制准入 → 手表 出口需通过合规认证",
-      "海外社媒「watch aesthetic」增速 243% 领跑 → 手表社媒种草热度爆发"
+      "海外社媒「watch market alert」增速 251% 领跑 → 手表社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
+        "platform": "x",
+        "kw": "watch market alert",
+        "growth": 251.0,
+        "vol": "530K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
         "platform": "instagram",
         "kw": "watch aesthetic",
-        "growth": 243.0,
-        "vol": "504K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "tiktok",
-        "kw": "jewelry #fyp",
-        "growth": 218.5,
-        "vol": "10K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "google",
-        "kw": "watch price trend",
         "growth": 218.0,
-        "vol": "98K",
+        "vol": "760K",
         "hits": 0
       },
       {
-        "dim": "搜索",
-        "source": "Linkedin",
-        "kw": "jewelry watches export opportunity emerging markets",
-        "growth": 90,
-        "hits": 2
+        "dim": "海外社媒",
+        "platform": "x",
+        "kw": "watch industry news",
+        "growth": 212.0,
+        "vol": "305K",
+        "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Linkedin",
         "kw": "jewelry watches digital transformation",
+        "growth": 88,
+        "hits": 2
+      },
+      {
+        "dim": "搜索",
+        "source": "Linkedin",
+        "kw": "jewelry watches market trend 2026",
         "growth": 83,
         "hits": 2
       },
@@ -105,25 +105,25 @@
       },
       {
         "dim": "Amazon",
-        "market": "US",
-        "rank": 35,
-        "title": "Top watch - Heavy-Duty Edition",
-        "price": "$113.5",
-        "rating": 4.7,
+        "market": "UK",
+        "rank": 40,
+        "title": "Top watch - Smart Edition",
+        "price": "$91.1",
+        "rating": 4.4,
         "hits": 2
       },
       {
         "dim": "Amazon",
-        "market": "JP",
-        "rank": 25,
-        "title": "Top jewelry - Eco Edition",
-        "price": "$82.4",
-        "rating": 3.8,
+        "market": "DE",
+        "rank": 37,
+        "title": "Top watch - Pro Edition",
+        "price": "$102.7",
+        "rating": 4.7,
         "hits": 2
       }
     ],
     "domain": "jewelry_watches",
-    "generated_at": "2026-12-30",
+    "generated_at": "2026-12-31",
     "l1_ref": "珠宝眼镜手表及配饰"
   }
 }

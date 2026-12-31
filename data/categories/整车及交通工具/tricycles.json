@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "三轮车：海外社媒「electric vehicle top 10」增速 240%，搜索端「ev b2b export」热度上行，US Amazon BSR Top-12，Mexico Business News关注「USMCA Battery Rules Reshape North...」。",
+    "trend_summary": "三轮车：海外社媒「electric vehicle viral」增速 242%，搜索端「electric vehicle market 2026」热度上行，US Amazon BSR Top-12，Reuters关注「Trump signs legislation to ban Chinese...」。",
     "product_profile": {
       "外观": "流线型低风阻 / 贯穿式尾灯 / 极简内饰",
       "成分": "三元锂/磷酸铁锂电池 / 高强度钢铝混合车身",
@@ -48,45 +48,52 @@
     },
     "reasons": [
       "欧盟 CE 标志强制准入 → 三轮车 出口需通过合规认证",
-      "海外社媒「electric vehicle top 10」增速 240% 领跑 → 三轮车社媒种草热度爆发"
+      "海外社媒「electric vehicle viral」增速 242% 领跑 → 三轮车社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "youtube",
-        "kw": "electric vehicle top 10",
-        "growth": 239.5,
-        "vol": "608K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
         "platform": "instagram",
         "kw": "electric vehicle viral",
-        "growth": 228.5,
-        "vol": "55K",
+        "growth": 242.5,
+        "vol": "467K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
-        "platform": "google",
-        "kw": "electric vehicle industry report",
-        "growth": 219.5,
-        "vol": "604K",
+        "platform": "youtube",
+        "kw": "electric vehicle review 2026",
+        "growth": 241.5,
+        "vol": "236K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "x",
+        "kw": "electric vehicle analyst",
+        "growth": 241.5,
+        "vol": "313K",
+        "hits": 0
+      },
+      {
+        "dim": "搜索",
+        "source": "Google Trends",
+        "kw": "electric vehicle market 2026",
+        "growth": 220.5,
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "ev b2b export",
-        "growth": 209.0,
+        "growth": 148.0,
         "hits": 0
       },
       {
-        "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "electric vehicle wholesale supplier",
-        "growth": 171.5,
+        "dim": "媒体",
+        "title": "Trump signs legislation to ban Chinese cars through at least 2042 - Reuters",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcGhweTVpTDFOaDlWeDkzLUdjODRUWmhEN0I2M2p0Z0NQMTVHa3M3ellEc05fUGtZR25ULTgtR1ZJX2szT2VkU0tNZktpdG5DWnRMOE1JSjlKVGRTOVpOWEtCWHZPSzAzUGlTVTBqbXIwSUFjTmtOQTNSS3lxdHc5TkRpZTU5YlA2Mzk5UHVtTWFGREQzM0FHQUc0Y2haX1N4ZVg5YW4xQQ?oc=5",
         "hits": 0
       },
       {
@@ -94,13 +101,6 @@
         "title": "USMCA Battery Rules Reshape North American EV Export Economics - Mexico Business News",
         "source": "Mexico Business News",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNnZQeWlHdUg5RHphVGRrVkw4Qk5QQ1lGS2NDWkpfemlVaXBObHhMN1dEV2hOZTJRNm5sd0EtNUVtNFpaUmhkb3Y5MnlYWHJHbzVkMWpvQktHWjFTTktFVmRHUTRPWjBrQ3JLdG5wT1hvSVVlZlM2Z19GakdveGpnUkhiUVU3R2RQamRZdU0wU01ROU1NUG9ydFFpT0QtX3lkX19Mc2wtSEQtZw?oc=5",
-        "hits": 0
-      },
-      {
-        "dim": "媒体",
-        "title": "YEAR-ENDER - Chinese export surge, Western trade barriers reshape global auto industry in 2026 - Anadolu Ajansı",
-        "source": "Anadolu Ajansı",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaWphbzRHNUxxZDRFUE40NG1CN1lkaS1rU1BqaElEVXFGTVB5Y0tfaVBKaE5YRVlnZU5DbUtHVmpwSzRHUVlHS29vaWRIcV84NWJOXzBLQjF4Z2hPQXBYTUV5ay1jYXdnUEZsSVBVOHVsMl9YYXhIQjZTQUpoRlBKNHpLYWdlbm40b1BQVzUyTWc1MS1CX0twbzd4bEJRZHhSeUp3WHVEQ1U3OTFXRzBwdHN0NklhaWxvWlFHUk1jemR5cjlSRE5fS3pfQ0h3dw?oc=5",
         "hits": 0
       },
       {
@@ -123,7 +123,7 @@
       }
     ],
     "domain": "vehicles_ev",
-    "generated_at": "2026-12-30",
+    "generated_at": "2026-12-31",
     "l1_ref": "整车及交通工具"
   }
 }

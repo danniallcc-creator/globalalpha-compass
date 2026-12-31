@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "婴童家具：海外社媒「desk viral」增速 254%，搜索端「desk wholesale supplier」热度上行，US Amazon BSR Top-12，Furniture Today关注「Poland to welcome first Africa...」。",
+    "trend_summary": "婴童家具：海外社媒「furniture industry news」增速 249%，搜索端「desk wholesale supplier」热度上行，US Amazon BSR Top-12，Home Furnishings Association关注「U.S.-Vietnam Trade Deal: What Was...」。",
     "product_profile": {
       "外观": "根据目标市场偏好定制（简约/工业风/彩色）",
       "成分": "符合目标市场合规要求（REACH/RoHS/FDA 等）",
@@ -49,45 +49,52 @@
     "reasons": [
       "欧盟 CE 标志强制准入 → 婴童家具 出口需通过合规认证",
       "FSC 森林认证 → 纸木类 婴童家具 出口欧美刚需",
-      "海外社媒「desk viral」增速 254% 领跑 → 婴童家具社媒种草热度爆发"
+      "海外社媒「furniture industry news」增速 249% 领跑 → 婴童家具社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "instagram",
-        "kw": "desk viral",
-        "growth": 253.5,
-        "vol": "399K",
+        "platform": "x",
+        "kw": "furniture industry news",
+        "growth": 249.0,
+        "vol": "307K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "youtube",
+        "kw": "sofa unboxing",
+        "growth": 244.0,
+        "vol": "645K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "x",
-        "kw": "sofa market alert",
-        "growth": 251.0,
-        "vol": "659K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "x",
-        "kw": "furniture breaking",
-        "growth": 249.5,
-        "vol": "388K",
+        "kw": "desk supply chain",
+        "growth": 241.5,
+        "vol": "431K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "desk wholesale supplier",
-        "growth": 173.5,
+        "growth": 187.5,
         "hits": 0
       },
       {
         "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "furniture market 2026",
-        "growth": 155.5,
+        "source": "Linkedin",
+        "kw": "furniture market trend 2026",
+        "growth": 75,
+        "hits": 0
+      },
+      {
+        "dim": "媒体",
+        "title": "U.S.-Vietnam Trade Deal: What Was Announced and What It Means for Furniture Retailers - Home Furnishings Association",
+        "source": "Home Furnishings Association",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc09rQVY3LVhuRUJ1dE1lTXBrd3RmS2pEbTBlX0I1djhYRjI4N2JWaTBmSjJQU3E0VWNLeTRhUHI1c2RsczB5NUFPaV9LdGV4MkNoWnhPNG9VZl9QeC1JdFlhRFZ6cG5fT3k5WDRkcVc2QXhvN0dtdzRyNGRhYWp4LTJMMklTT2lQVTVZZHllRVU2OHdtMzZzVGY0R1ZybjhWTGRWRFBhNmhyOVU?oc=5",
         "hits": 0
       },
       {
@@ -95,13 +102,6 @@
         "title": "Poland to welcome first Africa Furniture & Trade Forum to Meble Polska - Furniture Today",
         "source": "Furniture Today",
         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTWlpTFFZNEFtRnM1NUpLUmNZeGtkS0VwSEI0ZzhqcDdMbTZtZmhXa1hQUUxMdnVZVHFkdXo5d2pYNzFmVHR4dnFDUklEcGFDQlcwQkVjc1pWbHUtYTVlMlh4UGFJVi13LWdyd2E2bnQwZkw4WWllQTVINjd5MWl1SGEycVFEVThaZTlzQjVpckRzZzFtcDlmaFN1bjBnbnQ1VVdJZVVkcWVNOGcyaXJOZFRLU0lQQWg3ZVp0VWRkVlY?oc=5",
-        "hits": 0
-      },
-      {
-        "dim": "媒体",
-        "title": "Strong overseas demand earns Việt Nam nearly $4 billion from wood chips and pellets - vietnamnews.vn",
-        "source": "vietnamnews.vn",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYUNDLTRONDFtYzNLSURLZHZ5WWZSUmhldXU1R0NuOW5HOHo1Y0UwajNxQk1peU5qZHIwS0doTWMtUDJWbjRjX21rWFEzY1VDLUpWbDB1NTU2aUswSHQtZ3dwVWd1bC1zM2tLV0ZHZDd0cDJhQ21JWV9HRWtDX3JBQlF6SUpwNk5OTUdtSHk2LXlRS3UwZmNpcnN6c0FJYkhEd1B3WjYxMzQwYllBb1dTZFNpMDU4d1o0ODVuZ19YSi1xMzJo?oc=5",
         "hits": 0
       },
       {
@@ -124,7 +124,7 @@
       }
     ],
     "domain": "generic",
-    "generated_at": "2026-12-30",
+    "generated_at": "2026-12-31",
     "l1_ref": "家具"
   }
 }

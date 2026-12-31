@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "电视机，家用音频、视频设备及配件：海外社媒「smartphone industry report」增速 240%，搜索端「earbuds wholesale supplier」热度上行，US Amazon BSR Top-12，USDA Foreign Agricultural Service (.gov)关注「Singapore - December 2026 - USDA...」。",
+    "trend_summary": "电视机，家用音频、视频设备及配件：海外社媒「consumer electronics #trending」增速 252%，搜索端「consumer electronics market 2026」热度上行，US Amazon BSR Top-12，Yahoo Finance关注「Is Samsung Electronics (KOSE:A005930)...」。",
     "product_profile": {
       "外观": "根据目标市场偏好定制（简约/工业风/彩色）",
       "成分": "符合目标市场合规要求（REACH/RoHS/FDA 等）",
@@ -50,52 +50,45 @@
       "欧盟 RoHS 限制有害物质 → 无铅/无卤 电视机，家用音频、视频设备及配件 成主流",
       "欧盟 CE 标志强制准入 → 电视机，家用音频、视频设备及配件 出口需通过合规认证",
       "美国 FCC 电磁兼容认证 → 电子类 电视机，家用音频、视频设备及配件 合规刚需",
-      "海外社媒「smartphone industry report」增速 240% 领跑 → 电视机，家用音频、视频设备及配件社媒种草热度爆发"
+      "海外社媒「consumer electronics #trending」增速 252% 领跑 → 电视机，家用音频、视频设备及配件社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "google",
-        "kw": "smartphone industry report",
-        "growth": 239.5,
-        "vol": "233K",
+        "platform": "instagram",
+        "kw": "consumer electronics #trending",
+        "growth": 252.5,
+        "vol": "372K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "x",
+        "kw": "smartphone market alert",
+        "growth": 251.0,
+        "vol": "178K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "google",
-        "kw": "earbuds wholesale supplier",
-        "growth": 234.5,
-        "vol": "485K",
+        "kw": "consumer electronics market 2026",
+        "growth": 249.5,
+        "vol": "268K",
         "hits": 0
       },
       {
-        "dim": "海外社媒",
-        "platform": "tiktok",
-        "kw": "smartphone viral hack",
-        "growth": 222.0,
-        "vol": "720K",
+        "dim": "搜索",
+        "source": "Google Trends",
+        "kw": "consumer electronics market 2026",
+        "growth": 246.5,
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "earbuds wholesale supplier",
-        "growth": 231.5,
-        "hits": 0
-      },
-      {
-        "dim": "搜索",
-        "source": "Google Trends",
-        "kw": "smartphone b2b export",
-        "growth": 166.0,
-        "hits": 0
-      },
-      {
-        "dim": "媒体",
-        "title": "Singapore - December 2026 - USDA Foreign Agricultural Service (.gov)",
-        "source": "USDA Foreign Agricultural Service (.gov)",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSakNFU1N4UTZtbkU0ZGhwN2JocmJzcnphd21WeTg1NDJvRlpmQnYtX1FLVkdlTjhqSE9FY19HaTRHbGNwaUVRY0VTWHNGaWVQcjE0THk5SGR0cTk4bzJ6N3JIZE9jYnZFNElwU2lLOEZDTU12QzUzZzFn?oc=5",
+        "growth": 114.5,
         "hits": 0
       },
       {
@@ -103,6 +96,13 @@
         "title": "Is Samsung Electronics (KOSE:A005930) Trading At A Discount After Export Curbs? - Yahoo Finance",
         "source": "Yahoo Finance",
         "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZEVJeUVzN2dYbVZ0eWphakRQSEczTGpadzhKanFod0ZDY1lXSDdlQUFLZEtKdUtaRk1aM2lONWVkSFJkOE9WY2VMT2Ntb01fSEZ6RFlTLXF3SEd1Y1Y5anRTSy0tbUc2TUtWUmR2eUQ1MVRtUk1Jb1pOeUZWRDhkTWRWd0k2UUlSQ1ppcTBGQlRldEVoLWhwOEN6dWtfX0ZKYTB4Vy15ZzU?oc=5",
+        "hits": 0
+      },
+      {
+        "dim": "媒体",
+        "title": "Southeast Asia quarterly economic review: A stronger growth pulse, an uneven recovery - McKinsey & Company",
+        "source": "McKinsey & Company",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa2VLay02a3U1UnFDWmZpbUw3TGlYSU5ydGtDWW5kT0NrbVVDVzU0MXVENG9fYlNXaVFMT1lfYjdFbnpZRkhqcS0tTkNkbUFGazktNnpIa0pZa0hxaUZnOTZpWHE5VEJhVnRic0xZU2Rvd2FrS1RoQXd0ckl0U0xieUZyeHlmRWZCcjNsTTNsazZ2QzlRUnNLcmYteC1oMUE?oc=5",
         "hits": 0
       },
       {
@@ -125,7 +125,7 @@
       }
     ],
     "domain": "generic",
-    "generated_at": "2026-12-30",
+    "generated_at": "2026-12-31",
     "l1_ref": "消费电子"
   }
 }
