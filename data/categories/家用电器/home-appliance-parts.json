@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "家电零配件：海外社媒「appliance top 10」增速 246%，搜索端「appliance b2b export」热度上行，US Amazon BSR Top-12，RealMoney Pro关注「U.S. Strikes Cuba, Trump’s Chip Export...」。",
+    "trend_summary": "家电零配件：海外社媒「appliance market 2026」增速 254%，搜索端「appliance market 2026」热度上行，US Amazon BSR Top-12，RealMoney Pro关注「U.S. Strikes Cuba, Trump’s Chip Export...」。",
     "product_profile": {
       "外观": "嵌入式一体化 / 圆润 R 角设计 / 哑光磨砂面板",
       "成分": "ABS 工程塑料 / 食品级不锈钢 304 / BLDC 无刷电机",
@@ -48,45 +48,45 @@
     },
     "reasons": [
       "欧盟 CE 标志强制准入 → 家电零配件 出口需通过合规认证",
-      "海外社媒「appliance top 10」增速 246% 领跑 → 家电零配件社媒种草热度爆发"
+      "海外社媒「appliance market 2026」增速 254% 领跑 → 家电零配件社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
-        "platform": "youtube",
-        "kw": "appliance top 10",
-        "growth": 245.5,
-        "vol": "701K",
+        "platform": "google",
+        "kw": "appliance market 2026",
+        "growth": 253.5,
+        "vol": "96K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
-        "platform": "youtube",
-        "kw": "appliance unboxing",
-        "growth": 239.0,
-        "vol": "49K",
+        "platform": "tiktok",
+        "kw": "appliance trending now",
+        "growth": 251.0,
+        "vol": "173K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "google",
-        "kw": "appliance industry report",
-        "growth": 232.5,
-        "vol": "470K",
+        "kw": "appliance b2b export",
+        "growth": 238.0,
+        "vol": "394K",
+        "hits": 0
+      },
+      {
+        "dim": "搜索",
+        "source": "Google Trends",
+        "kw": "appliance market 2026",
+        "growth": 250.5,
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "appliance b2b export",
-        "growth": 137.0,
-        "hits": 0
-      },
-      {
-        "dim": "搜索",
-        "source": "Linkedin",
-        "kw": "home appliance market trend 2026",
-        "growth": 77,
+        "growth": 235.0,
         "hits": 0
       },
       {
@@ -123,7 +123,7 @@
       }
     ],
     "domain": "home_appliance",
-    "generated_at": "2026-12-31",
+    "generated_at": "2027-01-01",
     "l1_ref": "家用电器"
   }
 }
