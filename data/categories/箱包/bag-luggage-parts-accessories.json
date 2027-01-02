@@ -37,7 +37,7 @@
   "last_updated": "2026-07-08",
   "data_source": "base_generated",
   "dynamic_insight": {
-    "trend_summary": "箱包配件：海外社媒「luggage #fyp」增速 254%，搜索端「luggage market 2026」热度上行，US Amazon BSR Top-12，The Tribune关注「ONEGO Expands Its Presence in Indias...」。",
+    "trend_summary": "箱包配件：海外社媒「bag tiktok made me buy」增速 254%，搜索端「luggage market 2026」热度上行，US Amazon BSR Top-12，Brownfield Ag News关注「Growing demand for local food is...」。",
     "product_profile": {
       "外观": "极简通勤风 / 多功能模块化 / 可折叠",
       "成分": "RPET 再生面料 / 素皮（苹果皮/仙人掌皮）/ 弹道尼龙",
@@ -50,45 +50,52 @@
       "欧盟 REACH 法规限制有害化学物 → 驱动 箱包配件 供应链合规升级",
       "欧盟 CE 标志强制准入 → 箱包配件 出口需通过合规认证",
       "欧亚 EAC (CU TR) 认证 → 俄罗斯/中亚 5 国 箱包配件 通关",
-      "海外社媒「luggage #fyp」增速 254% 领跑 → 箱包配件社媒种草热度爆发"
+      "海外社媒「bag tiktok made me buy」增速 254% 领跑 → 箱包配件社媒种草热度爆发"
     ],
     "signals": [
       {
         "dim": "海外社媒",
         "platform": "tiktok",
-        "kw": "luggage #fyp",
-        "growth": 254.5,
-        "vol": "151K",
-        "hits": 0
-      },
-      {
-        "dim": "海外社媒",
-        "platform": "google",
-        "kw": "luggage price trend",
-        "growth": 212.0,
-        "vol": "358K",
+        "kw": "bag tiktok made me buy",
+        "growth": 253.5,
+        "vol": "274K",
         "hits": 0
       },
       {
         "dim": "海外社媒",
         "platform": "instagram",
-        "kw": "bag viral",
-        "growth": 193.5,
-        "vol": "24K",
+        "kw": "luggage must have",
+        "growth": 248.0,
+        "vol": "791K",
+        "hits": 0
+      },
+      {
+        "dim": "海外社媒",
+        "platform": "google",
+        "kw": "luggage market 2026",
+        "growth": 230.5,
+        "vol": "322K",
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
         "kw": "luggage market 2026",
-        "growth": 145.5,
+        "growth": 227.5,
         "hits": 0
       },
       {
         "dim": "搜索",
         "source": "Google Trends",
-        "kw": "backpack b2b export",
-        "growth": 141.0,
+        "kw": "bag wholesale supplier",
+        "growth": 127.5,
+        "hits": 0
+      },
+      {
+        "dim": "媒体",
+        "title": "Growing demand for local food is boosting northern Michigan feed business - Brownfield Ag News",
+        "source": "Brownfield Ag News",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTUgtVHpjTFlKSFRrS3E1STdvRm4xWkNCeXJiRzZXY0ZWMWRaWDdKek9JV2w1OHdxVWNOUUN3M01OMDRBbXdMWlJlNXRqZnVyWEJlOVVHclFtTUFXSlBaMXVuRGNXTzh6eHhDaTkxLXUtZUd2Z2w5WkptUDlvcXpVdlpKSE4wTGl2RDY5c01vbmlzYlg4U2xHaWtJaFdDMDNsMHVyeUNnRi1oY1ZV?oc=5",
         "hits": 0
       },
       {
@@ -96,13 +103,6 @@
         "title": "ONEGO Expands Its Presence in Indias Bags and Luggage Market with a Diverse Range of Backpacks and Travel Accessories - The Tribune",
         "source": "The Tribune",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxObWZZVXNXdlpjYnJpbE9uSWJVcDh5bGprZ3Z3VlJyN2s4UmZHOVdwUG5IWW9WdjdqZFFHd0QtbU5hZ3czcHNCTi1oVXJLWjhmdl9FTmFSTHhlTDZwR0ZMYkZBX08yUUFQaHMzdVN2RTdFRHF2TGNUbDFJc09VdmJvQnRkVkJvZTZMTkVMWUJxQXN3YnJWQW1oNEV5S1JNX3JrSUVnakEtVVViTFdHZHMwWVl0ekZZeDVybzVLaHJhT2VPRkxrYk1UNGJfRUFPczVCR2FkdnpIaFZyUnU4RmNwU25SMXhQRmJuXzk0SkJDaFJ4d03SAfcBQVVfeXFMTkZPdE1FMUZaWU9vVXJ0SVk5UWhKcWQ1NXFfNmZiMDlFZ3NzTlg4V1ZTcDZiWTNZS2pQYnFMRjYtOWk0MlAzMXU3Zm91OGR0emE5ejBSTC13ZzN6ajU5TmZXSGtjYTFWbkp3LU1mZXRodldRT1ZxdHFhX0IyN2dvSGhpMnJaRGNrR2FpS0M1bndkNFZLdWY3LXF3cmhkVjZQWm0wajE3a1BkLWo3UGZsT3gzV3FLQTJGWUdwcDhvV1lZWUlDMTdORXRFeHJjOVFpYXdMQlNyREJ2LXBIUEdyaUVZQnhVUEwwakRuSzMxZHhURllBY28tWQ?oc=5",
-        "hits": 0
-      },
-      {
-        "dim": "媒体",
-        "title": "Espírito Santo coffee exports generate US$119 million in November - Global Coffee Report",
-        "source": "Global Coffee Report",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQV9tOVoxUmxwR1BLc1dJbDY2c1NBNjJQS1hUem81VEktY21yaTd0UkdldS1wQ0c3VGpQSnM1Z1hTNXZlYi1xaVZoUms1MWE0Xy1CTlZheVdiY1ZNSlZWbjh3dmo5NVl2R3NxdUs0aWFxSVhhVjc0NlFOa19oMTJ3WGVZQ3JaZ1FXcmI1cnhuUmlEZw?oc=5",
         "hits": 0
       },
       {
@@ -125,7 +125,7 @@
       }
     ],
     "domain": "bags_luggage",
-    "generated_at": "2027-01-01",
+    "generated_at": "2027-01-02",
     "l1_ref": "箱包"
   }
 }
